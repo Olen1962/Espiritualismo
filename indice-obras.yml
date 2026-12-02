@@ -1,6 +1,7 @@
 # Índice central de obras — Espiritualismo
 # Fonte de verdade versionada. Cada obra tem um 'id' estável que nunca muda,
 # mesmo que o ficheiro seja renomeado. Referenciar obras por 'id' nos artigos.
+# estado: fonte-disponivel | em-falta (sem ficheiro no repo)
 
 obras:
 - id: parnaso-de-alem-tumulo
@@ -3523,3 +3524,1143 @@ obras:
   estado: fonte-disponivel
   ficheiros:
     fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/0000-00-00_Francisco-Candido-Xavier_livrodosespiritos.odt
+- id: no-mundo-maior
+  titulo: No Mundo Maior
+  numero_cronologico: 31
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: André Luiz
+  ano: '1947'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: agenda-crista
+  titulo: Agenda Cristã
+  numero_cronologico: 32
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: André Luiz
+  ano: '1948'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: luz-acima
+  titulo: Luz Acima
+  numero_cronologico: 33
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Irmão X
+  ano: '1948'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: voltei
+  titulo: Voltei
+  numero_cronologico: 34
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Irmão Jacob
+  ano: '1949'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: alvorada-crista
+  titulo: Alvorada Cristã
+  numero_cronologico: 35
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Neio Lúcio
+  ano: '1949'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: caminho-verdade-e-vida
+  titulo: Caminho, Verdade e Vida
+  numero_cronologico: 36
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1949'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: libertacao
+  titulo: Libertação
+  numero_cronologico: 37
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: André Luiz
+  ano: '1949'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: jesus-no-lar
+  titulo: Jesus no Lar
+  numero_cronologico: 38
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Neio Lúcio
+  ano: '1950'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: pao-nosso
+  titulo: Pão Nosso
+  numero_cronologico: 39
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1950'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: nosso-livro
+  titulo: Nosso Livro
+  numero_cronologico: 40
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1950'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: mecanismos-da-mediunidade
+  titulo: Mecanismos da Mediunidade
+  numero_cronologico: 61
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: André Luiz
+  ano: '1960'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: evangelho-em-casa
+  titulo: Evangelho em Casa
+  numero_cronologico: 62
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Meimei
+  ano: '1960'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: a-vida-escreve
+  titulo: A Vida Escreve
+  numero_cronologico: 64
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Hilário Silva
+  ano: '1960'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: almas-em-desfile
+  titulo: Almas em Desfile
+  numero_cronologico: 65
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Hilário Silva
+  ano: '1961'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: seara-dos-mediuns
+  titulo: Seara dos Médiuns
+  numero_cronologico: 66
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1961'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: juca-lambisca
+  titulo: Juca Lambisca
+  numero_cronologico: 67
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Casimiro Cunha
+  ano: '1961'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: o-espirito-da-verdade
+  titulo: O Espírito da Verdade
+  numero_cronologico: 68
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1962'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: justica-divina
+  titulo: Justiça Divina
+  numero_cronologico: 69
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1962'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: cartilha-do-bem
+  titulo: Cartilha do Bem
+  numero_cronologico: 70
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Meimei
+  ano: '1962'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: mais-luz
+  titulo: Mais Luz
+  numero_cronologico: 104
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Batuíra
+  ano: '1970'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: bencao-de-paz
+  titulo: Benção de Paz
+  numero_cronologico: 107
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1971'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: pinga-fogo-primeira-entrevista
+  titulo: Pinga Fogo – Primeira Entrevista
+  numero_cronologico: 111
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1971'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: coragem
+  titulo: Coragem
+  numero_cronologico: 112
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1971'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: sinal-verde
+  titulo: Sinal Verde
+  numero_cronologico: 113
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: André Luiz
+  ano: '1971'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: entrevistas
+  titulo: Entrevistas
+  numero_cronologico: 114
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1971'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: atraves-do-tempo
+  titulo: Através do Tempo
+  numero_cronologico: 116
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1972'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: maos-unidas
+  titulo: Mãos Unidas
+  numero_cronologico: 117
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1972'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: taca-de-luz
+  titulo: Taça de Luz
+  numero_cronologico: 118
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1972'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: maos-marcadas
+  titulo: Mãos Marcadas
+  numero_cronologico: 120
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1972'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: natal-de-sabina
+  titulo: Natal de Sabina
+  numero_cronologico: 121
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Francisca Clotilde
+  ano: '1972'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: na-era-do-espirito
+  titulo: Na Era do Espírito
+  numero_cronologico: 125
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1973'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: dialogo-dos-vivos
+  titulo: Diálogo dos Vivos
+  numero_cronologico: 131
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1974'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: respostas-da-vida
+  titulo: Respostas da Vida
+  numero_cronologico: 134
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: André Luiz
+  ano: '1974'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: conversa-firme
+  titulo: Conversa Firme
+  numero_cronologico: 136
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Cornélio Pires
+  ano: '1974'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: chao-de-flores
+  titulo: Chão de Flores
+  numero_cronologico: 138
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1975'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: amanhece
+  titulo: Amanhece
+  numero_cronologico: 142
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1975'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: somos-seis
+  titulo: Somos Seis
+  numero_cronologico: 145
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1976'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: criancas-no-alem
+  titulo: Crianças no Além
+  numero_cronologico: 148
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Marcos
+  ano: '1976'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: bau-de-casos
+  titulo: Baú de Casos
+  numero_cronologico: 149
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Cornélio Pires
+  ano: '1976'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: companheiro
+  titulo: Companheiro
+  numero_cronologico: 151
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1977'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: momentos-de-ouro
+  titulo: Momentos de Ouro
+  numero_cronologico: 153
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1977'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: amor-sem-adeus
+  titulo: Amor sem Adeus
+  numero_cronologico: 158
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Walter Perrone
+  ano: '1978'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: coracao-e-vida
+  titulo: Coração e Vida
+  numero_cronologico: 161
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Maria Dolores
+  ano: '1978'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: caridade
+  titulo: Caridade
+  numero_cronologico: 162
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1978'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: assim-venceras
+  titulo: Assim Vencerás
+  numero_cronologico: 163
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1978'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: somente-amor
+  titulo: Somente Amor
+  numero_cronologico: 165
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Maria Dolores / Meimei
+  ano: '1978'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: janela-para-a-vida
+  titulo: Janela para a Vida
+  numero_cronologico: 170
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1979'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: calma
+  titulo: Calma
+  numero_cronologico: 172
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1979'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: deus-aguarda
+  titulo: Deus Aguarda
+  numero_cronologico: 186
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Meimei
+  ano: '1980'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: vida-no-alem
+  titulo: Vida no Além
+  numero_cronologico: 189
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1980'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: augusto-vive
+  titulo: Augusto Vive
+  numero_cronologico: 193
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Augusto Cezar Netto
+  ano: '1981'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: viajores-da-luz
+  titulo: Viajores da Luz
+  numero_cronologico: 194
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1981'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: familia
+  titulo: Família
+  numero_cronologico: 197
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1981'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: paz-e-alegria
+  titulo: Paz e Alegria
+  numero_cronologico: 201
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1981'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: vivendo-sempre
+  titulo: Vivendo Sempre
+  numero_cronologico: 202
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1981'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: nascer-e-renascer
+  titulo: Nascer e Renascer
+  numero_cronologico: 204
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1981'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: quem-sao
+  titulo: Quem São
+  numero_cronologico: 205
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1981'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: mais-vida
+  titulo: Mais Vida
+  numero_cronologico: 206
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1981'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: reencontros
+  titulo: Reencontros
+  numero_cronologico: 207
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1982'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: filhos-voltando
+  titulo: Filhos Voltando
+  numero_cronologico: 208
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1982'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: palavras-do-coracao
+  titulo: Palavras do Coração
+  numero_cronologico: 210
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Meimei
+  ano: '1982'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: adeus-solidao
+  titulo: Adeus Solidão
+  numero_cronologico: 211
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1982'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: entes-queridos
+  titulo: Entes Queridos
+  numero_cronologico: 214
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1982'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: seguindo-juntos
+  titulo: Seguindo Juntos
+  numero_cronologico: 216
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1982'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: presenca-de-laurinho
+  titulo: Presença de Laurinho
+  numero_cronologico: 219
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Laurinho
+  ano: '1982'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: venceram
+  titulo: Venceram
+  numero_cronologico: 221
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1982'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: mais-perto
+  titulo: Mais Perto
+  numero_cronologico: 228
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1983'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: os-dois-maiores-amores
+  titulo: Os Dois Maiores Amores
+  numero_cronologico: 231
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1983'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: vida-nossa-vida
+  titulo: Vida Nossa Vida
+  numero_cronologico: 232
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1983'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: quando-se-pretende-falar-da-vida
+  titulo: Quando se Pretende Falar da Vida
+  numero_cronologico: 236
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Roberto Muszkat
+  ano: '1983'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: confia-e-segue
+  titulo: Confia e Segue
+  numero_cronologico: 241
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1984'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: presenca-de-luz
+  titulo: Presença de Luz
+  numero_cronologico: 244
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Augusto Cezar Netto
+  ano: '1984'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: novamente-em-casa
+  titulo: Novamente em Casa
+  numero_cronologico: 250
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1984'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: loja-de-alegria
+  titulo: Loja de Alegria
+  numero_cronologico: 252
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Jair Presente
+  ano: '1984'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: espera-servindo
+  titulo: Espera Servindo
+  numero_cronologico: 254
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1984'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: neste-instante
+  titulo: Neste Instante
+  numero_cronologico: 255
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1984'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: bazar-da-vida
+  titulo: Bazar da Vida
+  numero_cronologico: 261
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Jair Presente
+  ano: '1985'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: monte-acima
+  titulo: Monte Acima
+  numero_cronologico: 262
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1985'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: viajaram-mais-cedo
+  titulo: Viajaram Mais Cedo
+  numero_cronologico: 263
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1985'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: festa-de-paz
+  titulo: Festa de Paz
+  numero_cronologico: 266
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1985'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: luz-e-vida
+  titulo: Luz e Vida
+  numero_cronologico: 269
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1985'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: agencia-de-noticias
+  titulo: Agência de Notícias
+  numero_cronologico: 270
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Jair Presente
+  ano: '1985'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: reconforto
+  titulo: Reconforto
+  numero_cronologico: 275
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1986'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: jesus-em-nos
+  titulo: Jesus em Nós
+  numero_cronologico: 279
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1986'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: estrelas-no-chao
+  titulo: Estrelas no Chão
+  numero_cronologico: 280
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1986'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: intercambio-do-bem
+  titulo: Intercâmbio do Bem
+  numero_cronologico: 287
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1986'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: trevo-de-ideias
+  titulo: Trevo de Idéias
+  numero_cronologico: 292
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1987'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: hora-certa
+  titulo: Hora Certa
+  numero_cronologico: 293
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1987'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: plantao-da-paz
+  titulo: Plantão da Paz
+  numero_cronologico: 299
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1987'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: vida-alem-da-vida
+  titulo: Vida Além da Vida
+  numero_cronologico: 300
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Lineu de Paula Leão Jr.
+  ano: '1987'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: lar-oficina-esperanca-e-trabalho
+  titulo: Lar – Oficina, Esperança e Trabalho
+  numero_cronologico: 301
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1988'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: cura
+  titulo: Cura
+  numero_cronologico: 302
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1988'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: palco-iluminado
+  titulo: Palco Iluminado
+  numero_cronologico: 303
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Jair Presente
+  ano: '1988'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: assembleia-de-luz
+  titulo: Assembléia de Luz
+  numero_cronologico: 310
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1988'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: fe-paz-e-amor
+  titulo: Fé, Paz e Amor
+  numero_cronologico: 323
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1989'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: semeador-em-tempos-novos
+  titulo: Semeador em Tempos Novos
+  numero_cronologico: 324
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1989'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: doutrina-de-luz
+  titulo: Doutrina de Luz
+  numero_cronologico: 330
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1990'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: a-semente-de-mostarda
+  titulo: A Semente de Mostarda
+  numero_cronologico: 331
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1990'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: harmonizacao
+  titulo: Harmonização
+  numero_cronologico: 335
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1990'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: vereda-de-luz
+  titulo: Vereda de Luz
+  numero_cronologico: 336
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1990'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: assuntos-da-vida-e-da-morte
+  titulo: Assuntos da Vida e da Morte
+  numero_cronologico: 344
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1991'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: carmelo-grisi-ele-mesmo
+  titulo: Carmelo Grisi, Ele Mesmo
+  numero_cronologico: 345
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Carmelo Grisi
+  ano: '1991'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: levantar-e-seguir
+  titulo: Levantar e Seguir
+  numero_cronologico: 349
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1992'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: revelacao
+  titulo: Revelação
+  numero_cronologico: 355
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Jair Presente
+  ano: '1993'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: passaros-humanos
+  titulo: Pássaros Humanos
+  numero_cronologico: 367
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1994'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: vida-e-caminho
+  titulo: Vida e Caminho
+  numero_cronologico: 372
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1994'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: antologia-da-paz
+  titulo: Antologia da Paz
+  numero_cronologico: 373
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1994'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: pingo-de-luz
+  titulo: Pingo de Luz
+  numero_cronologico: 374
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Carlos Augusto
+  ano: '1995'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: indicacoes-do-caminho
+  titulo: Indicações do Caminho
+  numero_cronologico: 378
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Carlos Augusto
+  ano: '1995'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: recados-da-vida-maior
+  titulo: Recados da Vida Maior
+  numero_cronologico: 379
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1995'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: antologia-da-juventude
+  titulo: Antologia da Juventude
+  numero_cronologico: 384
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1995'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: novos-horizontes
+  titulo: Novos Horizontes
+  numero_cronologico: 393
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1996'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: tracos-de-chico-xavier
+  titulo: Traços de Chico Xavier
+  numero_cronologico: 400
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1997'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
+- id: amor-e-verdade
+  titulo: Amor e Verdade
+  numero_cronologico: 412
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1999'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: em-falta
+  ficheiros: null
