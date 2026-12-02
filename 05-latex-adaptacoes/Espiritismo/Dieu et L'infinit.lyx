@@ -1,0 +1,625 @@
+#LyX 2.3 created this file. For more info see http://www.lyx.org/
+\lyxformat 544
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass extbook
+\begin_preamble
+\usepackage[a4paper,width=150mm,top=25mm,bottom=25mm,headheight=28pt,bindingoffset=6mm]{geometry}
+\usepackage[pagestyles]{titlesec}
+\usepackage{fancyhdr}
+
+
+\titleformat{\chapter}[display]
+  {\normalfont\bfseries}{}{10pt}{\Huge\center}
+
+\titleformat{\section}[display]
+  {\normalfont\bfseries}{}{10pt}{\Large\center}
+\end_preamble
+\use_default_options true
+\maintain_unincluded_children false
+\language portuguese
+\language_package babel
+\inputencoding auto
+\fontencoding global
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\spacing single
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder false
+\pdf_colorlinks false
+\pdf_backref false
+\pdf_pdfusetitle true
+\papersize default
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 1
+\use_minted 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tracking_changes false
+\output_changes false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\end_header
+
+\begin_body
+
+\begin_layout Title
+CHAPITRE PREMIER
+\begin_inset Newline linebreak
+\end_inset
+
+—
+\begin_inset Newline linebreak
+\end_inset
+
+DIEU
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset toc
+LatexCommand tableofcontents
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+phantomsection
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section*
+Dieu et l'infini
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+addcontentsline{toc}{section}{Dieu et l'infini}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+1. Qu'est-ce que Dieu ?
+\end_layout
+
+\begin_layout Standard
+« Dieu est l'intelligence suprême, cause première de toutes choses4 . »
+\end_layout
+
+\begin_layout Standard
+2. Que doit-on entendre par l'infini ?
+\end_layout
+
+\begin_layout Standard
+« Ce qui n'a ni commencement ni fin : l'inconnu ; tout ce qui est inconnu
+ est infini. »
+\end_layout
+
+\begin_layout Standard
+3. Pourrait-on dire que Dieu c'est l'infini ?
+\end_layout
+
+\begin_layout Standard
+« Définition incomplète.
+ Pauvreté de la langue des hommes qui est insuffisante pour définir les
+ choses qui sont au-dessus de leur intelligence. »
+\end_layout
+
+\begin_layout Standard
+ 
+\end_layout
+
+\begin_layout Standard
+Dieu est infini dans ses perfections, mais l'infini est une abstraction ;
+ dire que Dieu est l'infini, c'est prendre l'attribut pour la chose même,
+ et définir une chose qui n'est pas connue par une chose qui ne l'est pas
+ davantage. 
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+phantomsection
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section*
+Preuves de l'existence de Dieu
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+addcontentsline{toc}{section}{Preuves de l'existence de Dieu}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+4. Où peut-on trouver la preuve de l'existence de Dieu ?
+\end_layout
+
+\begin_layout Standard
+« Dans un axiome que vous appliquez à vos sciences : il n'y a pas d'effet
+ sans cause.
+ Cherchez la cause de tout ce qui n'est pas l'oeuvre de l'homme, et votre
+ raison vous répondra. »
+\end_layout
+
+\begin_layout Standard
+ 
+\end_layout
+
+\begin_layout Standard
+Pour croire en Dieu, il suffit de jeter les yeux sur les oeuvres de la création.
+ L'univers existe, il a donc une cause.
+ Douter de l'existence de Dieu, serait nier que tout effet a une cause,
+ et avancer que rien a pu faire quelque chose.
+\end_layout
+
+\begin_layout Standard
+5. Quelle conséquence peut-on tirer du sentiment intuitif que tous les hommes
+ portent en eux-mêmes de l'existence de Dieu ?
+\end_layout
+
+\begin_layout Standard
+« Que Dieu existe ; car d'où lui viendrait ce sentiment s'il ne reposait
+ sur rien ? C'est encore une suite du principe qu'il n'y a pas d'effet sans
+ cause. »
+\end_layout
+
+\begin_layout Standard
+6. Le sentiment intime que nous avons en nous-mêmes de l'existence de Dieu
+ ne serait-il pas le fait de l'éducation et le produit d'idées acquises ?
+\end_layout
+
+\begin_layout Standard
+« Si cela était, pourquoi vos sauvages auraient-ils ce sentiment ? »
+\end_layout
+
+\begin_layout Standard
+ 
+\end_layout
+
+\begin_layout Standard
+Si le sentiment de l'existence d'un être suprême n'était que le produit
+ d'un enseignement, il ne serait pas universel, et n'existerait, comme les
+ notions des sciences, que chez ceux qui auraient pu recevoir cet enseignement.
+\end_layout
+
+\begin_layout Standard
+ 
+\end_layout
+
+\begin_layout Standard
+7. Pourrait-on trouver la cause première de la formation des choses dans
+ les propriétés intimes de la matière ?
+\end_layout
+
+\begin_layout Standard
+« Mais alors, quelle serait la cause de ces propriétés ? Il faut toujours
+ une cause première. »
+\end_layout
+
+\begin_layout Standard
+ 
+\end_layout
+
+\begin_layout Standard
+Attribuer la formation première des choses aux propriétés intimes de la
+ matière serait prendre l'effet pour la cause, car ces propriétés sont elles-mêm
+es un effet qui doit avoir une cause.
+\end_layout
+
+\begin_layout Standard
+ 
+\end_layout
+
+\begin_layout Standard
+8. Que penser de l'opinion qui attribue la formation première à une combinaison
+ fortuite de la matière, autrement dit au hasard ?
+\end_layout
+
+\begin_layout Standard
+« Autre absurdité ! Quel homme de bon sens peut regarder le hasard comme
+ un être intelligent ? Et puis, qu'est-ce que le hasard ? Rien. »
+\end_layout
+
+\begin_layout Standard
+ 
+\end_layout
+
+\begin_layout Standard
+L'harmonie qui règle les ressorts de l'univers décèle des combinaisons et
+ des vues déterminées, et, par cela même, révèle la puissance intelligente.
+ Attribuer la formation première au hasard serait un non-sens, car le hasard
+ est aveugle et ne peut produire les effets de l'intelligence.
+ Un hasard intelligent ne serait plus le hasard.
+\end_layout
+
+\begin_layout Standard
+ 
+\end_layout
+
+\begin_layout Standard
+9. Où voit-on dans la cause première une intelligence suprême et supérieure
+ à toutes les intelligences ?
+\end_layout
+
+\begin_layout Standard
+« Vous avez un proverbe qui dit ceci : A l'oeuvre, on reconnaît l'ouvrier.
+ Eh bien ! Regardez l'oeuvre et cherchez l'ouvrier.
+ C'est l'orgueil qui engendre l'incrédulité.
+ L'homme orgueilleux ne veut rien au-dessus de lui, c'est pourquoi il s'appelle
+ esprit fort.
+ Pauvre être, qu'un souffle de Dieu peut abattre ! »
+\end_layout
+
+\begin_layout Standard
+ 
+\end_layout
+
+\begin_layout Standard
+On juge la puissance d'une intelligence par ses oeuvres ; nul être humain
+ ne pouvant créer ce que produit la nature, la cause première est donc une
+ intelligence supérieure à l'humanité.
+\end_layout
+
+\begin_layout Standard
+Quels que soient les prodiges accomplis par l'intelligence humaine, cette
+ intelligence a elle-même une cause, et plus ce qu'elle accomplit est grand,
+ plus la cause première doit être grande.
+ C'est cette intelligence qui est la cause première de toutes choses, quel
+ que soit le nom sous lequel l'homme l'a désignée.
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+phantomsection
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section*
+Attributs de la Divinité
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+addcontentsline{toc}{section}{Attributs de la Divinité}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+10. L'homme peut-il comprendre la nature intime de Dieu ?
+\end_layout
+
+\begin_layout Standard
+« Non ; c'est un sens qui lui manque. »
+\end_layout
+
+\begin_layout Standard
+11. Sera-t-il un jour donné à l'homme de comprendre le mystère de la Divinité ?
+\end_layout
+
+\begin_layout Standard
+« Quand son esprit ne sera plus obscurci par la matière et que, par sa perfectio
+n, il se sera rapproché de lui, alors il le verra et il le comprendra. »
+\end_layout
+
+\begin_layout Standard
+ 
+\end_layout
+
+\begin_layout Standard
+L'infériorité des facultés de l'homme ne lui permet pas de comprendre la
+ nature intime de Dieu.
+ Dans l'enfance de l'humanité, l'homme le confond souvent avec la créature
+ dont il lui attribue les imperfections ; mais à mesure que le sens moral
+ se développe en lui, sa pensée pénètre mieux le fond des choses, et il
+ s'en fait une idée plus juste et plus conforme à la saine raison, quoique
+ toujours incomplète.
+\end_layout
+
+\begin_layout Standard
+ 
+\end_layout
+
+\begin_layout Standard
+12. Si nous ne pouvons comprendre la nature intime de Dieu, pouvons-nous
+ avoir une idée de quelques-unes de ses perfections ?
+\end_layout
+
+\begin_layout Standard
+« Oui, de quelques-unes.
+ L'homme les comprend mieux à mesure qu'il s'élève au-dessus de la matière ;
+ il les entrevoit par la pensée. »
+\end_layout
+
+\begin_layout Standard
+13. Lorsque nous disons que Dieu est éternel, infini, immuable, immatériel,
+ unique, tout-puissant, souverainement juste et bon, n'avons-nous pas une
+ idée complète de ses attributs ?
+\end_layout
+
+\begin_layout Standard
+« A votre point de vue, oui, parce que vous croyez tout embrasser ; mais
+ sachez bien qu'il est des choses au-dessus de l'intelligence de l'homme
+ le plus intelligent, et pour lesquelles votre langage, borné à vos idées
+ et à vos sensations, n'a point d'expressions.
+ La raison vous dit, en effet, que Dieu doit avoir ces perfections au suprême
+ degré, car s'il en avait une seule de moins, ou bien qui ne fût pas à un
+ degré infini, il ne serait pas supérieur à tout et, par conséquent, ne
+ serait pas Dieu.
+ Pour être au-dessus de toutes choses, Dieu ne doit subir aucune vicissitude
+ et n'avoir aucune des imperfections que l'imagination peut concevoir. »
+\end_layout
+
+\begin_layout Standard
+ 
+\end_layout
+
+\begin_layout Standard
+Dieu est éternel ; s'il avait eu un commencement il serait sorti du néant,
+ ou bien il aurait été créé lui-même par un être antérieur.
+ C'est ainsi que de proche en proche nous remontons à l'infini et à l'éternité. 
+\end_layout
+
+\begin_layout Standard
+Il est immuable ; s'il était sujet à des changements, les lois qui régissent
+ l'univers n'auraient aucune stabilité. 
+\end_layout
+
+\begin_layout Standard
+Il est immatériel ; c'est-à-dire que sa nature diffère de tout ce que nous
+ appelons matière, autrement il ne serait pas immuable, car il serait sujet
+ aux transformations de la matière. 
+\end_layout
+
+\begin_layout Standard
+Il est unique ; s'il y avait plusieurs Dieux, il n'y aurait ni unité de
+ vues, ni unité de puissance dans l'ordonnance de l'univers. 
+\end_layout
+
+\begin_layout Standard
+Il est tout-puissant ; parce qu'il est unique.
+ S'il n'avait pas la souveraine puissance, il y aurait quelque chose de
+ plus puissant ou d'aussi puissant que lui ; il n'eût pas fait toutes choses,
+ et celles qu'il n'aurait pas faites seraient l'oeuvre d'un autre Dieu. 
+\end_layout
+
+\begin_layout Standard
+Il est souverainement juste et bon.
+ La sagesse providentielle des lois divines se révèle dans les plus petites
+ choses comme dans les plus grandes, et cette sagesse ne permet de douter
+ ni de sa justice, ni de sa bonté. 
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+phantomsection
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section*
+Panthéisme
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+addcontentsline{toc}{section}{Panthéisme}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+14. Dieu est-il un être distinct, ou bien serait-il, selon l'opinion de quelques-
+uns, la résultante de toutes les forces et de toutes les intelligences de
+ l'univers réunies ?
+\end_layout
+
+\begin_layout Standard
+« S'il en était ainsi, Dieu ne serait pas, car il serait l'effet et non
+ la cause ; il ne peut être à la fois l'un et l'autre. »
+\end_layout
+
+\begin_layout Standard
+« Dieu existe, vous n'en pouvez douter, c'est l'essentiel ; croyez-moi,
+ n'allez pas au-delà ; ne vous égarez pas dans un labyrinthe d'où vous ne
+ pourriez sortir ; cela ne vous rendrait pas meilleurs, mais peut-être un
+ peu plus orgueilleux, parce que vous croiriez savoir, et qu'en réalité
+ vous ne sauriez rien.
+ Laissez donc de côté tous ces systèmes ; vous avez assez de choses qui
+ vous touchent plus directement, à commencer par vous-mêmes ; étudiez vos
+ propres imperfections afin de vous en débarrasser, cela vous sera plus
+ utile que de vouloir pénétrer ce qui est impénétrable. »
+\end_layout
+
+\begin_layout Standard
+15. Que penser de l'opinion d'après laquelle tous les corps de la nature,
+ tous les êtres, tous les globes de l'univers seraient des parties de la
+ Divinité et constitueraient, par leur ensemble, la Divinité elle-même ;
+ autrement dit de la doctrine panthéiste ?
+\end_layout
+
+\begin_layout Standard
+« L'homme ne pouvant se faire Dieu, veut tout au moins être une partie de
+ Dieu. »
+\end_layout
+
+\begin_layout Standard
+16. Ceux qui professent cette doctrine prétendent y trouver la démonstration
+ de quelques-uns des attributs de Dieu : Les mondes étant infinis, Dieu
+ est, par cela même, infini ; le vide ou néant n'étant nulle part, Dieu
+ est partout ; Dieu étant partout, puisque tout est partie intégrante de
+ Dieu, il donne à tous les phénomènes de la nature une raison d'être intelligent
+e.
+ Que peut-on opposer à ce raisonnement ?
+\end_layout
+
+\begin_layout Standard
+« La raison ; réfléchissez mûrement, et il ne vous sera pas difficile d'en
+ reconnaître l'absurdité. »
+\end_layout
+
+\begin_layout Standard
+ 
+\end_layout
+
+\begin_layout Standard
+Cette doctrine fait de Dieu un être matériel qui, bien que doué d'une intelligen
+ce suprême, serait en grand ce que nous sommes en petit.
+ Or, la matière se transformant sans cesse, s'il en était ainsi Dieu n'aurait
+ aucune stabilité ; il serait sujet à toutes les vicissitudes, à tous les
+ besoins même de l'humanité ; il manquerait d'un des attributs essentiels
+ de la Divinité : l'immuabilité.
+ Les propriétés de la matière ne peuvent s'allier à l'idée de Dieu sans
+ le rabaisser dans notre pensée, et toutes les subtilités du sophisme ne
+ parviendront pas à résoudre le problème de sa nature intime.
+ Nous ne savons pas tout ce qu'il est, mais nous savons ce qu'il ne peut
+ pas ne pas être, et ce système est en contradiction avec ses propriétés
+ les plus essentielles ; il confond le créateur avec la créature, absolument
+ comme si l'on voulait qu'une machine ingénieuse fût une partie intégrante
+ du mécanicien qui l'a conçue.
+\end_layout
+
+\begin_layout Standard
+L'intelligence de Dieu se révèle dans ses oeuvres comme celle d'un peintre
+ dans son tableau ; mais les oeuvres de Dieu ne sont pas plus Dieu lui-même
+ que le tableau n'est le peintre qui l'a conçu et exécuté.
+\end_layout
+
+\end_body
+\end_document

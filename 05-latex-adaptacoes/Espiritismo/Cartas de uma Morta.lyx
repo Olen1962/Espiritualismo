@@ -1,0 +1,3971 @@
+#LyX 2.3 created this file. For more info see http://www.lyx.org/
+\lyxformat 544
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass memoir
+\begin_preamble
+\usepackage[portuguese]{babel}
+\usepackage{microtype}
+\usepackage{parskip}
+\usepackage{indentfirst}
+
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{10pt}
+\usepackage{etoolbox}
+
+\chapterstyle{hangnum}
+
+\renewcommand{\chaptitlefont}{\normalfont\scshape\large}
+\renewcommand{\chapnumfont}{\normalfont\bfseries\Large}
+\end_preamble
+\use_default_options true
+\maintain_unincluded_children false
+\language portuguese
+\language_package babel
+\inputencoding auto
+\fontencoding global
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize 14
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 1
+\use_minted 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style french
+\dynamic_quotes 1
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tracking_changes false
+\output_changes false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\end_header
+
+\begin_body
+
+\begin_layout Title
+
+\shape smallcaps
+Cartas de Uma Morta
+\end_layout
+
+\begin_layout Author
+\paragraph_spacing onehalf
+Psicografia de: 
+\begin_inset Newline linebreak
+\end_inset
+
+
+\begin_inset Newline newline
+\end_inset
+
+
+\begin_inset Newline newline
+\end_inset
+
+
+\begin_inset Newline newline
+\end_inset
+
+
+\begin_inset Newline newline
+\end_inset
+
+
+\series bold
+\size larger
+Chico Xavier
+\end_layout
+
+\begin_layout Address
+Pelo Espírito de:
+\end_layout
+
+\begin_layout Legend
+
+\series bold
+\emph on
+Maria João de Deus
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+cleardoublepage 
+\backslash
+thispagestyle{empty}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset toc
+LatexCommand tableofcontents
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Chapter*
+Explicação Necessária
+\end_layout
+
+\begin_layout Standard
+As páginas que se vão ler são da autoria daquela que foi na Terra a minha
+ mãe muito querida.
+\end_layout
+
+\begin_layout Standard
+A minha mãe chamava-se Maria João de Deus e desencarnou nesta cidade, a
+ 29 de setembro de 1915.
+ Filha de uma lavadeira humilde, de Santa Luzia do Rio das Velhas, a minha
+ mãe não pôde receber uma educação esmerada; mas todos os que a conheceram
+ dizem-me que os sentimentos do seu coração substituíam a cultura que lhe
+ faltava.
+\end_layout
+
+\begin_layout Standard
+Quando o seu bondoso espírito se comunicou por meu intermédio, pela primeira
+ vez, pedi-lhe que me contasse as suas primeiras impressões sobre a vida
+ no outro mundo, recebendo a promessa de que o haveria de fazer oportunamente;
+ e, há pouco tempo, ela começou a escrever, por intermédio da minha mediunidade,
+ estas cartas que agora se vão ler.
+\end_layout
+
+\begin_layout Standard
+Quando a minha mãe desencarnou, eu tinha cinco anos de idade; mas, mesmo
+ assim, nunca a pude esquecer e, ultimamente, graças ao espiritismo, ouço
+ a sua voz, comunico com ela e ao seu espírito generoso devo os melhores
+ instantes de conforto espiritual da minha vida.
+\end_layout
+
+\begin_layout Standard
+– Aí estão, minha mãe, as tuas páginas.
+ Elas vão ser vendidas em benefício das pequenas órfãs.
+ Deus permita que os pequeninos que sofrem recebam um conforto em teu nome,
+ e que a Misericórdia Divina te auxilie, multiplicando as tuas luzes na
+ vida espiritual.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+Pedro Leopoldo, 25 de Junho de 1935.
+\end_layout
+
+\begin_layout Legend
+
+\series bold
+\emph on
+Francisco C.
+ Xavier
+\end_layout
+
+\begin_layout Chapter
+No Limiar da Vida de Além-Túmulo
+\end_layout
+
+\begin_layout Standard
+Meu caro filho, para mim, as últimas impressões da existência terrena e
+ os primeiros dias decorridos depois da morte foram muito amargos e dolorosos.
+\end_layout
+
+\begin_layout Standard
+Quero crer que a angústia que avassalou a minha alma se originou da mágoa
+ profunda que me causava a separação do lar e dos afetos familiares; porque,
+ apesar de crer na imortalidade, enchiam-me de pavor os aparatos da morte;
+ dentro do catolicismo, que eu professava fervorosamente, enchia-me de pavor
+ a perspetiva de uma eterna ausência.
+\end_layout
+
+\begin_layout Standard
+Lutei, enquanto as forças físicas mo permitiram, contra a influência aniquilador
+a do meu corpo; e foi uma luta extraordinária a que sustentei, como costuma
+ acontecer aos corações maternos quando periga a tranquilidade dos seus
+ filhos.
+ Unicamente esse amor me obrigava ao apego à vida, porque os sofrimentos
+ que já havia experimentado faziam-me desprender, naturalmente, de todo
+ o prazer que ainda me pudesse advir das coisas da Terra.ego á vida porque
+ os soffrimentos, que já havia experimentado, faziam me desprender naturalmente
+ de todo o prazer que pudesse me advir ainda das cousas da Terra.
+\end_layout
+
+\begin_layout Section
+Últimos Instantes do Tormento Corporal
+\end_layout
+
+\begin_layout Standard
+Combati com tenacidade a doença que me enfraquecia o organismo, porém chegou
+ um dia que assinalou o fim das minhas possibilidades de resistência.
+ As minhas derradeiras horas foram de um excruciante martírio e, depois
+ de um dia repleto de dores violentas e rudes, veio a noite interminável
+ da agonia; reparava que o meu tempo no mundo se escoava dificilmente, almejando
+ o seu termo como um trabalhador sedento e faminto, ávido de repouso.
+\end_layout
+
+\begin_layout Standard
+O meu estado moral caracterizava-se por uma semiconsciência, porque o tormento
+ corporal atuava sobre as minhas ideias, que vagavam desordenadas como se
+ fossem expulsas violentamente do meu cérebro.
+\end_layout
+
+\begin_layout Section
+A Voz de Comando Desobedecida
+\end_layout
+
+\begin_layout Standard
+Desejava orar; todavia, os meus pensamentos não me conseguiam obedecer,
+ dispersos pela confusão estabelecida no meu mundo interior, em virtude
+ dos padecimentos que me percorriam os centros da atividade orgânica; e
+ a minha vontade era semelhante a uma voz de comando, totalmente desobedecida
+ por elementos rebeldes e indisciplinados.
+\end_layout
+
+\begin_layout Standard
+Hoje sei que, naqueles momentos angustiantes, muitos seres se conservavam,
+ embora intangíveis, ao meu lado, amparando-me com os seus braços tutelares
+ e compassivos; porém, eu não os distinguia.
+ 
+\end_layout
+
+\begin_layout Standard
+Sentia-me sucumbir lentamente...
+ Ao princípio, escapavam-me do peito torturado gemidos de sofrimento, sentindo
+ a ineficácia dos meus esforços para não morrer; mas tão rude era aquela
+ suprema tentativa de resistência, que me abandonei finalmente àquelas forças
+ poderosas e invencíveis que me subjugavam.
+\end_layout
+
+\begin_layout Section
+Como Numa Atmosfera de Sonho
+\end_layout
+
+\begin_layout Standard
+Amanhecia; e afigurou-se-me alcançar uma trégua a tantos padecimentos.
+ Parecia-me prestes a adormecer, mas sob as mesmas impressões de dor e de
+ mal-estar, sentindo-me envolta nas influências do sono, contudo presa de
+ indescritíveis pesadelos.
+ Ouvi tudo quanto se pronunciou ao redor do meu leito e vi a ansiedade de
+ quantos dele se abeiravam, mas todas essas impressões eu as recebia como
+ se estivesse mergulhada num mau sonho.
+ Desejei falar, manifestar desejos e pensamentos; isso, porém, era-me impossível.
+ Contemplei pesarosa a imagem do Crucificado, que me puseram nas mãos enlangueci
+das, e quis sinceramente pensar n'Ele, orar com unção, segundo os meus hábitos;
+ todavia, sentindo-me cheia de vida, não obstante as dores, pairavam os
+ meus sentidos como numa atmosfera esquisita de sonho...
+\end_layout
+
+\begin_layout Standard
+Senti todos os zelos que dispensaram ao meu corpo, e ouvi as lamentações
+ de quantos deploravam a minha ausência.
+ Anseiava por movimentar-me sem que membro algum obedecesse aos meus impulsos
+ e, outras vezes, fazia um inaudito esforço para despertar, evadindo-me
+ de tão singular pesadelo; afigurava-se-me que me cobriam de flores e senti
+ a carícia dos braços dos meus filhos, que me enlaçavam com amargurada ternura;
+ e dizia-lhes mentalmente, entre lágrimas:
+\end_layout
+
+\begin_layout Standard
+— "Meus filhos, eu não morri!...
+ Aqui estou e sinto-me realmente mais forte para vos proteger e para vos
+ amar.
+ Porque chorais, aumentando a minha angústia?..."
+\end_layout
+
+\begin_layout Standard
+Mas a minha boca estava hirta e os meus braços gelados para retribuir aquelas
+ expansões de desvelado carinho! Apenas tinha a sensação de prantos ardentes
+ que rolavam dos meus olhos sobre as faces descoloridas, como a estátua
+ viva da amargura e do silêncio.
+\end_layout
+
+\begin_layout Section
+Na Vertigem da Retrospeção
+\end_layout
+
+\begin_layout Standard
+O ataúde pareceu-me um novo leito; porém, quando me convenci de que me arrebatav
+am com ele, entre os lamentos angustiosos de todos vós que ficastes, uma
+ impressão penosa, atrocíssima, subjugou-me integralmente.
+ Achei-me então sob um indefinível sentimento de medo que me aniquilou a
+ totalidade das fibras emotivas.
+ Um choque de dor brusca dominou-me a alma e eu perdi a consciência de mim
+ mesma...
+\end_layout
+
+\begin_layout Standard
+Após algum tempo, cuja duração não posso determinar, afigurou-se-me acordar,
+ paulatinamente; contudo, ao princípio, achava-me envolvida no mesmo panorama
+ de sonho; comecei a ver, como se a minha memória fosse possuída de um admirável
+ poder de retrospeção, todos os quadros da minha meninice e da minha juventude,
+ relembrando um a um os factos mínimos da minha existência relativamente
+ curta.
+ Via-os, esses quadros do pretérito, com toda a naturalidade, sem admiração
+ e sem surpresa...
+\end_layout
+
+\begin_layout Section
+Lar Terreno Entrevisto de Além-Túmulo
+\end_layout
+
+\begin_layout Standard
+Todavia, depois, inexplicavelmente, uma amnésia completa invadiu o meu cérebro
+ espiritual e só pude recordar-me dos laços afetivos que ainda a vós me
+ prendiam, quando se me apresentou aos olhos a visão dos últimos instantes
+ da minha vida terrena.
+\end_layout
+
+\begin_layout Standard
+Busquei então o lar que eu deixara; mas, oh! torturante surpresa! Os meus
+ filhos não me reconheceram e debalde formulei os meus sentidos e carinhosos
+ apelos! Senti-me alucinada e em vão procurei as minhas antigas amizades.
+ — 
+\begin_inset Quotes xld
+\end_inset
+
+Não me vedes? Não me reconheceis?
+\begin_inset Quotes xrd
+\end_inset
+
+ — bradava eu, contrariada com a atitude impassível daqueles de quem me
+ aproximava, cheia de esperança numa possível compreensão das minhas palavras;
+ mas a frieza e a indiferença constituíam a resposta de sempre.
+\end_layout
+
+\begin_layout Standard
+Então duplicaram-se as minhas ânsias, anelando a minha libertação daquelas
+ impressões penosíssimas; contudo, à medida que me conformava com a minha
+ nova situação, parecia-me que a atmosfera se ia aclarando, como se na minha
+ mente renascesse a memória integral do meu passado, diluindo-se as trevas
+ que a obscureciam; e, uma noite, quando reunidos oráveis, segundo o costume
+ que eu sempre cultivara, ouvi que o oferecimento das preces a Deus era
+ feito em intenção da minha alma.
+\end_layout
+
+\begin_layout Section
+«Ah! Eu Morrera!»
+\end_layout
+
+\begin_layout Standard
+Descerrou-se, finalmente, o derradeiro véu que obumbrava o meu ser pensante...
+ senti-me sã, ativa, ágil, como se despertasse naquele instante...
+ Ah! Eu morrera!...
+\end_layout
+
+\begin_layout Standard
+E a morte representava um grande bem, porque eu me sentia bem outra, trazendo
+ as minhas faculdades integrais, cheia de favoráveis disposições para as
+ lutas da vida.
+ Todavia, tinha a impressão de estar só, já que ninguém respondia às minhas
+ arguições, embora sentisse que a minha voz nada perdera do seu vigor e
+ tonalidade.
+\end_layout
+
+\begin_layout Standard
+Propositadamente procurava fazer-me vista por todos, mas uma perturbadora
+ impassibilidade correspondia aos meus pensamentos.
+ Refugiei-me então nas preces mais sinceras e fervorosas.
+ Foi quando comecei a divisar vultos subtis e a ouvir vozes acariciadoras,
+ de que fugia amedrontada e receiosa, na ilusão pueril de que me achava
+ com o meu corpo físico, cheia de medo e suscetibilidades...
+\end_layout
+
+\begin_layout Chapter
+O Primeiro Dia na Erraticidade
+\end_layout
+
+\begin_layout Standard
+Chegara o dia 2 de novembro de 1915 e mais de um mês já havia transcorrido
+ sobre o dia da minha desencarnação.
+\end_layout
+
+\begin_layout Standard
+Nesse dia, sob o império do grande dissabor que me advinha daquela incompreensão
+ em que me encontrava, dirigi-me tristemente à igreja para orar, aproveitando
+ a quietude da sua soledade.
+ Em lá penetrando, porém, compreendi que não me achava só, percebendo que
+ outras almas, padecendo talvez a mesma dor que eu experimentava, se conservavam
+ extáticas ao pé dos altares, onde tinham ido buscar certamente um pouco
+ de consolação e de esclarecimento.
+\end_layout
+
+\begin_layout Standard
+Todavia, assim que me entreguei totalmente aos arrebatamentos da prece,
+ senti uma vibração intraduzível percorrendo todas as fibras do meu ser,
+ como se fosse sofrer um vagado, afigurando-se-me invadida pela influência
+ do sono; mas durou poucos instantes semelhante estado.
+\end_layout
+
+\begin_layout Section
+Amargura e Alegria, Saudade e Júbilo
+\end_layout
+
+\begin_layout Standard
+Despertei novamente e vi-me ao lado de uma legião de seres que se achavam
+ genuflexos como eu; contudo, era outro o templo no qual me encontrava.
+ Era um recinto amplo e majestoso, construído à base de elementos que não
+ me é possível qualificar, por falta de termos equivalentes no dicionário
+ humano.
+ Nesse interior magnificente não havia santuário determinado para orações,
+ mas sim obras de arte sublime e superior, destacando-se uma tribuna formada
+ de matéria luminosa, como se fosse feita de névoas evanescentes.
+ Ouvia-se, como provinda de um coro dulcíssimo de vozes meigas e cristalinas,
+ uma prece ao Criador, repleta de harmonias e de excelsitudes; aquele cântico
+ melodioso era mais um cício de asas ou um murmúrio de favónios unindo as
+ pétalas das flores.
+\end_layout
+
+\begin_layout Standard
+Então, mais que nunca, me lembrei dos afetos que me ligavam ao lar; e um
+ receio incoercível inundou o meu espírito, amedrontado com a perspetiva
+ de uma separação eterna, porque eu sabia ter sido arrebatada para um local
+ distante, a menos que estivesse possuída por extremas alucinações após
+ as incertezas e as agonias da morte.
+\end_layout
+
+\begin_layout Standard
+De onde provinham aquelas cadências harmoniosas de cavatina celeste, que
+ me faziam vibrar de emotividade até às lágrimas?
+\end_layout
+
+\begin_layout Standard
+Então, toda a minha alma chorava de amargura e de alegria; havia no meu
+ coração um misto de saudade e júbilo inexprimíveis.
+\end_layout
+
+\begin_layout Subsection
+A Irmandade Universal da Divina Causa
+\end_layout
+
+\begin_layout Standard
+Foi quando se desenhou, na tribuna de neve translúcida, uma figura majestosa
+ de parlamentar, parecendo-me que ali se materializara, por um processo
+ misterioso, um anjo celeste em forma humana, no qual se destacavam todas
+ as perfeições.
+\end_layout
+
+\begin_layout Standard
+Irradiava-se do seu olhar benigno e fulgurante toda uma onda de indescritível
+ ternura, que transbordava na sua voz, saturada de suavidade e doçura:
+\end_layout
+
+\begin_layout Quotation
+— Irmãos, — começou ele, — a nossa prece, o hino dos nossos corações, mistura-se
+ a todas as harmonias do Infinito, elevando-se para Deus numa torrente de
+ melodia e de aroma; o laço que une os nossos espíritos neste momento, misto
+ de luzes da contextura estelar, prende igualmente todos os sistemas planetários
+ do Ilimitado, que se 
+\backslash
+usepackage{microtype}irmanam no amor mais sublime à sua Divina Causa.
+\end_layout
+
+\begin_layout Quotation
+Vós, que aqui vos encontrais, vindes das plagas remotas das sombras terrenas!
+ Possuídos de angústia e de esperança, que se refletem nas lágrimas dos
+ vossos olhos, guardais ainda no íntimo as recordações acerbas da existência
+ no exílio, como os carvões que sobrevivem no coração da Terra longínqua
+ sob os escombros das florestas incendiadas; constituís uma multidão de
+ almas errantes e sofredoras, perambulando em derredor dos objetos que formaram
+ a paisagem das vossas miragens enganadoras, porque a única vida real é
+ a vida do espírito, de posse da sua liberdade preciosa.
+\end_layout
+
+\begin_layout Subsection
+Um Pálido Raio de Luz na Noite do Raciocínio
+\end_layout
+
+\begin_layout Quotation
+Toda a existência terrena está calcada nos instrumentos que servem para
+ as manifestações espirituais e, infelizmente, a vossa excessiva dedicação
+ a esses instrumentos viciou o vosso mundo emotivo, circunscrvendo as suas
+ possibilidades ao ambiente terrestre, onde apenas possuís um pálido raio
+ de luz na noite de um fraco raciocínio.
+ Não soubestes, dentro da pequenez da educação que vos foi parcamente ministrada
+, descerrar o velário angusto que encobre o santuário infinito da vida,
+ acomodando-vos entre as acanhadas conceções que vos foram impingidas pelas
+ ideias religiosas, que amesquinham a grandeza do Criador do Universo na
+ face do orbe que vindes de abandonar.
+ Criar um local fantástico de gozo beatífico ou de sofrimento eterno e inelutáve
+l, centralizar a vida num globo de sombra, é somente a obra da ignorância
+ desconhecedora da omnipotência e da sabedoria divinas.
+ A vida não palpita apenas no mundo distante onde abandonastes as vossas
+ derradeiras ilusões; em toda a parte pulula triunfante e o veículo das
+ suas manifestações é o que se diversifica na multiplicidade dos seus planos.
+ Os mundos são a continuidade dos outros mundos e os céus se sucedem ininterrupt
+amente através dos espaços ilimitados.
+\end_layout
+
+\begin_layout Subsection
+Na Pátria Comum das Almas
+\end_layout
+
+\begin_layout Quotation
+Faz-se necessário que dispais da vossa mente a roupagem dos enganos materiais,
+ permitindo que a vossa espiritualidade interior vibre livremente com toda
+ a intensidade da sua divina potência; tendes o intelecto atulhado de lembranças
+ nocivas, as quais precisais alijar para o reencontro da felicidade.
+ Não vos demoreis em fazê-lo.
+\end_layout
+
+\begin_layout Quotation
+O corpo das vossas impressões persiste, desastrosamente, impelindo\SpecialChar nobreakdash
+vos a
+ vertiginosas quedas sobre os pauis de onde regressastes, repletos de saudade
+ e de amargurada tristeza.
+\end_layout
+
+\begin_layout Quotation
+Considerai o verdadeiro panorama da vida universal: sistemas de mundos venturoso
+s enchem o universo de harmonias excelsas; entre as distâncias infindas
+ do éter, descobrem-se terras de encantamentos e divinas grandezas! Sobre
+ as vossas cabeças elevam-se os cânticos das vias-lácteas siderais e, sob
+ os vossos pés, ouvem-se os hinos dos sóis resplandecentes.
+\end_layout
+
+\begin_layout Quotation
+Ponderai sobre essa imensidade sem princípio e sem fim, e reconhecei que
+ o espaço é a pátria comum de todas as almas.
+ Terminadas as lutas majestosas que os seres levam a efeito pelo seu aprimoramen
+to anímico, aqui se reúnem para a elaboração de novos projetos grandiosos,
+ em novos surtos de perfeição e de progresso.
+\end_layout
+
+\begin_layout Quotation
+Nas existências planetárias, como a que acabais de deixar, lutam e sofrem
+ nos grandes padecimentos remissores; às vezes, conhecem de perto a taça
+ das amarguras, mergulhando-se no oceano das lágrimas que salvam e regeneram.
+ Aí, nessas arenas angustas do aprendizado e da redenção, cauterizam-se
+ feridas cancerosas, curam-se úlceras malignas, aprimoram-se sentimentos
+ desviados da sua pureza, crescem os empreendimentos felizes e conhece-se
+ o grande ensinamento da felicidade, oriunda da solidariedade salvadora.
+\end_layout
+
+\begin_layout Subsection
+Os Venturosos
+\end_layout
+
+\begin_layout Standard
+Venturosos são os que se conduzem atravez de todas as barreiras e percalços,
+ com o estandarte luminoso da fé, distribuindo os inexgotaveis bens da sua
+ piedade e do seu amor.
+ Vivem serenos na paz de suas consciências, em meio das terior, em virtude
+ dos padecimentos, que meambições corruptoras que os perseguem ao longo
+ dos caminhos; seus dias representam um inaudito esforço de resistência
+ contra o mal deprimente e opprobrioso.
+ Padecem continuadamente e, tombando nas batalhas moraes, sangrando de:lôr,
+ mas envolvidos no halo bemdito da esperança e da crença, despertam jubilosos
+ para a existência verdadeira, onde é o egoísmo uma palavra desconhecida
+ e onde a confraternisação universal é a mais legitima das realidades; retempera
+m as suas forças, trabalhadas pela intensa luta da vida, nos archipelagos
+ doirados de paz Í de repouso no infinito dos espaços e assim se preparam
+ para outras refregas, para outras ini* iativas, na interminável e abençoada
+ actividade espiritual, afim de que se dilatem as suas potencias em todos
+ os dominios da sabedoria e do amor!...
+\end_layout
+
+\begin_layout Standard
+Irmãos bem amados, alimentemos o anhelo da vida perfeita!
+\end_layout
+
+\begin_layout Standard
+Almas fracas e desditosas, cheias de saudades e desenganos, sacudi a poeira
+ das estradas palmilhadas, abri os vossos corações para a luz como sacrários
+ de ouro sob um plenilúnio divino!
+\end_layout
+
+\begin_layout Standard
+Esquecei temporariamente o theatro de vossos infortúnios, onde muitas vezes
+ fostes tiahidas e humilhadas, mas onde também obtiwstes o alvará de vossa
+ liberdade preciosa.
+ Elevemos ao Pae a nossa oração de reconhecimento e de amor, da qual se
+ evolem todos os nossos mais puros sentimentos transubstanciados em harmonias
+ celestes!..."
+\end_layout
+
+\begin_layout Subsection
+Na Phalange dos Espíritos Benignos
+\end_layout
+
+\begin_layout Standard
+Terminada que foi a allocução, pronunciada com a mais sagrada das eloquências
+ e que, de um modo geral, imperfeitamente reproduzo, com os meus olhos nublados
+ de pranto, ouvi os soluços de muitos dos circumstantes, que choravam sob
+ o império da mais forte emoção.
+\end_layout
+
+\begin_layout Standard
+Então orámos, acompanhando os inspirados impulsos d'aquelle enviado celeste
+ que procurava incutir-nos a fé, a esperança e a resignação, com as suas
+ palavras piedosas e compassivas.
+\end_layout
+
+\begin_layout Standard
+Um luar indescriptivel, projectando-se na tribuna, que lhe guardava ainda
+ a luminosa figura, banhou as nossas frontes; e pude observar que a atmosphera
+ se impregnava de um capitoso perfume; percebi que, sobre as naves encantadas
+ do templo, cahiam profusamente flores eguaes ás rosas terrenas, mas que
+ se desfaziam no tocar em nossas cabeças como taças fluidas de luminosidade
+ e de aroma.
+\end_layout
+
+\begin_layout Standard
+Ah! como chorei naquelle dia! Minha alma frágil comovia-se sob indómita
+ emotividade; mas, desde aquelle instante, incorporei-me a uma grande phalange
+ de espíritos benignos, que mourejavam em suas tarefas ao lado da Terra,
+ trabalhando pelo bem dos seus semelhantes, beneficiando-se simultaneamente
+ no mais util dos aprendizados.
+\end_layout
+
+\begin_layout Chapter
+Reencontro Com Uma Afeição do Passado
+\end_layout
+
+\begin_layout Standard
+Muitos d'aquelles, que têm ouvido as explanações diversas quanto á vida
+ dos espíritos nos planos da erraticidade, fazem uma falsa concepção do
+ vocábulo, imaginando que a existência errática nos espaços se processa
+ por jornadas intermináveis das entidades, sem um objectivo definido, sem
+ uma organisação que regule o phenomeno das suas actividades.
+ Essa maneira de encarar a questão não é verdadeira; a vida no espaço decorre
+ em um ambiente, que, pelas suas características fluidicas, escapa á vossa
+ comprehensão, já que, dentro do vosso meio de matéria muito condensada,
+ vos faltam as leis da analogia para que possaes estabelecer uma comparação.
+\end_layout
+
+\begin_layout Section
+E a Vida Prosegue Sempre
+\end_layout
+
+\begin_layout Standard
+Na vida do espaço ainda existe a matéria, porém em condições totalmente
+ diversificadas, em uma subtileza para vós inimaginável e constituindo verdadeir
+a maravilha a sua adaptação á vontade dos espíritos.
+\end_layout
+
+\begin_layout Standard
+Lá também a sociedade se organisa, as suas leis predominam, as famílias
+ se reúnem sob os imperativos das affinidades naturaes, luta-se, estuda-se,
+ no amálgama dos sentimentos que caracterisam o homem racional.
+\end_layout
+
+\begin_layout Standard
+Em outras modalidades, pois, a vida prosegue e a única differença é que
+ a alma desencarnada não se vê tão compellida ao cansaço, em razão dos elementos
+ de matéria rarefeita; isso quanto ás regiões da erraticidade, porque, nos
+ outros orbes, a existência segue o seu curso, de accordo com as suas modalidade
+s especificas, submettendo-se o " E U " a essas forças diversificadas, como,
+ por exemplo, sujeitamo-nos, na Terra, ás suas leis physico-chimicas.
+\end_layout
+
+\begin_layout Section
+"Meus Pulmões Respirivam e o Meu Coração Pulsava"
+\end_layout
+
+\begin_layout Standard
+Em minha condicção de alma pouco adeantada iniciei, pois, a minha vida de
+ após a morte, nesse ambiente do espaço, que descrevi em minhas paginas
+ anteriores.
+ Terminado, que foi, o tempo inolvidável em que divisava a figura sublime
+ daquelle mentor espiritual, que viera caridosamente balsamisar as minhas
+ feridas e as daquelles que formavam a grande turba de meus companheiros
+ pela saudade e pelo soffrimento, embora me sentisse relativamente feliz,
+ experimentava-se o meu coração pungido pela angustia da distancia, que
+ me separava do mundo que eu deixara.
+ Os laços affectivos, os hábitos, os pequeninos nadas de minha existência
+ estavam commigo inteiramente...
+ um dos meus primeiros pensamentos foi o de extranheza, que me causou o
+ comprehender que havia morrido e conservar ao mesmo tempo o meu corpo,
+ o qual.
+ segundo o bom senso, estaria entregue á Terra.
+ Constatei que os meus pulmões respiravam e que o meu coração pulsava com
+ absoluta normalidade.
+\end_layout
+
+\begin_layout Standard
+Taes pensamentos affligiram-me.
+ Contrariava-me o me achar mais ou menos só naquelle ambiente, para o qual
+ tinha sido arrebatada sem um preparo prévio.
+ E' verdade que eu me via •envolvida numa onda de sympathia por parte de
+ quantos se abeiravam de mim; todavia, a minha angustiosa extranheza crescia
+ a ponto de me fazer chorar.
+\end_layout
+
+\begin_layout Section
+O Guia Invísivel
+\end_layout
+
+\begin_layout Standard
+Nesse ínterim, elevei fervorosamente a minha prece a Deus, ouvindo, em resposta,
+ a voz de um ser que me elucidava:
+\end_layout
+
+\begin_layout Standard
+— "Maria, minha filha, estás ingressando na existência real!...
+ esquece tudo quanto se relaciona com os teus dias na Terra.
+ Busca attenuar a saudade, que te calcina, porque as portas do teu lar terreno
+ fecharam-se com os teus olhos: por emquanto não me podes ver, porem eu
+ fui aquelle que te orientou em meio dos labyrinthos do planeta que abandonaste;
+ eu era a voz que falava á tua consciência nos instantes difficeis e fui
+ o Cyrineu que te amparou nos amargos transes da morte!...
+ Acompanhei os teus passos quando te afastaste das trevas do sepulchro e
+ a minha mão estava unida á tua, quando erravas na obscuridade da incomprehensão.
+\end_layout
+
+\begin_layout Standard
+Desde o momento bemdito, quando entendeste em verdade a tua situação, tenho
+ derramado claridade sobre a tua razão e sobre a tua fé.
+ Fazes bem em te voltares para Deus nas tuas dolorosas conjecturas; os pensament
+os da creatura, concentrados n'Elle, em seu poder misericordioso, organisam
+ as faculdades espirituaes, concentrando as suas possibilidades para maior
+ potencia do raciocínio e do sentimento, attributos sublimes da existência
+ das almas.
+ O teu corpo, cuja organisação te infunde a mais profunda extranheza, é
+ o envoltório de matéria quintessençiada.
+ que constitue o involucro subtilissimo do espirito.
+ Impressiona-te o facto de haveres abandonado a tua forma corporal, conservando
+ uma idêntica; é que não foste esclarecida o bastante sobre o problema do
+ organismo espiritual, que, tomando as cellulas vivas no immenso laboratorio
+ das forças universaes, compila o conjuncto de elementos precisos á sua
+ tangibilidade no orbe terráqueo.
+ O teu corpo material constituía somente uma veste, que se estragou na voragem
+ do tempo.
+ Cons dera essa verdade para que te escudes no necessário desapego das cousas
+ mundanas".
+\end_layout
+
+\begin_layout Section
+Os Paes Da Terra Não São Creadores E Sim Zeladores
+\end_layout
+
+\begin_layout Standard
+— "E meu filho?" — inquiri mentalmente, cummovida, entre prantos.
+\end_layout
+
+\begin_layout Standard
+— "Ah! comprehendo — murmurou o meu guia invisível •—• as tuas hesitações
+ e os teus escrúpulos...
+ Louvo a affectividade do teu coração amoroso e sensibilissimo, porem faz-se
+ mister que tudo encares sensatamente, acceitando com resignação os dictames
+ da vontade divina.
+\end_layout
+
+\begin_layout Standard
+Aquelks a quem emprestaste o potencial das tuas energias orgânicas e que
+ representavam, como teus filhos, o grande thesouro de'amor do teu coração,
+ são, como somos, as creaturas do Pae de infinita misericórdia.
+ Os paes da Terra não são creadores, são zeladores das almas, que Deus lhes
+ confia no sagrado instituto da família Os seus deveres são austeríssimos,
+ emquanto é do alvedrio superior a sua permanência na face do globo; mas,
+ aquém das fronteiras da carne, é preciso que considerem os seus filhos
+ como irmãos bem amados.
+ E' necessário que se alheiem ás suas lutas e ás suas dores, porque o trabalho
+ e o soffrímento são leis imperantes no planeta, a prol do seu próprio resgate
+ e redempção psychica.
+ Nem todos sabem cumprir as suas obrigações paternaes e eu te felicito pelo
+ teu constante desejo em bem cumpril-as.
+ Se bem souberes proceder dentro da nossa grande família das almas, ser-te-á
+ permittido velar pela tua pequena família humana, no minúsculo recanto
+ de terra em que viveste.
+\end_layout
+
+\begin_layout Standard
+Vence, pois, o teu mal-estar interior como tens triumphado das mais rudes
+ provas moraes!..,
+\end_layout
+
+\begin_layout Section
+Perturbadoras Perguntas
+\end_layout
+
+\begin_layout Standard
+Escutei enlevada aquella voz dulcíssiíu^ que me embalava com as suas tonalidades
+ maviosas e enxuguei minhas lagrimas, sent ndo-me mais bem disposta a affrontar
+ a minha nova situação.
+\end_layout
+
+\begin_layout Standard
+Ao meu lado outras almas se conservavam, umas abatidas e silenciosas, outras
+ retirando-se em companhia de espíritos fraternos.
+ Acudiramme então ao cérebro, esvaído pelo accumulo de emoções, as mais
+ perturbadoras perguntas.
+\end_layout
+
+\begin_layout Standard
+Eu estaria alli sosinha, em relação aos seres amigos que me haviam precedido
+ no Além? Não poderia reconhecer uma das passadas affeições da Terra? Antes
+ do meu regresso ás paragens sideraes, não havia voltado a ellas quem fora
+ a minha mãe idolatrada?
+\end_layout
+
+\begin_layout Section
+"Minha Mãe" A Grande Consolação
+\end_layout
+
+\begin_layout Standard
+Entregue a essas amargas inquirições, vi-me pequenina e senti a sensação
+ das lagrimas maternas orvalhando na infância as minhas faces.
+ Recordava-me dos menores detalhes do lar, quando experimentei sobre os
+ hombros o contacto cie umas mãos velludosas.
+ Ergui repentinamente o meu olhar e, oh maravilha! vi minha mãe a contemplar-me
+ com a melhor das expressões de ternura e de amor.
+\end_layout
+
+\begin_layout Standard
+Ah! senti-me compensada, nesse momento inesquecivel, de todos os infortúnios
+ que houvesse soffrido; uma sensação inexprimível de jubilo dominou-me o
+ intimo ao lembrar-me dos amargores da Terra longínqua! Nesse instante,
+ toda a minha existência estava concentrada naquella affeição reencontrada
+ para a ventura immortal.
+ Meus temores, minhas esperanças, meus affectos, minha longa saudade, tudo
+ estava alli nos meus prantos de intensa alegria; aquella, que representara
+ para mim na Terra o anjo do amor maternal, também se sentia sob o império
+ de grande emoção.
+ Comprehendi que os nossos espíritos ha muito tempo se haviam unido na milagrosa
+ teia das vidas suecessivas; cahi então nos seus braços amorosos e misturámos
+ os soluços de nossos peitos.
+\end_layout
+
+\begin_layout Standard
+— "Minha mãe — consegui exclamar — poderá haver maior felicidade do que
+ esta?...
+ Senti-me envolvida na onda sympathica do seu caricioso olhar, ao mesmo
+ tempo que lhe ouvi a voz repassada de infinita doçura: — "Maria, estás
+ fatigada pelas emoções consecutivas...
+ vem descançar um pouco ao meu lado, aqui, filha, junto ao meu coração!..."
+\end_layout
+
+\begin_layout Standard
+Ah! minhas pálpebras cerraram-se então para um somno brando e tranquillo
+ e adormeci como um pássaro minúsculo, que repousasse sob a protecção carinhosa
+ de umas grandes azas.
+ .
+ .
+\end_layout
+
+\begin_layout Chapter
+Na Vida da Alma Livre
+\end_layout
+
+\begin_layout Standard
+Num ambiente de paz e de serenidade transcorreram os meus primeiros dias
+ no AlémTumulo.
+\end_layout
+
+\begin_layout Standard
+Não obstante a minha tranquillidade, impressionavam-me ainda as sensações
+ corporaes, em razão das profundas raizes de sentimentos, que me ligavam
+ ao orbe terráqueo.
+ Bastaria que eu me collocasse em contacto com as recordações da vida, que
+ deixara, para que revivessem, em meu mundo interior, incidentes, que presumia
+ inhumados para sempre no olvido, junto das mais acerbas lembranças.
+ Avivaram-se, então, as próprias dores physicas que eu experimentara nos
+ meus últimos tempos na Terra; e sentia-me alquebrada pela dor e pelos desgostos.
+\end_layout
+
+\begin_layout Section
+NA Vida do Além, o Pensamento é Quasi Tudo
+\end_layout
+
+\begin_layout Standard
+São essas manifestações de vontade fraca e indecisa que mais torturam os
+ trespassados, no inicio de sua existência extra-terrestre.
+\end_layout
+
+\begin_layout Standard
+Na vida livre, o pensamento é quasi tudo.
+ Náo ha nella formas determinadadas como no mundo da matéria; e tudo se
+ subordina aos dictames de uma vontade potente.
+\end_layout
+
+\begin_layout Section
+Difficuldades A' Concentração Mental
+\end_layout
+
+\begin_layout Standard
+Meus parcos conhecimentos a respeito do espirito e de suas possibilidades
+ difficultavamme a concentração do poder mental num objectivo definido,
+ o que auxilia sobremaneira os seres recém libertos da carne a comprehenderem
+ a vida que os rodeia.
+\end_layout
+
+\begin_layout Section
+A Iniciação No Além
+\end_layout
+
+\begin_layout Standard
+Francelina, — o espirito bonissimo que me servira de mãe, no mundo, — obtivera
+ permissão para me acompanhar na iniciação da existência espiritual; e foi
+ guiada por sua meiguice, que ingressei nas regiões mysteriosas, que a morte
+ nos descerra em outros planos.
+\end_layout
+
+\begin_layout Section
+O Ninho Acolhedor Das Almas Errantes
+\end_layout
+
+\begin_layout Standard
+Do local, em que me encontrava a seu lado, direi, para que possas fazer
+ uma ideia, que era egual a um dos magestosos edificios d'ahi cheio de confortáv
+eis apartamentos.
+ Era, como se pôde dizer, uma grande casa de soccorros espirituaes, um ninho
+ acolhedor de almas errantes e enfraquecidas.
+ 
+\end_layout
+
+\begin_layout Standard
+Havia alli solicitude, zelo e amor fraternaes.
+ Muita cousa alli existe que não se parece com os objectos da Terra; porém,
+ algo alli vive que pôde servir de formas intermediarias entre um e outro
+ plano.
+\end_layout
+
+\begin_layout Section
+A Elevação Para A Verdade E Para A Perfeição
+\end_layout
+
+\begin_layout Standard
+Num espaçoso recinto, cujo tecto era a abobada estrellejada do infinito,
+ nos reuniamos para orar; e era ali que, em sagrado recolhimento, ouvíamos,
+ enlevados, as mais sublimes licções dos mestres, os elevados espirítos
+ que nos visitavam e que, como consoladores e guias, orientavam o nosso
+ pensamento para concepções grandiosas do universo, confortando-nos em nossa
+ fraqueza e ensinando-nos a vida excelsa da verdade.
+\end_layout
+
+\begin_layout Standard
+Muitas vezes, nos instantes em que nos entregávamos, em conjuncto, ás mais
+ fervorosas orações, víamos descer, das vastidões ethereas que nos cobriam
+ a cabeça, uma profusão de pétalas de flores, que desappareciam quando aspirávam
+os os seus perfumes balsâmicos.
+\end_layout
+
+\begin_layout Standard
+Explicou-me um espirito evoluído que essas chuvas de aroma eram as manifestações
+ do beenficio da prece, que elevávamos aos páramos da perfeição e que, a
+ elles remontando, voltava aos nossos corações saturada do amor das almas
+ bemditas que, por seu saber e suas virtudes, se tornavam collaboradoras
+ directas da omnipotencia divina.
+\end_layout
+
+\begin_layout Section
+O Symbolo Radiador Da Alma Divina
+\end_layout
+
+\begin_layout Standard
+Em outras occasiÕes, afigurava-se-nos ouvir musicas estranhas e de rythmos
+ desconhecidos, que nos embalavam na sua harmoniosa caricia.
+ A's vezes, me parecia deslocada na sua vibração, acompanhando-a no seu
+ intermenavel caminho, vendo então, no céu, um coração doirado e resplandescente
+ de luz, cujas pulsações enchiam de melodias todo o universo, como um symbolo
+ radioso e sagrado da Alma Divina.
+\end_layout
+
+\begin_layout Section
+Hosannas !
+\end_layout
+
+\begin_layout Standard
+Psalmos!...
+ Hosannas!...
+\end_layout
+
+\begin_layout Standard
+Hymnos de felicidade intraduzível, escutavamos, commovidos, transportados
+ de esperan-ças e de inenarráveis alegrias.
+\end_layout
+
+\begin_layout Standard
+Muitos dos sabios mentores, que ahi nos acompanhavam, aproveitavam esses
+ ensejos para materializarem os seus nobilíssimos pensamentos, transmittindo-nos
+ mensagens que ficavam por instantes maravilhosamente graphadas na tela
+ etherisada do Infinito e eram generosos appellos ou profundas exhortações,
+ que calavam no mais intimo dos nossos espíritos.
+\end_layout
+
+\begin_layout Section
+A Maravilhosa Aprendizagem
+\end_layout
+
+\begin_layout Standard
+Foi-me dito, então, que taes occasiões propiciavam esses phenomenos singularment
+e bellos, porquanto se aproveitava a vibração synthese de todos os nossos
+ pensamentos reunidos em prece, como grande coefficiente de força plasmadora.
+\end_layout
+
+\begin_layout Standard
+Espectáculos indescriptiveis, contemplados na vida errática, e as mais proveitos
+as lições são ahi colhidas; desse meio é que muitas almas regressam ao mundo
+ terreno, cheias de conhecimentos extraordinários para accender os archotes
+ guiadores da humanidade.
+\end_layout
+
+\begin_layout Standard
+Ahi a educação inteilectual e o aprimoramento das possibilidades sensíveis
+ são o principal escopo de todas as actividades da creatura.
+\end_layout
+
+\begin_layout Standard
+Assim como tendes os vosos livros, que representam o repositório de vossa
+ cultura, ha já também uma substancia, que retém os grandes pensamentos
+ das almas nobres.
+ Nenhuma lição fica, pois, perdida e todos os espíritos, procuram assimilar
+ a essência desses profundos ensinamentos.
+\end_layout
+
+\begin_layout Section
+A Illusória Nutrição Dos Espíritos
+\end_layout
+
+\begin_layout Standard
+Esse ambiente constítue uma grande esphera fluidíca, onde todas as nossas
+ impressões tomam corpo de realidade.
+\end_layout
+
+\begin_layout Standard
+Ahi existe ainda a nutrição, comtudo, o espírito, geralmente, absorve os
+ elementos, que regeneram sua vitalidade, no próprio oxigênio que respira,
+ em inimagináveis condições de pureza e nas mais delicadas composições chimicas
+ da athmosphera.
+\end_layout
+
+\begin_layout Standard
+Alguns seres, em ahi aportando, necessi tam, por força dos hábitos arraigados,
+ de alimentos analogos aos da Terra, o que obtêm por algum tempo, mas apenas
+ na apparencia de realidade, illusão esta que é consentânea com as superficialid
+ades do corpo somático, até que se acostumem com as novas modalidades de
+ sua existencia.
+\end_layout
+
+\begin_layout Section
+Assembléas De Almas, Livres Das Futilidades Terrenas
+\end_layout
+
+\begin_layout Standard
+Altamente instructivas são ahi as conversações e assembléas dos espíritos.
+ Personalidades eminentes ahi se encontram elaborando projectos grandiosos
+ para as suas actividades porvindouras.
+ Não ha lacunas para as futilidades de que a vida terrena está cheia.
+ T u d o ahi é a summula de aspirações edificantes, o que é, aliás, natural
+ porque, estando indemne da fadiga, que lhe advém da luta pelo pão diario,
+ pode a alma entregar-se ás mais santificadas expansões.
+\end_layout
+
+\begin_layout Section
+A Preparação Para As Lutas Futuras
+\end_layout
+
+\begin_layout Standard
+Influxos abençoados, inspirações salvadoras promanam dahi para a humanidade:
+ mensagens enviadas pelas almas que, sob qualquer bandeira, ahi viveram
+ como conductp-.o directos ou indirectos das coliectividades.
+\end_layout
+
+\begin_layout Standard
+A vida, pois, ahi decorre como se fosse numa abençoada estação de repouso,
+ onde se descança de muitas lides e se aprendem as mais proveitosas lições
+ para o progresso nas lutas futu-ras.
+\end_layout
+
+\begin_layout Section
+A Luz E A Flora Do Além
+\end_layout
+
+\begin_layout Standard
+O tempo não se conta ahi como nos chro nometros terrenos, e o phenomeno
+ do dia e da noite é diversificado, verificando-se, em logar da treva nocturna,
+ uma leve diminuição da intensidade da luz solar, a qual se torna esbatida
+ como num dos vossos lindos crepúsculos repletos de colorações e nuances
+ admiráveis, como se a luz interpenetrasse todas as cousas.
+\end_layout
+
+\begin_layout Standard
+A vegetação é extremamente interessante e bizarra, em comparação com a da
+ Terra.
+\end_layout
+
+\begin_layout Standard
+Imaginae um craveiro florescendo com suas raizes entrelaçadas na própria
+ athmosphera do mundo, para fazerdes uma idéia do que estou descrevendo.
+\end_layout
+
+\begin_layout Standard
+Poucas flores são mais ou menos semelhantes ás dos vossos jardins e a maioria
+ delias vos pareceriam extravagantes á primeira contempUçào^aracterizam-se,
+ porém', por sua indescriptivel e invulgar delicadeza.
+\end_layout
+
+\begin_layout Section
+Pensamento Que Orientam A Formação De Crystaes E De Flores
+\end_layout
+
+\begin_layout Standard
+Alguns espíritos me disseram que as almas summamente perfeitas e que já
+ se tornaram em executores dos decretos do Altíssimo, auxiliam os seres
+ rudimentares do reino mineral e vegetal, ajudando-os na organização de
+ suas formas, de modo que muitos crystaes e flores são formas dos seus pensament
+os formosos e sábios, que ellas saturam de elementos de astralidade, auxiliando
+ asim o embryão espiritual em suas manifestações iniciaes.
+\end_layout
+
+\begin_layout Section
+Affectos Que Desafiam O Tempo E A Morte
+\end_layout
+
+\begin_layout Standard
+Como poderia descrever a serenidade, a paz que se desfruta num ambiente
+ feliz da erraticidade? Não ha vocábulos ou arroubos de imaginação para
+ fazel-o com fidelidade.
+\end_layout
+
+\begin_layout Standard
+Foi ahi que encontrei affectos acrysolados e reconheci as amizades que desafiam
+ o tempo e a morte, nesses locaes onde existem ainda os re-flexos da vida
+ planetaria e onde o e s p i r i t q ^ q u í re forças novas para a luta
+ interminável no progresso universal.
+\end_layout
+
+\begin_layout Section
+A Terra Obscuro Planeta De Exilio E De Sombra — Vista Do Além
+\end_layout
+
+\begin_layout Standard
+Após adaptar-me mais ou menos a essa minha nova vida, occorreu-me como vos
+ poderia rever ahi n solicitei de um instructor informação a respeito.
+\end_layout
+
+\begin_layout Standard
+— "Sabes em que direcção está a Terra? — perguntou elle com bondade.
+\end_layout
+
+\begin_layout Standard
+Deante da minha natural ignorancia, apontou-me com a dextra um pontp obscuro
+ que se perdia na immensidade, recommendando-me fital-o attentamente.
+ Afigurou-se-me vê-lo crescer dentro de um turbilhão de sirocos indescriptiveís.
+ Parecia-me contemplar a impetuosidade de um furacão a envolver uma grande
+ massa compacta de cinzas ennegrecidas.
+\end_layout
+
+\begin_layout Standard
+Tomada de inusitado receio, desviei meu olhar; porém o meu guia solicito
+ exclamou com brandura:
+\end_layout
+
+\begin_layout Standard
+— "Lá está a Terra com os seus contrastes destruidores; os ventos da iniquidade
+ varrem na de pt!-
+\backslash
+ a polo, entre os brados angustiosos dos seres que lá se debatem na afflicção
+ e no morticínio.
+ O que viste é o effeito das vibrações antagônicas, emittídas pela humanidade
+ atormentada nas calamidades da guerra.
+ Lá, alimentam-se as almas com a substancia amargosa das dores e, sobre
+ a sua superfície, a vida é um direito do mais forte.
+ Triste existência a dessas crea turas que se trucidam mutuamente para viver!
+\end_layout
+
+\begin_layout Standard
+Conhecem-se, lá, as chacinas, a fome, as epidemias, a viuvez, a orphandade
+ que aqui não conhecemos...
+ Obscuro planeta de exilio e de sombras!...
+ Entretanto, poucos logares, no universo, abrigarão tanto orgulho e tanto
+ egoismo! Por este motivo é que esse mundo amargo necessita de golpes violentos
+ e rudes.
+\end_layout
+
+\begin_layout Standard
+Busca ver naquellas regiões ensanguenta das o local em que tiveste.
+ Pensa nos que lá deixaste, cheios de ,amargurosa saudade! Deus permitte
+ e eu te auxilio".
+\end_layout
+
+\begin_layout Section
+O Regresso Espiritual Terreno
+\end_layout
+
+\begin_layout Standard
+Delineei então, na mente, tudo quanto se relacionava com a minha derradeira
+ existência.
+ Primeiramente, vi-me á margem de uma encan-tadora paisagem marítima, avistando
+ no caminho longo, atravez do qual fui impellida a seguir.
+\end_layout
+
+\begin_layout Standard
+Sentia-me na posse das faculdades volitivas, que obtivera com o meu desprendimen
+to da vida carnal, e, numa fracção infinitesima de tempo, estava ao vosso
+ lado.
+\end_layout
+
+\begin_layout Standard
+Ah! Como vos abracei a todos, emocionada e recolhida! Como achei pequenino
+ o nosso antigo lar e como me penalizou o quadro das vossas dores e difficuldade
+s!
+\end_layout
+
+\begin_layout Standard
+Chorei amargamente vendo a miséria do mundo que vos compelle ao soffrimento
+ e a uma batalha sem tréguas!...
+\end_layout
+
+\begin_layout Standard
+Então, misturei, com a prece dos encarna dos, soffredores e afflictos, a
+ oração de mính'alma amedrontada, rogando ao Pae de Misericórdia que vos
+ fortificasse na luta redemptora, onde, ao lado dos prantos ínnumeros e
+ das alegrias mascaradas, esvoaça o bando das mil tentações que assediam
+ os espiritos no ambiente obscuro da vida carnal, obrígando-os ao esquecimento
+ de seus deveres e de suas austera.s obrigações moraes.
+\end_layout
+
+\begin_layout Chapter
+Os Desencarnados na Guerra
+\end_layout
+
+\begin_layout Standard
+A grande difficuldade dos desencarnados, para se fazerem comprehendídos
+ no tocante ás modalidades da sua nova existência com todos os seus pormenores,
+ reside justamente na ausência de termos comparativos: falta-lhes, em se
+ manifestando, nesse sentido, a lei analógica afim de que se possa assimilar
+ devidamente o que digam.
+\end_layout
+
+\begin_layout Standard
+Muitas vezes, para darmos a ideia do que seja 3 nossa vida, com os detalhes
+ da nossa habitação, é preciso que recorramos ás imagens que a terra nos
+ offerece, a tudo quanto o homem, em sua situação temporária, tem guardado
+ na sua retina.
+\end_layout
+
+\begin_layout Section
+Construções e Ambientes de Transição Que Lembram Os da Terra
+\end_layout
+
+\begin_layout Standard
+Nos planos adjacentes ao mundo, comtudo, a vida espiritual transcorre em
+ um meio ambiente semelhante ao da vida terrena.
+\end_layout
+
+\begin_layout Standard
+Suas construcções, á base de uma substancia para vós desconhecida, têm,
+ mais ou menos, as disposições que ahi se observam; todavia, nas menores
+ cousas, ha um caracter de transição, obrigando o espírito a elevar suas
+ aspirações e seus interesses para o Alto
+\end_layout
+
+\begin_layout Standard
+Nos locaes em que me encontrava temporariamente, muitos departamentos havia
+ que se preparavam ás pressas.
+ Decorações, ornamentos, objectos, tudo ali se achava e se confundia, dando
+ uma ideia perfeita de grandes estabelecimentos hospitalares organizados
+ cuidadosamente.
+\end_layout
+
+\begin_layout Section
+A Chegada, no Além, dos Desencarnados na Guerra
+\end_layout
+
+\begin_layout Standard
+Surprehendida, vim a saber que aquelles preparativos se destinavam aos recem-des
+encarnados da ultima grande guerra; e não foi ainda sem surpreza que vi
+ chegarem os primeiros occupantes daquelles leitos alvos, que se perdiam
+ nas vastas enfermidades, graciosas e confortáveis, não sabendo explicar
+ por que razão havia neces sidade daquelle scenario, mundano em demasia,
+ onde nada faltava, nem mesmo os instrumentos de technica operatória.
+\end_layout
+
+\begin_layout Standard
+De instante a instante eis que uma leva de mrcas chegava, conduzida por
+ almas solicitas e devotadas.
+\end_layout
+
+\begin_layout Standard
+Se muitos hospitaes de sangue são preparados na Terra, nos infaustos dias
+ de lutas fratricidas, mais ainda são as organisações congêneres nos planos
+ da erratícidade.
+ Nem todos, porém, daquelles que desencarnam, abrigam-se em seme lhantes
+ logares, havendo situações especiaes, privativas daquelles que a ellas
+ fizeram jús.
+\end_layout
+
+\begin_layout Chapter
+A Carinhosa Recepção
+\end_layout
+
+\begin_layout Standard
+Admirei a delicadeza com que os seres espiritualizados recebiam os seus
+ irmãos egressos dos combates onde centenas de vidas jovens eram ceifadas
+ impiedosamente.
+ Eram, assim, recolhidos com a maior bondade, como se fossem feridos penetrando
+ nos hospitaes communs da Terra.
+\end_layout
+
+\begin_layout Section
+O Derradeiro Appelo Da Vida Material
+\end_layout
+
+\begin_layout Standard
+Muitos daquelles, que alli ingressavam, manifestavam o seu pavor á morte,
+ rogando em altos brados que os livrassem de perecer.
+ Solicitavam soecorro e auxilio, supplicando, aos que os assistiam, que
+ lhes prolongassem a vida em favor da noiva idolatrada, dos paes carinhosos
+ e queridos, dos seres inesquecíveis que haviam ficado á mercê do abandono
+ e do infortúnio.
+\end_layout
+
+\begin_layout Standard
+Era para mim singularmente interessante ouvir-lhes essas rogativas, porquanto
+ desconhecia ainda todo o poder do corpo somático sobre a intelligencia
+ recem-desencarnada.
+\end_layout
+
+\begin_layout Chapter
+A Convalescença dos Desencarnados
+\end_layout
+
+\begin_layout Standard
+Eram todos tratados com inexedivel carinho e as suas amargas queixas obtinham
+ replicas affectuosas e animadoras promessas.
+\end_layout
+
+\begin_layout Standard
+Alimentação, tratamento tudo se assemelhava estreitamente ao que se pôde
+ verificar na face do orbe, até mesmo certas bagatelas que constituíam motivos
+ de prazer para alguns, como o uso do tabaco ou de beberagens preferidas.
+\end_layout
+
+\begin_layout Standard
+Tudo.era alli confeccionado por entidades zelosas para que se preparassem
+ convenientemente para a scíencía do que de facto occorria.
+ Paulatinamente recuperavam suas forças perdi das; e os que se mantinham
+ num estado, que podemos classificar como o da convalescença, eram separados
+ dos demais companheiros.
+\end_layout
+
+\begin_layout Section
+Primeiras Noções Do Além
+\end_layout
+
+\begin_layout Standard
+Recebiam, então, uma vaga noção da verdade, observando phenomenos interessantes,
+ operados por sua vontade sobre as materias circumstantes, cuja maleabilidade
+ os assombrava.
+\end_layout
+
+\begin_layout Standard
+Frequentemente, esclarecidos mestres lhes dirigiam a palavra como apóstolos
+ da paz, em excursão nos departamentos militares.
+\end_layout
+
+\begin_layout Section
+\begin_inset Quotes xld
+\end_inset
+
+Que É a Vida Senão Amor.?
+\begin_inset Quotes xrd
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Lembro-me de que, certa vez, quando um elevado mentor espiritual exaltava
+ os beneficios da fraternidade, um dos ouvintes interpellou-o:
+\end_layout
+
+\begin_layout Standard
+— " N ã o se pôde pregar a paz em tempo de guerra!
+\end_layout
+
+\begin_layout Standard
+— "Que é a vida, meu filho, senão amor? e poderá haver amor sem paz? — replicou-
+lhe docemente o apostolo.
+ Foi a maldade dos homens que engendrou a guerra, dizímadora dos ideaes
+ e das existencias.
+ As furias da impiedade varrem quasi todas as extensões da Terra e os corações
+ se dilaceram ao sopro frio da adversidade!...
+ Poderia Deus, em sua misericordia, sanccionar esses ermes nefandos? Para
+ sua infinita bondade não existem francezes ou allemães; ha filhos bem amados
+ da sua sabedoria e do seu amor".
+\end_layout
+
+\begin_layout Section
+Os Mortos Anonymos, O Soldado Desconhecido
+\end_layout
+
+\begin_layout Standard
+Houve, porém, na grande assembléa, que ouvia aquella voz estranha, um surdo
+ clamor de protesto.
+\end_layout
+
+\begin_layout Standard
+" — Serenae o vosso animo! — objectou lhes calmamente.
+ E m vão levantaes o vosso «clamor de protesto.
+ Ouvi-me.
+ Tendes vos preparado convenientemente para saber a verdade.
+ Já não podeis integrar as lileiras de combatentes que fornecem mão forte
+ á politica nefasta da incomprehensão das leis divinas.
+ Para a Terra, em cuja face presumis continuar, sois os mortos anonymos,
+ sois o soldado desconhecido.
+ Aprouve á magnanimidade da Providencia que aqui fosseis acolhidos suavemente,
+ sem abalos prejudicíaes.
+ Vossos corpos estão muito distantes, no regaço da Terra bemfazeja, estraçalhado
+s por forças cegas e assassinas!
+\end_layout
+
+\begin_layout Standard
+Ingressastes em outra vida.
+ Compete-vos, portanto, esquecer os vosos dias anniquílados pelo odio execrando!
+\end_layout
+
+\begin_layout Standard
+Conisderae a lei de amor que deve unir todas as almas como laço eterno e
+ sacrosanto!"
+\end_layout
+
+\begin_layout Section
+Glorificação do Espírito Imortal
+\end_layout
+
+\begin_layout Standard
+Então, como se estivesse em acção um mys lerioso poder, a atmosphera transmutou-
+se, afigurando-se-me haver se rasgado uma grande nuvem.
+\end_layout
+
+\begin_layout Standard
+Uma paisagem maravilhosa desenhou-se na immensidade; muitas mães extendiam
+ seus braços amorosos aos filhos sempre lembrados; mui tos seres caros,
+ chorando de emoção e alegria, vinham ao encontro daquelles corações tomados
+ dc espanto e de receio.
+\end_layout
+
+\begin_layout Standard
+Uma estrada florida desdobrou-se sobre as nossas cabeças e um hymno vibrante
+ se ouviu nas vibrações do ether.
+ Era uma glorificação de ventura do espirito immortal, onde havia sonoridades
+ indescríptiveis.
+\end_layout
+
+\begin_layout Standard
+"Oh! Senhor do Universo, vós, que creastes todas as cousas, conccdestes-lhes
+ a belleza da immortalidade !
+\end_layout
+
+\begin_layout Standard
+Sede bemdito por todos os séculos dos séculos, pela dor que nos redimiu
+ e nos lavou todas as culpas, pelas lutas onde adquirimos experiência e
+ denodo moral, pelo vosso amor intraduzível que nos legou todas as felicidades
+ immorredouras!
+\end_layout
+
+\begin_layout Standard
+Como é grande, Senhor, o jubilo do nosso ultimo dia na Terra, se só em vós
+ buscávamos amparo e consolação, repouso e fortaleza, carinho e protecção!"
+\end_layout
+
+\begin_layout Section
+A Suprema Homenagem
+\end_layout
+
+\begin_layout Standard
+Todas as vozes então se reuniram num c o r o inegualavel e, naquelle dia,
+ presenciando o esclarecimento de algumas almas que, daquella hora em diante,
+ se tornaram em activas collaboradoras da beneficiencia sideral, assisti
+ a uma das mais commovedoras homenagens prestadas á bondade do Creador.
+\end_layout
+
+\begin_layout Chapter
+Bellezas De Saturno
+\end_layout
+
+\begin_layout Section
+A VERTIGINOSA EXCURSÃO
+\end_layout
+
+\begin_layout Standard
+Um dos planetas, cuja constituição mais me impressionava, quando me entretinha,
+ raramente, com essas questões na Terra, era Saturno, imaginando como seriam
+ prodigiosos os phenomenos da luz em sua superfície, em virtude de seu annel
+ e satellites numerosos.
+\end_layout
+
+\begin_layout Standard
+Revelando essas preoccupações ao espirito benévolo, que proseguía dispensando-me
+ carinhosa protecção, concedeu-me o seu valioso auxilio para que eu pudesse
+ excursionar áquelle orbe distante.
+\end_layout
+
+\begin_layout Standard
+Bastou que fixássemos em nossa mente semelhante desejo para que me visse,
+ ao lado de meu boníssimo companheiro, envolvido em uma atmosphera differente
+ da que me era habitual nas adjacências da Terra.
+\end_layout
+
+\begin_layout Section
+O Sol Azulado De Saturno
+\end_layout
+
+\begin_layout Standard
+Vi-me, então, numa superficie profundamente diversificada, parecendo-me
+ pisar um amontoado de massas mais ou menos análogas ao gelo, sentíndo-me
+ envolvida numa temperatura singular.
+\end_layout
+
+\begin_layout Standard
+Avistei, muito distante, como um novello de luz, levemente azulada, o sol;
+ todavia, só pude saber que se tratava desse astro porque m'o disse o meu
+ esclarecido mentor e devotado guia.
+ tal era a differença que eu constatava: a luz se espalhava por todas as
+ cousas; porém, o seu calor era menor, dando-me -uma impressão de frescura
+ e amenidade, arrancando do scenario magestoso, que eu presenciava, tonalidades
+ de um rosa pallido e de um azul indefenivel.
+\end_layout
+
+\begin_layout Standard
+Vi então umas habitações de estylo gracioso, onde predominavam grandes columnata
+s artisticamente dispostas, decoradas com uma substancia, para mim desconhecida,
+ que mudava de côr, em lisdissimas nuanças, aos reflexos da luz solar.
+\end_layout
+
+\begin_layout Section
+Um Mundo Sem Chlorophyla
+\end_layout
+
+\begin_layout Standard
+Uma vegetação extranha coalhava o solo branco, ás vezes brilhante: a chlorophyla
+, porém, que se conhece no planeta terráqueo, devia estar substituida por
+ outro elemento, porque todas as folhagens e ramarias eram azuladas; todavia,
+ os specimens de flores, que eu tinha sob as vistas, eram de coloridos variegado
+s, apresentando as mais singulares tonalidades quando reflectiam a luz circumsta
+nte; flores extraordinárias pela sua originalidade e perfume ornamentavam
+ todo o ambiente.
+\end_layout
+
+\begin_layout Section
+Os Monstros Feios E Graciosos
+\end_layout
+
+\begin_layout Standard
+Contemplando o espaço, vi, muito acima de nós, grandes massas multicores,
+ que tomei por nuvens diversificadas, e, ao mesmo tempo, notei que seres
+ extranhos evolucionavam nos ares, em gracís movimentos, apezar de me parecerem
+ monstruosos.
+ Nada tinham de commum com os typos da humanidade terrena, afigurando-se-me
+ extraordinariamente feios com a sua organisação animalesca, com suas membranas
+ á guiza de azas, tão extranhas para mim, as quaes lhes facultavam o poder
+ volitar á vontade.
+\end_layout
+
+\begin_layout Section
+O Dia De Dez Horas
+\end_layout
+
+\begin_layout Standard
+Ante a minha attitude de assombro, explicou-me o guia solicitamente:
+\end_layout
+
+\begin_layout Standard
+— Vês, filha, estamos na superficie de Saturno, onde o dia se compõe de
+ dez horas e onde as estações duram mais de sete annos consecutivos, segundo
+ o contagem do tempo no planeta que deixaste; aquí, a situação climatérica
+ é eminenetemente benéfica, em razão do equilibrio da obliqüidade da eclíptica,
+ propiciando aos habitantes deste orbe venturoso elementos de duradoura
+ saúde.
+\end_layout
+
+\begin_layout Section
+Novos Aspectos Da Luz
+\end_layout
+
+\begin_layout Standard
+O sol, aqui, apresenta novos aspectos, porquanto sua luz, em combinação
+ com os elementos atmosphericos, caracterisa-se por composições que desconheces;
+ e essa claridade eterna e suave, que te provoca admiração, é conservada
+ em suas vibrações pelos numerosos satellítes que a reflectem, multiplicando
+ os raios luminosos e caloríficos.
+\end_layout
+
+\begin_layout Section
+Sem Vicios, Sem Máos Costumes E Sem Guerras
+\end_layout
+
+\begin_layout Standard
+Espanta-te a contemplação dos seres que o povoam? E' que te achas fora dos
+ ambientes rotineiros, faltando-te a analogia para saberes comparar as cousas.
+\end_layout
+
+\begin_layout Standard
+Essas creaturas, que te parecem animaes egressos das plagas terrestres onde
+ os zoophitos encontram os seus elementos de vida, são altamente dotadas
+ de sabedoria, sensibilidade e intelligencia.
+ Seus sentidos e percepções são muito superiores áquelles com que foram
+ aquinhoados os homens terrenos e a preoccupação maxima da sua existência
+ é a intensificação do poder intellectual.
+\end_layout
+
+\begin_layout Standard
+Souberam dominar todos os elementos da natureza e applicar sabiamente as
+ suas leis; com suas adaptações e continuados estudos fizeram deste mundo
+ uma das regiões privilegiadas do universo, onde as almas desejosas de perfeição
+ e belleza estacionam, preparando-se para um glorioso porvir.
+\end_layout
+
+\begin_layout Standard
+Não vivem, como na Terra, uma existência saturada de vicios e de máos costumes;
+ não se nutrem sacrificando vidas, mas conforme a natureza, aproveitando-se
+ daquillo que ella lhes proporciona espontânea e naturelmane, alimentando-se
+ com frugalídade.
+\end_layout
+
+\begin_layout Standard
+Seus problemas comezinhos foram simplificados ao extremo e, desconhecendo
+ a ambição que, na Terra, avassala os corações, crearam uma organisação
+ politica segundo a sua elevada evolução espiritual, regulando com a mais
+ absoluta equidade todas as questões económicas, o que lhes outorga uma
+ invejável situação de equilibrio indemne da acção nefasta das guerras.
+\end_layout
+
+\begin_layout Section
+Mediumnidade Generalisada
+\end_layout
+
+\begin_layout Standard
+Aqui ainda existe o collegio sacratíssimo da familia, que se reúne sob os
+ imperativos das af finídades naturaes.
+\end_layout
+
+\begin_layout Standard
+Chegados a uma certa edade, os saturninos ouvem os espíritos, seus irmãos
+ das outras espheras dos systema, existindo entre elles a mais poderosa
+ mediumnidade generalisada.
+ Conhecem todas as combinações fluidicas requeridas ao sem bem estar, e
+ a electricidade, a mecânica não têm para elles segredos; sabem utilisar-lhes
+ as forças com plena consciência das suas possibilidades.
+ Estão ao par do que occorre nos outros mundos e qualquer um dos habitantes
+ de Saturno pôde calcular com precisão mathematica, de um momento para outro,
+ a posição dos satellites dos outros planetas, respondendo com acerto qualquer
+ arguição nesse sentido.
+ Conhecem a historia e os phenomenos dos globos cometarios que lhes são
+ familiares, e sabem medir a parallaxe das estrellas mais próximas, conservando
+ uma das estrellas mais próximas, conservando uma vasta sciencia das cousas
+ do céo.
+\end_layout
+
+\begin_layout Section
+A Sciencia Unida Á Fé
+\end_layout
+
+\begin_layout Standard
+Entre elles, a justiça e a verdade não são um mytho e, ha muito, a sciencia
+ está reunida á fé; não amontoam as riquezas, que resplendem no sólo em
+ que pisam, onde se conservam materias preciosíssimas, as quaes somente
+ são retiradas para ornamentação de seus lares ou dos templos da sabedoria,
+ onde se verificam prodigiosas manifestações da omnipotencia divina.
+\end_layout
+
+\begin_layout Standard
+A simplificação de sua existencia, por meio das applicações do seu extraordinari
+o engenho e de suas nobilíssimas concepções acerca das finalidades da vida,
+ minorou-lhes as fadigas e os trabalhos, que aqui não precisam ser tão intensos.
+ Pódem-se dedicar com mais devoção ao que concerne á espiritualidade, conservand
+o-se muito acima da sciencia terrena nos problemas referentes á medicina;
+ as molestias incuráveis não são entre elles conhecidas e sagradas instituições
+ recebem os que se avizinham da transição que denominaes morte, na Terra.
+ Para elles a morte não existe, porque estão scientes de tudo o que occorre
+ ao espirito liberto.
+\end_layout
+
+\begin_layout Standard
+Não são, comtudo, seres perfeitos como talvez presumas; são ainda falliveis,
+ mas o que te procuro demonstrar é a sua incontestável superioridade sobre
+ o orbe que abandonaste".
+\end_layout
+
+\begin_layout Section
+Assembléas Aéreas
+\end_layout
+
+\begin_layout Standard
+Vendo as grandes nuvens multicores, que esvoaçam no firmamento, expressei
+ minha admiração, explicando-me o meu companheiro zeloso:
+\end_layout
+
+\begin_layout Standard
+— Não são nuvens o que contemplas.
+ São apparelhos gigantescos onde os saturninos se reúnem para estudos maravilhos
+os.
+ Em cada um delles se agrupa uma assembléa de espíritos sedentos de sabedoria.
+ A musica, a poesia, todas as artes lhes merecem especial carinho, porquanto
+ um único objectivo os irmana num mesmo ideal — a grandeza intellectual.
+\end_layout
+
+\begin_layout Section
+Saturno.
+ Dos Mares Rosados...
+\end_layout
+
+\begin_layout Standard
+Nesse instante, reparei que o dia se findava no hemispherio em que nos achávamos
+, desapr parecendo o globo azulado e longínquo do sol nos horizontes desse
+ mundo prodigioso; seu brilho esmaecia e, quando um reflexo cerúleo se observava
+ em todas as cousas, um scenario esplendoroso e inenarrável descerrou-se
+ ao meu olhar attonito.
+ Nas immensidades do ether infinito accendeu-se um alampadarío maravilhoso,
+ afígurava-se-me que uma aureola de chammas lindamente coloridas coroava
+ esse orbe encantado, em meio das suas luas fulgurantes, que me pareciam
+ victorias-regias, resplandecendo num mar de claridades suavíssimas.
+\end_layout
+
+\begin_layout Standard
+Locomovemo-nos em determinada direcção e qual não foi o meu espanto em deparando
+ com uma grande massa de substancia fluída, um pouco semelhante á agua levemente
+ rosada, elucidando-me o meu prezado mentor tratar-se dos mares saturninos,
+ apreciando eu as fontes encantadas e os lagos róseos como se fossem encravados
+ em geleiras alvíssimas.
+\end_layout
+
+\begin_layout Standard
+Observei então um quadro indescriptível; bem no cume de um monte, que parecia
+ de neve, um palacio de columnas preciosas emergia de uma alcatifa de flores.
+\end_layout
+
+\begin_layout Standard
+Resplandeciam os anneis luminosos no firmamento e grande multidão allí se
+ reunia em attitude de recolhimento e prece.
+\end_layout
+
+\begin_layout Standard
+Vi então elevar-se aos céos constellados uma onda de luminosidade feérica
+ e, da amplidão azul, onde evolucionavam os lindos satellites desse orbe
+ de sabedoria e ventura, um jorro de sol desceu sobre aquelles seres silenciosos
+ e recolhidos.
+\end_layout
+
+\begin_layout Standard
+Era a correspondência visível entre dous planos...
+\end_layout
+
+\begin_layout Standard
+Nesse instante, porém, meu desvelado men tor me arrancou do êxtase em que
+ me achava.
+ Sahi então daquella atmosphera densa, mas cheia de encantamentos e de maravilha
+s, trazendo eternamente commigo a visão celeste daquelle orbe de harmonia
+ e belleza que se afigurou, ao meu espirito acanhado e imperfeito, como
+ prodigiosa estancia de perfeições do universo.
+\end_layout
+
+\begin_layout Chapter
+As Almas Soffredoras
+\end_layout
+
+\begin_layout Standard
+Nas paragens da erraticídade nem todos os logares são estancias de repouso,
+ de aprendizagem ou bem estar.
+ Ha regiões obscuras, atopetadas de amargores, formadas pelas consciências
+ pollutas que as povoam.
+\end_layout
+
+\begin_layout Standard
+Confrangedora é a situação das almas soffredoras, que a esses ambientes
+ se destinam, por que viverão com o fructo amargo das más sêmen • tes, que
+ espalharam nos dias de sua temporária vida.
+\end_layout
+
+\begin_layout Section
+O Circulo Dos Padecimentos
+\end_layout
+
+\begin_layout Standard
+Tive ensejo de visitar alguns desses núcleos de prantos incontáveis e amarissimo
+s; e nelles encontrei alguns de meus conhecimentos na Terra.
+\end_layout
+
+\begin_layout Standard
+Quão dolorosos são os dias, que ahi trans corem pesadamente!
+\begin_inset Newline newline
+\end_inset
+
+E' ainda ás impressões arraigadas do corpo physico que se devem esses agrupament
+os, onde pullulam padeceres de toda espécie, mas que existem sob as determinaçõe
+s de uma lei natural reguladora dos problemas das compensações.
+\end_layout
+
+\begin_layout Section
+"O Pensamento É Tudo"
+\end_layout
+
+\begin_layout Standard
+U m espirito pôde beenficíar-se com o que lhe provem do exterior, mas o
+ seu verdadeiro mundo é aquelle creado por seus pensamentos, seus actos
+ e aspirações.
+\end_layout
+
+\begin_layout Standard
+O pensamento é tudo.
+\end_layout
+
+\begin_layout Standard
+Todas as construcções terrenas, todos os portentos, que ahi attestam o progresso
+, são obras do ideal.
+ Nações, cidades, leis, são as exteriorísações dos pensamentos.
+ Também elles são a fonte causal das manifestações do espirito em outros
+ planos, onde todas as formas, muitissimo differenciadas embora, attestam
+ o ascendente da alma, sua intelligencia e seu poder.
+\end_layout
+
+\begin_layout Section
+A Expiaçãoo Do Egoísmo, Da AvaReza E Da Luxuria
+\end_layout
+
+\begin_layout Standard
+Nos planos da erraticídade existem, pois.
+ logares especificados, onde se alliam os seres cujas mentes se afinam pelo
+ mesmo diapasão.
+ Vivem alli os que se apegaram em excesso ás futilidades terrestre, sentindo-lhe
+s desconsoladamente a ausencia; os que collocaram acima de tudo suas preoccupaçõ
+es de egoísmo e de avareza, creando com as suas ideias fixas todo um mundo
+ de moedas e de valores ficticios, obsedados pela visão do ouro.
+\end_layout
+
+\begin_layout Standard
+Aquelles, que se entregaram demasiadamente, no mundo, aos gosos carnaes,
+ encontrando somente nelles o objecto único da sua existencia vivem com
+ os reflexos das suas paixões desvairadas, e todos os quadros formados pelas
+ vibrações dessas mentes inferiores e enfraquecidas caracterizam-se por
+ suas trevas compactas.
+\end_layout
+
+\begin_layout Section
+Dividas De Penoso Resgate
+\end_layout
+
+\begin_layout Standard
+Em alguns agrupamentos desses espíritos o sentimento de queda é tão pronunciado
+ entre elles, que, segundo as crenças, que do mundo trouxeram, em um inferno
+ de chammas abrazadoras, organiza-se em seu derredor todo um amontoado de
+ labaredas apavorantes.
+ Dahí provêm algumas visões mediumnicas, na historia dos povos, que alludem
+ a panoramas infernaes, causa dos themas expostos em muitas oleographias
+ ca tholicas.
+\end_layout
+
+\begin_layout Standard
+Amargosas são as desditas dessas pobres creaturas, que não souberam conduzir-se
+ nos la-byrintho das provações necessárias da Terra, contrahindo pesados
+ débitos, cujos penoso resgate lhes acarretará um doloroso futuro.
+\end_layout
+
+\begin_layout Section
+Gritos, Blasphemias , Lagrimas
+\end_layout
+
+\begin_layout Standard
+Suas exclamações pungiam minh'alma, enchendo-a de soffrimentos aspérrimos.
+\end_layout
+
+\begin_layout Standard
+" — Oh! Deus de misericórdia infinita, por que humilhaes com tanta dureza
+ o meu espirito culpado? Que me valeram os títulos da Terra, suas honrarias
+ e distincções? Não já reconheci toda a enormidade dos meus desvios, senhor?"
+\end_layout
+
+\begin_layout Standard
+Exprobrações como essas eram misturadas com gritos e blasphemias, ao lado
+ de soluços e de muitas lagrimas.
+\end_layout
+
+\begin_layout Section
+A Regeneração E O Triumpho São Possíveis Pelo Amor
+\end_layout
+
+\begin_layout Standard
+Inquiri então ao meu esclarecido mentor sobre a causa desses terrificantes
+ soffrimentos.
+\end_layout
+
+\begin_layout Standard
+" — Estas regiões — disse-me elle — são as que mais se avisinham da Terra
+ e justamente sob o que determina o sagrado estatuto da compensação, porque
+ essas atmospheras pestilentas reflectem os sentimentos que lá predominam.
+\end_layout
+
+\begin_layout Standard
+A inveja, a avareza, a ambição, o sensualismo, campeiam lá livremente.
+ Todos esses seres, que aqui se amontoam, desvairadamente, podem descer
+ até aos logares onde anteriormente viveram apegados a tudo quanto constitue
+ o substractum dos seus prazeres.
+\end_layout
+
+\begin_layout Standard
+Não souberam vibrar com os ideaes da alma e não quizeram abandonar as illusões
+ dos seus dias terrenos.
+\end_layout
+
+\begin_layout Standard
+Vivem com a sua própria angustia, acalen tando desejos inqualificáveis.
+\end_layout
+
+\begin_layout Standard
+Quanto a um possível perdão de Deus.
+ não se o justifica; assim como os insultos e os ditos blasphemos dos homens
+ não o attingem, o Poder Creador não se poderia pessoalisar para conceder
+ beneplácitos.
+\end_layout
+
+\begin_layout Standard
+A lei de Deus é sempre o Amor.
+ Amor é a luz que banha o universo, é o ether vivificador, é a affeição
+ dos espíritos dedicados, é a alegria dos sons, é a luta que aperfeiçoa.
+\end_layout
+
+\begin_layout Standard
+A alma culpada pôde, pela supplica, pelos desejos reiterados, reorganizar
+ o seu mundo interior, equilibral-o para a obtenção de mais força nos seus
+ novos propósitos de regeneração e aperfeiçoamento, captando assim, nesse
+ Amor omnipotente, os elementos do seu triumpho na luta; mas a prece não
+ affasta do seu caminho aquillo que ella própria buscou com seus pensamentos
+ e actos".
+\end_layout
+
+\begin_layout Section
+O Deserto Da Expiação Redemptora
+\end_layout
+
+\begin_layout Standard
+A convite do meu solícito mentor, procurei collocar-me em relação directa
+ com aquellas men-talidades que se debatiam nos soffrimentos.
+\end_layout
+
+\begin_layout Standard
+Ah! Vi então o deserto em que se experi-mentam os que viveram, na Terra,
+ para o seu goso apenas...
+ os lagos de sangue em que se axphyxiavam os antigos dominadores, responsá-veis
+ pela eclosão das mais horrorosas lutas fra-tricidas; as lagrimas pungentes,
+ que derramavam os trahidores que sacrificaram com suas perfídias os corações
+ sensíveis.
+ Ouvi o gemido de todos quantos haviam prevaricado, fugindo crimino sãmente
+ ao cumprimento de seus deveres.
+\end_layout
+
+\begin_layout Standard
+Senti que o pranto minava dos meus olhos e um mal-estar inexplicável atacou-me;
+ todavia, o meu companheiro espiritual arrancou-me dessa penosa impressão,
+ chamando-me para uma rogativa, que elevámos sentidamente a todas as for-ças
+ benéficas do Universo para que assistissem aquellas almas flagelladas nos
+ padecimentos a que tinham feito jús, derramando sobre todas ellas os effluvios
+ da paz e da resignação, nas suas provas redemptoras.
+\end_layout
+
+\begin_layout Section
+A Semente Da Paz E Da Esperança
+\end_layout
+
+\begin_layout Standard
+Nesse instante em que pedíamos com fervor, vi que um raio de luz atravessava
+ a pesada atmosphera, banhando aquellas frontes ímmersas no martyrio.
+ Nenhuma delias percebeu aquelle clarão; somente em alguns peitos notei
+ o efflorescimento de uma extranha ancíedade, que re presentava um ligeiro
+ allivio ao mesmo tempo...
+\end_layout
+
+\begin_layout Standard
+Escutei, em seguida, o meu guia dizer:
+\end_layout
+
+\begin_layout Standard
+" — Vamos, filha! A nossa prece foi ouvida.
+ Se não conseguiram os soffredores receber seus beenficios immediatamente,
+ pelo estado de dor e de endurecimento em que se encontram, basta, para
+ a nossa alegria, que algumas dessas almas tenham sentido vagamente o sagrado
+ influxo dos nossos appellos; porque hoje, nesses corações que experimentaram
+ o anseio da felicidade e da perfeição, plantamos com as nossas rogativas
+ sinceras os lyrios perfumosos da paz e da esperança."
+\end_layout
+
+\begin_layout Chapter
+Observações De Uma Alma
+\end_layout
+
+\begin_layout Standard
+Logo que me habituei á nova vida de que me achava possuída na erraticídade,
+ um dos espectáculos mais empolgantes para mim era contemplar a Terra a
+ uma certa distancia.
+\end_layout
+
+\begin_layout Standard
+Podem os espiritos locomover-se como 0 faziam na Terra, lenta e pesadamente,
+ mas não ha necessidade de que assim se proceda.
+\end_layout
+
+\begin_layout Standard
+Graças ás nossas faculdades volitivas, ven cemos as maiores distancias com
+ rapidez inimaginável, podendo estacionar em qualquer ponto até a zona que
+ nos é possível attingir em nossas condicções de relativo desenvolvimento
+ espiritual.
+\end_layout
+
+\begin_layout Section
+Uma Visita A' Terra
+\end_layout
+
+\begin_layout Standard
+Eu quiz então ver o orbe terráqueo, dos logares onde o ar rarefeito se perde
+ nas extensões infinitas e viventes do ether; desejava saber se eu poderia
+ ver o planeta em seus movimentos rotatórios; porém o que senti em tão grandes
+ alturas foi um immenso torvelinho, como se as atmospheras fossem agitadas
+ por furacões destruidores.
+\end_layout
+
+\begin_layout Standard
+Muito abaixo vi massas informes e indistinctas...
+ Approxímando-me gradativamente, contemplei a Terra que se me afigurou não
+ um ponto movei no espaço, porem fixo e obscuro.
+ Muito ao longe ainda, vi nessa mancha excurecida, que se ia avolumando,
+ alguns detalhes como nesgas cinzentas e outras claras como espelhos gigantescos
+: eram as grandes cidades e os oceanos que eu tinha sob as vistas deslumbradas.
+ A acção do sol dava a tudo isto um tom maravilhoso; todavia, em me approximando
+ mais, experimentei indescriptivel medo.
+ Não vi o movimento de rotação do orbe; o que me amedrontava é que me parecia
+ aportar em uma grande esphera liquida, cujas extremidades se perdiam numa
+ substancia leitosa, com relação á cor, porque eu não podia pon derar a
+ sua estructura intima.
+\end_layout
+
+\begin_layout Section
+A Lei Da Gravitação SubordinaDa A' Vontade
+\end_layout
+
+\begin_layout Standard
+Mas uma voz salvadora murmurou aos meus ouvidos: —
+\end_layout
+
+\begin_layout Standard
+"Não supponhas que te vaes mergulhar nas extensões aquosas dos oceanos terrestre
+s; o teu receio é injustificável porque a lei de gravitação agora está subordina
+da ao teu intimo querer.
+ Já não estás sob as leis physicas-chimicas da Terra, cujas medidas e pesos
+ nada mais significam para nós.
+ Pensa no local aonde mais desejaria retornar; idealisa-o na tua mente segundo
+ as tuas lembranças e a tua vontade te guiará ao logar de tuas preferencias".
+\end_layout
+
+\begin_layout Standard
+Attentando bem nas advertências do mentor que me seguia, impulsionada pelo
+ meu desejo, mudei de rumo e, como pensava nos seres caros, que no mundo
+ havia deixado, achei-me repentinamente entre elles na nossa antiga habitação.
+\end_layout
+
+\begin_layout Section
+A Única Possibilidade De Influencia Dos Trespassados Sobre Os Encarnados
+\end_layout
+
+\begin_layout Standard
+Ninguém me viu, apezar de me sentir bem viva junto de todos.
+ Então solicitei, da entidade amiga que me acompanhava, uma explicação para
+ aquella situação embaraçosa, dizendo-lhe da inutilidade de nosso regresso
+ ao ambiente dos encarnados, que não se apercebiam da nossa presença.
+\end_layout
+
+\begin_layout Standard
+Disse-me então que os trespassados não tinham o direito de influenciar a
+ iniciativa dos que haviam deixado no mundo ao qual os soffrimentos e os
+ trabalhos eram peculiares, acerescentando que, apenas nos dominios da inspiraçã
+o, poderíamos agir, actuando indirectamente para que se desviassem das resoluçõe
+s insuffladas por espíritos malfazejos que infestam os ambientes humanos,
+ onde as irradiações da ambição, do egoísmo e da maldade costumam superar
+ as elevadas vibrações do Bem.
+\end_layout
+
+\begin_layout Section
+Lembranças E Lagrimas
+\end_layout
+
+\begin_layout Standard
+Aconselhou, porem, que me dirigisse com insistência a todos vós, como se
+ estivéssemos em animada palestra, o que fiz empregando todo o meu potencial
+ de energia psychica; com os meus esforços porem, somente consegui que vos
+ lembrásseis ardentemente de minha pessoa.
+ Falastes da saudade, que a minha ausência produzia em vossos corações,
+ da antiga convivência, dos pequeninos episódios domésticos de que vos recordáve
+is com precisão maravilhosa, em suas mínimas particularidades, e, francamente,
+ chorei sens bilisada em vos ouvindo.
+\end_layout
+
+\begin_layout Standard
+As vossas carinhosas lembranças me commoveram e me fizeram grande bem as
+ boas palavras que pronunciastes a meu respeito, ditadas por pensamentos
+ elevados, filhos da effectividade que nos unia.
+ Minha consciência sentiu-se mergulhada num ambiente de serenidade e de
+ paz e eu me lembrei das lagrimas, que derramara nas noites longas de austeras
+ preoceupações moraes, das difficuldades, que atravessara na existencia,
+ dos obstáculos vencidos com as minhas preces constantes para que o nosso
+ lar fosse um ninho de cariciosa paz, onde a pobreza material não prejudicasse
+ a luz do amor, a sublime riqueza dos humildes.
+\end_layout
+
+\begin_layout Standard
+Eu não podia, comtudo, immergir-me nesse pélago de lembranças; era necessário
+ preoceuparme com as modalidades da minha nova vida e foi nessa disposição
+ de espirito que procurei ms affastar d'aquelles poucos minutos de convivio
+ espiritual comvosco.
+\end_layout
+
+\begin_layout Section
+O Aura da Terra e a Ligação da Humanidade aos Planos Invisíveis
+\end_layout
+
+\begin_layout Standard
+De volta, em regiões atmosphericas do planeta, fui induzida pelo meu preclaro
+ companheiro a contemplar o que podemos chamar de aura da Terra; vi a principio
+ as camadas de espaço que lhe são immediatas como um todo homogêneo numa
+ cor uniforme.
+\end_layout
+
+\begin_layout Standard
+Mas o meu guia exclamou:
+\end_layout
+
+\begin_layout Standard
+— "Busca ver como se liga a humanidade pelo pensamento aos planos invisíveis.
+ O teu golpe de vista abrangeu a paisagem, procura agora os detalhes."
+\end_layout
+
+\begin_layout Standard
+Fixando attentamente o quadro, notei que filamentos extranhos em posição
+ vertical, se entrelaçavam nas vastidões sem se confundirem uns com os outros.
+ Não havia dois eguaes e as suas cores variavam do escuro ao claro mais
+ brilhante.
+ Alguns se apagavam, mas outros se accendiam numa extraordinária suecessão
+ e todos eram possuídos d'um movimento natural sem uniformidade em suas
+ particularidades.
+\end_layout
+
+\begin_layout Standard
+— "Esses filamentos, — disse-me com bondade — são os pensamentos emittidos
+ pelas personalidades encarnadas; são reflexos cheios de vida, atravez das
+ quaes podemos avaliar os cérebros que os transmutem.
+ Aos poucos conhecerás quaes são os da concupiscência, os da maldade, os
+ da pureza, os do amor ao próximo.
+\end_layout
+
+\begin_layout Standard
+Eses raros, que vês e que se caracterisam pela sua alvura fulgurante, são
+ os emittidos pela virtude; quando nos collocamos em relação immediata com
+ uma destas manifestações, que nos chegam dos espíritos na Terra um contacto
+ directo se verifica entre nós e essa individualidade que nos interessa."
+\end_layout
+
+\begin_layout Section
+A Prece Da Afflicção Maternal
+\end_layout
+
+\begin_layout Standard
+Aguçada a minha curiosidade, quiz experimentar a relação com um pensamento
+ luminoso que me seduzia; esqueci todos os outros, que nos circumdavam,
+ para só fixar as minhas attenções sobre elle.
+ Afigurou-se-me que todos os outros desappareciam, emquanto me envolvia
+ nas irradiações sympathicas d'aquelle traço de luz clara e brilhante.
+\end_layout
+
+\begin_layout Standard
+Ouvi então vozes longinquas a exclamar:
+\end_layout
+
+\begin_layout Standard
+— "Meu Deus...
+ meu Deus!...
+ Attende ao meu coração de mãe desamparada.
+ Se falta a mim e aos meus filhos a protecção do mundo, não nos faltará
+ a tua providencia misericordiosa! Valhame neste valle de lagrimas a tua
+ bondade infinita, oh! Pae Nosso que estás no seu!..."
+\end_layout
+
+\begin_layout Standard
+Ouvindo essa prece commovedora, vi egual mente uma figura de mulher ajoelhada
+ e banhada de pranto; num átomo de tempo, por intermédio de extraordinária
+ interfluencia de pensamentos, pude saber qual a razão das suas lagrimas,
+ das suas preoccupações e como eram amargas as suas dores! Sensibilisada
+ com as manifestações de soffrimento d'aquclla alma exilada, instinctivamente
+ enviei-lhe pensamentos consoladores, pronunciando palavras de fé e de esperança.
+\end_layout
+
+\begin_layout Standard
+Vi-a meditar por instantes com o olhar cheio de extranho brilho, como se
+ me houvera presentido, levantando-se reconfortada para enfrentar a luta,
+ experimentando grande allivio.
+\end_layout
+
+\begin_layout Section
+O Balsamo Do Conforto
+\end_layout
+
+\begin_layout Standard
+Ah! como me senti feliz em haver derramado sobre aquella alma ulcerada o
+ balsamo do conforto; já sabia como proceder para consolar os infortunados
+ e os infelizes que, perseguidos na face da Terra, mesmo na sua superficie,
+ quando sabem tolerar a sua cruz com abnegação e devotamente, já se elevam
+ espiritualmente, espalhando nos espaços a luz dos seus corações resignados,
+ a luz que é o dístinctivo dos redimidos em contraposição com os orgulhosos,
+ que somente na Terra buscam as suas coroas, as quaes rolam apodrecidas
+ no sepulchro.
+\end_layout
+
+\begin_layout Standard
+Continuei a reconhecer o valor das angustias depuradoras para os que resgatam
+ na Terra as faltas do passado ou lutam pela sua evolução psychica, reconhecendo
+ que as dores constituem de facto os imperecíveis thesouros do mundo.
+\end_layout
+
+\begin_layout Chapter
+Nos Domínios das Recordações
+\end_layout
+
+\begin_layout Standard
+Nos planos da erraticidade, onde me encontrava, muito poucos eram os seres
+ cuja mente já se havia desabrochado em toda a intensidade das suas vibrações
+ no dominio das lembranças relativas ás existências passadas.
+\end_layout
+
+\begin_layout Standard
+Nesses tempos immediatos ao post-mortem, cheios de impressões physicas,
+ as quaes persistem em algumas entidades, annos a fio, a vida é quasi uma
+ copia da existência da personalidade terrena e foi assim que conheci innumeros
+ companheiros, que duvidavam dos ensinamentos dos mestres quando se referiam
+ em suas prelecções aos preter.tos longínquos; e alguns delles me asseveraram
+ não poderem admittir a multiplicidade das existências da alma.
+ Semelhantes crenças eram um attestado da ignorância de quantos as abrigavam,
+ pois, como nos planos terrestres, nas regiões que vos são ainda imponderáveis,
+ a na tureza não dá saltos.
+\end_layout
+
+\begin_layout Standard
+Naquelle ambiente m'sturavam-se os protestantes, os catholicos, os professos
+ de outras seitas, inclusive espíritos que militaram nas hos tes do materialismo
+ mais avançado na superficie da Terra e, se aquellas phalanges de almas
+ nao eram más, não eram também perfeitas.
+ Não discutiam acaloradamente, mas cada um preferia guardar os seus pontos
+ de vista em materia religiosa, acariciados durante uma vida inteira com
+ a mais entranhada devoção.
+\end_layout
+
+\begin_layout Chapter
+A Revelação Decisiva Para Os Religiosos E Os Atheus
+\end_layout
+
+\begin_layout Standard
+E' verdade que nós, os catholicos, não encontráramos o purgatorio, com os
+ seus instrumentos de supplicio depurador, nem o inferno com as suas tenazes
+ demoniacas ou o paraíso cheio de anjos e de virgens.
+ Os protestantes de certas escolas reconheceram-se despertos, sem o somno
+ em que se diz estarem os mortos mergulhados, á espera do juizo final.
+\end_layout
+
+\begin_layout Standard
+Nós, os religiosos, não achámos o que nos promettiam as nossas igrejas,
+ como os atheus não encontraram o nada em que acreditaram.
+ A posição de todos, porém, nesse assumpto era de espectativa, segundo presumi:
+ cada qual se escorava nas suas interpretações pessoaes, á espera de que
+ os acontecimentos corroborassem as suas desconfianças.
+\end_layout
+
+\begin_layout Standard
+A ignorancia, de que dávamos testemunho com as nossas duvidas em face d'aquillo
+ que os pregoeiros da verdade nos vinham ensinar, era oriunda de nossa persisten
+cia no atrazo espiritual, infensos a toda ideia nova e arraigados em concepções
+ que precisávamos abandonar para sempre, em beneficio do nosso progresso.
+ Essa resistencia de nossa parte obstava a necessária amplitude de estado
+ vibratorio do nosso espirito para que nelle desabrochassem as recordações
+ adormecidas.
+ E' assim que justifico a ignoran cia havida com respeito ao passado.
+\end_layout
+
+\begin_layout Chapter
+A Necessidade D E Diffusão Das Verdades Espirituaes
+\end_layout
+
+\begin_layout Standard
+Atravez das minhas palavras reconhecereis como se faz precisa a diffusão
+ das verdades espi ritualistas no mundo; só ellas servem de base a todos
+ os edificios religiosos, escoimando a mente de fardos perigosos.
+\end_layout
+
+\begin_layout Standard
+Habituada a acatar incondicionalmente os ensinamentos da igreja,mantinha
+ também as minhas vacillações quanto á crença nas passadas existencias.
+ Porque não me lembrava eu delias, já que não possuia mais o meu corpo terreno?
+ J á que a morte me havia arrebatado dos planos materiaes, era natural que
+ não tivesse justificação aquelle esquecimento.
+\end_layout
+
+\begin_layout Standard
+Entretanto, todos os mentores espirituaes.
+ que se nos dirigiam, discorriam sobre o nosso pretérito longínquo...
+ Falavam dos compromis sos a resgatar, das dividas penosas, das lutas necessaria
+s ao nosso desenvolvimento.
+\end_layout
+
+\begin_layout Chapter
+A Explicação Do Mestre
+\end_layout
+
+\begin_layout Standard
+Intrigada com esses problemas procurei, como sempre fiz, appellar para essas
+ almas beneméritas que nos guiavam em nossa ignorância.
+ U m desses mestres explicou-me: — "Essa descrença e essa hesitação de que
+ vos achaes possuídos é ainda uma questão das ideias reflexas, das quaes
+ só o tempo, alliado ao bom desejo, vos poderá despojar.
+ A vossa mente ainda é quasí a mesma que vos caracterisava no mundo.
+ E' preciso estudar muito nessa condição porque essas impressões, que trouxestes
+, podem perdurar por muito tempo, caso não desejeis com sinceridade evitar
+ essa ignorância e essa cegueira espirituaes".
+\end_layout
+
+\begin_layout Standard
+Solicitei a sua assistência e o seu auxilio ao que elle prometteu me coadjuvar
+ no mesmo instante, afim de eu me certificar quanto á realidade das existências
+ transcorridas.
+\end_layout
+
+\begin_layout Chapter
+Visões Commovedoras Do Passado
+\end_layout
+
+\begin_layout Standard
+Pediu que me conservasse mentalmente numa attitude passiva e, com as suas
+ mãos sobre a minha fronte, collocou-se na posição de um magnetisador.
+ A principio senti uma sensação de abalo, mas sem o mais leve traço de somno
+ ou de inconsciencia; experimentei um extraordinario augmento de lucidez,
+ observando em mim mesma a maior agudeza de percepções.
+ Comecei então a ver, não exteriormente, mas em meu intimo, uma serie de
+ cousas e de acontecimentos a que eu me sentia indissoluvelmente ligada
+ sem saber como; vi seres aos quaes me sentia jungida por algemas inquebrantávei
+s e lhes ouvi a voz terrível ou acariciadora...
+ eu ia comprehendendo todos esses factos que se succediam uns aos outros.
+\end_layout
+
+\begin_layout Standard
+Ah! se vi algo nesses panoramas retrospectivos que me trouxe gratos prazeres
+ ao coração, enxerguei patentes as miserias de minh'alma necessitada de
+ esclarecimento e redempção e, se não me é possível relatar todas as minhas
+ visões d'aquelles minutos em que me colloquei sob o imperio da excitação
+ vibratoria provocada pela bondade do meu guia com os seus poderosos fluidos,
+ posso dizer-vos de uma scena tocante, eternamente gravada em meu espirito.
+\end_layout
+
+\begin_layout Chapter
+Historia de Uma Reincarnação
+\end_layout
+
+\begin_layout Standard
+Experimentei nessas sensações de volta ao passado o vácuo de meu coração
+ envenenado pela attracção dos gosos mundanos, antes de retornar ao orbe
+ para minha derradeira encarnação; vime como um ser errante, sem destino,
+ crucificado pelo isolamento e pela condemnação da consciência polluta.
+ Perambulando, mas retida no mesmo logar como se fora chumbada ao solo,
+ encontrei alguém que reconheci ser um espirito querido á minha existência.
+ Approximei-me então, depois de longa ausência, cTaquella que me serviu
+ de mãe, a quem conhecestes.
+ Como me sen sibilisou vê-la naquella situação de humildade, lutando com
+ mil aspereza num destino de pobreza ingrata!
+\end_layout
+
+\begin_layout Standard
+Acerquei-me d'aquella joven de faces maceradas nos trabalhos e lembrei-me
+ das alegrias mentirosas de que fomos participes no passado; tive ímpetos
+ de incital-a a abandonar as tristezas da sua vida material, mas uma voz
+ imperiosa ordenou que eu me prostrasse de joelhos.
+\end_layout
+
+\begin_layout Standard
+Contemplei genuflexa o seu semblante cheio de serenas grandeza no infortúnio
+ e chorei, chorei muito, exclamando: •—
+\end_layout
+
+\begin_layout Standard
+— "Oh! tu que já sorveste commigo, na taça das ephemeras felicidades da
+ Terra, o mesmo vinho e envenenado sabor e que hoje resgatas na túnica dos
+ pobres e dos humilhados as dividas de outrora, ajuda-me em meus bons desejos!...
+ Eu quero também esconder nos trapos da plebe anonyma e soffredora as ulceras
+ da minha enorme desdita.
+ Lavarei com as minhas lagrimas as nódoas da minha consciência.
+ Seja eu, sangue do teu sangue, carne da tua carne! Dá-me das tuas vestes
+ e das tuas preoccupaçÕes, dá-me dessas dores que hoje te crucificam e desses
+ desgostos que desfazem os teus eganos e illusões, porque só elles, só esses
+ soffimentos salvadores balsamisarão as minhas feridas, devolvendo-me a
+ paz con seladora.
+\end_layout
+
+\begin_layout Standard
+Recebe-me, ó espirito bem amado, affagame em teu carinhoso regaço para eu
+ adormecer esquecendo!...
+ eu tenho necessidade de olvido numa luta nova!.,.
+\end_layout
+
+\begin_layout Standard
+Nessas rogativas sinceras, vi que o rosto cTaquella mulher se cobria de
+ lagrimas; pensamentos tristes e amargosos envolviam-n'a...
+ é que os meus appellos repercutiam no seu coração.
+\end_layout
+
+\begin_layout Standard
+Chorando, chorando, senti-me exhausta de forças, sem poder me levantar da
+ minha prostração; vibrações de uma brisa mysteriosa varriam, entretanto,
+ do meu cérebro exgotado aá magoas e as preoceupações.
+\end_layout
+
+\begin_layout Standard
+Eu perdia a consciência de mim mesma...
+ é que estava dado o primeiro passo para o meu renascimento na Terra e,
+ segundo os meus desejos, aquella mulher me recebera em seu seio para, egual
+ a ella, sorver o fel da provação redemptora e, im:tando-a, fui também mãe
+ para soffrer e me redimir.
+\end_layout
+
+\begin_layout Chapter
+A Historia Viva Das Cousas
+\end_layout
+
+\begin_layout Standard
+Depois de nos adaptarmos á vida livre dos espaços, quando o ser não se encontra
+ debaixo de paixões absorventes e a sua consciência se despovoa das lembranças
+ penosas, comprehende-se quão sublimes são os attributos das almas, ornamentos
+ luminosos do incomparável dom divino da intelligencia.
+\end_layout
+
+\begin_layout Standard
+Uma das faculdades, acerca da qual ouvia maravilhosas dissertações, era
+ a que fornecia ao espirito o poder de penetrar o passado longínquo, não
+ para se examinar individualmente, mas para o estudo de épocas, de costumes,
+ de civilisações, de raças, lendo a historia viva da evolução humana; eu
+ ainda não me aventurara nesse terreno para o qual me sentia balda de forças;
+ todavia, alguns estudiosos sentiam com tamanha intensidade a sede de auscultar
+ o pretérito da humanidade, que solicitavam o auxilio de mestres aptos a
+ coadjuval-os para isso.
+\end_layout
+
+\begin_layout Chapter
+Para Despertar A Consciência Espiritual
+\end_layout
+
+\begin_layout Standard
+Organisavam-se então reuniões no ambiente em que me encontrava, onde vários
+ mentores espirituaes operavam, como se fossem emulos de Mesmer, em experiências
+ magnéticas; espiritos desejosos de relação com o passado entregavamse passivame
+nte como os sujets d'ahi nesses estudos, com a diííerença de que não perdiam
+ a consciência do seu "eu", conservando-se attentos a todo o ensinamento.
+ Esses estudos não eram pois completamente análogos aos vossos; representavam
+ somente o esforço de uns para que se despertasse com mais rapidez a sua
+ consciência espiritual, em toda a grandeza do seu poder vibratório.
+\end_layout
+
+\begin_layout Chapter
+Investigações Espirituaes
+\end_layout
+
+\begin_layout Standard
+Sabendo comtudo que, com a ajuda do recolhimento em preces constantes, cada
+ um de per si poderia fazer paulatinamente as suas investigações, esperei
+ pacientemente a minha vez; a principio, quando me entregava a esses exercidos,
+ parecia-me adquirir um segundo estado mental em que os meus pensamentos
+ eram cousas movimentadas, activas e palpáveis.
+ Nada havia nelles de abstracto ou de imaginario, caracterisando-se todos
+ os elementos por traços especiaes.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Até hoje não sei se os quadros por mim lobrigados eram um retrocesso de
+ minhríalma ás suas próprias existencias passadas ou se fui observadora
+ de paisagens, photographadas para sempre nos raios da luz que nos circumda
+ em toda a parte.
+\end_layout
+
+\begin_layout Chapter
+Os Erros Da Historia
+\end_layout
+
+\begin_layout Standard
+Vi primeiramente os quadros attinentes ao passado local da cidade em que
+ nascera, os quaes são sem relevo em demasia para que a elles me refira.
+ A minha visão, porém, foi ampliandose, estendendo-se no espaço e no tempo
+ com relação a existencia da patria; contemplei, emocionada em razão do
+ phenomeno, que se operava, os seus grandes acontecimentos históricos como
+ revoluções intestinas, lutas com o extrangeiro.
+ factos políticos e sociacs.
+ Vi o desenrolar de muitas scenas d'onde se irradiaram effeitos benéficos
+ ou nefastos para todo o paiz, porém a tudo assistia admirada de não ver
+ as solemnidades e pompas de que se faz a historia acompanhar nos seus erros
+ descriptivos.
+ 
+\end_layout
+
+\begin_layout Chapter
+Famintos De Luz E De Paz
+\end_layout
+
+\begin_layout Standard
+Em quasi nenhuma das personalidades, que se me deparavam aos olhos, vi a
+ aureola de gloría que a posteridade lhes havia dado; ao contrario, pude
+ constatar que innúmeros d'aquelles, que são venerados pelos homens com
+ o incenso de um falso patriotismo, não passavam de miseras almas fracassadas
+ em seus bons propósitos, conservando-se, além dos véus physicos, famintas
+ de luz e de paz.
+\end_layout
+
+\begin_layout Standard
+O que mais me commoveu nos quadros animados, que eu via, da existencia collectiv
+a da nacionalidade, foram os rasgos de heroísmo, os romances de miseria
+ e dor, as paginas sangrentas da escravidão do Brasil.
+ Vi seres crucificados em supplicios dantescos, perseguidos por dores lancinante
+s, inflingidas por senhores desalmados e cruéis; mas pude saber também que
+ naquellas vestes de infortunio e padecimentos se occultavam antigos dominadores
+ e verdugos da humanidade em éras de antanho, os quaes resgatavam penosamente
+ as suas dividas de outr'óra.
+\end_layout
+
+\begin_layout Chapter
+Os Despotas Á Procura Da Redempção Moral
+\end_layout
+
+\begin_layout Standard
+Poderosos e despotas romanos, inquisidores da igreja, algozes das collectividade
+s, innúmeros tyrannos de todas as épocas buscaram a purificação pelos trabalhos
+ do captiveiro, dominando climas bravios, devassando florestas inhóspitas
+ e affrontando vexames na procura de sua redempção moral.
+\end_layout
+
+\begin_layout Chapter
+Momentos Iniciaes Da Colonização Do Brasil
+\end_layout
+
+\begin_layout Standard
+Minha visão estendia-se mais e mais e vi o solo brasileiro habitado pelos
+ aborigénes, admirando as suas bizarras manifestações de crença, su: maneira
+ especialíssima de viver; vi a chegada dos primeiros colonizadores e a luta
+ que se travou entre ellcs e os naturaes.
+ Auscultando os prrtcritos longinquos, tenho pessoalmente razões para acreditar
+ que o continente americano nada tinha de novo e que foi das suas extensões
+ grandiosas que sahiram, aos magotes, os emigrantes para a creação dos surtos
+ civilisadores de outras terras.
+\end_layout
+
+\begin_layout Standard
+Era para mim portanto um mundo novo de sensações poder regressar ao passado,
+ sentir a anciedade dos agrupamentos collectivos e vibrar com a sua vida
+ intensa.
+\end_layout
+
+\begin_layout Chapter
+A Fervososa Invocação A Horus
+\end_layout
+
+\begin_layout Standard
+Em certa occasião eu quiz experimentar se não poderia ver algo fora dos
+ assumptos relacionados com o recanto do mundo em que vivera e tomei para
+ isto de um antigo documento guardado por egyptologos com attenção e carinho
+ Tratava-se de um papyro, que trazia uma inscripção hieroglyphica, da qual
+ não pude saber de relance a expressão textual; todavia, revirando-o nas
+ mãos, senti alguma cousa de extraordinário.
+ Entrei em relação com o estado vibratório do seu antigo possuidor quando
+ alli graphara o complicado texto e soube logo que se tratava de uma fervorosa
+ invocação a Horus 
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+Deus egypcio, representado ora por um gavião, ora por um homem com cabeça
+ de gavião.
+\end_layout
+
+\end_inset
+
+, formulada pr um sacerdote thebano, em momento de angustiosa espectativa.
+ O que senti então foi algo comparável ao que experimentam ahi todos quantos
+ possuem o dom da psychometria.
+\end_layout
+
+\begin_layout Chapter
+No Antigo Egypto
+\end_layout
+
+\begin_layout Standard
+Relacionei-me com a existência do sacerdote em apreço e senti as suas impressões
+ no instante em que formulara a sua rogativa...
+ vi ao meu lado a grande pyramide e não muito longe divisei o vulto da esphynge
+ gigantesca no deserto de areia, porém não traziam em si o vestígio do tempo
+ e das tempestades.
+ Sobresahía do seu aspecto imponente, grandioso, o esplendor das eras pharaonica
+s...
+ lobriguei no corpo magestoso da pyramide uma porta lateral, onde penetrei
+ acompanhando aquelle sábio egypcio em suas meditações profundas; atravessei
+ corredores sinuosos e câmaras escuras, repletos de ar sombrio como se fossem
+ povoados de espectros ameaçadores.
+ Chegada a uma certa altura, desci por caminhos tenebrosos, onde havia os
+ maiores perigos para uma alma encarnada; symbolos terríveis se apresentavam
+ áquelle iniciado e admirei a coragem desse homem de nervos férreos, que
+ não temia a sombra, a ameaça e a morte; atravez de peripécias inenarráveis,
+ chegámos a um templo subterr«neo de regulares proporções, entre cujas pare-*
+ des se abrigavam muitos homens silenciosos, bizarramente trajados.
+ Eu vi, porém, junto delles muitcs seres espirituaes; dentre os presentes
+ destacava-se a figura magestosa e complacente de um velho que, certamente,
+ era alli o supremo hie rophante ou grande sacerdote da communidade.
+ Vi-o estender os braços horizontalmente, pronunciando palavras num idioma
+ para mim inintelligivel, mas das quaes pude penetrar a essência, penetrando-lhe
+ o pensamento.
+\end_layout
+
+\begin_layout Chapter
+A Vida, Eterno Phenomeno Dos Jogos Vibratórios
+\end_layout
+
+\begin_layout Standard
+Assisti alli a ceremonias extravagantes e exquesitas, regressando depois
+ de terminadas, pelos mesmos caminhos a que me referi.
+ Aquelle iniciado, ao graphar as suas ideias no papyro, experimentava a
+ lembrança dos seus venerandos mestres.
+ As vibrações da sua mente haviam impregnado aquelle objecto e a sua prece
+ estava alli patente e immortal.
+\end_layout
+
+\begin_layout Standard
+Concluída a minha exper'encia, ouvi a voz do meu guia, a exclamar: — "Considera,
+ minha filha, como todas as cousas tem a sua historia!...
+ a vida é o eterno phenomeno dos jogos vibratórios e tempo virá em que as
+ almas na Terra comprehenderão o papel do espirito na sua esphera infinita
+ de influenciação.
+ Nessa éra nova, os homens verão mais além e hão de tecer com os seus conhecimen
+tos a sua felicidade eternal.
+\end_layout
+
+\begin_layout Chapter
+Jesus É O Caminho , A Verdade E A Vida
+\end_layout
+
+\begin_layout Standard
+Parece-me que eu havia concluido um curso de preparação na vida errática,
+ porque, naquelte dia, fui levada por guias amorosos e devotados a um local,
+ maravilhoso pela sua amplitude e pela sua belleza.
+\end_layout
+
+\begin_layout Standard
+Tratava-se de uma esphera fluidica, comparando-se as materias delicadas
+ de sua constituição com os elementos grosseiros, característicos da Terra.
+ Uma vasta superficie, como um campo divino, tínhamos sob os nossos olhos;
+ a claridade, que se espalhava, illuminando-o, era abundante, mas não offuscava,
+ de forma que, sobre as nossas frontes, viamos o zimbório celeste, recamado
+ de estrellas, tremeluzindo...
+ Mais me impressionavam porém as flores extranhas, de bizarros contornos,
+ que espargiam no ambiente um capitoso aroma...
+\end_layout
+
+\begin_layout Chapter
+O Lúcido Mensageiro Do Senhor
+\end_layout
+
+\begin_layout Standard
+Parecia que nos achávamos num templo maravilhoso do infinito, sem limites
+ nos portentos de sua grandeza.
+ Elementos de vida penetravam profusamente em nosso peito, enchendonos de
+ uma deliciosa sensação de bem-estar agradabilíssimo.
+\end_layout
+
+\begin_layout Standard
+Verdadeira multidão de almas alli se conservava, quando, numa graciosa elevação
+ da substancia que constituía a superticie desse orbe, como se rora um cômoro
+ de névoas opalinas, se materiaiisou um dos mais lúcidos mensageiros do
+ Sennor, que já me toi dado ouvir na existência do Alem-1 umulo.
+\end_layout
+
+\begin_layout Standard
+Uma túnica delicada e leve, á maneira romana, cania-ihe dos hombros, mas
+ o que sobremaneira nos encantava era o extraordinário poder attractivo
+ que se irradiava de toda a sua personalidade.
+\end_layout
+
+\begin_layout Standard
+As suas palavras derramavam-se nas nossas almas, como bálsamos deliciosos,
+ tal a profundeza do seu ensinamento alliada á mais encantadora magia.
+\end_layout
+
+\begin_layout Chapter
+Pela Obra Grandiosa Da Restauração Das Crenças Puras
+\end_layout
+
+\begin_layout Standard
+Não me é possível reproduzir com fidelidade absoluta tudo quanto se escapou
+ dos seus labios divinos, porém nas minhas expressões grosseiras posso dar
+ o fundo moral da sua prelecção inesquecível: —
+\end_layout
+
+\begin_layout Standard
+— "Irmãos, — iniciou elle, — em vossas experiencias nos planos da erraticidade,
+ comprebendestes como são fugazes as illusões do mundo physico!...
+ Felizmente já vos despojastes do corpo de impressões materiaes, que conservávei
+s dentro das lembranças nocivas d'aquillo que, em sua maior parte, constituía
+ o lado prejudicial da vossa existencia passada.
+ P-epousastes ao fim de labutas insanas e penosos trabalhos, reconstituindo
+ o vosso organismo espiritual, combalido nas lutas.
+\end_layout
+
+\begin_layout Standard
+Agora faz-se preciso que vos reergaes para as tarefas dignificadoras! Na
+ face longínqua da Terra estão ainda, sonhando e padecendo, aquelles que
+ amastes; na superficie desse orbe distan te, lutam os homens, obsecados
+ pelo orgulho e pela impenitencia.
+ Lá, todo ura campo illimitado de trabalhos se desdobra ás vossas vistas.
+ Guerras destruidoras, sentimentos aviltantes, corações afflictos, collectividad
+es soffredoras, trabalhadas pelas mais duras privações, leis absurdas, ignorânci
+a, martyrio, insanias, tudo lá se confunde, esperando a luz espiritual.
+\end_layout
+
+\begin_layout Standard
+Os homens têm lutado muitos séculos procurando a verdade, onde ella não
+ se pode encontrar.
+ Um dia lhes foi dado contemplar a face luminosa do Divino Plenipotenciário.
+ Houve uma regeneração parcial dos abusos que se perpetra vam e observou-se
+ um grande reerguimento da civilisação.
+ As creaturas humanas, porém, esqueceram muito depressa o Sublime Enviado.
+ Os abusos de toda espécie reappareceram; a verdade foi obscurecida e o
+ erro se restabeleceu no mundo.
+ Os homens, no seu afan de saber, crea ram então as philosophías e as sciencias,
+ as quaes, comtudo, não podem ir além da matéria, em sua expressão mais
+ grosseira.
+ N o orbe terreno, pois, verifica-se actualmente o eclipse das luzes espirituaes.
+\end_layout
+
+\begin_layout Standard
+Cabe-nos operar o movimento grandioso de restauração das crenças puras.
+ Voltemo-nos para o solo ingrato d'aquelle mundo de experiências e provas,
+ onde o pão, que nutre o corpo, se mistura com os prantos amargosos das
+ almas.
+\end_layout
+
+\begin_layout Standard
+Trabalhemos! levantemos as creaturas humanas da sua inércia moral.
+ Verifiquemos a nossa acção sob as vistas amoraveis d'Aquelle que é o Caminho,
+ a Verdade e a Vida..."
+\end_layout
+
+\begin_layout Chapter
+A Missão Consoladora Dos Espíritos Na Terra
+\end_layout
+
+\begin_layout Standard
+Mas nesse momento houve naquella prelecção maravilhosa um extranho "stacato".
+ Um relâmpago índescriptivel, esplendido na sua belleza e no seu silencio,
+ illuminou as profundezas do íllimitado.
+ Eu não saberia contar o que se passou então; um sentimento intraduzível
+ de êxtase e veneração se apoderou de nossos peitos, fazendo-nos curvar,
+ cheios de compuncção e de lagrimas.
+\end_layout
+
+\begin_layout Standard
+Todos os espíritos, que alli se confraternísavam, sentiram como eu, nessa
+ hora, uma energia nova e, sem saber relatar o que se passara, adquiríramos
+ uma força que não possuíamos, uma extranha illuminação, fazendo-nos volver
+ á superfície da Terra, para a qual trazemos a missão consoladora.
+\end_layout
+
+\begin_layout Standard
+Desde esse instante integramos as fileiras que pugnam pelo apparecimento
+ de uma nova éra para a humanidade e, laborando ao lado de todos quantos
+ se experimentam sob o aguilhão da carne, esclarecendo-os e confortando-os,
+ de forma indirecta, sem que sintam de maneira tangivel a influencia de
+ nossa acção, nós queremos dizer a todos os homens, como nos foi dito, naquelle
+ inenarrável instante: — j"Sigamos a Jesus!...
+ Elie é o Caminho, a Verdade e a Vida!..."
+\end_layout
+
+\begin_layout Standard
+E que o Celeste Enviado, na sua infinita misericórdia, faça cahir em todos
+ os corações a luz maravilhosa do divino relâmpago do seu amor.
+\end_layout
+
+\begin_layout Chapter
+Um Adeus
+\end_layout
+
+\begin_layout Standard
+— Meu filho, ahi estão, nas minhas cartas despretenciosas, as primeiras
+ impressões do meu espirito na vida do Além-Tumulo.
+\end_layout
+
+\begin_layout Standard
+Por mais que me esforçasse, não pude ser fiel nas minhas descripções com
+ respeito aos aspectos que formam os ambientes dos desencarnados.
+\end_layout
+
+\begin_layout Standard
+Objectos e panoramas, que não se coadunam com as cousas conhecidas na Terra,
+ é natural que permaneçam alheios á comprehensão do homem e d'ahi nasce
+ a diffículdade para que a alma liberta se manifeste com o objectivo de
+ esclarecer as creaturas terrenas quanto á vida extra-carnal.
+\end_layout
+
+\begin_layout Standard
+Minhas paginas reflectem justamente o panorama dos planos da erraticídade
+ no desenrolar da ultima catastrophe mundial, que enlutou milhares de corações,
+ quando se verificou o meu afastamento da vida material; ellas podem, aos
+ olhos dos incrédulos, estar repletas de affírmações audaciosas e pouco
+ accessiveis ao seu entendimento.
+ Mas a morte é soberana e um dia oscrentes e os descrentes atravessarão
+ os caminhos da vida errática e hão de se certificar no sentido das cousas
+ espirituaes.
+\end_layout
+
+\begin_layout Standard
+Ao fim dessa serie de minhas elocubrações, dou graças a Jesus por havel-as
+ conseguido e ao caridoso Guia, que me auxiliou na exposição das ideias,
+ ajudando-me nas deficiencias da minha incultura.
+\end_layout
+
+\begin_layout Standard
+Nos momentos em que me approximava de ti para escrever, sentia-lhe a salutar
+ influencia, dictando-me trechos inteiros para que eu t'os transmittisse
+ com a fidelidade possível.
+\end_layout
+
+\begin_layout Standard
+Vezes innúmeras corrigia a pobreza das minhas faculdades de expressão e
+ a elle devo o que pude graphar por teu intermedio.
+\end_layout
+
+\begin_layout Standard
+\align center
+* * *
+\end_layout
+
+\begin_layout Standard
+Possivelmente, meu filho, mais tarde proseguirei escrevendo algo de novo;
+ comtudo, emquanto se cale a minha voz, continúa desempenhando a tarefa
+ que te foi confiada, fazendo jus ao salario do bom trabalhador.
+\end_layout
+
+\begin_layout Standard
+Nós sabemos o quanto tens soffrido no cumprimento dos teus deveres mediumnicos.
+\end_layout
+
+\begin_layout Standard
+Sacrificios, difficuldades e provações, inclusive os espinhos aguçados,
+ que polvilham as tuas estradas, tudo isso representa o meio de redempção
+ que a magnanimidade do Senhor nos offerece na Terra, para o nosso resgate
+ espiritual.
+\end_layout
+
+\begin_layout Standard
+Supporta pois corajosamente, com serenidade christã, os revezes da tua existênci
+a.
+\end_layout
+
+\begin_layout Standard
+\align center
+* * *
+\end_layout
+
+\begin_layout Standard
+Exerce o teu ministério, confiando na Providencia Divina.
+\end_layout
+
+\begin_layout Standard
+Seja a tua mediumnidade como harpa melodiosa; no dia, porém, em que receberes
+ os favores do mundo como se estivesses vendendo os seus accordes, ella
+ se enferrujará para sempre.
+ O dinheiro e o interesse seriam azinhavres nas suas cordas.
+\end_layout
+
+\begin_layout Standard
+\align center
+* * *
+\end_layout
+
+\begin_layout Standard
+Sê pobre, pensando n'Aquelle que não tinha uma pedra onde repousar a cabeça
+ dolorida e, quanto á vaidade, não guardes a sua peçonha no coração.
+ Na sua taça envenenada muitos têm perdido a existência feliz no plano espiritua
+l como se estivessem embriagados com um vinho sinistro.
+\end_layout
+
+\begin_layout Standard
+\align center
+* * *
+\end_layout
+
+\begin_layout Standard
+Não encares a tua mediumnidade como um dom.
+\end_layout
+
+\begin_layout Standard
+O dom é uma dadiva e ainda não mereces favores do Altíssimo dentro da tua
+ imperfeição.
+\end_layout
+
+\begin_layout Standard
+Reflecte que, se a Verdade tem exigido muito de tí, é que o teu debito é
+ enorme deantc da Lei Divina.
+\end_layout
+
+\begin_layout Standard
+Considera tudo isso e não te desvies da humildade.
+\end_layout
+
+\begin_layout Standard
+\align center
+* * *
+\end_layout
+
+\begin_layout Standard
+Nos tormentos transitorios da tua tarefa, lembra-te que és assistido pelo
+ carinho dos teus Guias intangíveis.
+\end_layout
+
+\begin_layout Standard
+Nas noites silenciosas e tristes, quando elevas ao Illimitado a tua oração,
+ nós estamos velando por ti e supplicamos a Deus te conceda
+\end_layout
+
+\begin_layout Standard
+fortaleza e resignação.
+\end_layout
+
+\begin_layout Standard
+A vida terrena é amarga, mas é passageira.
+\end_layout
+
+\begin_layout Standard
+Adeus, meu filho!...
+ Dentro de todas as hesitações e incertezas do teu viver,, recorda-te que
+ tens neste outro mundo, para onde tens de voltar, uma irmã devotada que
+ se esforça para ter junto dos filhos, que deixou na Terra, o mesmo coração,
+ cheio de sacrificio e de amor.
+\end_layout
+
+\begin_layout Legend
+
+\series bold
+\emph on
+Maria.
+\end_layout
+
+\begin_layout Chapter
+No Plano Dos Desencarnados
+\end_layout
+
+\begin_layout Standard
+29-5-1936.
+\end_layout
+
+\begin_layout Standard
+Ainda ha pouco tempo, meu filho, manifestaste o desejo de que eu te descrevesse
+ o local onde agora me acho no plano espiritual.
+ E' bastante difficil uma descripção litteral, com respeito ao meu novo
+ ambiente, mas vou tentar fazel-o, apezar das deficiências naturaes que
+ se me apresentam.
+ A terra é o centro, isto é, a sede de grande numero de espheras espirituaes,
+ que a rodeiam de maneira concêntrica.
+ Não posso precisar o numero dessas espheras, porque ellas se alongam até
+ um limite que a minha comprehensão, por emquanto, não pôde alcançar.
+ Quanto mais evoluido o ser, mais elevada será a sua habitação, até alcançar
+ um ponto em que essas espheras se interpenetram com as de outros mundos
+ mais perfeitos, seguindo os espiritos nessa escala ascendente do progresso,
+ sob todos os seus aspectos.
+ Somente agora, consegui passar á segunda esphera, depois de penosos labores
+ em favor do burilamento de minha personalidade.
+\end_layout
+
+\begin_layout Standard
+Procurarei resumir o mais possivel para offerecer-te uma ideia do meu novo
+ habitat.
+\end_layout
+
+\begin_layout Chapter
+Uma Terra Aperfeiçoada
+\end_layout
+
+\begin_layout Standard
+Aqui, filho, sinto-me surprehendida, porque vejo uma espécie de continuação
+ do planeta que deixamos.
+ Imagina a Terra, cheia de suas bellezas naturaes, porém, moralmente mais
+ aperfeiçoada e terás uma imagem dessa segunda esphera que me serve de habitação.
+ Temos aqui casas, pássaros, animaes, reuniões, institutos como os das famílias
+ terrenas, onde se agrupam os espíritos através das mais santas affinidades.
+ A arte aqui é mais linda e mais perfeita e, como o culto a Deus, faz parte
+ integrante de todas as cousas de nossa nova vida, ha muita alegria entre
+ nós.
+ Eu por exemplo, sinto-me rodeada de companheiras e companheiros muito bondosos,
+ com quem me entrego ás tarefas que me são affectas.
+\end_layout
+
+\begin_layout Chapter
+Como N'um Grande Districto...
+\end_layout
+
+\begin_layout Standard
+O local onde nos encontramos é como se fora um grande districto terreno,
+ sob a orientação de um chefe.
+ Ainda outro dia, desejavas O local onde nos encontramos é como se fora
+ um grande districto terreno, sob a orientação de um chefe.
+ Ainda outro dia, desejavas saber as cousas mais pormenorisadamente e eu
+ busco satisfazer-te a curiosidade.
+ Nosso governador chama-se Aulus, se é que posso transmittir-te o seu nome
+ em linguagem equivalente ao diccionario terreno.
+ E' um elevado espirito, cujo progresso e superioridade estamos distantes
+ de alcançar.
+ Foi um dos martyres anonymos do christianismo nascente e, desde essas épocas
+ remotas, semelhante entidade vem acendrando a sua evolução que segue em
+ altos vôos para o regaço do amor de Deus.
+ Chamamol-o Principe, se é que podemos dizer-te tudo, de maneira a nos comprehen
+deres.
+ E, quanto a nós, que o obedecemos, alegremente, integrados no conhecimento
+ da hierarchía que aqui é alguma cousa bem mais sagrada que a que se conhece
+ na Terra, não estamos inactivos.
+ Toda a actividade do districto espiritual sob a administração de Aulus
+ se compõe de núcleos destinados a soccorros e auxilios a quantos se debatem
+ entre as incertezas e as lagrimas da Terra.
+\end_layout
+
+\begin_layout Chapter
+As Orações Dos Homens
+\end_layout
+
+\begin_layout Standard
+Nossa especialidade é examinar as preces dos seres terrenos, acudindo ás
+ casas de oração ou aqualquer logar onde ha um espirito que pede e que soffre.
+ As rogativas de cada qual são então annotadas e examinadas por nós, procurando
+ estabelecer a natureza da prece, os seus méritos e deméritos, sua elevação
+ ou sua inferioridade para podermos determinar os soccorros necessários.
+ Até as orações das creanças são tomadas em consideração: qualquer pedido,
+ qualquer supplica.
+ tem a sua annotação particular.
+ Ha orações sublimes que se elevam da Terra até ao nosso districto, tão
+ puras ellas são, todavia, que atravessam as nossas regiões como jactos
+ de luz, buscando espheras mais altas e mais elevadas que a nossa.
+ Existem igualmente as imprecações mais negras e mais dolorosas.
+ Todas, comtudo.
+ merecem o nosso particular carinho e acurada attenção.
+ Ha muitos espiritos elevados sob as ordens immediatas de Aulus, o nosso
+ príncipe, e que vem até nós, transmittindo as ordens necessárias.
+ Chamamol-os anjos, para te dar uma expressão do respeito e da veneração
+ que esses elevados seres nos merecem e sempre um desses anjos, cbefia as
+ nossas expedições para attender os que erram e padecem, nos torvelinhos
+ da luta material.
+\end_layout
+
+\begin_layout Chapter
+A Escada De Luz
+\end_layout
+
+\begin_layout Standard
+Da esphera em que me encontro percebo perfeitamente que existe uma escada
+ de luz atravessando os abysmos ligando as espheras umas ás outras.
+ A região immediatamente visinha da Terra abriga muitos soffredores e muitos
+ desesperados.
+ Ahi, frequentemente, descemos para buscar irmãos nossos que supplicam e
+ choram, implorando o soccorro e o auxilio de Deus.
+ Nessa região ha organisações perfeitas e innumeras de muitos espiritos
+ do mal, que, reunindo-se uns aos outros, formam congregações nefastas e
+ terríveis.
+ Nosso combate é continuo para pôr os encarnados a salvo de suas trahições
+ e sevicias.
+ Temos igualmente nossas horas de repouso, onde formamos projectos santificados
+ e bellos, acerca dos nossos bem amados que ahi estão para nós, como mortos,
+ sepultados nos túmulos da carne.
+ Muitas almas amantes que poderiam ter ascendido a planos mais superiores
+ e formosos, aqui proseguem, ajudando aos que pelejam, estacionando voluntariame
+nte nessas espheras inferiores, nas quaes me encontro, para esperarem um
+ noivo, um pae, um irmão, uma mãe, muitos queridos ao coração.
+\end_layout
+
+\begin_layout Chapter
+No Ambiente Espiritual
+\end_layout
+
+\begin_layout Standard
+Ainda ahi observarás que se existem os abysmos tenebrosos como as regiões
+ infernaes de certos planos da erraticidade ou como os purgatórios da Terra,
+ ha também o recurso da bondade divina que constantemente concede a cada
+ qual.
+ um anjo tutelar, um estimulo sagrado em favor do aperfeiçoamento e da redempção.
+ Ha entidades aqui, que só cuidam da confecção dos trajes de seus companheiros,
+ ha musica e instrumentos mais perfeitos e mais adaptáveis á harmonia que
+ os conhecidos ahi na Terra.
+ Temos festas e assembléas selectas, meios de communicaçãc, visões á distancia,
+ através de processos que os homens estão ainda muito longe de entender.
+ Todos os nossos trabalhos e actividades são regulados por leis de vibrações
+ d'ahi desconhecidas.
+ A nossa matéria é mais delicada, o mundo vegetal muito mais soberbo e mais
+ rico, mineraes, também os ha, mais complexos e mais formosos nas suas extranhas
+ colorações.
+ Mas já é tarde e precisamos nos separar.
+ Pretendo revelar ainda muita cousa de nossas occupações e do nosso modo
+ de vida, tendo obtido a permissão superior para isso.
+ Por hoje é só.
+ Fiquem todos na paz de Jesus, nosso Divino Salvador.
+\end_layout
+
+\begin_layout Chapter
+Nas Regiões Da Luz
+\end_layout
+
+\begin_layout Standard
+3-6-1936
+\end_layout
+
+\begin_layout Standard
+Desejo prosseguir, nesta noite, meu filho, sobre as dissertações com respeito
+ aos panoramas, em cujo seio se desenvolvem as nossas actividades espirituaes.
+ Assim como as almas encarceradas na Terra, têm ás vezes, quando se tornam
+ dignas de semelhantes conhecimentos, visões perfeitas e transcendentes,
+ com relação á vida real dos planos da espiritualidade pura, assim, também
+ alguns de nós, quando demonstramos resignação aos dictames do Alto e bôa
+ vontade na execução da tarefa que nos é designada, conseguimos a companhia
+ de amigos, cheios de sabedoria, que nos arrebatam temporariamente da esphera
+ a que pertencemos, conduzindo-nos á visão grandiosa de outras manifestações
+ mais elevadas da vida su perior, no seio dos espaços infinitos.
+ Foi assim que consegui a viagem a Saturno, já descripta.
+\end_layout
+
+\begin_layout Standard
+Apenas, dentro da incipiencia de nossa evolução, ignorantes, na nossa condição
+ de entidades que a existência da Terra perfeitamente ca-racterisa, contemplamos
+ esses mundos grandiosos, scenarios sublimes de exteriorisações aperfeiçoadas
+ da vida, mas sem comprehender os phenomenos do seu desdobramento nesses
+ meios, para nós totalmente desconhecidos e ignorados.
+\end_layout
+
+\begin_layout Chapter
+Uma Expedição De Estudos
+\end_layout
+
+\begin_layout Standard
+Ainda ha pouco tempo, eu e mais dois companheiros, fomos escolhidos para
+ uma expedição de estudos, especialisados com respeito á luz e, sem que
+ eu esperasse, um elevado mentor nos conduziu bondosamente a um plano cuja
+ belleza nunca suspeitei existir.
+ Quando nos afastamos da esphera que nos serve de habitação nunca nos sentimos,
+ de forma immediata, muito á nossa vontade.
+ E' o mesmo que acontece ao homem terreno quando arrebatado inopinadamente
+ do seu meio.
+\end_layout
+
+\begin_layout Standard
+Ha, sempre, nos que se mudam, no tocante ás condições ambiencíaes, uma sensação
+ de extranheza.
+ Felizmente, semelhantes emoções pouco nos dominam em razão de termos ampliado
+ as nossas faculdades de acção, educando a vontade e disciplinando os sentimento
+s.
+ Como dizia, porém, atravessamos abysmos de luz e hiatos dos espaços, cheios
+ de frio e de treva, não obstante o nosso mentor e guia asseverar que o
+ espaço nunca está vasio, havendo sempre em todos os seus recantos, manifestaçõe
+s de vida que nem sempre nos é dado conhecer.
+ Em certa altitude, contemplamos o orbe terreno que não era mais que uma
+ estrella da immensidade, brilhando com uma luz avermelhada, reflectindo
+ a claridade do sol que por sua vez se nos afigurava uma lâmpada um tanto
+ maior que as de uso commum, até que o centro radioso do nosso systema e
+ seus companheiros que rodopiam na immensidade, nas suas condições de planetas
+ opacos, não eram mais que pyrilampos perdidos ao longe, no silencio apparente
+ do infinito.
+ Mas, o espectáculo ao nosso lado era seductor e deslumbrante.
+\end_layout
+
+\begin_layout Chapter
+Tres Soes De Cores Diversas
+\end_layout
+
+\begin_layout Standard
+Penetramos numa atmosphera rosada, cheia de luz, mas de uma claridade doce
+ que se irradiava espalhando sons dentro da mais harmoniosa das cadencias
+ que os meus ouvidos escutaram nas condições de minha nova vida.
+ Sobre as nos-sas frontes, contemplávamos então um sol magnífico, côr de
+ rosa quasi enrubecido, dando ao ambiente, em que nos movíamos, as mais
+ extranhas das colorações.
+ Todavia, não ficou ahi a novidade.
+ D'ahi a momentos percebemos que uma estrella esverdeada brilhava no infinito
+ dos ceus, misturando as suas claridades esmeraldinas com as tonalidades
+ róseas que se estampavam em todas as cousas e, de repente, emquanto uma
+ dessas estrellas se encontrava no zenith e a outra prestes a desapparecer
+ nos horizontes desse planeta maravilhoso, um outro sol surgia, amarellado,
+ côr das laranjas amadurecidas, tonalisando como um elemento novo as paizagens.
+ As mais ousadas concepções dos pintores terrenos ficariam aquém das sublimes
+ realidades por nós observadas, referentes aos effeitos sublimes da luz,
+ nesse systema de encantamentos.
+ O elemento solido do orbe que pisávamos, num dos mundos privilegiados que
+ giram em torno desses tres soes de cores diversas, era formado de substancias
+ que não me é possível descrever.
+ Mas, lá, observei a existência de oceanos e florestas, jardins, mineraes,
+ animaes e muitas outras coisas que equivalem aos objectos e manifestações
+ da vida sobre a Terra.
+\end_layout
+
+\begin_layout Chapter
+Planos Aperfeiçoados De Luz
+\end_layout
+
+\begin_layout Standard
+Vi os seres pensantes desse orbe maravilhoso, todavia, são muito superiores
+ aos homens e cuidam somente de trabalhos elevados e de ordem divina, cuja
+ vitalidade essencial não posso transladar para a linguagem terrena, tão
+ imper feita ainda para reproduzir aquillo que constitue algo de inaccessivel
+ ao entendimentr dos homens actuaes.
+ Ali, estudamos, eu e os amigos que me acompanhavam, sob os esclarecimentos
+ do amigo que nos ensinava, muitas novidades attinentes aos estudos da luz
+ e das suas vibrações no seio do ether, base primordial de todas as construcções
+ e organisaçôes da materia, em todos os mundos.
+ Devo dizer-te, comtudo, que os felizes habitantes desse mundo, alumiado
+ pelos tres soes e onde não se conhece as palavras noite, sombra ou escuridão,
+ puderam ver-nos e entender-nos, mas nós não conseguimos penetrar nos seus
+ problemas, nem na elevação e na superioridade de seus labores, devido ao
+ nosso estado moral.
+ Apenas o nosso Mestre podia conversar com elles, mas devo accrescentar
+ que pelo que pude observar são creaturas altamente dotadas de sensibilidade
+ e aguçada intelligencia.
+ Uma grande bondade se irradia dos seus pensamentos, porque sentimo-nos
+ maravilhosamente bem dispostos, emquanto estivemos em contacto directo
+ com o seu ambiente.
+ As suas moradias são caracterisadas por uma architectura e m i n 3 n t
+ e m e n t e interessante, quasi todas as casas possuem torres como se fossem
+ agulhas, tão elevadas que são e, ali, a luz tem applicações que eu própria
+ não consegui comprehender, tal a transcendentalidade dos seus trabalhos,
+ isto é.
+ das actividades, onde s ao empregadas as suas vibrações.
+ Fiquei sabendo porém que a luz dos astros, em sua substancia intrínseca,
+ contém potencialidades profundas de natureza eléctrica.
+ Mesmo na Terra, chegarão os homens a comprehender, futuramente essas cousas
+ quando souberem dissecar e entender o espectro solar.
+ Mas já é tarde.
+ Tenho outros affazeres e voltarei mais tarde.
+ Deus te abençoe e conceda a cada um a sua santa paz.
+\end_layout
+
+\begin_layout Chapter
+Nas Espheras Visinhas Da Terra
+\end_layout
+
+\begin_layout Standard
+17-6-1936
+\end_layout
+
+\begin_layout Standard
+Não são poucos os que presumem na morte o encontro inesperado de uma fonte
+ inexgotavel de omnisciência e julgam, na sua inércia intellectual, que
+ os espiritos são creaturas sobrenaturaes, cuja zona lúcida já attingiu
+ o zenith do conhecimento.
+ Taes julgamentos são absolutamente falsos não só na sua base, como na sua
+ estructura, porquanto suppõem que o espirito encarnado representa uma individua
+lidade outra, conferindo á carne poderes determinados, que ella está muito
+ longe de possuir na sua situação de elemento passivo e malleavel.
+ A matéria, com o seu complexo atômico, nada mais representa que um revestimento
+ temporário, condição necessária á tangibilidade do ser.
+ Todavia, somente quando as lesões orgânicas dentro das provações individuaes,
+ representam obstáculos ao surto evolutivo da personalidade, tem ella uma
+ zona de influencia natural sobre o desenvolvimento moral dos individuos.
+ Por exemplo, os loucos (não obsedados), os cegos de nascimento, os que
+ surgem do berço com graves deslises de ordem corporal, semelhantes espíritos,
+ têm a empecer-lhes o circulo do progresso a actuação do organismo.
+ Mas, na generalidade dos homens, a materia nada mais é que a veste temporaria,
+ que o phenomeno da morte nos faz trocar por outra, differente em suas expressõe
+s estructuraes, porém, sempre, á mesma base de ordem material, de accordo
+ com as nossas novas necessidades, no novo plano onde teremos de desenvolver
+ as nossas actividades.
+ E', portanto, natural que o nosso ambiente ainda seja caracterisado em
+ grande parte pelas idéias e concepções da Terra.
+\end_layout
+
+\begin_layout Standard
+São innúmeros os que examinam as nossas descripções do espaço, cheios de
+ ideas preconcebidas, incapazes de nos criticar com isenção de animo.
+\end_layout
+
+\begin_layout Standard
+Comtudo, isso não altera a nossa maneira especialíssima de viver por aqui.
+ As leis naturaes são sempre as mesmas.
+ A ordem, na sua expressão divina, não pôde ser modificada.
+ Se os núcleos humanos entrassem no torvelinho de uma conflagração universal
+ e se todas as creaturas perdessem a vida em seus excessos, o sol não deixaria
+ de fazer o seu percurso na immensidade; a lua proseguiria com as suas mudanças,
+ as correntes polares seriam as mesmas, a natureza continuaria creando sob
+ o olhar misericordioso de Deus e as estrellas, com a sua distancia sorririam,
+ de longe, com os seus reflexos, para a Terra silenciosa e deshabitada.
+ E' inútil portanto revoltar-se ou sentir incomprehensões em face das nossas
+ exposições da vida real.
+ A critica não destróe as realidades, por mais judiciosas que nos appareça.
+\end_layout
+
+\begin_layout Chapter
+A Vida Em Toda A Parte
+\end_layout
+
+\begin_layout Standard
+Nossa vida aqui é o prolongamento da vida da humanidade.
+ Não existem vasios no universo.
+ Todas as zonas interplanetárias estão repletas de vida em suas manifestações
+ multiformes.
+ Uma gotta dágua encerra um mundo, onde uma grande humanidade microscópica
+ vive, trabalha e palpita.
+ Se Deus se conserva inattingivel ao nosso entendimento actual, porquanto
+ não podemos concebel-o, segundo a nossa individualidade, único indice que
+ possuímos para apreciar os outros, a Vida também, como manifestação de
+ sua divindade ainda não é comprehendida por nós, em toda a intensidade
+ de suas grandezas multiformes.
+\end_layout
+
+\begin_layout Standard
+Aqui.
+ desenrolam-se as nossas actividades, á maneira dos homens, e nessa segunda
+ zona onde me encontro, e onde aguardo uma opportunidade feliz para reíncarnar-m
+e na Terra, apenas o que observo é que os homens são mais aperfeiçoados
+ em sua maneira de sentir, considerando-se totalmente eliminada a hípothese
+ de guerras e dizimações de quaesquer obras.
+ Ha mais impulso de fraternidade nestes núcleos de seres, onde se agitam
+ os sentimentos humanos em sua generalidade.
+\end_layout
+
+\begin_layout Chapter
+As Affinidades Raciaes
+\end_layout
+
+\begin_layout Standard
+O amor, a esperança, a tristeza, a fé, a confiança, o caracter, a sinceridade,
+ todos os attributos da personalidade humana, aqui estão vivos, palpitantes.
+ T e n h o observado porém, que apezar de livre do perigo das luctas fratricidas
+ existe entre todos um grande movimento de affinidade racial, parecendo-me
+ que a questão das raças ahi na Terra está subordinada a um forte ascendente
+ de natureza espiritual.
+\end_layout
+
+\begin_layout Standard
+Os saxões, os latinos, os árabes, os orientaes, os africanos, formam aqui
+ grandes phalanges, á parte, e, em locaes dífferentes uns dos outros.
+ Nos núcleos de suas actividades, conservam os costumes que ahi os caracterisava
+m e é profundamente interessante observarmos de perto como das outras, apezar
+ de se encontrarem todas ligaessas immensas colônias espirituaes differem
+ uma das outras, apezar de se encontrarem todas ligadas pelos mais santos
+ laços da fraternidade e do amor.
+\end_layout
+
+\begin_layout Chapter
+Hegemonia De Jesus — A Esphera Cheia De Sol
+\end_layout
+
+\begin_layout Standard
+Muitos dos componentes desses núcleos conservam tão arraigadamente o modo
+ de pensar que possuiam ahi no planeta que não são poucos os que lutam muito
+ para poderem acceitar a hegemonia espiritual de Jesus Christo, como orientador
+ e guia do orbe que deixamos e ao qual ainda estamos ligados por elos fortes
+ de natureza affectiva e segundo o gráo de progresso que já alcançamos.
+ E' muito commum notarmos pregadores do evangelho do Mestre por toda a parte,
+ esclarecendo as consciências e illuminando os raciocínios.
+ Muitas colônias desconhecem ainda, a mensagem da Bôa Nova, apezar de terem
+ as suas leis de caridade, de fraternidade e de amor, como a Terra, as possuía,
+ antes do cumprimento das prophecias que annunciavam o apparecimento do
+ Senhor.
+ Mas, ha sobre todas essas espheras, falando de oitiva, segundo as explicações
+ que tenho recebido de grandes mestres da espiritualidade, uma esphera cheia
+ de sol, de claridade bemdicta e de bellezas inenarráveis, de onde promana
+ a fonte que poderemos chamar inspiracional.
+\end_layout
+
+\begin_layout Standard
+Do seu centro, dimanam todos os conhecimentos elevados que felicitam as
+ leis humanas e os seus raios são melhormente reflectidos pelas mentes que
+ estão em correspondencia directa com a sua grandeza, pelas suas concepções
+ de bondade, de tolerancia, de sabedoria e de amor.
+\end_layout
+
+\begin_layout Standard
+Assim está explicado porque muito antes de Christo, já existiam na India
+ grandes pensadores, essencialmente evangélicos, nas suas doutrinas, porque
+ a Grecia, o Egypto e o Oriente já possuíam, muito antes do Mestre, as suas
+ theorias de solidariedade e de fraternidade humana.
+ Dessa esphera grandiosa, parte o equilibrio para todas as correntes espirituaes
+ entre a Terra e as espheras que lhe são concéntricas.
+\end_layout
+
+\begin_layout Chapter
+Continuação Da Terra
+\end_layout
+
+\begin_layout Standard
+E' desse modo que tenho visto aqui muítas extravagancias de costumes.
+ Por exemplo, na primeira esphera, mais apegada á Terra e ás suas illusões,
+ temos muitas organisações á maneira do planeta.
+\end_layout
+
+\begin_layout Standard
+São innumeras as congregações de espíritos que se dedicam á salvaguarda
+ de seus ideaes religiosos sobre o orbe terráqueo.
+ A igreja romana, por exemplo, tem ahi organisações, conventos, irmandades,
+ que defendem os seus erros e, assim, de facção em facção, podereis comprehender
+ como ainda é grande a nossa luta.
+ Nas colónias de antigos remanescentes da Africa vim conhecer costumes esquesito
+s, como bailados extranhos, ao som de musicas bizarras que me deram a impressão
+ de fandangos, tão da preferencia dos escravos no Brasil.
+\end_layout
+
+\begin_layout Standard
+A luta estabelecida não é pequena.
+ A nossa existência é a continuidade da vida material com todas as suas
+ características.
+\end_layout
+
+\begin_layout Standard
+Vem d'ahi o nosso conselho continuo para vos preparardes, mesmo ahi, para
+ uma vida me lhor, pela acquisição de virtude e conhecimento.
+ Assim como tenho visitado outros mundos e outros ambientes, cujas bellezas
+ constituem um sagrado estimulo para a minha vontade de progredir e de aprender,
+ muita coisa lamentável tenho presenciado igualmente, optando sempre pela
+ exhortação fraterna, afim de que saibais aproveitar proficuamente o vosso
+ tempo sobre a face do orbe que actualmente habitais.
+\end_layout
+
+\begin_layout Standard
+Desejaria dizer-vos algo sobre as minhas observações quanto ás manifestações
+ de vida sobre a superficie de Marte, mas temos de contar comvosco o tempo,
+ se estamos ao vosso lado, e é assim que observo o adeantamento das horas.
+ Se Deus permittir falarei na próxima semana sobre outros ensinamentos obtidos
+ por mim nessa Terra distante.
+\end_layout
+
+\begin_layout Standard
+Deus vos dê bôa-noite e vos abençoe.
+\end_layout
+
+\begin_layout Chapter
+O Planeta Marte
+\end_layout
+
+\begin_layout Standard
+24-6-1936
+\end_layout
+
+\begin_layout Standard
+Meus amigos, é com a permissão dos nossos Guias dos planos superiores que
+ desejo proseguir, nesta noite, com as minhas narrativas de alem tumulo.
+ Não está em nós a presumpção de resolver incógnitas scientificas e nem
+ derogar os decretos do Altissimo, que, do lado de cá, nos merece a mais
+ sublime de todas as venerações.
+ Escrevo essas impressões tão somente, objectivando a consolação dos que
+ soffrem, visando a amplitude das esperanças dos que nos comprehendem, afim
+ de que aguardem confiantes da bondade de Deus o premio compensador da vida
+ em outras paragens mais felizes, onde a alegria não se extingue, como na
+ Terra, c onde a paz é uma vibração permanente do pensamento de todas as
+ creaturas.
+\end_layout
+
+\begin_layout Standard
+Aqui, tenho aprendido que ha mundos de todas as especies, diversificados
+ em sua natureza como a essência dos sentimentos das almas.Mundos de dor,
+ de ventura, de aprendizado, de luta.
+ de regeneração.
+\end_layout
+
+\begin_layout Standard
+Todas essas pátrias distantes que os vossos telescópios focalizam, dentro
+ da noite da immensidade, não poderiam estar vasias e abandonadas.
+ Não se comprehende uma cidade edificada, cheia de monumentos e edifícios,
+ sem habitantes e sem vida.
+ Os planetas que rolam no infinito constituem a familia universal, por excellenc
+ia.
+ Cada um delles tem consigo uma humanidade, irmã de todas as outras que
+ vibram na immensídade.
+ E' muita vaidade do homem terreno affirmar-se a única creatura pensante
+ do universo, até porque, a Terra é um dos planos mais obscuros e mais repletos
+ de amargura para quantos já experimentaram algo das felicidades immorredouras
+ que a evolução do sentimento e do raciocínio pode facultar.
+ Para as almas acendradas no amor, a Terra é bem o recanto do exílio e das
+ sombras.
+ Todavia, vós outros, os que estudaes, tomados da disposição benéfica de
+ conhecer a vida espiritual em suas mais remotas e múltiplas modalidades,
+ deveis archívar no coração o thezouro divino da esperança.
+ Se as dores na actualidade vos assediam, sabeis que a vida não se circumscreve
+ ao âmbito mesquinho d o orbe terráqueo.
+ Patrimonio da creação e divindade de todas as cousas, é ella a vibração
+ luminosa que se estende pelo infinito, dentro de sua grandeza e do seu
+ sublime mysterio.
+\end_layout
+
+\begin_layout Chapter
+A Viagem Vertiginosa
+\end_layout
+
+\begin_layout Standard
+Mas eu vos promettera falar de minha excursão ao planeta que vos é visinho
+ e vou me desviando em considerações doutrinarias e philosophicas, esquecendo
+ o escopo de minha visita.
+\end_layout
+
+\begin_layout Standard
+E' para a vossa sciencía uma affirmativa audaciosa, dizer-vos que pude ver
+ o planeta Marte, identificando-me com os seus elementos para poder conhecer
+ de mais perto as suas bellezas ignoradas e desconhecidas.
+ A verdade, porém, tem igualmente as suas revelações pelos caminhos da fé.
+ Nem tudo se mostra somente nas analyses frias dos laboratorios e das suas
+ retortas.
+ As grandes realidades falam primeiramente ao coração.
+ Na actualidade, á mingua de elementos mais positivos de ordem material
+ nós vos falamos como se fossemos victimas de nossos surtos imaginativos,
+ mas dia virá que os homens hão de verificar, com as positividades requeridas,
+ a veracidade de nossas affirmações.
+\end_layout
+
+\begin_layout Standard
+Como das outras vezes, meus amigos, não pude fazer sósinha uma excursão
+ dessa natureza.
+ O guia de sempre conduzia os meus passos.
+ E foi assim que bastou um pensamento forte de nossa vontade concentrada
+ nesse objectivo, para que effectuassemos essa viagem vertiginosa, cuja
+ duração foi de poucos segundos, de accordo com a vossa contagem do tempo
+ ahi na Terra.
+\end_layout
+
+\begin_layout Chapter
+Paisagem De Marte
+\end_layout
+
+\begin_layout Standard
+Vi-me á frente de um lago maravilhoso, junto de uma cidade, formada de edificaçõ
+es profundamente análogas ás da Terra.
+ Apenas a vegetação era ligeiramente avermelhada, mas as flores e os fructos
+ particularisavam-se pela variedade de cores e de perfumes.
+ Percebi perfeitamente a existencia de uma atmosphera parecida com a da
+ Terra, mas o ar, na sua composição, afigurava-se-me muitíssimo mais leve.
+ Assegurou-me então o mestre, que me acompanhava, que a densidade em Marte
+ é sobremaneira mais leve, tornando-se a atmosphera muito rarefeita.
+ Vi homens mais ou menos semelhantes aos nossos irmãos terrícolas, mas os
+ seus organismos possuíam differenças apreciáveis.
+ Além dos braços tinham ao longo das espáduas umas ligeiras protuberâncias
+ á guiza de azas que lhes prodigalísavam interessantes faculdades volitivas.
+ Percebi que a vida da humanidade martiana é, mais, aérea.
+ Poderosas machinas, muitíssimo curiosas na sua estructura, cruzavam os
+ ares, em todas as direcções.
+ Vi oceanos, apezar da agua se me afigurar menos densa e esses mares muito
+ pouco profundos.
+ Ha ali um systema de canalisações, mas não por obras de engenharia dos
+ seus habitantes, e sim por uma determinação natural da topographia do planeta,
+ que põe em communicação continua todos os mares uns com os outros.
+\end_layout
+
+\begin_layout Standard
+Não vi montanhas, sendo notáveis as planícies immensas, onde os felizes
+ habitantes desse orbe desempenham as suas actividades consuetudinárias.
+ As aguas são ahi muito mais raras.
+ As chuvas quasi que se não verificam, mostrando-se o ceu geralmente sem
+ nuvens.
+ Affirmou-me o protector que grande parte das aguas desse planeta desappareceram
+ nas infiltrações do solo combinando-se com elementos chimicos das rochas,
+ excluindo-se da circulação ordinária do orbe.
+\end_layout
+
+\begin_layout Chapter
+A Evolução Martiana
+\end_layout
+
+\begin_layout Standard
+Affirmou-me ainda o desvelado mentor espiritual que a humanidade de Marte
+ evoluiu muito mais rapidamente que a da Terra e que desde os pródromos
+ da formação dos seus núcleos sociaes, nunca precisou de destruir para viver,
+ longe das concepções dos homens terrenos cuja vida não prosegue sem a morte
+ e cujos estômagos estão sempre cheios de visceras e de citualhas de outros
+ seres vivos da creação.
+ O dia ali é quasi igual ao da Terra, pois conta 24 horas e quasi 40 minutos,
+ mas os annos constam de 668 dias, tornando as estações mais demoradas,
+ sem transformações bruscas de ordem climática que tanto prejudicam a saúde
+ dos homens.
+ Disseme ainda o mestre desvelado que os martianos já descobriram grande
+ parte dos segredos das forças occultas da natureza.
+ Conhecem os enigmas profundos da electricidade sabendo utilisal-a com maestria.
+ Nas questões astronômicas são eminentemente mais adeantados que os seus
+ companheiros da Terra, conhecendo todos os phenomenos e a maior parte dos
+ enigmas da natureza do vosso planeta.
+ Vi lá formidáveis apparelhos photoelectricos que registram com precisão
+ mathematica a quasi totalidade das expresões phenomenicas dos mundos que
+ são mais próximos desse orbe maravilhoso.
+ Em vez do satellíte que illumina as vossas noites, observei que Marte é
+ servido por dois.
+ Duas luas que parecem gravitar uma em torno da outra, porém menores, muito
+ menores que a vossa.
+\end_layout
+
+\begin_layout Chapter
+Grande Espiritualidade
+\end_layout
+
+\begin_layout Standard
+Todavia, o que mais me admirou, ali, não foram as expressões physicas desse
+ planeta, tão adeantado em comparação com o vosso.
+ Nelle a sociedade está constituida, de uma forma tal, que as guerras ou
+ os flagellos seriam ali phenomenos jamais previstos ou suspeitados.
+ A vibração de paz e de harmonia que ali se experimenta enche os corações
+ de felicidades nunca sonhadas ahi na Terra.
+ A mais profunda espiritualidade caracterisa essa humanidade, cheia de amor
+ fraterno e de respeito ao Criador.
+ Não me é possível de momento falar-vos sobre a organisação de suas collectivida
+des, regidas á base do melhor dos fraternísmos.
+ Espero porém fazel-o ainda com a permissão de nosso Pae Ecomo o nosso amigo
+ Emmanuel necessita ainda escrever, vou collocar aqui o ponto final, supplicado
+ a Jesus que envolva a todos nós na vibração luminosa e divina da benção
+ do seu amor.
+\end_layout
+
+\begin_layout Chapter
+No Limiar Dos Grandes Acontecimentos
+\end_layout
+
+\begin_layout Standard
+19-8-1936
+\end_layout
+
+\begin_layout Standard
+No local onde nos encontramos, muito profundo e crescente é o nosso interesse
+ pelos estudos, os quaes vão sendo aperfeiçoados por nós, ao preço de iniciativa
+s difficeis, mas esclarecedoras, e de experiencias nem sempre conquistadas
+ facilmente.
+\end_layout
+
+\begin_layout Standard
+Como já tive occasião de observar, as minhas actividades se desenvolvem
+ em um grande núcleo de entidades que se dedicam apenas aos problemas de
+ soccorro espiritual a todas as almas que soffrem e se redimem na Terra,
+ no cadinho das renuncias e dos grandes sacrificios.
+\end_layout
+
+\begin_layout Standard
+Ultimamente, temos estado reunidos em extraordinarios movimentos, junto
+ á ponte a que já me referi e que atravessa a distancia incommensuravel
+ que separa o vosso orbe da primeira esphera que lhe é concêntrica.
+ São innúmeros os espíritos que se debatem do lado opposto áquelle em que
+ nos encontramos, esforçando-se para realisarem a difficíl travessia.
+\end_layout
+
+\begin_layout Chapter
+Espíritos Allucinados
+\end_layout
+
+\begin_layout Standard
+São muito dolorosos os espectáculos que vimos presenciando porque essas
+ almas perturbadas e fundamente soffredoras estão constituindo uma turba
+ immensa de allucinados e de loucos.
+ Muitos dos nossos companheiros atravessam corajosamente o abysmo (em certas
+ occasiões esses movimentos offerecem perigos para os espíritos pouco experiente
+s de minha esphera, perigos esses de natureza fluidica, condizentes portanto
+ com os elementos de nossa materia e de nossa organisação) mas são baldados
+ os seus esforços, no sentido de consolar essas creaturas amotinadas.
+ Fígurae alguém sob o imperio de um soffrimento indescriptivel; a dor lhe
+ impressiona de tal maneira, desorganisando-lhe a faculdade sensorial, que
+ semelhante creatura é incapaz de ouvir o consolo fraterno ou a amiga exhortação.
+ E' talvez devido a esse estado de extrema perturbação que as almas afflictas,
+ em cujo soccorro estamos oceupados, não nos ouvem, entregando-se ás mais
+ dolorosas imprecações.
+ Supplicas, brados angustiosos, soluços, gemidos, repercutem junto de nós
+ e temos procurado no refugio da prece a Deus, os recursos necessários para
+ essas colectividades espirítuaes, egressas do planeta nestes últimos dias.
+ São muito raras as individualidades que conseguem ouvir o nosso chamamento
+ ou aprehender as nossas observações.
+\end_layout
+
+\begin_layout Chapter
+A Tarefa Da Salvação
+\end_layout
+
+\begin_layout Standard
+Temos aqui instrumentos semelhantes a barcos salvadores, onde alguns espíritos
+ conseguem se transportar para o nosso meio, para se entregarem a tratamento
+ e a repouso que lhes são necessários, porem, as condições psychicas dessas
+ almas são muito lamentáveis.
+ Muito commovedores são os gritos maternos, as preces fervorosas e angustiadas
+ que temos ouvido, filhas do peito oppresso de mães infelizes.
+ A todos buscamos offerecer o concurso de nossa assistência, todavia é diffícil
+ lograrmos um resultado immediato e effectivo.
+ Não obstante a incomprehensão, com a qual somos geralmente recebidos, ainda
+ temos conseguido evitar muitos males e afastar muitos infortunios, dentro
+ das possibilidades de nossa influencia indirecta.
+\end_layout
+
+\begin_layout Chapter
+Um Novo Cyclo Evolutivo
+\end_layout
+
+\begin_layout Standard
+Interpellemos os mestres que nos dirigem sobre os quadros dolorosos a que
+ vimos assistindo, com infinita magua, em virtude das derradeiras lutas
+ fratricidas que se vêm desenrolando na superficie do planeta.
+ E os nossos venerandos mentores espirituaes sempre nos elucidam, explicando
+ que a Terra se acha em vias de conhecer um novo cyclo evolutivo.
+ Explicaram-nos então que esses movimentos objectivam não só o cumprimento
+ exacto das provações individuaes e collectivas dos homens e dos povos,
+ como também representam um trabalho de drenagem sobre as multidões humanas,
+ sellecionando as almas então encarnadas nesse mundo.
+\end_layout
+
+\begin_layout Chapter
+As Correntes Migratorias
+\end_layout
+
+\begin_layout Standard
+Os nossos mestres nos falaram das grandes correntes migratorias que modificam
+ as civilizações, asseverando que o mundo actual se encontra á beira desses
+ movimentos inevitáveis.
+ Comprehendemos então que todos os progressos da civilização terrestre depende
+ da economia, sobre cuja base repousa todo o edificio da organisação social.
+ Soubemos assim que, em tempos remotíssimos, quando o planeta se encontrava
+ em vésperas de inaugurar uma nova posição progressiva, occorreu o deslocamento
+ das raças aryanas que invadiram os territórios europeus.
+ O congestionamento de certos paizes, o problema da economia regulamentada,
+ a necessidade de expansão que muitas nacionalidades experimentam nos tempos
+ modernos, constituem uma determinação desesperada dessas correntes migratórias,
+ cuja passagem é assignada por guerras destruidoras, ensaiando novas soluções
+ para as magnas questões da vida collectiva.
+\end_layout
+
+\begin_layout Standard
+Affirmam portanto os nossos guias que apenas começamos a presenciar os grandes
+ acontecimentos que terão de oceorrer fatalmente nos annos vindouros.
+ As raças amarellas e determinados núcleos da c.vilisação occidental requerem
+ expansão e uma nova fonte econômica para a solução dos problemas que os
+ assoberbam; e, nesses movimentos dolorosos, mas necessários, a humanidade
+ se depura, aperfeiçoando-se cada vez mais para o seu glorioso futuro espiritual.
+ Reconhecendo-se embora tudo isso, para as almas dotadas de pouca experiência,
+ com respeito a esses enigmas dos povos, os quadros isolados como nos é
+ dado conhecer, são profundamente angustiosos.
+\end_layout
+
+\begin_layout Standard
+Mas a dor, a dor soberana que ahi na Terra dobra toda o cerviz e subjuga
+ todas as frontes, essa está igualmente aqui comnosco, na acquisição de
+ ensinamentos, exercendo a sua funcção de remodelar e de aperfeiçoar para
+ a gloria suprema da vida.
+\end_layout
+
+\begin_layout Standard
+\align center
+* * *
+\end_layout
+
+\begin_layout Standard
+Todavia, Senhor, vós que sois a grandeza e a misericórdia suprema do Universo,
+ estendei vossas mãos magnânimas para a Terra, mansão de sombras e de provações,
+ onde irmãos nossos se entregam ao mais proveitoso dos aprendizados.
+ Dae-lhes fortalezas de animo e resignação para os embates com a adversidade
+ dolorosa, alçando os seus olhos para os vossos impérios resplandescentes,
+ onde comprehendemos as luminosas affirmações da Vida Espiritual.
+ Protegei-os a todos, Senhor, integrando as suas consciências no caminho
+ rectilíneo da salvação e os seus entendimentos na comprehensão profunda
+ das vossas leis.
+ Que a Terra conheça a nova era do amor e da fraternidade espiritual.
+\end_layout
+
+\begin_layout Legend
+
+\series bold
+\emph on
+Maria
+\end_layout
+
+\begin_layout Chapter
+Uma Palavra Aos Soffredores
+\end_layout
+
+\begin_layout Standard
+PAGINAS RECEBIDAS EM 30-10-1936
+\end_layout
+
+\begin_layout Standard
+Meu filho, desejaria, que eu dirigisse uma palavra aos soffredores, fechando
+ a segunda edição do nosso volume, dedicado ás orphãzinhas.
+\end_layout
+
+\begin_layout Standard
+Mas não posso dizer-lhes mais do que já lhes disse no conjuncto de minhas
+ paginas despretenciosas e humildes.
+ Contei a todos os que soffrem, com palavras simples, as minhas impressões
+ de Alem Tumulo, tentando dirigir-me, em particular, a todos os soffredores,
+ para os quaes o vento do infortúnio é mais frio.
+\end_layout
+
+\begin_layout Standard
+\align center
+—
+\end_layout
+
+\begin_layout Standard
+Muitos espiritos passaram, despreocupadamente, os olhos pelas paginas em
+ que procurei gravar as emoções de mimYalma, não obstante as difficuldades
+ insuperáveis para me fazer comprehendida; outros lamentaram a ausência
+ de característicos scientificos em meus communicados, anciosos de elementos
+ de analyse, para a satisfação do rigorismo das criticas minuciosas.
+ Estascartas, todavia, não foram graphadas para as theorias scientificas
+ que florescem no século, á beira da estrada do espiritismo evangélico.
+ Consagrando o meu respeito e a minha veneração aos estudos dos sábios terrenos,
+ eu não saberia corresponder aos seus desejos de conhecimento superior,
+ dentro da minha insignificância individual.
+ Escrevi-as, pensando nas mães soffredoras, cujo coração dilacerado não
+ tem outra luz, no caminho escuro da Terra, que as esperanças e as supplicas
+ postas no Céu; vejo-lhes, daqui, as amargas difficuldades e os acerbos
+ desgostos e sinto-lhes, commovida, a tortura dos peitos afflictos, clamando
+ pela misericórdia infinita de Jesus.
+ Graphei-as.
+ ponderando as espectativas anciosas dos homens desolados que as dores cercam
+ e humilham, nos carreiros aspérrimos do Dever e das obrigações mais penosas.
+\end_layout
+
+\begin_layout Standard
+Sim! a phalange onde me encontro para executar as mais santas determinações
+ espirituaes, sabe de muitas misérias occultas e de muitas lagrimas desconhecida
+s...
+ Nem sempre os grandes infortúnios se circumscrevem ás casas publicas do
+ soffrimento.
+ Sob as sedas faustosas e sob o som de musicas festivas, buscamos cicatrizar
+ muitas ulceras cancerosas e paralysar os soluços em muitos corações que
+ se purificam na Terra.
+\end_layout
+
+\begin_layout Standard
+Não desdenhamos as actividades preciosas dos espirítos insatisfeitos que
+ alargam actualmente os horizontes scientificos do século, com o concurso
+ do Alem Tumulo.
+ Mas consideramos a expressão evangélica e moralisadora do espiritismo como
+ seu objectivo primordial.
+\end_layout
+
+\begin_layout Standard
+\align center
+—
+\end_layout
+
+\begin_layout Standard
+A Europa, desde os fins do século passado, não se encontra repleta de phenomenos
+ supranormaes, servida pelas constituições medíamnimicas mais poderosas?
+ Grandes mestres não têm offerecido ao continente inteiro o fructo de seus
+ exames e de suas pesquisas, no caminho largo das sciencías terrestres?
+ Entretanto, ha muitos annos successivos.
+ a confusão ali se estabeleceu nas almas, envenenando as fontes culturaes
+ do Velho Mundo.
+\end_layout
+
+\begin_layout Standard
+Nos terriveis enganos políticos da igreja catholica romana, a Europa inteira
+ se prepara, aguardando, inquieta, a guerra cruel dos extremismos.
+\end_layout
+
+\begin_layout Standard
+\align center
+—
+\end_layout
+
+\begin_layout Standard
+Entre a sciencia humana e a sabedoria espiritual existiu sempre considerável
+ distancia.
+ A primeira é filha do labor inquieto e transitório dos homens.
+ A segunda é filha das grandes e abençoadas revelações das almas.
+ Na primeira, sobram as duvidas amargosas e as hypotheses falliveis.
+ Na segunda, vibram as esperanças grandes e eternas do coração no illuminado
+ ideal da vida superior.
+\end_layout
+
+\begin_layout Standard
+Dentro das sciencias terrestres prevaleceram, em todos os tempos, as descrenças
+ inquietantes e angustiosas; os trabalhos dissolventes de critica dos campos
+ adversários objectivam sempre a destruição de patrimónios sagrados do ser.
+ Ainda agora, muitos jornalistas e estudiosos eminentes, falando ás vezes,
+ de Crookes e Lombroso, procuram desmerecel-os, accusando-os, como possuidos
+ de declínio de comprehensão, no trato com os pbenomenos espiritas.
+ E, nesse movimento de accusações.
+ perde-se um tempo precioso, a par de muitas energias que poderiam se empregar
+ na construcção do edifício da felicidade humana.
+\end_layout
+
+\begin_layout Standard
+Phenomenos? O homem nunca encontrará outro maior que o da vida de Jesus,
+ localisada na Historia.
+ Mensagens elucidativas!* Poderia haver algum maior que a da palavra permanente
+ do seu Evangelho?
+\end_layout
+
+\begin_layout Standard
+\align center
+—
+\end_layout
+
+\begin_layout Standard
+E' para vós, ó espiritos soffredores da Terra, que o espiritismo trouxe
+ uma alleluía de esperanças e glorificações.
+ Heróes obscuros e ignorados do mundo.
+ Alguém sabe dos vossos sacrifícios, de vossas renuncias e dedicações que
+ o planeta terreno não pode conhecer! Chorae vossas lagrimas remissoras
+ de olhos postos no Ceu, onde se guardam todos os vossos prantos e onde
+ são conhecidas todas as vossas preces c aspirações.
+ Aprendei nas experiencias penosas da Terra a soletrar o abecedario do amor,
+ da piedade e da resignação; porque se viveis a dolorosa angustia das almas
+ infortunadas e incomprehendidas, no mundo, ha no Ceu Quem vos estenda as
+ suas mãos carinhosas e compassivas.
+ Trabalhae, soffrei e confiae na misericordia divina, pois não foram pronunciada
+s para os espiritos satisfeitos e felizes aquellas divinas palavras: — "Bemavent
+urados os afflictos da Terra, pois que a elles pertencem as alegrias do
+ Ceu."
+\end_layout
+
+\begin_layout Legend
+
+\series bold
+\emph on
+Maria
+\end_layout
+
+\end_body
+\end_document

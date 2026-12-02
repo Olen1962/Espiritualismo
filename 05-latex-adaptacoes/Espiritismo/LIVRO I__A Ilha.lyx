@@ -1,0 +1,1387 @@
+#LyX 2.3 created this file. For more info see http://www.lyx.org/
+\lyxformat 544
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass scrbook
+\begin_preamble
+\usepackage{indentfirst}
+\end_preamble
+\use_default_options true
+\maintain_unincluded_children false
+\language portuguese
+\language_package default
+\inputencoding auto
+\fontencoding global
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format pdf2
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\spacing single
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder true
+\pdf_colorlinks false
+\pdf_backref slide
+\pdf_pdfusetitle false
+\papersize a4paper
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 1
+\use_minted 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 1
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tracking_changes false
+\output_changes false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\end_header
+
+\begin_body
+
+\begin_layout Part*
+LIVRO I
+\end_layout
+
+\begin_layout Standard
+A Ilha
+\end_layout
+
+\begin_layout Standard
+Existe uma ilha solitária
+\end_layout
+
+\begin_layout Standard
+Escondida do mundo
+\end_layout
+
+\begin_layout Standard
+No meio do oceano
+\end_layout
+
+\begin_layout Standard
+Onde os pássaros descansam, às vezes,
+\end_layout
+
+\begin_layout Standard
+quando partem para uma longa viagem
+\end_layout
+
+\begin_layout Standard
+ao Sul.
+\end_layout
+
+\begin_layout Standard
+Os pássaros ficam uma noite
+\end_layout
+
+\begin_layout Standard
+depois alçam vôo e partem
+\end_layout
+
+\begin_layout Standard
+para os mares do Sul...
+\end_layout
+
+\begin_layout Standard
+Sou uma ilha solitária
+\end_layout
+
+\begin_layout Standard
+No meio do oceano
+\end_layout
+
+\begin_layout Standard
+E um pássaro do continente
+\end_layout
+
+\begin_layout Standard
+descansou sobre mim...
+\end_layout
+
+\begin_layout Chapter
+A Mulher no Jardim
+\end_layout
+
+\begin_layout Standard
+Conhece a sensação de quando alguém possui pleno conhecimento de uma coisa,
+ mas subitamente se torna incapaz de recordá-la?
+\end_layout
+
+\begin_layout Standard
+Desde o momento em que parti das planícies, onde o mar se desvendava ao
+ horizonte, até chegar à estrada que conduzia à cidade, eu experimentava
+ essa sensação incessantemente.
+ A cada passo dado, intensificava-se, adquirindo uma natureza mais premente.
+ Por fim, ao alcançar a avenida de palmeiras que desemboca no mar, detive-me,
+ pois pressenti que impunha-se o 
+\begin_inset Quotes eld
+\end_inset
+
+é agora ou nunca
+\begin_inset Quotes erd
+\end_inset
+
+.
+ Aquela imagem sombria e enigmática, que se alojara profundamente no meu
+ cérebro, deveria ser extraída, examinada e minuciosamente analisada, naquele
+ preciso momento, senão seria demasiado tarde...
+\end_layout
+
+\begin_layout Standard
+Recorri ao método habitual utilizado quando se deseja recordar alguma coisa...
+ pus-me a revisitar os factos.
+ Durante o meu percurso pela cidade — com o sol a bater-me nas costas e
+ a poeira a envolver-me —, mas não me lembrei de nada.
+\end_layout
+
+\begin_layout Standard
+Os jardins da Vila — frescos e revigorantes, — tinham fileiras de ciprestes
+ a recortar-se contra o céu azul.
+ Percorri o caminho verdejante que conduzia à plataforma, onde se podia
+ contemplar o mar, sentado nos bancos.
+ Senti surpresa e uma leve irritação ao deparar-me com uma mulher a ocupar
+ um desses bancos.
+\end_layout
+
+\begin_layout Standard
+Por um instante, fiquei desconfortável.
+ Ela voltou a cabeça e lançou-me um olhar.
+ Era inglesa.
+ Senti a necessidade de proferir alguma frase para disfarçar a minha solidão.
+\end_layout
+
+\begin_layout Standard
+— Uma vista esplêndida, não é verdade?
+\end_layout
+
+\begin_layout Standard
+Fora o que eu havia dito — uma frase comum e convencional.
+ E ela respondera no tom e com as palavras típicas de uma mulher inglesa
+ bem educada.
+\end_layout
+
+\begin_layout Standard
+— Divina, e o dia também está belo!
+\end_layout
+
+\begin_layout Standard
+— A única desvantagem é a longa caminhada até a cidade.
+\end_layout
+
+\begin_layout Standard
+Ela concordou que além de longa, também era empoeirada.
+\end_layout
+
+\begin_layout Standard
+Foi apenas isso.
+ Apenas uma troca de cortesias comuns que dois ingleses, fora do seu país,
+ costumam compartilhar quando não se conhecem e não esperam reencontrar-se.
+ Voltei um pouco, dei uma ou duas voltas ao redor da Vila, admirando as
+ laranjeiras, e voltei à cidade.
+\end_layout
+
+\begin_layout Standard
+Isso foi tudo o que aconteceu — mas, de certa forma, houve algo mais.
+ Uma sensação de conhecer algo muito bem, sem poder lembrar-se exatamente
+ do que se trata.
+\end_layout
+
+\begin_layout Standard
+Seria algo relacionado ao comportamento dela? Não, ela havia sido educada,
+ agradável.
+ Ela comportou-se e agiu como nove entre dez mulheres se comportariam.
+\end_layout
+
+\begin_layout Standard
+Exceto...
+ sim, era verdade...
+ ela não olhou para as minhas mãos.
+\end_layout
+
+\begin_layout Standard
+isso mesmo! É curioso que escreva isto.
+ Mas por que não escrever? E mesmo assim, que forma tão estranha de expressar
+ o meu sentimento.
+\end_layout
+
+\begin_layout Standard
+Ela não olhou para as minhas mãos.
+ E como sabe, estou acostumado a ver as mulheres observarem as minhas mãos.
+ Elas são tão perspicazes e, ao mesmo tempo, tão piedosas...
+ Já me acostumei a ver a expressão que se manifesta nos seus rostos — benditas
+ sejam, e ao mesmo tempo, malditas sejam.
+ Compaixão, discrição e a firme decisão de não demonstrar que notaram.
+ E a rápida mudança de atitude — a excessiva gentileza.
+\end_layout
+
+\begin_layout Standard
+Mas aquela mulher não observara, nem notara coisa alguma.
+\end_layout
+
+\begin_layout Standard
+Comecei a refletir mais acuradamente sobre ela.
+ Estranho é o facto de não conseguir descrevê-la, pois esqueci-me das suas
+ feições assim que lhe virei as costas.
+ Diria que era clara, com uns trinta e poucos anos, isso é tudo.
+ Contudo, enquanto descia a colina, a imagem dela ganhava forma — a crescer
+ — como quando um retrato é revelado numa sala escura (aliás, uma das minhas
+ memórias mais antigas: eu e meu pai, numa sala escura, a revelar fotografias).
+\end_layout
+
+\begin_layout Standard
+Nunca esqueci a emoção que sentia ao trabalhar com os negativos.
+ O contraste branco a aumentar a cada nova lavagem.
+ Em seguida, os pequenos pontos a aparecer, escurecendo em certos lugares,
+ aumentando os espaços.
+ Que emoção! A incerteza, e depois o reconhecimento — pois geralmente sabemos
+ que estamos a revelar um pedaço de uma árvore ou o face de uma pessoa ou
+ ainda as costas de uma cadeira — mesmo quando o negativo está, por acaso,
+ de cabeça para baixo, o que imediatamente corrigimos, enquanto observamos
+ a imagem emergir do nada, escurecer e a perder-se.
+\end_layout
+
+\begin_layout Standard
+Bem, é a melhor descrição que posso dar do que me aconteceu.
+ Enquanto caminhava em direção à cidade, via o rosto daquela mulher cada
+ vez mais nitidamente: as orelhas pequenas, bem presas junto à cabeça, os
+ grandes brincos de lápis-lazúli, o enorme tufo de cabelos louros caídos.
+ O contorno do rosto, a distância entre os olhos, olhos azuis bem claros,
+ os pequenos cílios escuros, a leve e ténue pincelada de castanho sobre
+ as sobrancelhas, conferindo ao seu olhar um ligeiro toque de espanto, o
+ rosto pequeno e quadrado e a rígida linha da boca.
+\end_layout
+
+\begin_layout Standard
+Os traços do seu rosto vieram à minha mente — não de uma só vez — mas aos
+ poucos, exatamente como descrevi anteriormente, como a revelação de um
+ negativo fotográfico.
+\end_layout
+
+\begin_layout Standard
+Não consigo explicar o que aconteceu em seguida.
+ A primeira etapa do processo de revelação fotográfica havia terminado;
+ eu avancei para a segunda fase, aquela em que a imagem começa a escurecer.
+\end_layout
+
+\begin_layout Standard
+Contudo, como bem sabe, não estava a lidar com uma chapa fotográfica, mas
+ sim com um ser humano.
+ Assim, a revelação prosseguiu.
+ Da superfície, adentrou o âmago, ou o interior, como preferir.
+ Reconheço que é uma explicação limitada para o que ocorreu.
+\end_layout
+
+\begin_layout Standard
+Creio que, desde o momento em que a avistei, já sabia a verdade.
+ A revelação estava a apoderar-se de mim.
+ O retrato emergia do subconsciente para o consciente.
+\end_layout
+
+\begin_layout Standard
+Eu sabia, mas somente quando a revelação desceu sobre mim, como um raio,
+ como um clarão que se fez no negativo negro.
+ De repente, a imagem completa revelou-se.
+ Virei-me e corri pela estrada acima.
+ As minhas condições físicas eram boas, porém, mesmo assim, parecia-me que
+ não avançava tão rapidamente quanto deveria.
+ Atravessei os ciprestes, passei pelo portão e alcancei a alameda de relva.
+\end_layout
+
+\begin_layout Standard
+A mulher estava sentada exatamente no mesmo lugar em que eu a deixara.
+\end_layout
+
+\begin_layout Standard
+Eu estava completamente sem fôlego.
+ Deitei-me cair no banco, ao seu lado.
+\end_layout
+
+\begin_layout Standard
+— Ouça — disse eu —, não sei quem a senhora é ou o que faz.
+ Mas, não pode, entendeu? Não pode, está a ouvir? E não deve fazê-lo.
+\end_layout
+
+\begin_layout Chapter
+Chamada para Ação
+\end_layout
+
+\begin_layout Standard
+Creio que o facto mais estranho (mas, apenas agora, ao ponderar sobre isso,
+ cheguei a esta conclusão) foi a maneira dócil com que ela não procurou
+ dissimular as suas intenções.
+ Poderia ter dito: 
+\begin_inset Quotes eld
+\end_inset
+
+O que está o senhor a querer dizer com isto?
+\begin_inset Quotes erd
+\end_inset
+
+, ou então: 
+\begin_inset Quotes eld
+\end_inset
+
+O senhor deve estar louco!
+\begin_inset Quotes erd
+\end_inset
+
+ Ou até mesmo olhar-me com espanto sem dizer palavra alguma, colocando um
+ intruso no seu devido lugar.
+\end_layout
+
+\begin_layout Standard
+Contudo, a verdade é que ela já havia ultrapassado essa fase.
+ Já estava direcionada para as questões mais básicas.
+ Nesse momento, nada do que se pudesse fazer ou dizer a surpreenderia.
+ Ela estava calma e agia com sensatez.
+ O que era ainda mais assustador.
+ Pode-se lidar com uma depressão — no fundo, ela acaba por passar, ao passo
+ que, quanto mais intensa for, mais completa será a reação subsequente.
+ Porém, com uma determinação calma e serena, a história é bem diferente.
+ Quando se chega a uma conclusão após muita reflexão, não se abandona uma
+ ideia como quem troca de roupa.
+\end_layout
+
+\begin_layout Standard
+Ela olhou para mim, pensativa, mas não disse nada.
+\end_layout
+
+\begin_layout Standard
+— De qualquer maneira, espero que me diga porquê — disse eu.
+ Ela inclinou a cabeça como se concordasse com a justiça da minha abordagem.
+\end_layout
+
+\begin_layout Standard
+— Simplesmente — respondeu ela —, porque me parece a melhor solução.
+\end_layout
+
+\begin_layout Standard
+— Mas é aí que a senhora se engana e redondamente.
+\end_layout
+
+\begin_layout Standard
+As palavras fortes não pareciam impressioná-la.
+ Ela estava calma demais para se assustar com a violência.
+\end_layout
+
+\begin_layout Standard
+— Refleti muito sobre o assunto — disse ela — e concluí que seria a melhor
+ solução.
+ É simples, rápido e não trará dificuldades para ninguém.
+\end_layout
+
+\begin_layout Standard
+Percebi pela última frase que ela era do tipo de mulher considerada bem-nascida,
+ cuja grande preocupação em não incomodar os outros lhe fora incutida como
+ um dos maiores atributos de uma perfeita dama.
+\end_layout
+
+\begin_layout Standard
+— E depois? — inquiri.
+\end_layout
+
+\begin_layout Standard
+— É um risco que devemos correr.
+\end_layout
+
+\begin_layout Standard
+— Acredita que haja um depois? — indaguei, curioso.
+\end_layout
+
+\begin_layout Standard
+— Creio que sim — respondeu ela.
+ — Não existir nada seria bom demais.
+ Como adormecer em paz e não acordar.
+ Seria demasiado maravilhoso.
+\end_layout
+
+\begin_layout Standard
+Ela fechou os olhos como se estivesse a sonhar.
+\end_layout
+
+\begin_layout Standard
+— De que cor era o seu quarto quando era criança? — perguntei, de repente.
+\end_layout
+
+\begin_layout Standard
+— Um malva claro — respondeu ela, assustada.
+ — Como sabia que eu estava a pensar nisso?
+\end_layout
+
+\begin_layout Standard
+— Não consigo explicar porquê — respondi sinceramente.
+ — Quando era criança, o que pensava sobre o Céu?
+\end_layout
+
+\begin_layout Standard
+— Campos verdes...
+ um vale verde...
+ com ovelhas e pastores.
+ Como aquele hino...
+ lembra-se?
+\end_layout
+
+\begin_layout Standard
+— Quem lhe ensinou o hino, a sua mãe ou a sua ama?
+\end_layout
+
+\begin_layout Standard
+— A minha ama — disse ela, sorrindo.
+ — 
+\emph on
+O Bom Pastor
+\emph default
+.
+ Sabe uma coisa, acho que nunca vi um pastor em toda a minha vida! Só sei
+ que havia dois carneiros num campo próximo daqui...
+ hoje em dia é um edifício.
+\end_layout
+
+\begin_layout Standard
+Estranho, pensei.
+ Se não houvesse um edifício naquele campo, talvez ela não estivesse aqui
+ hoje.
+ Virei-me para ela.
+\end_layout
+
+\begin_layout Standard
+— Era feliz em criança?
+\end_layout
+
+\begin_layout Standard
+— Ah, sim! — Aquela resposta não admitia dúvidas.
+ — Muito feliz — concluiu ela.
+\end_layout
+
+\begin_layout Standard
+— Será isso possível?
+\end_layout
+
+\begin_layout Standard
+— Acredito que sim.
+ Não sei se o senhor compreende, mas não estamos preparados para o que a
+ vida nos reserva.
+ Acontecem certas coisas que nunca poderíamos imaginar...
+\end_layout
+
+\begin_layout Standard
+— A senhorita deve ter passado por uma experiência trágica.
+\end_layout
+
+\begin_layout Standard
+Ela abanou a cabeça.
+\end_layout
+
+\begin_layout Standard
+— Não, não acho que tenha sido isso.
+ O que aconteceu comigo não foi tão extraordinário, pelo contrário, foi
+ a coisa mais tola e banal que pode ocorrer a uma mulher.
+ Não foi uma tragédia.
+ Eu fui simplesmente...
+ tola.
+ Sim, tola.
+ E hoje em dia, não há lugar no mundo para pessoas tolas.
+\end_layout
+
+\begin_layout Standard
+— Minha cara, escute-me atentamente.
+ Sei do que estou a falar.
+ Já estive parado neste mesmo lugar...
+ senti o que está a sentir...
+ que a vida não vale a pena viver...
+ conheci esse desespero cego que só vê uma saída...
+ e digo-lhe, não é verdade.
+ A dor não dura para sempre.
+ Nada dura para sempre.
+ Existe apenas um remédio verdadeiro e consolador...
+ o tempo.
+ Dê-lhe uma oportunidade.
+\end_layout
+
+\begin_layout Standard
+Falei sinceramente, mas percebi imediatamente que cometi um erro.
+\end_layout
+
+\begin_layout Standard
+— O senhor não compreende — disse ela.
+ — Sei do que está a falar.
+ Já senti isso...
+ para dizer a verdade, já tentei uma vez...
+ e falhei.
+ Depois fiquei aliviada por ter escapado.
+ Agora é diferente.
+\end_layout
+
+\begin_layout Standard
+— Conte-me — disse eu.
+\end_layout
+
+\begin_layout Standard
+— Aconteceu muito lentamente.
+ É bastante difícil explicar com clareza.
+ Tenho trinta e nove anos, sou forte e saudável.
+ Do ponto de vista físico, devo viver pelo menos até os setenta.
+ E não consigo suportar a ideia de ter que viver mais trinta e cinco anos
+ no vazio.
+\end_layout
+
+\begin_layout Standard
+— Mas quem sabe se serão vazios? A senhorita pode estar enganada, quem sabe
+ se amanhã não florescerá um jardim para preencher a sua vida?
+\end_layout
+
+\begin_layout Standard
+Ela olhou para mim.
+\end_layout
+
+\begin_layout Standard
+— É disso que mais tenho medo — disse ela, quase sem fôlego.
+ — É uma ideia que não posso suportar!
+\end_layout
+
+\begin_layout Standard
+— Para dizer a verdade, a senhorita é uma covarde.
+\end_layout
+
+\begin_layout Standard
+— Sim — concordou ela.
+ — Sempre fui covarde.
+ Às vezes achava engraçado que as outras pessoas não se apercebessem disso
+ de imediato ...
+ a verdade é que sempre tive medo...
+ medo...
+ muito medo...
+\end_layout
+
+\begin_layout Standard
+Ficamos em silêncio por um momento.
+\end_layout
+
+\begin_layout Standard
+— Além disso, não é surpreendente...
+ por exemplo: se uma faísca salta da lareira e queima um cachorro, ele fica
+ com medo do fogo, pois não sabe se será queimado novamente.
+ É uma espécie de sexto sentido.
+ Apenas um tolo acredita que o fogo seja um recurso para aquecer e proteger
+ os seres humanos...
+ e não percebe que existem as faíscas e as chamas.
+\end_layout
+
+\begin_layout Standard
+— Então — concluí —, aquilo que a senhora não suporta é a possibilidade
+ de ser feliz?
+\end_layout
+
+\begin_layout Standard
+Achei peculiar a formulação, mas assim que a proferi, percebi que não era
+ tão absurda quanto poderia parecer.
+ Possuo algum conhecimento acerca dos nervos e da mente, pois três grandes
+ amigos meus sofreram traumas de guerra.
+ Sei, por experiência própria, o que é um homem sofrer de uma neurose, sei
+ o que ela pode fazer com ele.
+ A ruína não se revela quando a cicatriz se fecha, mas ela continua a existir...
+ um ponto fraco permanece — uma marca — e a pessoa fica debilitada...
+\end_layout
+
+\begin_layout Standard
+— Tudo passará com o tempo — disse-lhe, embora sem ter a menor certeza do
+ que dizia, pois um tratamento superficial não surtiria efeito algum.
+ A marca era profundamente enraizada.
+ — Não deseja arriscar-se — prossegui —, mas está prestes a enfrentar um
+ perigo colossal.
+\end_layout
+
+\begin_layout Standard
+— Mas é inteiramente diferente — disse ela, ansiosa.
+ — Quando se conhece o perigo, não se arrisca coisa alguma.
+ Um risco desconhecido possui um certo magnetismo...
+ algo de aventureiro...
+ afinal, a morte pode ser...
+\end_layout
+
+\begin_layout Standard
+Era a primeira vez que a palavra morte era pronunciada.
+\end_layout
+
+\begin_layout Standard
+E, de repente, movida por uma estranha curiosidade, ela voltou-se para mim.
+\end_layout
+
+\begin_layout Standard
+— Como soube?
+\end_layout
+
+\begin_layout Standard
+— Não sei se posso explicar — respondi.
+ — Acredito que seja porque passei por uma experiência semelhante...
+ e percebi que a senhora estava prestes a embarcar na mesma jornada...
+\end_layout
+
+\begin_layout Standard
+— Entendo — murmurou ela.
+\end_layout
+
+\begin_layout Standard
+A jovem não demonstrou interesse na minha experiência e, a partir daquele
+ momento, decidi dedicar-me inteiramente a ela.
+ Já havia tido a experiência de outras mulheres dedicarem-se a mim com carinho
+ e amor, mas, no fundo, o que eu realmente desejava era dar, não receber.
+\end_layout
+
+\begin_layout Standard
+Em Célia, não havia ternura, nem calor humano, como se ela tivesse esgotado
+ tais sentimentos.
+ Ela havia sido tola, e assim se via.
+ A infelicidade a havia impedido de sentir compaixão pelos outros.
+ Aquela linha dura que cortava os seus lábios era uma homenagem ao sofrimento
+ que havia suportado.
+ Sendo inteligente, logo compreendeu que eu também havia passado por experiência
+s amargas.
+ Éramos uma dupla.
+ Ela não tinha pena de si mesma e tampouco tinha pena de mim.
+ O meu erro foi simplesmente intuir algo que ela considerava insondável
+ e misterioso.
+\end_layout
+
+\begin_layout Standard
+Percebi rapidamente que ela era uma criança, cercada por um mundo que só
+ era real para ela mesma, onde encontrava refúgio da crueldade dos homens.
+\end_layout
+
+\begin_layout Standard
+A atitude de Célia era extremamente estimulante para mim, pois era exatamente
+ o que eu havia buscado nos últimos dez anos.
+ Era um chamado para a batalha, se é que me entende.
+\end_layout
+
+\begin_layout Standard
+Decidi agir.
+ Tinha receio de deixá-la sozinha, então colei-me a ela como uma ventosa.
+ Ela voltou comigo para a cidade sem criar problemas...
+ era uma pessoa sensata e inteligente, e logo percebeu que eu havia frustrado
+ o seu propósito, o qual não abandonaria mas ficava adiado.
+ Senti isso sem trocar uma palavra com ela.
+\end_layout
+
+\begin_layout Standard
+Não vou entrar em detalhes, pois essas recordações não caberiam aqui.
+ Não há necessidade de descrever as pitorescas casinhas brancas de uma cidadezin
+ha espanhola, nem a refeição que compartilhamos juntos no hotel, nem como
+ transferi a minha bagagem para o hotel onde ela estava hospedada.
+\end_layout
+
+\begin_layout Standard
+Percebi que era imperativo permanecer ao seu lado até que algo acontecesse
+ — até que algo cedesse dentro dela que a levasse a render-se.
+\end_layout
+
+\begin_layout Standard
+Como mencionei anteriormente, mantive-me constantemente ao seu lado.
+ Quando ela foi para o quarto, avisei:
+\end_layout
+
+\begin_layout Standard
+— Dou-lhe dez minutos; se não aparecer, irei procurá-la.
+\end_layout
+
+\begin_layout Standard
+Não ousava deixá-la sozinha por mais tempo do que isso.
+ Ela residia no quarto andar e, talvez, por um momento "esquecesse dos outros"
+ (parte da refinada educação que havia recebido) e se atirasse pela janela,
+ causando uma série de problemas ao gerente do hotel.
+\end_layout
+
+\begin_layout Standard
+Bem, fui procurá-la.
+ Encontrei-a deitada, com os cabelos louros penteados para trás.
+ Não creio que ela estranhasse a nossa relação, e tudo me pareceu bastante
+ natural.
+ Quanto ao que o hotel pensava a nosso respeito, realmente não sei.
+ Se soubessem que eu entrava no seu quarto às dez da noite e só saía às
+ sete da manhã, tenho certeza de que chegariam a uma única conclusão, mas
+ eu não estava em posição de me importar com isso.
+\end_layout
+
+\begin_layout Standard
+O meu problema era salvar uma vida, não uma reputação.
+\end_layout
+
+\begin_layout Standard
+Sentei-me à beira da cama e conversamos.
+\end_layout
+
+\begin_layout Standard
+Passamos a noite inteira a conversar.
+\end_layout
+
+\begin_layout Standard
+Uma noite singular.
+ Nunca vivi algo semelhante!
+\end_layout
+
+\begin_layout Standard
+Não conversámos acerca do problema dela, qualquer que fosse...
+ mas começámos desde o princípio, a cor malva do papel de parede, os carneiros
+ no campo e o vale onde florescem as campânulas...
+\end_layout
+
+\begin_layout Standard
+Depois, foi ela quem falou, não eu.
+ Passei a não existir para ela, representando apenas uma máquina de gravação
+ humana que registava a sua vida.
+\end_layout
+
+\begin_layout Standard
+Falou como se estivesse sozinha — ou conversando com Deus.
+ Sem paixão ou calor.
+ Apenas recordando-se, passando de um assunto para outro, construindo a
+ vida, com detalhes que parecem insignificantes.
+\end_layout
+
+\begin_layout Standard
+É um estranho problema se ponderarmos um pouco sobre as coisas que escolhemos
+ para recordar.
+ Pois deve existir uma escolha...
+ por mais inconsciente que possa ser.
+ Tente recordar-se de qualquer acontecimento da sua infância...
+ lembrar-se-á de cinco ou seis factos que talvez não fossem importantes...
+ mas por que foram escolhidos entre os trezentos e sessenta e cinco dias
+ de um ano? Alguns até insignificantes para si, mas que de certa maneira
+ persistiram e continuaram ao seu lado ao longo da vida.
+ Foi nesta noite que tive a minha visão interna de Célia.
+ Posso falar apenas do ponto de vista dela...
+ e é isso que vou tentar fazer.
+\end_layout
+
+\begin_layout Standard
+Contou-me tudo o que era relevante e o que não era.
+ Célia não estava a tentar criar um romance.
+ No entanto, eu tentei dar uma lógica à história.
+\end_layout
+
+\begin_layout Standard
+Eram sete horas da manhã quando a deixei.
+ Ela virou-se para o lado e dormiu como uma criança.
+\end_layout
+
+\begin_layout Standard
+O perigo havia passado.
+\end_layout
+
+\begin_layout Standard
+Era como se ela tivesse retirado um fardo dos ombros e o tivesse colocado
+ sobre mim.
+ Estava salva...
+\end_layout
+
+\begin_layout Standard
+Mais tarde, naquela manhã, levei-a até ao navio e despedi-me dela.
+ E foi então que ocorreu o facto que, parece-me, abrange todo o problema.
+\end_layout
+
+\begin_layout Standard
+Talvez eu esteja enganado...
+ talvez tenha sido apenas um acidente banal.
+\end_layout
+
+\begin_layout Standard
+De qualquer forma, não o vou relatar agora.
+\end_layout
+
+\begin_layout Standard
+Pelo menos até que eu me dê a oportunidade de ser Deus e falhar ou ter sucesso.
+\end_layout
+
+\begin_layout Standard
+Tentar capturá-la numa pintura, usando uma nova técnica...
+ Palavras...
+ Juntar palavras...
+\end_layout
+
+\begin_layout Standard
+Nada de pincéis ou tubos coloridos...
+ nada de recorrer às coisas conhecidas e familiares.
+\end_layout
+
+\begin_layout Standard
+Um retrato em quatro dimensões, pois na sua profissão, Mary, tanto o tempo
+ como o espaço estão presentes...
+\end_layout
+
+\begin_layout Part*
+II Quadros
+\end_layout
+
+\begin_layout Standard
+\begin_inset Quotes eld
+\end_inset
+
+Monte a tela pois temos um modelo à mão.
+\begin_inset Quotes erd
+\end_inset
+
+
+\end_layout
+
+\begin_layout Chapter
+O Lar
+\end_layout
+
+\begin_layout Standard
+Célia, deitada na cama, contemplava a parede lilás do quarto de dormir.
+ Sentia-se feliz e sonolenta.
+\end_layout
+
+\begin_layout Standard
+Ao pé da cama, havia uma tela que impedia a luz do abajur de incidir na
+ sua cara.
+ Por trás da tela, sem que Célia pudesse ver, sentava-se a ama, a ler a
+ Bíblia.
+ O abajur era bastante especial, feito de latão com uma cúpula de louça
+ rosa.
+ Estava sempre limpo, porque a pessoa encarregada da limpeza era muito cuidadosa.
+ Era uma boa pessoa, cujo único defeito era ser "ligeiramente desajeitada".
+ Quando estava nessa fase, partia sempre alguma coisa.
+ Essa pessoa era forte, com aparência campestre, e tinha uns cotovelos vermelhos
+ que pareciam rosbifes.
+ Célia associava-os à expressão "gordura de cotovelo".
+\end_layout
+
+\begin_layout Standard
+Um pequeno murmúrio percorreu o quarto.
+ Era a ama, a dizer baixinho as palavras do livro...
+ Célia sentiu as pálpebras pesarem e deixou-se embalar pelo som...
+\end_layout
+
+\begin_layout Standard
+A porta abriu-se e a doméstica entrou com uma bandeja nas mãos.
+ Embora procurasse não fazer barulho, os seus sapatos rangiam inexoravelmente.
+\end_layout
+
+\begin_layout Standard
+— Desculpe se estou atrasada com o seu jantar, ama — disse ela baixinho.
+\end_layout
+
+\begin_layout Standard
+— Psiu! Ela está a dormir — respondeu a ama.
+\end_layout
+
+\begin_layout Standard
+— Deus me livre de acordá-la!
+\end_layout
+
+\begin_layout Standard
+Essa pessoa espiou pelas frestas da tela.
+\end_layout
+
+\begin_layout Standard
+Que amorzinho! A minha sobrinha não é nem metade tão esperta!
+\end_layout
+
+\begin_layout Standard
+Ao voltar-se, bateu na mesa e deixou cair uma colher.
+\end_layout
+
+\begin_layout Standard
+— Procure não ser tão desajeitada — disse a ama com suavidade.
+\end_layout
+
+\begin_layout Standard
+— Faço o possível — murmurou ela queixosamente.
+\end_layout
+
+\begin_layout Standard
+E retirou-se na ponta dos pés, fazendo mais barulho do que nunca.
+\end_layout
+
+\begin_layout Standard
+— Ama — murmurou Célia baixinho.
+\end_layout
+
+\begin_layout Standard
+— Sim, minha filha?
+\end_layout
+
+\begin_layout Standard
+— Eu não estou a dormir.
+\end_layout
+
+\begin_layout Standard
+A ama recusou-se a dar importância ao facto.
+\end_layout
+
+\begin_layout Standard
+— Não, mesmo?
+\end_layout
+
+\begin_layout Standard
+Houve uma pausa.
+\end_layout
+
+\begin_layout Standard
+— Ama!
+\end_layout
+
+\begin_layout Standard
+— Sim?
+\end_layout
+
+\begin_layout Standard
+— Está a gostar do seu jantar?
+\end_layout
+
+\begin_layout Standard
+— Muito bom.
+\end_layout
+
+\begin_layout Standard
+— O que é?
+\end_layout
+
+\begin_layout Standard
+— Peixe cozido e tarte de melão.
+\end_layout
+
+\begin_layout Standard
+— Ah! — exclamou Célia encantada.
+\end_layout
+
+\begin_layout Standard
+Outra pausa.
+ A ama levantou-se.
+ Era uma senhora de cabelos grisalhos com um gorro branco na cabeça.
+ Na mão tinha um garfo com um pedaço de tarte.
+\end_layout
+
+\begin_layout Standard
+— Agora sê boazinha e dorme — disse a ama.
+\end_layout
+
+\begin_layout Standard
+— Está bem — disse Célia, a saborear a deliciosa tarte.
+ A ama desapareceu por trás da tela.
+ Célia encolheu-se para o lado e observou os reflexos lilases a dançar no
+ fogo.
+ Suspirou satisfeita, a saborear a tarte...
+ os passos silenciosos no quarto.
+ A felicidade completa.
+\end_layout
+
+\begin_layout Standard
+Célia adormeceu.
+\end_layout
+
+\begin_layout Chapter
+O terceiro aniversário de Célia
+\end_layout
+
+\begin_layout Standard
+Estavam a servir chá no jardim.
+ Havia muitos éclairs, mas só a deixaram comer um, enquanto Cyrill, o seu
+ irmão mais velho, de catorze anos, já havia comido três.
+ Era um rapaz grande e muito comilão.
+ Pediu mais um éclair.
+\end_layout
+
+\begin_layout Standard
+— Já chega, Cyrill — disse a mãe.
+\end_layout
+
+\begin_layout Standard
+Seguiu-se a interminável conversa habitual.
+ Cyrill a perguntar porquê e a mãe a explicar.
+\end_layout
+
+\begin_layout Standard
+Uma pequena aranha vermelha atravessou por cima da toalha branca.
+\end_layout
+
+\begin_layout Standard
+— Olha — disse a mãe — uma aranha! Está a caminhar na direção da Célia para
+ comemorar o seu aniversário.
+ É um bom sinal! Dá sorte.
+\end_layout
+
+\begin_layout Standard
+Célia sentiu-se importante.
+ Cyrill dirigiu o seu questionário para outro assunto.
+\end_layout
+
+\begin_layout Standard
+— Por que é que as aranhas trazem sorte, mãe?
+\end_layout
+
+\begin_layout Standard
+Finalmente, Cyrill foi embora e Célia ficou sozinha com a mãe.
+ Agora ela era toda dela, a sorrir, sentada ao seu lado, na mesa.
+ Era um sorriso afável e não um sorriso de zombaria, como se achasse que
+ ela era uma menina engraçada.
+\end_layout
+
+\begin_layout Standard
+— Mãe, conta-me uma história.
+\end_layout
+
+\begin_layout Standard
+Célia adorava as histórias da mãe — não eram como as histórias que a maioria
+ dos adultos contava.
+ Os outros, quando se pedia, contavam a história da Cinderela, de João e
+ o Pé de Feijão e de Capuchinho Vermelho.
+ A ama contava histórias de José e dos irmãos, de Moisés no cesto de juncos
+ (que para Célia era como se ele deslizasse por um lago de papoilas) e,
+ às vezes, sobre o Capitão Stretton e os filhos na Índia.
+ Mas com a mãe era diferente.
+\end_layout
+
+\begin_layout Standard
+Para começar, nunca se tinha ideia do que a história ia ser.
+ Podia ser sobre ratos, ou crianças, ou princesas.
+ Qualquer coisa.
+ O único defeito era que a mãe nunca repetia a mesma história.
+ A sua desculpa, incompreensível para Célia, era de que já não se lembrava.
+\end_layout
+
+\begin_layout Standard
+— Muito bem, que história desejas?
+\end_layout
+
+\begin_layout Standard
+Célia prendeu a respiração.
+\end_layout
+
+\begin_layout Standard
+— Sobre os Olhos Claros — sugeriu — e o rabo comprido e o queijo.
+\end_layout
+
+\begin_layout Standard
+— Já esqueci essas histórias.
+ Prefiro contar outra — disse a mãe a olhar para a mesa com um olhar distraído,
+ enquanto os seus olhos dançavam sobre a toalha, o rosto oval adotava uma
+ expressão séria e o nariz ligeiramente arqueado se franzia.
+ Era como se o esforço em concentrar-se a tensionasse por completo.
+ — Já sei — disse ela, como se estivesse a regressar de um país distante.
+ — A história da 
+\begin_inset Quotes eld
+\end_inset
+
+Vela Curiosa
+\begin_inset Quotes erd
+\end_inset
+
+...
+\end_layout
+
+\begin_layout Standard
+— Ah! — exclamou Célia, cativada e curiosa.
+ — A história da 
+\begin_inset Quotes eld
+\end_inset
+
+Vela Curiosa"...
+\end_layout
+
+\begin_layout Chapter
+3
+\end_layout
+
+\begin_layout Standard
+Célia era uma criança séria.
+ Refletia profundamente sobre Deus, em ser boa e piedosa.
+ Sempre que recebia um prémio, desejava que isso a tornasse uma pessoa melhor.
+ Em resumo, era uma grande puritana, mas não tentava impor o seu puritanismo
+ a ninguém.
+ Por vezes, era assaltada por dúvidas de que talvez fosse mundana (uma palavra
+ profundamente misteriosa); isso acontecia sempre que Célia vestia um vestido
+ de musselina com uma faixa de cetim amarela...
+ mas, de uma maneira geral, era uma menina comportada e modesta, satisfeita
+ consigo mesma.
+ Era uma das eleitas, uma das escolhidas do Senhor.
+\end_layout
+
+\begin_layout Standard
+A família é que a preocupava.
+ Eram terríveis...
+ principalmente a mãe...
+ e se, por acaso, ela não fosse para o Céu?
+\end_layout
+
+\begin_layout Standard
+Que ideia terrível!
+\end_layout
+
+\begin_layout Standard
+As regras da santidade eram muito rígidas.
+ Não se deve jogar aos domingos...
+ nem tocar piano (a não ser para tocar hinos) e Célia preferia morrer na
+ fogueira a jogar no Dia do Senhor, embora nos outros dias esse fosse um
+ dos seus passatempos favoritos.
+\end_layout
+
+\begin_layout Standard
+Porém, o pai e a mãe jogavam croquet aos domingos.
+ Além disso, o pai tocava piano e cantava músicas como: "Ele visitou a Sra.
+ C.
+ para tomar chá, enquanto o Sr.
+ C.
+ tinha ido à cidade..."
+\end_layout
+
+\begin_layout Standard
+Isso certamente não era uma música religiosa.
+ Isso preocupava muito Célia.
+ Ela perguntava à ama o que iria acontecer, e esta, que também era muito
+ religiosa, via-se em grandes apuros.
+\end_layout
+
+\begin_layout Standard
+— Os seus pais são seus pais — respondia a ama —; o que fizeram está bem
+ feito, e não é você que vai julgá-los.
+\end_layout
+
+\begin_layout Standard
+— Mas jogar croquet aos domingos é pecado!
+\end_layout
+
+\begin_layout Standard
+— Eu sei, minha filha...
+ é desrespeitar o Dia do Senhor.
+\end_layout
+
+\begin_layout Standard
+— E então? E então?
+\end_layout
+
+\begin_layout Standard
+— Não é a menina que deve se preocupar com isso.
+ Cuide da vida!
+\end_layout
+
+\begin_layout Standard
+Quando a convidavam para jogar, ela limitava-se a abanar a cabeça.
+\end_layout
+
+\begin_layout Standard
+— Com todos os diabos...
+ exclamava o pai.
+\end_layout
+
+\begin_layout Standard
+— É por causa da ama — explicava a mãe —, a ama ensinou-lhe que é pecado.
+ Não é preciso jogar se não queres, querida — dizia a mãe, voltando-se para
+ Célia.
+\end_layout
+
+\begin_layout Standard
+Outras vezes, a mãe falava com ela com doçura.
+\end_layout
+
+\begin_layout Standard
+— Sabes, meu amor, Deus deu-nos um mundo maravilhoso e Ele quer que sejamos
+ felizes.
+ Domingo é um dia muito especial para Ele...
+ e Ele deseja que nós o aproveitemos.
+ Portanto, não devemos dar trabalho aos outros...
+ aos criados, por exemplo...
+ mas não há nada de mais em nos divertirmos...
+\end_layout
+
+\begin_layout Standard
+Apesar de amar a mãe, Célia não conseguia convencer-se do que ela dizia.
+ A verdade, quem a sabia mesmo era a ama.
+ Afinal, ela parou de se preocupar com a mãe, que já estava bem protegida
+ com um retrato de São Francisco na parede do quarto e um livro chamado
+ 
+\begin_inset Quotes eld
+\end_inset
+
+A Imitação de Cristo
+\begin_inset Quotes erd
+\end_inset
+
+ na mesa de cabeceira; portanto, Deus podia permitir-se perdoar-lhe um joguinho
+ aos domingos.
+\end_layout
+
+\begin_layout Standard
+O pai, porém, era outra história: geralmente zombava da religião.
+ Um dia, num almoço, contou uma anedota sobre um padre e um bispo.
+ Todos riram, exceto Célia, que achou a história terrível.
+\end_layout
+
+\begin_layout Standard
+Finalmente, um dia, Célia desabafou, a chorar, os seus receios à mãe.
+\end_layout
+
+\begin_layout Standard
+— Mas, minha filha, o teu pai é um homem muito bom, além de ser muito religioso.
+ Todas as noites ele ajoelha-se e reza como uma criança.
+ É uma das criaturas mais bondosas que eu conheço!
+\end_layout
+
+\begin_layout Standard
+— Mas, goza dos padres — protestou Célia — e joga aos domingos, canta canções
+ mundanas...
+ tenho tanto medo de que ele vá para o Inferno.
+\end_layout
+
+\begin_layout Standard
+— E o que tu sabes sobre o Inferno? — perguntou a mãe, um pouco irritada.
+\end_layout
+
+\begin_layout Standard
+— É para onde vão as pessoas más! — respondeu Célia.
+\end_layout
+
+\begin_layout Standard
+— Quem é que anda a assustar-te com essas coisas?
+\end_layout
+
+\begin_layout Standard
+— Não estou assustada — disse Célia, surpresa.
+ — Eu não vou para o Inferno! Vou ser sempre boa e, portanto, irei para
+ o Céu...
+ mas os seus lábios começaram a tremer — quero que o Pai vá para o Céu também...
+\end_layout
+
+\begin_layout Standard
+A mãe falou então sobre o amor de Deus e a bondade e como Deus, sendo tão
+ piedoso, nunca permitiria que as pessoas se queimassem eternamente nas
+ chamas do Inferno.
+\end_layout
+
+\begin_layout Standard
+Célia, porém, não se convenceu.
+ Ela sabia que existia um Céu e um Inferno, assim como existiam carneiros
+ e cabras.
+ Se ao menos pudesse ter certeza de que o seu pai não era uma cabra!
+\end_layout
+
+\begin_layout Standard
+Claro que existia um Céu e um Inferno! Era uma das verdades da vida, tão
+ real como um pudim de caramelo, ter que lavar as orelhas e dizer: Sim,
+ obrigada ou não, obrigada.
+\end_layout
+
+\begin_layout Standard
+Célia sonhava muito.
+ Alguns sonhos eram engraçados e estranhos sobre acontecimentos reais.
+ Outros sonhos eram particularmente agradáveis...
+ sobre lugares que ela sabia que, na vida real, eram diferentes.
+\end_layout
+
+\begin_layout Standard
+O estranho era a sensação de felicidade que sentia quando tinha esses sonhos.
+\end_layout
+
+\begin_layout Standard
+Um deles referia-se a um vale perto da estação.
+ Na realidade, a estrada de ferro corria paralela à montanha, mas no sonho
+ havia também um rio, flores nas encostas e nos bosques.
+ E ela sempre murmurava encantada:
+\end_layout
+
+\begin_layout Standard
+— Ora, veja, eu nunca soube! Sempre pensei que neste lugar houvesse uma
+ estrada de ferro.
+ No entanto, no sonho existia um maravilhoso vale verde e um riacho brilhante.
+\end_layout
+
+\begin_layout Standard
+Outro sonho era sobre os pastos verdes em continuação ao jardim, onde na
+ realidade existia uma casa de tijolos vermelhos muito feia.
+ Também eram bastante excitantes os quartos secretos na própria casa.
+ Para se chegar a eles, tinha-se que passar pela copa — e às vezes, inesperadame
+nte, eles surgiam — passando-se pelo escritório do pai.
+ Mas, estavam sempre presentes — embora pudessem ser por vezes esquecidos,
+ e ela nunca se cansasse de se espantar quando os descobria.
+\end_layout
+
+\begin_layout Standard
+Havia também um sonho assustador.
+ O Homem de cabelo branco, de uniforme azul e vermelho, com um revólver.
+ O mais impressionante eram as mãos que saíam das mangas — só que não eram
+ mãos — e sim, cotos.
+ Sempre que aparecia num sonho, Célia acordava a gritar.
+ Era a sua única saída.
+ Então percebia que estava deitada na própria cama, ao lado da ama, e que
+ tudo estava bem.
+\end_layout
+
+\begin_layout Standard
+Não havia nenhuma razão especial para o Homem Armado ser tão assustador.
+ Não parecia querer matá-la, pois o seu revólver era um símbolo e não uma
+ ameaça direta.
+ O que era apavorante era a sua face, os seus olhos azuis intensos e a maldade
+ do seu olhar.
+ Célia chegava a sentir-se enjoada de tanto medo.
+ No mundo de Célia existiam também as fantasias, enquanto estava acordada.
+ Ninguém podia imaginar ao vê-la, andando pela estrada, que ela estava,
+ na fantasia, cavalgando um magnífico palafrém (se bem que as suas ideias
+ sobre um palafrém fossem bastante vagas; para ela era uma espécie de supercaval
+o do tamanho de um elefante).
+ Enquanto andava pela estrada de tijolos vermelhos era como se estivesse
+ cruzando um caminho da montanha com um precipício ao lado.
+ Nestes casos ela poderia ser uma duquesa, uma princesa, uma aldeã ou uma
+ simples empregada.
+ Essas fantasias tornavam a vida de Célia mais interessante, além de terem
+ a vantagem de não importunar os mais velhos, que a consideravam uma menina
+ exemplar.
+\end_layout
+
+\begin_layout Standard
+
+\end_layout
+
+\end_body
+\end_document

@@ -1,0 +1,1726 @@
+#LyX 2.3 created this file. For more info see http://www.lyx.org/
+\lyxformat 544
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass extbook
+\begin_preamble
+\newcommand{\MakeAllLookDifferent}{%
+  \let\textbf\p
+  \let\textit\r
+}
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children false
+\language portuguese
+\language_package default
+\inputencoding auto
+\fontencoding global
+\font_roman "palatino" "default"
+\font_sans "helvet" "default"
+\font_typewriter "courier" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_osf false
+\font_sf_scale 95 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures false
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 0
+\use_minted 0
+\index Índice
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 3cm
+\topmargin 2cm
+\rightmargin 2cm
+\bottommargin 2cm
+\secnumdepth -2
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tracking_changes false
+\output_changes false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+Large
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Quote
+Existe no mundo dois mundos: aquele que a gente vê e o invisível.
+ Um é tão real quanto o outro, ainda que não tenha aceitação sob a faculdade
+ de apreciação dos sentidos — A Inteligência.
+ Eu deploro
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Deplorar=Lastimar; lamentar.
+\end_layout
+
+\end_inset
+
+, sem os condenar, aqueles que não creem no mundo invisível.
+\end_layout
+
+\begin_layout Standard
+\align right
+
+\series bold
+\emph on
+Alphonse de Lamartine 1790 - 1869
+\end_layout
+
+\begin_layout Standard
+A MORTE E A VIDA
+\end_layout
+
+\begin_layout Standard
+Na praia, junto ao mar, se elevava uma elegante vivenda cercada de um grande
+ jardim; as colunas brancas sustentavam os balcões e uma larga escada de
+ mármore conduzia a um vasto terraço ornado de flores e de arbustos raros
+ em vasos japoneses.
+\end_layout
+
+\begin_layout Standard
+A vista do alto do terraço era linda; dum lado, por uma larga clareira,
+ via-se o mar, tão azul quanto calmo, tão cinza quanto ameaçador, eriçado
+ de vagas espumosas; do outro, o olhar se estendia sobre a espessa verdura
+ do jardim, longas alas sombrias, enormes canteiros de flores multicoloridas
+ e fontes que jorravam nas bacias de alabastro.
+\end_layout
+
+\begin_layout Standard
+Na hora em que o sol se deita, toda natureza parece repousar e as flores
+ exalam seus mais suaves perfumes.
+\end_layout
+
+\begin_layout Standard
+A essa hora, sobre o terraço estava sentada uma Irmã de Caridade, no severo
+ costume da Ordem, tricotando um longo xale de lã.
+ Ao seu lado, numa poltrona com rodinhas, prostrada, descansava em almofadas
+ bordadas uma menina de doze anos presumíveis: o roupão de cambraia guarnecido
+ de rendas mal dissimulava sua magreza; as mãozinhas diáfanas repousavam
+ sobre a coberta de seda azul que também cobria seus pés; os longos cílios
+ projetavam sombra sobre suas faces cavadas e pálidas.
+ Ela parecia dormir e a Irmã fixava às vezes com piedade e pesar o doce
+ rosto da menina, cercado como uma auréola pelos cachos de seus espessos
+ cabelos louros.
+\end_layout
+
+\begin_layout Standard
+Dali um pouco um passo leve se aproximou, um homem vestido de preto apareceu
+ no terraço; era ainda jovem, se bem que os cabelos e a barba já se encaneciam
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Encanecer = tornar branco, pouco a pouco.
+\end_layout
+
+\end_inset
+
+; seus olhos refletiam grande bondade e profunda melancolia.
+\end_layout
+
+\begin_layout Standard
+— Então, minha Irmã, como vai nossa doentinha? — perguntou em voz baixa.
+\end_layout
+
+\begin_layout Standard
+— Está a dormir, Sr.
+ Doutor; não tenho constatado nenhuma melhora do seu estado.
+ — respondeu a Irmã de Caridade.
+\end_layout
+
+\begin_layout Standard
+O médico se inclinou, examinou a criança e se endireitou com um profundo
+ suspiro.
+\end_layout
+
+\begin_layout Standard
+— Será verdade que toda esperança está perdida? Que golpe terrível a seus
+ pobres pais! — Murmurou à religiosa.
+\end_layout
+
+\begin_layout Standard
+— Aí, minha Irmã, está tudo acabado.
+ O mais triste da nossa cega ciência é ver o mal sem poder, quase sempre,
+ descobrir-lhe a causa.
+ Veja esta criança! Está a consumir-se nas nossas mãos como a cera ao sol.
+ Por quê? Pulmões estão sadios, corpo bem constituído e ainda assim a vida
+ lhe escapa por uma fissura invisível e nem sabemos por onde ela se esvai\SpecialChar ldots
+
+ Daria um ano da minha vida para salvar a Violeta; está cercada de luxo
+ e de amor, o que torna a sua perda ainda mais dura.
+ Como exprimir a minha amargura e a minha dor quando eu velo junto ao leito
+ de agonia de um pai ou uma mãe que são arrimos
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Ato de arrimar ou arrimar-se; Apoio, encosto; Amparo, proteção.
+\end_layout
+
+\end_inset
+
+ de uma família! Da sua existência dependem os filhos pequenos que, jogados
+ no caminho da vida, sem pão nem teto, podem se tornar vagabundos ou criminosos?
+!
+\end_layout
+
+\begin_layout Standard
+— É verdade, doutor, Violeta será um anjo a mais; mas quanto acha que ela
+ ainda viverá? E seu fim, será doloroso?
+\end_layout
+
+\begin_layout Standard
+— Acho que não; ela se extinguirá como a candeia que precisa de óleo.
+ Provavelmente, em alguns dias, dormirá para não mais acordar.
+ Voltarei esta noite ou amanhã cedo; não posso a dizer a verdade à mãe,
+ mas a si e ao pai, devo preveni-los do inevitável.
+\end_layout
+
+\begin_layout Standard
+— Ainda uma questão, Sr.
+ Doutor; há já alguns dias a Violeta têm-nos suplicado que a deixemos à
+ tarde no terraço, algum tempo, para ver a lua que ela tanto ama e respirar
+ o ar fresco; ela acha-e a sofocar no seu quarto, mas, receando que se constipe,
+ temos recusado sempre.
+\end_layout
+
+\begin_layout Standard
+— Deixe-a ficar, se ela assim o deseja; nada mais a pode prejudicar e por
+ que privar duma tão inocente alegria e do ar morno e embalsamado duma soberba
+ noite de julho?
+\end_layout
+
+\begin_layout Standard
+Ambos estavam separados, cada qual de um lado, mas à borda do terraço.
+ Conversavam em voz baixa.
+ Entretanto a doentinha havia acordado e, com seu fino ouvido, acompanhou
+ cada palavra da conversação.
+ Um sombrio pavor a tinha, por assim dizer, fechado imóvel em seus travesseiros.
+\end_layout
+
+\begin_layout Standard
+Quando o médico e a Irmã que a acompanhava deixaram o terraço, ela se endireitou.
+ Juntando as mãos, com os lábios trêmulos, numa voz ansiosa: "
+\emph on
+Meu Deus! eu devo morrer\SpecialChar ldots
+ o Doutor disse\SpecialChar ldots
+ Então não é verdade que eu vou sarar;
+ vou morrer, vou deixar meus queridos pais que tanto amo, todos os nossos
+ bons servidores, meus companheiros de jogo e este lindo jardim.
+ Ah! quanto é duro! é assustador!"
+\emph default
+ Fechou os olhos outra vez e, esgotada, encostou nos travesseiros.
+\end_layout
+
+\begin_layout Standard
+Quando veio a Irmã de Caridade, Violeta se informou de onde estava sua mãe
+ e, tendo sabido que se deitara por algumas horas, esgotada, a criança repetiu
+ seu pedido de ficar no terraço.
+\end_layout
+
+\begin_layout Standard
+— O Doutor permitiu, querida; vou somente cobri-la com este lençol de seda
+ e ficará tanto tempo quanto queira.
+\end_layout
+
+\begin_layout Standard
+— Então peço-lhe que me leve até a balaustrada
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Série de balaústres(pequena coluna geralmente usada no suporte de corrimões
+ e peitoris) que formam um parapeito ou um peitoril.
+\end_layout
+
+\end_inset
+
+, para que eu veja bem o jardim, murmurou a doente.
+\end_layout
+
+\begin_layout Standard
+Algumas horas se escoaram.
+ A noite veio calma, silenciosa, embalsamada.
+ A lua subiu, inundou de luar doce e argentino a sombria verdura das árvores,
+ os feixes cintilantes dos esguichos de água e a face polida do mar; um
+ rouxinol cantou nos bosques e os perfumes embriagadores subiram dos canteiros
+ em flor.
+\end_layout
+
+\begin_layout Standard
+A Irmã de Caridade dormitava na sua poltrona, mas Violeta não dormia; os
+ seus olhos vagueavam cheios de medo e lágrimas, sobre a radiosa paisagem
+ que a rodeava.
+ "
+\emph on
+Oh! como estou desgraçada! — 
+\emph default
+murmurou ela
+\emph on
+ — os passarinhos, as flores, o mais humilde inseto, tudo vive, respira,
+ goza o sol bonito e a luz da lua, tão misteriosa e tão doce.
+ A morte odiosa virá com o seu crâneo oco e de olhos vazios e, com a sua
+ sua foice\SpecialChar ldots
+, cortará o fio de minha vida.
+ Então ficarei rígida e imóvel como a avó, e me colocarão num caixão estreito,
+ e me enterrarão num fosso escuro, sozinha, longe dos que eu amo, e uma
+ pesada pedra ficará sobre mim\SpecialChar ldots
+
+\emph default
+"
+\end_layout
+
+\begin_layout Standard
+Ela teve um calafrio e envolvendo-se com o amplo lençol de seda, baixou
+ a cabeça acabrunhada.
+ Como ela se sentia infeliz e abatida! A mãe dormia e não devia acordá-la,
+ pois a sabia muito cansada e o pai tinha partido para uma viagem indispensável
+ e só voltaria no dia seguinte.
+ Estragar o sono da Irmã ela também não queria de modo nenhum.
+\end_layout
+
+\begin_layout Standard
+Violeta suspirou, mas nesse momento seu olhar caiu sobre o jardim e ali
+ ficou cravado, fascinado por um maravilhoso espetáculo: do cálice de cada
+ flor se desprendia uma pequena sombra transparente, vestida com uma túnica
+ muito leve, que parecia tecida de pétalas de rosas, de lírios, cravos ou
+ miosótis; asas de libélulas ou de borboletas se erguiam de suas espáduas
+ e, sobre a cabeça de cada uma, brilhava uma pequena chama azul em que se
+ vislumbravam pequenos olhos acinzentados, de traços indistintos.
+\end_layout
+
+\begin_layout Standard
+Como arrastadas pelo vapor, as sombrinhas turbilhonaram em espirais fantásticas,
+ fechando e abrindo os seus círculos vaporosos, por baixo, na relva e nas
+ alamedas de areia.
+\end_layout
+
+\begin_layout Standard
+De mãos dadas dançavam alegremente ao canto do rouxinol; depois, na água
+ das bacias e na poeira diamantina dos esguichos de água, apareceram pequenas
+ ondinas vestidas de túnica de nuvem e coroadas de plantas aquáticas; elas
+ também pareciam felizes e dançavam fazendo roda ao clarão da lua.
+\end_layout
+
+\begin_layout Standard
+"
+\emph on
+Ah! como elas são alegres! É que elas não devem morrer como eu.
+ Oh! como gostaria de viver! Queridas almas das flores que tanto amo, venham
+ me salvar, me consolar!
+\emph default
+" e ela estendeu as mãozinhas diáfanas em direção aos grupos de bailarinas
+ etéreas.
+\end_layout
+
+\begin_layout Standard
+A dança parou instantaneamente - o apelo da criança tinha atingido o fino
+ ouvido das almas das flores e, como uma nuvem de flocos multicoloridos,
+ elas voaram até o terraço, cercaram Violeta, fixando-a com seus olhos brilhante
+s e alegres.
+\end_layout
+
+\begin_layout Standard
+Algumas formazinhas mais luminosas e maiores que as outras se destacaram
+ da massa e, inclinando-se à Violeta, exclamaram com espanto:
+\end_layout
+
+\begin_layout Standard
+— Uma filha da terra, uma alma humana! e ela tem medo de morrer!? Mas nós
+ todas morremos; a nossa vida é uma manhã de sol e uma noite de luar; depois
+ vem a morte para nos elevar no espaço como poeira criativa das esferas;
+ e nós não temos medo da morte; ela é tão bela, tão doce; ela transforma-nos,
+ de vida em vida, em espírito de luz que canta a glória e a bondade do Criador.
+ — Dirigindo-se a Violeta perguntaram — Então alminha humana se nunca viu
+ a morte porque tem medo dela?
+\end_layout
+
+\begin_layout Standard
+— Eu a vi apenas desenhada nos livros, ela é odiosa: é um esqueleto descarnado
+ armado de uma foice! e aqueles que ela foiça, descem para um buraco escuro,
+ selado com uma pedra pesada de sepulcro; e depois fica-se sozinho, quando
+ sopra a tempestade e o vento de inverno sacode os braços desnudados das
+ árvores\SpecialChar ldots
+
+\end_layout
+
+\begin_layout Standard
+Violeta fechou os olhos sacudida de horror.
+ As ondinas
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+São ninfa ou génio das águas na mitologia nórdica e germânica.
+\end_layout
+
+\end_inset
+
+, as libélulas, as almas das flores entreolharam-se espantadas e comentaram:
+\end_layout
+
+\begin_layout Standard
+— Nós não vemos a morte dessa maneira! convença-se.
+ Até a aurora, você nos verá morrer, pois a vida duma flor ou de uma borboleta
+ é curta, mas nós não nos queixamos; gozamos as doçuras da luz, degustamos
+ a poeira melosa dos cálices de flores, bebemos a água cristalina do orvalho.
+ Alegramos o olhar dos que nos observam; ornamos as cabeças e os domicílios
+ dos vivos assim como o túmulo dos mortos.
+ Nosso aroma acaricia o odor dos homens.
+ Concentramos em nós o mistério da criação e as possantes forças curativas.
+ Os homens passam ao nosso lado, ignorantes e cegos e matam-nos sem necessidade!
+ Não importa! Nós cumprimos a nossa parte na obra comum que Deus nos designou
+ e partimos felizes para continuar a grande viagem.
+\end_layout
+
+\begin_layout Standard
+Um vultinho sorridente, com grandes asas de libélula se aproximou então
+ e disse:
+\end_layout
+
+\begin_layout Standard
+— A morte, tal como acaba de descrever, só aparece aos homens materialistas
+ que amam mais a escravatura do corpo do que a liberdade do espírito e creem
+ que depois da morte física nada lhes resta.
+ E por isso ela lhes aparece na feiura da velhice ou na decrepitude, por
+ levar o pecador ao julgamento e à expiação.
+ O crânio oco diz respeito ao egoísmo que ali reina e nos olhos vazios jamais
+ habitou um espírito belo e amante do próximo.
+ A verdadeira morte é tão bela que somente o homem do mau desejo e materialista
+ a pode temer criando uma Morte à sua própria imagem.
+\end_layout
+
+\begin_layout Standard
+Violeta se sentiu tranquilizada; a calma e a esperança renasceram no seu
+ espírito e ela contemplava, com reconhecimento, os seus amigos aéreos que
+ não a deixavam; eles se apertavam ao redor dela, agrupando-se sobre seus
+ joelhos, sobre o espaldar e sobre o braço da poltrona, e, como desafio,
+ eles lhe contavam sobre as maravilhas das Esferas, onde, mudados em átomos
+ luminosos, eles turbilhonavam, cooperando na grande obra da criação.
+\end_layout
+
+\begin_layout Standard
+— E eu não poderia ali trabalhar também? Perguntou Violeta com animação.
+\end_layout
+
+\begin_layout Standard
+— Oh! Certamente! e muito mais que nós, pois é uma alma humana!
+\end_layout
+
+\begin_layout Standard
+— Olhem minhas irmãs, — disse subitamente uma libélula, — lá no horizonte,
+ uma linha clara anuncia a aurora, e vejam esta grande sombra\SpecialChar ldots
+é a amiga Morte
+ que avança para nos levar a outras Esferas.
+\end_layout
+
+\begin_layout Standard
+Estremecendo de emoção, Violeta fixou essa Morte que lhe inspirava tanto
+ horror e que talvez viesse à procura de si mesma.
+\end_layout
+
+\begin_layout Standard
+Das profundezas do horizonte emergia uma gigantesca figura humana, vestida
+ num vasto manto tecido de sombra e de luz; o seu rosto pálido era grave
+ e doce, os seus olhos irradiavam quietude e repouso.
+ Sobre a sua testa, sóis formavam um diadema; dispersados entre os seus
+ longos cabelos soltos, cintilavam estrelas infinitas, parecendo cascatas
+ luminosas.
+ Os mundos não dependem dessa possante soberana que atravessa as sete Esferas,
+ tocando com seu sopro poderoso os homens e as coisas, percorrendo infatigavelme
+nte o universo infinito para o transformar? Nada lhe resiste! Ela entra
+ em tudo, Ela atinge a tudo que respira!
+\end_layout
+
+\begin_layout Standard
+Calma e grave em sua força e majestade, a Morte estacou diante das almas
+ que pululavam ao derredor de Violeta e estas contemplavam a soberana com
+ admiração e respeito.
+ A soberana Morte se inclinou a elas, entreabrindo as vastas dobras de seu
+ manto, e, como flocos de nuvens, todas ali foram tragadas, enquanto que
+ seus corpos diáfanos se apagavam, e não restou deles mais que pequena flama
+ que havia brilhado sobre suas frontes, essência divina e imortal, destinada
+ a progredir e a atingir os cumes da perfeição.
+\end_layout
+
+\begin_layout Standard
+Agora o olhar profundo da Rainha das Sombras se fixou em Violeta, pálida
+ e trémula.
+\end_layout
+
+\begin_layout Standard
+— Você tem medo de mim, pequena alma humana, — disse ela numa voz suave
+ e harmoniosa; — por quê? Não sou eu o repouso e a libertação? Veja como
+ sofre, privada, pela doença, de todas as alegrias próprias da sua idade;
+ você não quer vir aos meus braços e ali dormir um sono reconfortante e
+ profundo?
+\end_layout
+
+\begin_layout Standard
+A menina a olhou, dividida entre a admiração e o pavor; os seus olhos pousaram
+ um momento sobre os objetos conhecidos e amados que a cercavam; depois,
+ subitamente, ela estendeu as mãos juntas à aparição, dizendo num tom suplicante
+:
+\end_layout
+
+\begin_layout Standard
+— A Senhora é bonita, mas afinal a Vida ainda é mais bonita; ó Morte! Seja
+ misericordiosa e clemente! Deixe-me viver!
+\end_layout
+
+\begin_layout Standard
+Um sorriso enigmático surgiu nos lábios da Morte.
+ Ao fim de um instante, ela respondeu:
+\end_layout
+
+\begin_layout Standard
+— Ao seu corpo, consumido pela doença, resta-lhe pequena réstia da seiva
+ vital e não mais pode servir, mas posso conceder que viva noutro corpo.
+ Está a ver, na borda do repuxo, aquela bela ondina que respira tão penosamente?
+ Está à espera dum raio de sol para expirar.
+ Quer entrar no seu corpo e viver longo tempo nas profundezas do lago, ou
+ no mar, ou no fundo da fonte, aquela que, como avalanche, desce a montanha?
+ Você vai viver e sentir, com a sua alma humana, as alegrias e as misérias
+ da terra.
+ Vai poder ver os seus pais, mas será privada do amor, porque será uma ondina
+ e não passará sobre a terra senão às horas do dia.
+ Quando o sol se deitar, volta para as ondas, até que o primeiro raio do
+ astro do dia volte.
+ Mas devo ainda preveni-la doutra coisa: Se escolher a Vida, eu não a virei
+ procurar senão como uma libertadora, pois não gosto dos que não reconhecem
+ o grande benefício que lhes concedo, dos que lutam contra mim obstinadamente,
+ que preferem sofrer, ficar estropiados, agonizar lentamente, decrépitos
+ e horrorosos, aconchando-se à Vida, esta inimiga tenaz do homem, pedindo-lhe
+ uma trégua, e evitando-me – EU – que lhe dou a independência, a vitória
+ sobre a matéria; que dou à alma prisioneira as asas possantes que a levam
+ até ao infinito, que do escravo faço um senhor do Espaço Sem Limites! E
+ agora escolha: a Morte ou a Vida?
+\end_layout
+
+\begin_layout Standard
+— Escolho a Vida! Murmurou Violeta.
+\end_layout
+
+\begin_layout Standard
+— Seja; vou então chamar meu competidor: que ele lhe apresente o golpe envenenad
+o que lhe parece tão doce e desejável!
+\end_layout
+
+\begin_layout Standard
+Nesse momento um raio purpurino jorrou da terra e se transformou num adolescente
+ de beleza viril.
+ Membros robustos palpitavam, os seus olhos lançavam chispas vigorosas,
+ das suas narinas escapavam um sopro possante que coloria de púrpura tudo
+ o que atingisse; os seus músculos pareciam de ferro, o corpo flexível,
+ mas como se fosse de aço, do seu peito a força exuberante fervia bramindo
+ como lava na cratera do vulcão, exalando em todas as direções torrentes
+ de luz e calor.
+\end_layout
+
+\begin_layout Standard
+Violeta sentiu uma onda de fogo percorrer seu corpo friorento e esgotado
+ e se refez, aspirando a plenos pulmões o ar fresco e acre da manhã.
+\end_layout
+
+\begin_layout Standard
+— Eis o dispensador da vida, que percorre as veias dos seres e ao qual todos
+ se agarram em desespero, — disse a Morte, designando o adolescente que
+ avançava entre ela e a menina.
+ — Soberano autocrata
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Soberano absoluto; independente.
+\end_layout
+
+\end_inset
+
+ da terra, é acolhido com alegria onde quer que passe; semeia flores sob
+ seus pés, e onde chega um ser vivo é aceite como dom precioso e se o agradece
+ bem alto! Veja, em tudo o que pisa surge luxuriante vegetação.
+ Seu hálito anima a poeira, colore as flores, cria as humanidades que eu
+ engulo; mas ele recua diante de mim e me odeia, pois.
+ Armados de um poder igual, lutamos, eu temida e não reconhecida, pois não
+ posso agradar, e ele adorado, desde o primeiro dia da Criação.
+ E os cegos não veem o quanto ele trai! Sob o seu manto furta-cor
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Cor que se modifica conforme a luz projetada.
+\end_layout
+
+\end_inset
+
+ ele oculta os germens de todos os vícios, todos os desejos que dilaceram
+ a alma humana.
+ Onde passa, cria necessidades e lutas inevitáveis para satisfazer aos homens;
+ e é para pôr fim ao exagero da avidez e do egoísmo que intervenho.
+ De resto, você vai experimentar, pois escolheu a Vida\SpecialChar ldots
+
+\end_layout
+
+\begin_layout Standard
+O adolescente se inclinou sobre Violeta, sorrindo e, com a mão nervosa,
+ arrancou-lhe o coração.
+ Este, entre os seus dedos, transformou-se em fumo que ele arremessou, qual
+ flecha, ao corpo da Ondina, sobre o qual se debruçou, inundando-a de um
+ eflúvio vivificante.
+\end_layout
+
+\begin_layout Standard
+As faces vividas da filha das águas se coloriram dum tom róseo; um suspiro
+ elevou seu tórax e seus olhos esverdeados se abriram, animando-se de alegria
+ e gratidão.
+\end_layout
+
+\begin_layout Standard
+— Vive, então, criança cega, e adeus por longo tempo! — disse a Morte —
+ Até que você me persiga, me barre o caminho, me suplique de a despir do
+ dom funesto da existência.
+ Para me apreciar como mereço pequena alma humana, viva\SpecialChar ldots
+até à saciedade!
+\end_layout
+
+\begin_layout Standard
+Ela se elevou lentamente nos ares e desapareceu, enquanto a Vida reentrava
+ na terra para reaparecer sob todas as formas da Criação, desde a nascente
+ cristalina que abre o caminho através da rocha, à folha verdejante, à flor
+ odorante, à seiva que sobe na árvore, até o homem que acorda do sono da
+ noite, armado de novas forças.
+\end_layout
+
+\begin_layout Standard
+Sob o sopro poderoso da Vida, Violeta dormiu um sono reparador; as vagas,
+ no seu novo berço, tinha-na carregado docemente a uma gruta sombreada e
+ lá, sobre um banco de musgo, ela repousou das fadigas e emoções sofridas.
+\end_layout
+
+\begin_layout Standard
+Quando acordou, sentiu uma brisa leve a balançar sobre as ondas.
+ Claridade azulada baixou sobre ela e, com uma rapidez vertiginosa, submergiu
+ para o fundo do abismo que se fez transparente e iluminado de uma luz fosforesc
+ente.
+\end_layout
+
+\begin_layout Standard
+Por fim os seus pés tocaram a terra e ela viu, com espanto, uma planície
+ imensa coberta de areia tão fina e brilhante que parecia ouro em pó.
+ Ao seu redor se estendia um jardim pontilhado de pequenos bosques de coral
+ rosa; flores aquáticas gigantescas e estranhas substituíam ali as árvores;
+ e nas alas desse jardim, nas grutas decoradas de pedrinhas e conchas, brincavam
+ golfinhos; peixes de ouro passeavam com crustáceos, caranguejos enormes
+ e outros habitantes do mar.
+\end_layout
+
+\begin_layout Standard
+Violeta andava e examinava tudo curiosamente, quando, na volta de uma ala,
+ encontrou a entrada de um palácio de cristal duma riqueza mágica;as colunas
+ eram de âmbar, os móveis de nácar
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Madrepérola
+\end_layout
+
+\end_inset
+
+.
+ Por toda a parte se viam suspensas guirlandas e lírios de água com franjas
+ de pérolas; em vasos maravilhosos desabrochavam bouquet de flores azuis
+ cujo cálice era uma chama.
+\end_layout
+
+\begin_layout Standard
+Uma multidão numerosa circulava no palácio; a maior parte se dirigia a uma
+ sala imensa, no fundo da qual, sobre um trono de rubis, se assentava um
+ velho majestoso, vestido com uma couraça de escamas de peixe e manto púrpura.
+ Uma coroa dentada cingia sua cabeça; na mão, um cetro de três pontas.
+ Ao seu lado estava sentada uma bela mulher com ar altaneiro; sobre o seu
+ penteado, uma coroa terminava em ponta, a enfeitava uma guirlanda de flores.
+ Na sala e ao redor de seu trono se agrupavam ondinas de todas as idades;
+ vestiam túnicas transparentes e usavam coroas de nenúfar nos seus cabelos
+ soltos.
+ Entre elas, se viam homens jovens de tez pálida e olhos tristes: eram marinheir
+os afogados no mar, capitães de navios, assim como príncipes e guerreiros
+ que haviam perecido durante tempestades, ou simplesmente estavam encadeados
+ por malefício ao fundo do mar.
+\end_layout
+
+\begin_layout Standard
+O Rei e a Rainha protegiam os seus heróis que deviam desposar as ondinas;
+ eles os cercavam dum luxo real dando-lhes por esposas as mais belas filhas
+ das águas, mas os príncipes, heróis e mesmo os simples marinheiros tinham
+ saudade da terra, aspiravam aos raios do sol, ao amor terrestre; a uma
+ vida cheia de perigos e aventuras.
+ Prefeririam uma existência movimentada à vida preguiçosa e eterna do fundo
+ do mar, com seus banquetes intermináveis, suas iguarias requintadas, mas
+ também a monotonia desesperante.
+\end_layout
+
+\begin_layout Standard
+Quando Violeta entrou, todos os olhares se fixaram nela com admiração e
+ o Rei exclamou:
+\end_layout
+
+\begin_layout Standard
+— Ah! eis enfim a mais bela das nossas ondinas e a mais cara de nossas jovenzinh
+as.
+\end_layout
+
+\begin_layout Standard
+Violeta estava verdadeiramente maravilhosa; seus grandes olhos esverdeados
+ pareciam refletir o mar em repouso, sua pele era branca e rosada, seus
+ cabelos da cor do âmbar.
+ A sua veste linda ressaltava sua beleza.
+\end_layout
+
+\begin_layout Standard
+Um corpete feito de escamas de peixe, de ouro, desenhava seu talhe fino,
+ a saia e as mangas eram de gaze prateada, as mais belas pérolas do reino
+ subterrâneo enfeitavam seu pescoço; sobre a cabeça trazia uma guirlanda
+ de lírios de água, cujos cálices eram chamas que revestiam sua cabeça quando,
+ à noite, as ondinas subiam à superfície do mar: o clarão fosforescente
+ de suas guirlandas as iluminavam como uma auréola e se mesclava às ondas
+ em reflexos fantásticos.
+\end_layout
+
+\begin_layout Standard
+Quando ela se aproximou do trono, o Rei e a Rainha lhe estenderam os braços,
+ mas quase imediatamente lançaram um grito de espanto:
+\end_layout
+
+\begin_layout Standard
+— Esta não é Pérola, a nossa filhinha! — exclamou a Rainha Nesses olhos
+ brilham uma alma humana.
+\end_layout
+
+\begin_layout Standard
+— Quem é você, estrangeira, e como entrou no corpo de nossa filhinha? ajuntou
+ o Rei.
+\end_layout
+
+\begin_layout Standard
+Antes que Pérola pudesse responder, a poeira de ouro que formava o chão
+ da sala se agitou, inchando-se.
+ Um vento muito quente atravessou todo o palácio, surgiu da terra o belo
+ adolescente que ela já havia visto, a Vida.
+ 
+\end_layout
+
+\begin_layout Standard
+— Rei e Rainha do Abismo, — disse ele, — fui eu quem animou o corpo da vossa
+ sua filha: ela amava um homem da terra, queria morrer para ter uma alma
+ imortal e um corpo mortal; não queria ser condenada a uma vida interminável
+ e vazia no fundo do oceano.
+ Esta aqui, Violeta, filha do rico senhor que mora na Vila Branca, à borda
+ do mar, não quis morrer e, para viver, viver o mais longo tempo possível,
+ renunciou à sua alma imortal.
+ Recebam-na então como um membro da vossa grande família; de noite ela viverá
+ aqui, no fundo do mar, mas de dia subirá à terra para consolar seus pais.
+\end_layout
+
+\begin_layout Standard
+— Mas Pérola era noiva do Príncipe Bohemond, que está sempre triste; que
+ faremos agora? — disse a Rainha solícita.
+\end_layout
+
+\begin_layout Standard
+— Casaremos Violeta com o Príncipe, eis tudo, respondeu a Vida com um sorriso,
+ desaparecendo na poeira de ouro enquanto se extinguia o raio avermelhado
+ que havia enchido de luz e calor o palácio subterrâneo.
+\end_layout
+
+\begin_layout Standard
+Um estranho e penoso sentimento se apoderou de Violeta; qualquer coisa como
+ saudade por ter aceitado a troca; depois, que significava ter renunciado
+ à sua alma imortal? Toda alma, mesmo aquela de uma flor, não era eterna?
+ como se alguém houvesse escutado seu pensamento, uma velha ondina se inclinou
+ para ela e murmurou: "
+\emph on
+O progresso só se atinge pela alternativa da vida e da morte.
+ É uma necessidade da existência da alma imortal; aquele que voluntariamente
+ se condena a ficar estacionário, renuncia ao mais belo atributo de sua
+ essência divina
+\emph default
+".
+\end_layout
+
+\begin_layout Standard
+Violeta empalideceu, mas não teve tempo de pensar muito, pois o Rei do Mar
+ acabava de chamar o Príncipe Bohemond que sonhava numa grande gruta.
+ Ficaram solenemente noivos, passando um ao dedo do outro um maciço anel
+ de ouro.
+\end_layout
+
+\begin_layout Standard
+O Príncipe Bohemond era maravilhosamente bonito, cabelos negros como ébano,
+ olhos azuis profundos, mas morna tristeza morava no seu íntimo, e o olhar
+ que lançou sobre Violeta era frio e indiferente.
+\end_layout
+
+\begin_layout Standard
+O coração da Ondina se fechou, mas o Príncipe se agradou dela.
+ Ela começou a amá-lo; apesar disso, rogou aos soberanos retardar um pouco
+ os esponsais, a fim de que pudesse habituar-se à vida aquática, o que eles
+ concordaram.
+ Os pregoeiros anunciaram a todo o reino submarino o casamento do Príncipe
+ Bohemond e da Princesa Pérola.
+\end_layout
+
+\begin_layout Standard
+Como na superfície das águas fazia um belo dia, Pérola quis retornar à terra
+ para consolar seus pais, que certamente estavam muito tristes.
+\end_layout
+
+\begin_layout Standard
+Ela subiu rapidamente à praia, secou as gotinhas de água que perolavam suas
+ vestes e foi para o jardim; atravessou a correr as alas onde, no dia anterior,
+ havia admirado a luxuriante verdura dos bosques de rosas odorantes, e subiu
+ ao terraço.
+ Em toda parte reinava o silêncio da morte.
+ Aproximando-se do grande salão, sentiu forte odor de incenso e ruído de
+ soluços abafados chegaram a seus ouvidos.
+ Calada, trémula, ela parou à entrada e o seu olhar chegou ao catafalco
+ enfeitado no meio do salão: estendida sobre as almofadas de cetim branco,
+ repousava o corpo que, ainda na véspera, sua alma animava.
+ Haviam-no vestido de branco e pousado entre suas pequenas mãos transparentes
+ como cera uma cruz dourada.
+ Sobre o corpo, como sobre o catafalco, um amontoado de flores, formando
+ uma mortalha odorante.
+ Nos degraus, vestida de luto, de cabeça comprimida contra as dobras da
+ roupa da morta, estava ajoelhada a sua mãe, que chorava amargamente .
+ Aniquilada pela perda da única filhinha, ela queria ficar com a filhinhoa
+ querida até o fim - o enterro.
+\end_layout
+
+\begin_layout Standard
+Se as ondinas pudessem chorar, Pérola o teria feito nesse momento, tanto
+ se apiedou da sua mãe, mas quase no mesmo instante um eflúvio de alegria
+ inundou seu coração, pois era possível secar as lágrimas de seus pais.
+ Lançando-se à sua mãe, lhe enlaçou o pescoço e murmurou:
+\end_layout
+
+\begin_layout Standard
+— Mamãe querida, não chore mais; eu não morri!
+\end_layout
+
+\begin_layout Standard
+A senhora, espantada, aprumou-se e fixou a bela criança que apesar de não
+ ter os traços da sua querida filhinha, tinha a voz da criança adorada.
+ O olhar era o mesmo e, esquecendo as diferenças, apertou Pérola contra
+ seu peito.
+\end_layout
+
+\begin_layout Standard
+— A sua cara me é desconhecida, mas reconheço a sua alma, filha adorada,
+ e já que você me é devolvida, que me importa o resto!
+\end_layout
+
+\begin_layout Standard
+— Explico tudo, mamãe querida, murmurou Pérola ajoelhando-se perto dela.
+ Tive tanto medo de a perder, de morrer.
+ Quando à noite vi a Morte, supliquei a ela me poupar.
+ Ela me reprovou de lhe fugir, mas acolheu favoravelmente meu pedido\SpecialChar ldots
+O meu
+ corpo, esgotado pela doença, já não me podia servir, então ela transportou
+ o meu espírito ao, corpo de uma ondina.
+ Já estive no fundo do mar e fizeram-me noiva de um belo Príncipe que se
+ afogou no ano passado; à noite eu devo viver no fundo do mar, mas durante
+ o dia posso ficar perto de si e do paizinho.
+ Vocês se habituarão a mim, espero, e esquecerão este corpo morto que jaz
+ aqui inerte.
+\end_layout
+
+\begin_layout Standard
+— Sim, filhinha, sinto-me consolada e feliz agora.
+ Que importa a veste usada, se me você me foi devolvida?
+\end_layout
+
+\begin_layout Standard
+Contentes, abraçadas uma à outra, conversaram, e quando se reuniram as pessoas
+ do castelo para a missa de morte, viram com estupefação que as lágrimas
+ de sua senhora estancaram, que indizível felicidade iluminava seus traços
+ fatigados e, indiferente à morta, só tinha olhos para a estrangeira que
+ ela enlaçava pela cintura.
+ Mas quem poderia ser aquela bela mocinha de cabelos dourados, com tez transpare
+nte e olhos tão verdes como os de uma ondina? Perguntava-se toda gente com
+ curiosidade.
+\end_layout
+
+\begin_layout Standard
+Quando a missa fúnebre acabou, Pérola e a sua mãe retiraram-se para o antigo
+ quarto de Violeta e a castelã lhe disse:
+\end_layout
+
+\begin_layout Standard
+— Você está de novo em casa e será nossa filha como sempre.
+ Oh! Como o seu pai ficará contente!
+\end_layout
+
+\begin_layout Standard
+Pérola a beijou, mas vendo a sua fadiga, suplicou-lhe para repousar até
+ a chegada do velho Conde, seu pai.
+\end_layout
+
+\begin_layout Standard
+Sozinha, Pérola se sentou no parapeito da janela e olhou o mar, que agora
+ era seu lar; então pegou a harpa que Violeta aprendia a tocar e deixou
+ seus dedos correrem pelas cordas.
+ Constatou, com surpresa, que possuía um saber insuspeitado.
+ Pegou na harpa, desceu ao terraço, e pôs-se a tocar.
+ Sob seus dedos brotaram sons poderosos, formando melodias desconhecidas,
+ mas de um encanto fascinante; acreditar-se-ia ouvir doces murmúrios duma
+ fonte, o rugir duma tempestade, o ruído de vagas que se quebravam nos recifes
+ da costa, ou mesmo um canto suave, subtil e misterioso como a voz das sereias.
+\end_layout
+
+\begin_layout Standard
+À medida que tocava, todos os servidores do castelo, a Irmã de Caridade,
+ o frade que deveria proceder à inumação, um velho parente doente, todos
+ se reuniram no terraço para ouvir aquele tanger maravilhoso.
+ Pérola compreendeu então que não mais pertencia à humanidade terrestre,
+ que nela vibrava e palpitava um mundo novo e desconhecido.
+\end_layout
+
+\begin_layout Standard
+Absorvidos pelas nuances e pelo seu canto, ninguém notou que um navio, trazendo
+ velas negras, tinha abordado e que o velho Conde desceu, vestido de luto,
+ pois ainda não sabia das novas notícias sobre sua morta.
+ O seu coração estava amargurado pois a filha era toda a sua alegria deste
+ mundo.
+\end_layout
+
+\begin_layout Standard
+Foi diretamente à sala grande, espantado que as dependências todas estivessem
+ vazias e se perguntava quem ousava tocar e cantar numa casa de luto! Mas,
+ à vista do catafalco, esqueceu isso e, com os olhos inundados de lágrimas,
+ se ajoelhou abraçando o corpo da filha.
+ Subitamente sentiu que alguém o enlaçava e, erguendo a cabeça, viu sua
+ esposa que, radiante, o beijou, murmurando em seu ouvido:
+\end_layout
+
+\begin_layout Standard
+— Não chore mais, meu marido, nossa Violeta adorada não está morta, vou
+ levá-lo até ela.
+\end_layout
+
+\begin_layout Standard
+O Conde a escutava espantado, pensando que a dor a havia perturbado, mas,
+ não querendo contrariá-la, seguiu-a até o quarto da sua filha, onde Pérola
+ acabava de voltar e retomava o eu canto.
+ O velho senhor queria orar e se recolher ao quarto da desfalecida, mas
+ ouvindo o canto maravilhoso, se sentiu aliviado e sua dor amarga se acalmou.
+\end_layout
+
+\begin_layout Standard
+— Quem toca e canta assim? perguntou.
+\end_layout
+
+\begin_layout Standard
+— É nossa filha querida, respondeu a Condessa radiante.
+\end_layout
+
+\begin_layout Standard
+Quando eles entraram, Pérola jogou a harpa e se precipitou aos braços do
+ pai.
+\end_layout
+
+\begin_layout Standard
+— Você não me reconheceria\SpecialChar ldots
+ mas sou sua Violeta!
+\end_layout
+
+\begin_layout Standard
+O Conde estremeceu, pois o timbre carinhoso era mesmo o da sua filha e aquele
+ olhar era precisamente o dela.
+ Embriagado de felicidade esqueceu a morta deitada lá embaixo, sobre o catafalco.
+ Aquilo era apenas um corpo morto destinado à destruição.
+ A parte viva, o espírito adorado da filhinha lhe fora devolvido.
+\end_layout
+
+\begin_layout Standard
+Quando as exitaçṍes da alegria se acalmaram, o Conde e a Condessa decidiram
+ estabelecer-se no castelo pelo resto das suas vidas.
+ Determinaram também apresentar imediatamente a ondina como sua filha adotiva
+ e herdeira.
+\end_layout
+
+\begin_layout Standard
+Desceram ao salão e, quando o som do sino reuniu a todos, o Conde disse
+ solenemente:
+\end_layout
+
+\begin_layout Standard
+— Deus teve piedade de nós e nos enviou esta bela menina órfã de pai e mãe,
+ e cujos olhos e voz nos lembram nossa filha morta.
+\end_layout
+
+\begin_layout Standard
+Nós a adotamos como filha e será herdeira de todos os nossos bens; devem
+ amá-la e a obedecer como à nossa querida Violeta, pois ela é boa e linda
+ como a nossa filha.
+\end_layout
+
+\begin_layout Standard
+Todos prometeram amar e honrar a nova filha do bom patrão, maravilhando-se
+ que ela tivesse a voz e o olhar da patroazinha falecida e, como eram velhos
+ e fiéis servidores, se alegraram que os pais tivessem encontrado consolo.
+\end_layout
+
+\begin_layout Standard
+Sepultaram com pompa o corpo de Violeta, à borda do mar, onde se construiu
+ um belo monumento que se via à distância.
+\end_layout
+
+\begin_layout Standard
+Pérola vinha a cada manhã, assim que o sol saía, e passava o dia com eles.
+ Cantava-lhes as mais belas melodias do abismo submarino, ensinadas pelas
+ ondinas e sereias que, ao clarão da lua, as cantavam sobre as ondas; mas
+ nada a podia reter quando, na abóbada do céu, apareciam as primeiras estrelas.
+ Uma brisa estranha e poderosa parecia inchar as suas finas túnicas, ela
+ parecia fundir entre os braços dos pais e, como um vapor muito leve, desapareci
+a nas vagas.
+\end_layout
+
+\begin_layout Standard
+Durante esse tempo, no reino submarino, os habitantes ocupavam-se ativamente
+ na preparação do casamento de Pérola com Bohemond; mas a bela ondina estava
+ triste, pois o seu noivo, que ela adorava, permanecia frio e indiferente.
+ Um dia ele disse-lhe:
+\end_layout
+
+\begin_layout Standard
+— Você é a mais linda jovem deste oceano, Pérola, e certamente eu a amaria
+ de todo o meu coração se, sobre a terra não tivesse deixado uma noiva,
+ a Princesa Rosalinda, a quem jurei amor e fidelidade por toda a eternidade
+ e não posso faltar à minha palavra.
+ Sem dúvida que devo obedecer ao Rei que ordena o nosso casamento, mas compreend
+a que não a posso amar, e o que mais me desespera é que a minha pobre noiva
+ ignora que eu me conservo fiel; e há mais: soube por um de seus servidores,
+ afogado recentemente, que o seu pai quer força-la a casar-se com o cavaleiro
+ Tancredo.
+ Príncipe estimável e digno de sua afeição, mas que ela também não o pode
+ amar, pois o seu coração ainda está comigo.
+\end_layout
+
+\begin_layout Standard
+A pobre Pérola sentiu dor amarga, mas sua bondade natural lhe inspirou compaixão
+ por Bohemond e lhe respondeu:
+\end_layout
+
+\begin_layout Standard
+— Você não pode andar sobre a terra, mas eu posso.
+ Se me disser onde vive Rosalinda, irei encontrá-la e contar-lhe-ei o quanto
+ você a ama.
+\end_layout
+
+\begin_layout Standard
+— Oh! quanto você é boa e quanto Rosalinda seria feliz! exclamou o Príncipe
+ reconhecido.
+ Se você ainda quiser ser mais agradável, leve a minha 
+\emph on
+écharpe 
+\emph default
+que ela bordou, o meu anel e este buquet de flores aquáticas, que lhe envio
+ do fundo do mar.
+ Amanhã, ao amanhecer, eu a conduzirei aonde vive a minha adorada noiva.
+\end_layout
+
+\begin_layout Standard
+No dia seguinte, quando os primeiros raios do sol douraram o horizonte,
+ Pérola e o Príncipe se puseram a caminho, pois o percurso era bastante
+ longo.
+ Era preciso atravessar toda a largura do oceano e o astro do dia havia
+ passado do seu zénite quando Bohemond lhe mostrou uma costa elevada e,
+ sobre uma rocha que avançava para o mar, um soberbo castelo rodeado de
+ altas torres e uma grande escada de mármore, cujos últimos degraus eram
+ banhados pela água.
+ Essa escada conduzia a uma galeria com colunas e por todos os lados se
+ viam bandeirolas e guirlandas de flores.
+\end_layout
+
+\begin_layout Standard
+— E aqui o castelo.
+ Está ornado, porque hoje celebram os esponsais de minha pobre Rosalinda,
+ disse tristemente o Príncipe.
+ Oh! se eu ao menos pudesse vê-la\SpecialChar ldots
+
+\end_layout
+
+\begin_layout Standard
+Pérola não respondeu.
+ Pegou o anel, a écharpe e o buquet e subiu os degraus.
+ Na galeria, encontrou um pajem e lhe perguntou onde encontraria Rosalinda.
+\end_layout
+
+\begin_layout Standard
+— Sua Alteza ainda não deixou seus aposentos, mas vou conduzi-la até sua
+ porta, respondeu o pajem.
+\end_layout
+
+\begin_layout Standard
+Na antecâmara de Rosalinda, uma dama de companhia apareceu; examinando Pérola
+ com desconfiança, disse que a Princesa estava no oratório.
+ Sem se perturbar, a ondina declarou que era amiga de Rosalinda e lhe trazia
+ notícias importantes e, sem esperar resposta, dirigiu-se ao oratório, onde
+ entrou.
+\end_layout
+
+\begin_layout Standard
+A Princesa estava ajoelhada no genuflexório e orava com fervor.
+\end_layout
+
+\begin_layout Standard
+Estava vestida com a roupa do casamento em tecido prateado e usava a coroa
+ dos esponsais sobre seus cabelos pretos; longo véu de gaze a envolvia como
+ uma nuvem.
+ O coração de Pérola se crispou dolorosamente à vista da bela rival, mas,
+ como seu amor por Bohemond era puro e despido de egoísmo, ela pensou em
+ primeiro dar-lhes alegrias e, tocando sua espádua, disse:
+\end_layout
+
+\begin_layout Standard
+— Bela Rosalinda, console-se! Trago notícias de seu noivo.
+\end_layout
+
+\begin_layout Standard
+Rosalinda se endireitou bruscamente e fixou a graciosa ondina com surpresa
+ e admiração:
+\end_layout
+
+\begin_layout Standard
+— Meu noivo está morto! O que você pode dizer dele, bela menina?
+\end_layout
+
+\begin_layout Standard
+— O Príncipe Bohemond mora no fundo do oceano e, como prova de que sou sua
+ mensageira, lhe trago o anel, a écharpe e este buquet.
+ Ele a ama e permanece fiel à palavra dada.
+\end_layout
+
+\begin_layout Standard
+— Como você me faz feliz e agradecida! — Exclamou Rosalinda, beijando o
+ anel e as flores.
+ — Mas, diga-me, quem é você e por que não pode Bohemond vir pessoalmente?
+\end_layout
+
+\begin_layout Standard
+— Ele não pode se aproximar da terra, onde vivem os homens.
+ Eu posso: sou uma ondina, venho do fundo do oceano, onde moro.
+ Para lá tenho de voltar quando as primeiras estrelas surgirem no céu.
+ Se você for ao terraço, verá, ao longe, Bohemond oscilando sobre as águas
+ à minha espera.
+\end_layout
+
+\begin_layout Standard
+— Certamente irei! —disse a Princesa contentíssima.
+ Depois convidou Pérola a sentar-se e conversaram.
+\end_layout
+
+\begin_layout Standard
+Rosalinda contou que era imensamente infeliz por ser obrigada a se casar
+ com o Príncipe Tancredo.
+ Pensou até em ser freira para evitar esse casamento, mas o seu pai não
+ aceitou e as núpcias seriam celebradas assim que a noite caísse.
+\end_layout
+
+\begin_layout Standard
+Ficou pensativa por longos minutos e por fim exclamou:
+\end_layout
+
+\begin_layout Standard
+— Tenho uma idéia que poderá arranjar tudo.
+ Antes de pô-la em execução, devo somente rezar a Deus.
+\end_layout
+
+\begin_layout Standard
+Ela se ajoelhou e rezou.
+ Nesse momento Pérola, levantando inopinadamente os olhos, percebeu a alta
+ figura da Morte, de pé junto a um nicho.
+ Os seus grandes olhos sombrios e serenos fixaram a princeza com doçura,
+ a sua mão levantada parecia bendizê-la.
+\end_layout
+
+\begin_layout Standard
+A ondina sentiu uma estranha angústia.
+ Era possível que Rosalinda, tão jovem, tão cheia de vida, fosse condenada
+ a morrer? Ela também pareceu ver a temível visitante, mas longe de a odiar,
+ estendeu-lhe os braços, a sorrir.
+\end_layout
+
+\begin_layout Standard
+A noite veio.
+ Lampiões e tochas se acenderam, desenhando em linhas de fogo, sob o céu
+ sombrio, os contornos imponentes das torres e muralhas do castelo.
+ Sob a galeria e sobre a balaustrada da escada se acendeu o alcatrão nos
+ grandes vasos de bronze.
+ A capela se clareou com mil velas e, perto do altar, chegou um padre venerável,
+ juntamente com o noivo.
+\end_layout
+
+\begin_layout Standard
+Esperando os sinos soarem, Rosalinda se levantou eletrizada.
+\end_layout
+
+\begin_layout Standard
+— Chegou a hora! Meu pai virá buscar-me.
+ Mas, enquanto isso, quero ver Bohemond!
+\end_layout
+
+\begin_layout Standard
+Ela atravessou os cómodos em correria, assim como as salas e galerias contíguas,
+ e lançou-se pela escadaria.
+\end_layout
+
+\begin_layout Standard
+— Olha, lá está! — disse Pérola, que a seguia, e mostrava o Príncipe que,
+ à luz viva e argentina da lua se mostrava distintamente, balançando-se
+ na crista de uma vaga.
+\end_layout
+
+\begin_layout Standard
+— Adeus, Rosalinda! — gritou ele, saudando com a mão sua bela noiva.
+ — Adeus! e viva feliz!
+\end_layout
+
+\begin_layout Standard
+Rosalinda estendeu os braços em sua direção e depois, de um pulo, se precipitou
+ ao mar, tentando chegar ao Príncipe.
+\end_layout
+
+\begin_layout Standard
+Pérola quis lançar-se logo após para a reter e trazê-la à terra, mas diante
+ dela emergiu o busto da Morte que, com um gesto ameaçador, a repeliu sobre
+ os degraus, onde ficou caída.
+ No mesmo instante se escutaram gritos na galeria.
+ Pajens, escudeiros e cortesãos apareceram na escada e depois o próprio
+ pai seguido do Príncipe Tancredo.
+ Porém a corrente já havia arrastado Rosalinda.
+ Por um momento ainda se viu o seu véu a flutuar e a larga saia de brocados,
+ cintilando à luz da lua, como um gigantesco diamante.
+ Depois, ela afundou bruscamente e desapareceu.
+\end_layout
+
+\begin_layout Standard
+Vendo isso o velho Rei tombou desfalecido.
+ Pérola, levantando-se bestificada e assombrada, viu que o levavam ao interior
+ do castelo.
+\end_layout
+
+\begin_layout Standard
+O Príncipe Tancredo, notando a bela ondina, se aproximou e agradeceu, pois
+ lhe haviam dito que a jovem estrangeira tinha tentado salvar a Princesa,
+ mas o mar não o permitiu.
+\end_layout
+
+\begin_layout Standard
+Um pajem acorreu, anunciando que o Rei acabava de reabrir os olhos, o que
+ interrompeu a conversação.
+ Tancredo voltou para perto do Rei.
+ Pérola sentiu remorsos por ter aceito o pedido de Bohemond.
+ Reprovava-se por ter sido a causa da desgraça.
+\end_layout
+
+\begin_layout Standard
+Decidiu ver o Rei.
+\end_layout
+
+\begin_layout Standard
+O velho havia pedido um padre para fazer suas devoções, como convém a um
+ bom cristão, porque sentia que não sobreviveria àquele momento.
+ Após haver confessado, fez seu testamento legando seu reino e todos os
+ seus bens a Tancredo, que considerava como seu genro.
+ Acabando de escrever e assinar o importante documento, Pérola, que se conservav
+a silenciosa à cabeceira, perto do novo Rei que chorava lágrimas amargas,
+ viu entrar pela grande porta a Morte, grave e silenciosa, parando ao pé
+ do leito.
+ Sem lançar um olhar sequer sobre a ondina, se inclinou para o moribundo
+ e lhe sorriu.
+ Com um grande suspiro, este estendeu-lhe os braços.
+\end_layout
+
+\begin_layout Standard
+Os que a isso assistiam, pensaram que o Rei via sua filha, mas Pérola viu
+ a Morte soprar sobre ele e, como arrancado e arrastado pelo seu hálito
+ gelado, a alma imortal destacou do corpo e, sustentada pela sombria visitante,
+ se elevou pelo espaço com ela.
+\end_layout
+
+\begin_layout Standard
+Apesar de sua tristeza, O Rei Tancredo não se esqueceu de Pérola.
+ Parecia-lhe nunca haver visto tão adorável jovenzinha, olhos tão verdes,
+ cabelos tão dourados e, para ele, ela era mil vezes mais sedutora que a
+ recém-morta Rosalinda.
+ Ele a procurou com os olhos, assim que o velho Rei expirou, mas ela havia
+ desaparecido como bruma sutil, sumindo nas vagas.
+\end_layout
+
+\begin_layout Standard
+Ninguém lhe soube dizer o que tinha sido feito dela.
+\end_layout
+
+\begin_layout Standard
+Voltando ao fundo do oceano, Pérola encontrou Rosalinda e Bohemond.
+ Eles não se cansavam de conversar e exprimir sua felicidade.
+ Então, Pérola procurou o Rei e lhe disse, depositando na sua mão o anel
+ de casamento:
+\end_layout
+
+\begin_layout Standard
+— Permita, ó Rei, que o Príncipe Bohemond espose sua verdadeira noiva, que
+ ele reencontrou, e não a mim, que lhe sou indiferente.
+ Rosalinda, para cumprir a palavra dada, renunciou a todas as alegrias da
+ vida, ela merece sua graça.
+\end_layout
+
+\begin_layout Standard
+Tocado pela generosidade da Ondina, o Rei consentiu nas bodas de Bohemond
+ e Rosalinda, que foram celebradas com grande pompa, contando com a presença
+ do Rei e da Rainha.
+\end_layout
+
+\begin_layout Standard
+Sozinha, Pérola não compareceu.
+ Seu coração também estava pesado porque uma doença grave lhe inspirava
+ os mais sérios temores.
+ Sua mãe, a Condessa, estava muito doente.
+ Desde a aurora até a noite, o quanto pôde, ficou junto dela, velando, cuidando,
+ orando ardentemente para que a Vida não cedesse à Morte aquela existência
+ que lhe era tão preciosa.
+\end_layout
+
+\begin_layout Standard
+Anotou muitas vindas da temível inimiga e sua angústia aumentava\SpecialChar ldots
+
+\end_layout
+
+\begin_layout Standard
+As suas orações foram vãs.
+ O adolescente transbordante de vida não se mostrou e, um dia, o mais poderoso
+ dos soberanos deslizou traidoramente para a câmara da doente.
+ Pérola viu, com espanto, como a Morte abraçava sua mãe, erguendo-a e levando
+ o seu espírito.
+\end_layout
+
+\begin_layout Standard
+Foi um golpe terrível e ela sentiu, como nunca, quanto dolorosamente a faculdade
+ de chorar lhe fazia falta.
+ Seu velho pai também ficou desesperado pela perda da mulher.
+ Tornou-se sombrio, fraco, enfermiço e começou a falar de seu fim próximo.
+\end_layout
+
+\begin_layout Standard
+Depois da desaparição de Pérola, uma grande tristeza se apoderou do jovem
+ Rei Tancredo.
+ Ele a procurava por toda parte e finalmente se desesperou.
+ Pensava somente nela.
+ Passava noites e dias inteiros assentado nos degraus que conduziam ao mar,
+ perdido nos seus sonhos.
+ Contemplava o vaivém das ondas encapeladas, o voo das gaivotas e a brincadeira
+ dos delfins, ou fixava o céu estrelado.
+\end_layout
+
+\begin_layout Standard
+Uma noite, estava assim sentado sobre os degraus, como era agora de seu
+ hábito, fixando a planura espumosa, clareada pela lua, quando percebeu
+ uma grande mancha fosforescente sobre a crista de uma vaga.
+ Essa aparição imprecisa, luzia e parecia aumentar, se dilatar, tomando
+ a forma de uma mulher que, balançando-se graciosamente, se aproximou dos
+ degraus.
+ Então Tanciedo reconheceu Rosalinda, vestida com uma túnica prateada; uma
+ guirlanda de flores fosforescentes nos cabelos soltos; o rosto lindo, transpare
+nte e luminoso como um raio de lua.
+ Ela o saudou com um aceno e, com um sorriso, exclamou em voz doce e velada:
+\end_layout
+
+\begin_layout Standard
+— Aquela que você ama é filha do Conde Ricardo e da Condessa Matilde, que
+ habitam imponente castelo no extremo oposto do oceano.
+ Poderá os encontrar facilmente por serem muito conhecidos em razão de sua
+ riqueza e caridade.
+\end_layout
+
+\begin_layout Standard
+Lançou-lhe um buquet de lírios de água e de mergulhou no mar.
+\end_layout
+
+\begin_layout Standard
+Uma nova vida animou Tancredo.
+ Resolveu pôr-se em marcha para pedir ao Conde a mão da sua filha.
+\end_layout
+
+\begin_layout Standard
+Mas, para chegar à casa do Conde com a pompa devida da sua realeza, fez
+ preparar um soberbo navio com mastros de ouro, velas de seda vermelha e
+ a proa ornada com uma ondina de prata.
+ Seguido de toda uma flotilha
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Frota pequena
+\end_layout
+
+\end_inset
+
+ que transportava a sua corte de damas e senhores, o jovem Rei se dirigiu
+ ao castelo do Conde Ricardo.
+\end_layout
+
+\begin_layout Standard
+O sol se levantava no horizonte quando seu navio - o "Pérola" - lançou âncoras
+ em frente ao castelo.
+\end_layout
+
+\begin_layout Standard
+Apesar de fraco e doente, o velho Conde veio receber o seu ilustre visitante
+ e, quando o jovem Rei lhe pediu a mão da filha, experimentou grande alegria,
+ pois sentia que o seu fim aproximavasse e o pensamento de deixar a sua
+ filha sozinha atormentava-o.
+ Em seu grande afeto, esquecia que Violeta era agora uma ondina e, vendo-a
+ triste, queria consolá-la com um novo amor e um novo dever.
+\end_layout
+
+\begin_layout Standard
+Pérola se perturbou ao receber o pedido do Rei.
+ Ele a agradava, mas não poderia desposar um homem da terra.
+ Quis então persuadir seu pai, mas este não a ouviu; esperava, ao contrário,
+ que o grande amor que sentia por Tancredo a arrancasse do abismo e a prendesse
+ de novo à terra.
+ Por fim seu pai suplicou para que lhe desse essa última alegria à vida.
+ Pérola consentiu, mas com a condição de que, após a morte dele, o castelo
+ seria transformado em hospital para aleijados, doentes e órfãos, sendo
+ todos os seus bens distribuídos aos pobres.
+\end_layout
+
+\begin_layout Standard
+Tancredo consentiu alegremente e, sob o desejo do Conde, que já se sentia
+ muito mal, o casamento foi celebrado no dia seguinte, sem pompa, na capela
+ do castelo.
+ Nem o banquete se realizou, porque durante a noite a Morte veio e, a despeito
+ das lágrimas e súplicas de Pérola, levou o velho doente.
+\end_layout
+
+\begin_layout Standard
+Tendo confiado ao capelão o cuidado de organizar o hospital e de levar o
+ corpo embalsamado do pai ao reino de Tancredo, os recém-casados subiram
+ ao lindo navio e se dirigiram a toda vela à pátria de Tancredo, onde, depois,
+ o Conde foi inumado.
+\end_layout
+
+\begin_layout Standard
+Tancredo estava radiante.
+ Só expressava a Pérola o grande amor e da felicidade que os esperava; mas
+ ela estava silenciosa e triste.
+\end_layout
+
+\begin_layout Standard
+Quando chegaram ao pé da escadaria, ele viu que todo o palácio estava magnificam
+ente iluminado e que o banquete seria servido.
+ Tendo subido alguns degraus, Pérola parou - as estrelas já brilhavam no
+ céu, ela sentia a estranha brisa a atrair ao oceano, agitando e levantando
+ suas vestes de gaze e sacudindo as mechas douradas de seus cabelos.
+\end_layout
+
+\begin_layout Standard
+Ela rogou ao Rei despedir a todos, pois tinha de lhe contar algo muito grave.
+ Achando-se a sós com ele, disse:
+\end_layout
+
+\begin_layout Standard
+— Eu lhe havia soliciutado, caro esposo, para não perseverar na intenção
+ de me desposar e também pedi isso a meu pai.
+ Nenhum dos dois me quis ouvir.
+ Faltou-me coragem, porque iria obscurecer os últimos dias do meu pai e
+ também supus a dor que causaria a você a minha recusa.
+ Agora estamos a sós, mas vem o momento em que devo desvendar o grande mistério
+ de minha vida.
+\end_layout
+
+\begin_layout Standard
+Relatou tudo o que acontecera a ela e continuou:
+\end_layout
+
+\begin_layout Standard
+— Meu espírito foi então transportado ao corpo de uma ondina e, graças à
+ minha escolha, imprudente e fatal, não tenho pátria definitiva, nem na
+ terra nem no mar.
+ Não gozo as delícias da vida, nem o repouso da morte.
+ Erro entre os dois elementos, lastimando amargamente ter amado em demasia
+ a vida.
+ Durante o dia posso ficar perto de você, mas desde que venha a noite, devo
+ retornar ao meu lugar no oceano.
+ Não posso ter amor humano.
+ Você me amará como ama as flores ou o sol\SpecialChar ldots
+Não sou mulher como as outras,
+ mas um Espírito das Águas\SpecialChar ldots
+
+\end_layout
+
+\begin_layout Standard
+Ela enlaçou o pescoço do Rei, o beijou e depois, ligeira como um sopro da
+ noite, deslizou sobre as vagas, sacudiu seus longos cabelos e desapareceu.
+\end_layout
+
+\begin_layout Standard
+O Rei ficou desesperado.
+ A cada manhã Pérola reaparecia, mas isso não o consolava.
+ O pensamento de que aquela que ele adorava era uma ondina, sem alma, não
+ uma piedosa virgem cristã, o minava.
+ Tornou-se silencioso e misantropo
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Que nao gosta de pessoas ou de convívio social; Melancolico.
+\end_layout
+
+\end_inset
+
+, perdeu o sono e o apetite; uma doença langorosa
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Que faz definhar lentamente; Languidez.
+\end_layout
+
+\end_inset
+
+ o levou, ao fim de um ano.
+\end_layout
+
+\begin_layout Standard
+Pérola ficou só e um profundo desespero invadiu o seu espírito.
+ 
+\end_layout
+
+\begin_layout Standard
+Durante a doença do Rei, ela se sentia ligada a ele e a perda de tudo o
+ que lhe estava próximo a acabrunhava.
+ No fundo do mar se sentia uma estranha e, sobre a terra, ninguém a amava.
+\end_layout
+
+\begin_layout Standard
+Estava só e não podia nem mesmo chorar\SpecialChar ldots
+
+\end_layout
+
+\begin_layout Standard
+Começou a odiar a vida e, quando a cada manhã, acordava sobre seu banco
+ de musgo, sentindo a corrente forte e vivificante que percorria as suas
+ veias, a cólera e o desespero apoderavam-se dela.
+\end_layout
+
+\begin_layout Standard
+Foi quando se pôs a procurar a Morte.
+ Porém, quando a encontrava, o sopro quente e vivificante do qual a Vida
+ a havia dotado, fazia recuar e fugir a Soberana das Sombras.
+\end_layout
+
+\begin_layout Standard
+E assim passaram-se séculos\SpecialChar ldots
+
+\end_layout
+
+\begin_layout Standard
+Junto dela tudo morria, os amigos que conseguia, os servidores e os pobres
+ que aliviava, todos eram tragados no seio da Morte.
+\end_layout
+
+\begin_layout Standard
+Só ela vivia e odiava a Vida.
+\end_layout
+
+\begin_layout Standard
+Frequentava igrejas, dotava os monastérios, fazia votos e peregrinações,
+ mas a Morte continuava a fugir-lhe teimosamente.
+\end_layout
+
+\begin_layout Standard
+Um dia, por acaso, ela entrou na cabana de um pobre ermitão centenário e,
+ vendo a fé estática com a qual ele orava, Pérola caiu a seus pés e lhe
+ confiou o seu pesar e toda a tortura de sua solidão.
+\end_layout
+
+\begin_layout Standard
+O Ermitão abençoou-a e disse:
+\end_layout
+
+\begin_layout Standard
+— Procure sobre a terra uma vida útil, uma vida que encerre em si a felicidade
+ de toda uma família e sacrifique a essa família a sua vida, aceitando a
+ morte em troca.
+ Eis a faca consagrada; pegue-a e a mergulhe no seu coração quando você
+ encontrar o ser digno e útil de que lhe falei e, quando seu sangue quente
+ fluir, irá encher de uma nova seiva vital esse outro ser.
+ Então, você conseguirá morrer, livre dessa vida inútil que lhe pesa.
+\end_layout
+
+\begin_layout Standard
+Pérola pôs-se à procura imediatamente.
+ Faca junto ao peito, ia de casa em casa procurando uma vida, tal como havia
+ prescrito o Ermitão; mas diversas decepções a esperavam.
+\end_layout
+
+\begin_layout Standard
+Assim ela penetrou no palácio de um Rei que agonizava e encontrou já seu
+ herdeiro, que, cheio de inveja e avidez pelo poder, se impacientava com
+ a lentidão daquela morte.
+ A vida do moribundo se tecera de abusos e injustiças.
+ Nem o seu povo nem a sua família haviam ganhado nada daquele que continuava
+ a viver e ela saiu tristemente.
+\end_layout
+
+\begin_layout Standard
+Veio também à câmara mortuária dum avaro milionário que em toda sua vida
+ tinha estagnado sobre o ouro, sem jamais secar uma lágrima, aliviar uma
+ miséria.
+ Por enquanto, ele se humilhava, se torcia aos pés da Morte, mendigando
+ uma trégua.
+\end_layout
+
+\begin_layout Standard
+Pérola se afastou desgostosa, pois pela primeira vez viu a Morte hedionda
+ como era representada em sua infância.
+\end_layout
+
+\begin_layout Standard
+Desencorajada, subiu à casa de uma rica mulher que morria, e que durante
+ a vida toda havia negligenciado seus filhos, não procurando senão prazeres
+ e enfeites.
+ Também ela mendigava, mas em vão, a sua inútil vida.
+\end_layout
+
+\begin_layout Standard
+Aproximando-se dos confins da cidade, Pérola viu na chaminé de um pobre
+ casebre de operário, a sombra da Morte pairando.
+ A jovem entrou e viu perto do catre um homem ajoelhado, chorando, e sete
+ crianças que se apertavam contra uma mulher agonizante.
+ Ela sustentava toda aquela família.
+ Seu marido era cego e também dependia dela; era exatamente o de que Pérola
+ precisava!
+\end_layout
+
+\begin_layout Standard
+Com um suspiro de alívio, ela parou enfim.
+ Havia encontrado o ser cuja vida era realmente útil.
+\end_layout
+
+\begin_layout Standard
+Tirou o colar de coral, o adorno de pérolas, os maciços braceletes, e os
+ colocou sobre o cobertor.
+ Depois, levantando um olhar suplicante à Morte, impulsionou a faca, mergulhando
+-a em seu peito.
+\end_layout
+
+\begin_layout Standard
+O sangue esguichou e inundou como torrente quente o corpo da pobre mulher,
+ salpicando de rubi líquido a manta escura da Morte, que recuou.
+ Pérola sentia que a matéria de seu corpo se consumia como uma veste de
+ gaze ao contato de uma chama.
+\end_layout
+
+\begin_layout Standard
+Enfim livre, ela se ergueu junto à Morte, que estampava uma beleza sobre-humana.
+\end_layout
+
+\begin_layout Standard
+Ela estendeu a mão com um doce sorriso e Pérola exclamou enlevada: .
+\end_layout
+
+\begin_layout Standard
+— Sou, enfim, digna da Senhora? Veja, minha vida inútil circula nas veias
+ desta infeliz; ela viverá para educar os filhos e os fará úteis e bons
+ e eu venci a invencível, a Vida que todos mendigam\SpecialChar ldots
+
+\end_layout
+
+\begin_layout Standard
+— Você está enganada, disse perto dela uma voz profunda.
+ E, com terror, Pérola reconheceu a Vida de pé perto dela, mas com aspecto
+ mudado, mantendo os mesmos traços.
+ Um manto de brancura nívea a envolvia e a luz que ela exalava era doce
+ e brilhante.
+\end_layout
+
+\begin_layout Standard
+— Jamais tenha medo de mim.
+ Sou a Vida do Espírito, não aquela do corpo que você venceu.
+ Ela e eu — apontou a Morte — não somos antagonistas, mas aliadas.
+ Trabalhamos e glorificamos o Senhor com um mesmo fim.
+ Vem connosco a outras Esferas aprender os Grandes Mistérios.
+\end_layout
+
+\begin_layout Standard
+Calma e feliz, Pérola subiu entre a Morte e a Vida Imortal que a levantaram,
+ levando-a em direção ao sol que resplandecia.
+\end_layout
+
+\end_body
+\end_document

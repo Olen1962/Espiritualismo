@@ -1,0 +1,2265 @@
+#LyX 2.3 created this file. For more info see http://www.lyx.org/
+\lyxformat 544
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass memoir
+\use_default_options true
+\maintain_unincluded_children false
+\language english
+\language_package default
+\inputencoding auto
+\fontencoding global
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 1
+\use_minted 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tracking_changes false
+\output_changes false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\end_header
+
+\begin_body
+
+\begin_layout Chapter
+Introduction
+\end_layout
+
+\begin_layout Standard
+PureBasic is an "high-level" programming language based on established "BASIC"
+ rules.
+ It is mostly compatible with any other "BASIC" compiler.
+ Learning PureBasic is very easy! PureBasic has been created for beginners
+ and experts alike.
+ Compilation time is extremely fast.
+ This software has been developed for the Windows operating system.
+ We have put a lot of effort into its realization to produce a fast, reliable
+ and system-friendly language.
+ 
+\end_layout
+
+\begin_layout Standard
+The syntax is easy and the possibilities are huge with the "advanced" functions
+ that have been added to this language like pointers, structures, procedures,
+ dynamic lists, maps, interfaces, modular programmation (modules), an inline
+ assembler and much more.
+ For the experienced coder, there are no problems gaining access to any
+ of the legal OS structures or API objects.
+ 
+\end_layout
+
+\begin_layout Standard
+PureBasic is a portable programming language which currently works on Linux,
+ Mac OS X and Windows computer systems and machines running Raspberry PI
+ OS.
+ This means that the same code can be compiled natively for the OS and use
+ the full power of each.
+ There are no bottlenecks like a virtual machine or a code translator, the
+ generated code produces an optimized executable.
+ 
+\end_layout
+
+\begin_layout Section
+The main features of PureBasic 
+\end_layout
+
+\begin_layout Standard
+- Intel/AMD and others' x86 and x64, M1, M2, M3, arm32 and arm64 support
+ 
+\end_layout
+
+\begin_layout Standard
+- 86 native libraries 
+\end_layout
+
+\begin_layout Standard
+- Hundreds of functions 
+\end_layout
+
+\begin_layout Standard
+- Built-in arrays, dynamic lists, complex structures, maps, pointers and
+ variable definitions 
+\end_layout
+
+\begin_layout Standard
+- Supported types: Byte (8-bit), Word (16-bit), Long (32-bit), Quad (64-bit),
+ Float (32-bit), Double (64-bit) and Characters 
+\end_layout
+
+\begin_layout Standard
+- User defined types (structures) 
+\end_layout
+
+\begin_layout Standard
+- Built-in string types (characters), including ascii and unicode 
+\end_layout
+
+\begin_layout Standard
+- Powerful macro support 
+\end_layout
+
+\begin_layout Standard
+- Constants, binary and hexadecimal numbers supported 
+\end_layout
+
+\begin_layout Standard
+- Expression reducer by grouping constants and numeric numbers together
+ 
+\end_layout
+
+\begin_layout Standard
+- Standard arithmetic support in respect of sign priority and parenthesis:
+ +, -, /, *, and, or, <<, >> 
+\end_layout
+
+\begin_layout Standard
+- Extremely fast compilation 
+\end_layout
+
+\begin_layout Standard
+- Procedure support for structured programming with local and global variables
+ 
+\end_layout
+
+\begin_layout Standard
+- All Standard BASIC keywords: If-Else-EndIf, Repeat-Until, etc 
+\end_layout
+
+\begin_layout Standard
+- Specialized libraries to manipulate BMP pictures, windows, gadgets, DirectX,
+ etc 
+\end_layout
+
+\begin_layout Standard
+- Specialized libraries are very optimized for maximum speed and compactness
+ 
+\end_layout
+
+\begin_layout Standard
+- The Win32 API is fully supported as if they were BASIC keywords 
+\end_layout
+
+\begin_layout Standard
+- Inline Assembler 
+\end_layout
+
+\begin_layout Standard
+- Precompiled structures with constants files for extra-fast compilation
+ 
+\end_layout
+
+\begin_layout Standard
+- Integrated debugger to follow the execution of a program and correct errors
+ more easily 
+\end_layout
+
+\begin_layout Standard
+- Configurable CLI compiler 
+\end_layout
+
+\begin_layout Standard
+- Dedicated editor with automatically highlighted syntax 
+\end_layout
+
+\begin_layout Standard
+- Very high productivity, comprehensive keywords, online help 
+\end_layout
+
+\begin_layout Standard
+- System friendly, easy to install and easy to use 
+\end_layout
+
+\begin_layout Standard
+- IDE and help available in english, french and german 
+\end_layout
+
+\begin_layout Standard
+- SDK Visual C 
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Compilation of windowed program, console and DLL 
+\end_layout
+
+\begin_layout Standard
+- Creation of integrated wysiwyg windows 
+\end_layout
+
+\begin_layout Standard
+- Creation of windows with automatic reorganization of gadgets (layout)
+ with the 'Dialog' library 
+\end_layout
+
+\begin_layout Standard
+- 33 native gadgets 
+\end_layout
+
+\begin_layout Standard
+- 1 gadget specialized in OpenGL 
+\end_layout
+
+\begin_layout Standard
+- 1 scintilla gadget 
+\end_layout
+
+\begin_layout Standard
+- 1 webview gadget to easily create HTML/CSS based user interface 
+\end_layout
+
+\begin_layout Standard
+- Process, thread, mutex, semaphore 
+\end_layout
+
+\begin_layout Standard
+- Drag'n drop 
+\end_layout
+
+\begin_layout Standard
+- DPI for MS Windows and OSX 
+\end_layout
+
+\begin_layout Standard
+- QT and GTK3 for Linux 
+\end_layout
+
+\begin_layout Standard
+- DirectX and OpenGL systems 
+\end_layout
+
+\begin_layout Standard
+- Import of static (lib) or dynamic libraries (dll, so, etc.) 
+\end_layout
+
+\begin_layout Standard
+- Drawing with antialiasing with the 'Vector' library 
+\end_layout
+
+\begin_layout Standard
+- 3D functions with the 3D engine OGRE 
+\end_layout
+
+\begin_layout Standard
+- Pseudotypes: p-ascii, p-utf8, p-bstr, p-unicode, p-variant 
+\end_layout
+
+\begin_layout Standard
+- Array, linked-list (list), maps, Database (MySQL, SQLite, ODBC, PostgreSQL,
+ Maria) 
+\end_layout
+
+\begin_layout Standard
+- json, xml 
+\end_layout
+
+\begin_layout Standard
+- Regular expression 
+\end_layout
+
+\begin_layout Standard
+- http, ftp, mail, application server / client, CGI and FastCGI 
+\end_layout
+
+\begin_layout Standard
+- Cypher 
+\end_layout
+
+\begin_layout Standard
+- OnError 
+\end_layout
+
+\begin_layout Standard
+- Compressor/decompressor: BriefLZ, JCALG1, LZMA, Tar, Zip 
+\end_layout
+
+\begin_layout Standard
+- ini file 
+\end_layout
+
+\begin_layout Standard
+- Printer, serial port 
+\end_layout
+
+\begin_layout Standard
+- Runtime 
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Here is the exhaustive list of all the libraries that PureBasic offers:
+ 
+\end_layout
+
+\begin_layout Standard
+Windows & system :
+\end_layout
+
+\begin_layout Standard
+arrays
+\end_layout
+
+\begin_layout Standard
+cgi
+\end_layout
+
+\begin_layout Standard
+cipher
+\end_layout
+
+\begin_layout Standard
+clipboard
+\end_layout
+
+\begin_layout Standard
+console
+\end_layout
+
+\begin_layout Standard
+database
+\end_layout
+
+\begin_layout Standard
+date
+\end_layout
+
+\begin_layout Standard
+debugger
+\end_layout
+
+\begin_layout Standard
+desktop
+\end_layout
+
+\begin_layout Standard
+dialog
+\end_layout
+
+\begin_layout Standard
+dragdrop
+\end_layout
+
+\begin_layout Standard
+file
+\end_layout
+
+\begin_layout Standard
+filesystem
+\end_layout
+
+\begin_layout Standard
+font
+\end_layout
+
+\begin_layout Standard
+ftp
+\end_layout
+
+\begin_layout Standard
+gadget
+\end_layout
+
+\begin_layout Standard
+help
+\end_layout
+
+\begin_layout Standard
+http
+\end_layout
+
+\begin_layout Standard
+json
+\end_layout
+
+\begin_layout Standard
+library
+\end_layout
+
+\begin_layout Standard
+lists
+\end_layout
+
+\begin_layout Standard
+mail
+\end_layout
+
+\begin_layout Standard
+maps
+\end_layout
+
+\begin_layout Standard
+math
+\end_layout
+
+\begin_layout Standard
+memory
+\end_layout
+
+\begin_layout Standard
+menu
+\end_layout
+
+\begin_layout Standard
+network
+\end_layout
+
+\begin_layout Standard
+onerror
+\end_layout
+
+\begin_layout Standard
+packer
+\end_layout
+
+\begin_layout Standard
+preference
+\end_layout
+
+\begin_layout Standard
+printer
+\end_layout
+
+\begin_layout Standard
+process
+\end_layout
+
+\begin_layout Standard
+regularexpression
+\end_layout
+
+\begin_layout Standard
+requester
+\end_layout
+
+\begin_layout Standard
+runtimes
+\end_layout
+
+\begin_layout Standard
+scintilla
+\end_layout
+
+\begin_layout Standard
+serialport
+\end_layout
+
+\begin_layout Standard
+sort
+\end_layout
+
+\begin_layout Standard
+statusbar
+\end_layout
+
+\begin_layout Standard
+string
+\end_layout
+
+\begin_layout Standard
+system
+\end_layout
+
+\begin_layout Standard
+systray
+\end_layout
+
+\begin_layout Standard
+thread
+\end_layout
+
+\begin_layout Standard
+toolbar
+\end_layout
+
+\begin_layout Standard
+webview
+\end_layout
+
+\begin_layout Standard
+window
+\end_layout
+
+\begin_layout Standard
+xml
+\end_layout
+
+\begin_layout Standard
+2D & Media :
+\end_layout
+
+\begin_layout Standard
+2ddrawing
+\end_layout
+
+\begin_layout Standard
+audiocd
+\end_layout
+
+\begin_layout Standard
+font
+\end_layout
+
+\begin_layout Standard
+image
+\end_layout
+
+\begin_layout Standard
+imageplugin
+\end_layout
+
+\begin_layout Standard
+joystick
+\end_layout
+
+\begin_layout Standard
+keyboard
+\end_layout
+
+\begin_layout Standard
+mouse
+\end_layout
+
+\begin_layout Standard
+movie
+\end_layout
+
+\begin_layout Standard
+music
+\end_layout
+
+\begin_layout Standard
+screen
+\end_layout
+
+\begin_layout Standard
+sound
+\end_layout
+
+\begin_layout Standard
+soundplugin
+\end_layout
+
+\begin_layout Standard
+sprite
+\end_layout
+
+\begin_layout Standard
+vectordrawing
+\end_layout
+
+\begin_layout Standard
+3D Engine :
+\end_layout
+
+\begin_layout Standard
+billboard
+\end_layout
+
+\begin_layout Standard
+camera
+\end_layout
+
+\begin_layout Standard
+engine3d
+\end_layout
+
+\begin_layout Standard
+entity
+\end_layout
+
+\begin_layout Standard
+entityanimation
+\end_layout
+
+\begin_layout Standard
+gadget3d
+\end_layout
+
+\begin_layout Standard
+joint
+\end_layout
+
+\begin_layout Standard
+light
+\end_layout
+
+\begin_layout Standard
+material
+\end_layout
+
+\begin_layout Standard
+mesh
+\end_layout
+
+\begin_layout Standard
+node
+\end_layout
+
+\begin_layout Standard
+nodeanimation
+\end_layout
+
+\begin_layout Standard
+particle
+\end_layout
+
+\begin_layout Standard
+skeleton
+\end_layout
+
+\begin_layout Standard
+sound3d
+\end_layout
+
+\begin_layout Standard
+specialeffect
+\end_layout
+
+\begin_layout Standard
+spline
+\end_layout
+
+\begin_layout Standard
+staticgeometry
+\end_layout
+
+\begin_layout Standard
+terrain
+\end_layout
+
+\begin_layout Standard
+text3d
+\end_layout
+
+\begin_layout Standard
+texture
+\end_layout
+
+\begin_layout Standard
+vehicle
+\end_layout
+
+\begin_layout Standard
+vertexanimation
+\end_layout
+
+\begin_layout Standard
+window3d
+\end_layout
+
+\begin_layout Chapter
+Terms And Conditions
+\end_layout
+
+\begin_layout Standard
+This program is provided "AS IS".
+ Fantaisie Software are NOT responsible for any damage (or damages) attributed
+ to PureBasic.
+ You are warned that you use PureBasic at your own risk.
+ No warranties are implied or given by Fantaisie Software or any representative.
+ 
+\end_layout
+
+\begin_layout Standard
+The demo version of this program may be freely distributed provided all
+ contents, of the original archive, remain intact.
+ You may not modify, or change, the contents of the original archive without
+ express written consent from Fantaisie Software.
+ 
+\end_layout
+
+\begin_layout Standard
+PureBasic has an user-based license.
+ This means you can install it on every computer you need but you can't
+ share it between two or more people.
+ 
+\end_layout
+
+\begin_layout Standard
+All components, libraries, and binaries are copyrighted by Fantaisie Software.
+ The PureBasic license explicitly forbids the creation of DLLs whose primary
+ function is to serve as a 'wrapper' for PureBasic functions.
+ 
+\end_layout
+
+\begin_layout Standard
+Fantaisie Software reserves all rights to this program and all original
+ archives and contents.
+ 
+\end_layout
+
+\begin_layout Standard
+PureBasic uses the Scintilla editing component and its related license can
+ be consulted here.
+\end_layout
+
+\begin_layout Standard
+PureBasic uses GCC compiler and its related license can be consulted here
+ and here 
+\end_layout
+
+\begin_layout Standard
+The PureBasic uses FASM flat assembler and its related license can be consulted
+ here 
+\end_layout
+
+\begin_layout Standard
+The PureBasic uses PellesC toolchain and its related license can be consulted
+ here 
+\end_layout
+
+\begin_layout Standard
+PureBasic built-in libraries uses opensources components, the licenses can
+ be consulted here and here 
+\end_layout
+
+\begin_layout Chapter
+System requirements
+\end_layout
+
+\begin_layout Standard
+PureBasic will run on Windows Vista, Windows 7, Windows 8, Windows 10 and
+ Windows 11 (in both 32-bit and 64-bit edition), Linux (kernel 2.2 or above),
+ MacOS X (10.15 or above) and Raspberry PI OS (bookworm/debian 12 or above).
+ 
+\end_layout
+
+\begin_layout Standard
+If there are any problems, please contact us: support@purebasic.com 
+\end_layout
+
+\begin_layout Section
+Windows
+\end_layout
+
+\begin_layout Standard
+For many graphic functions like 3D or Sprites there is needed the DirectX9.0c
+ version.
+ Windows Vista and later don't have installed this from start, so it need
+ to be installed manually.
+ 
+\end_layout
+
+\begin_layout Standard
+You can download and install it via the "DirectX End-User Runtime Web Installer"
+ here: http://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=35.
+ 
+\end_layout
+
+\begin_layout Section
+Linux
+\end_layout
+
+\begin_layout Standard
+Required packages to use PureBasic: 
+\end_layout
+
+\begin_layout Standard
+- sdl 1.2 devel (for 'Joystick' and 'AudioCD' libraries) 
+\end_layout
+
+\begin_layout Standard
+- gtk 3 (For GUI programs) 
+\end_layout
+
+\begin_layout Standard
+- libstdc++ devel 
+\end_layout
+
+\begin_layout Standard
+- gcc correctly installed 
+\end_layout
+
+\begin_layout Standard
+- iodbc and iodbc-devel to be able to use the Database commands (see www.iodbc.org
+ (http://www.iodbc.org)) 
+\end_layout
+
+\begin_layout Standard
+- libwebkit should be installed to have the WebGadget() working.
+ 
+\end_layout
+
+\begin_layout Standard
+- libvlc-devel for the Movie commands Check the INSTALL and README file
+ for more information.
+ 
+\end_layout
+
+\begin_layout Section
+MacOS X
+\end_layout
+
+\begin_layout Standard
+You need to install the Apple developer tools to be able to use PureBasic.
+ The tools can be found either on one of the install CDs or on the Apple
+ web site: http://developer.apple.com/ 
+\end_layout
+
+\begin_layout Standard
+Be aware to use the latest version of the tools (e.g.
+ XCode), which is needed for your OS version! The commandline tools needs
+ to be installed from XCode once installed.
+ 
+\end_layout
+
+\begin_layout Chapter
+Installation
+\end_layout
+
+\begin_layout Standard
+To install PureBasic, please read the provided 'INSTALL' file.
+ 
+\end_layout
+
+\begin_layout Chapter
+The Pure Basic IDE
+\end_layout
+
+\begin_layout Section
+Getting Started
+\end_layout
+
+\begin_layout Standard
+The PureBasic IDE allows you to create and edit your PureBasic source codes,
+ as well as run them, debug them and create the final executable.
+ It has both an interface to the PureBasic Compiler, as well to the PureBasic
+ Debugger.
+ 
+\end_layout
+
+\begin_layout Standard
+The IDE main window contains of 3 major parts:
+\end_layout
+
+\begin_layout Itemize
+The code editing area (below the toolbar) 
+\end_layout
+
+\begin_layout Standard
+Here all the source codes are displayed.
+ You can switch between them with the tabs located right above it.
+ 
+\end_layout
+
+\begin_layout Itemize
+The tools panel (on the right side by default) 
+\end_layout
+
+\begin_layout Standard
+Here you have several tools to make coding easier and increase productivity.
+ The tools displayed here can be configured, and it can even be completely
+ removed.
+ See Customizing the IDE for more information.
+ 
+\end_layout
+
+\begin_layout Itemize
+The error log (located below the editing area) 
+\end_layout
+
+\begin_layout Standard
+In this area, the compiler errors and debugger messages are logged.
+ It can be hidden/shown for each source code separately.
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace {1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Other then that, there is the main menu and the toolbar.
+ The toolbar simply provides shortcuts to menu features.
+ It can be fully customized.
+ To find out what each button does, move your mouse over it and wait until
+ a small tool-tip appears.
+ It shows the corresponding menu command.
+ The menu commands are explained in the other sections.
+ 
+\end_layout
+
+\begin_layout Section
+Working with source files 
+\end_layout
+
+\begin_layout Standard
+The file menu allows you to do basic file operations like opening and saving
+ source codes.
+ 
+\end_layout
+
+\begin_layout Standard
+You can edit multiple source code files at the same time.
+ You can switch between them using the panel located under the Toolbar.
+ Also the shortcut keys Ctrl+Tab and Ctrl+Shift+Tab can be used to jump
+ to the next or previous open source file, respectively.
+ 
+\end_layout
+
+\begin_layout Standard
+The IDE allows the editing of non-sourcecode text files.
+ In this "plain text" mode, code-related features such as coloring, case
+ correction, auto complete are disabled.
+ When saving plain text files, the IDE will not append its settings to the
+ end of the file, even if this is configured for code files in the Preferences.
+ Whether or not a file is considered a code-file or not depends on the file
+ extension.
+ The standard PureBasic file extensions (pb, pbi and pbf) are recognized
+ as code files.
+ More file extensions can be recognized as code files by configuring their
+ extension in the "Editor" section of the Preferences.
+ 
+\end_layout
+
+\begin_layout Subsection
+Contents of the "File" menu:
+\end_layout
+
+\begin_layout Subsubsection
+New 
+\end_layout
+
+\begin_layout Standard
+Create a new empty source code file.
+ 
+\end_layout
+
+\begin_layout Subsubsection
+Open 
+\end_layout
+
+\begin_layout Standard
+Open an existing source code file for editing.
+ 
+\end_layout
+
+\begin_layout Standard
+Any text file will be loaded into the source-editing field.
+ You can also load binary files with the Open menu.
+ These will be displayed in the internal File Viewer.
+ 
+\end_layout
+
+\begin_layout Subsubsection
+Save 
+\end_layout
+
+\begin_layout Standard
+Saves the currently active source to disk.
+ If the file isn't saved yet, you will be prompted for a filename.
+ Otherwise the code will be saved in the file it was saved in before.
+ 
+\end_layout
+
+\begin_layout Subsubsection
+Save As...
+ 
+\end_layout
+
+\begin_layout Standard
+Save the currently active source to a different location than it was saved
+ before.
+ This prompts you for a new filename and leaves the old file (if any) untouched.
+ 
+\end_layout
+
+\begin_layout Subsubsection
+Save All 
+\end_layout
+
+\begin_layout Standard
+Saves all currently opened sources.
+ 
+\end_layout
+
+\begin_layout Subsubsection
+Reload 
+\end_layout
+
+\begin_layout Standard
+Reloads the currently active source code from disk.
+ This discards any changes not yet saved.
+ 
+\end_layout
+
+\begin_layout Subsubsection
+Close 
+\end_layout
+
+\begin_layout Standard
+Closes the currently active source code.
+ If it was the only open code, the IDE will display a new empty file.
+ 
+\end_layout
+
+\begin_layout Subsubsection
+Close All 
+\end_layout
+
+\begin_layout Standard
+Closes all currently opened sources.
+ 
+\end_layout
+
+\begin_layout Subsubsection
+View changes 
+\end_layout
+
+\begin_layout Standard
+Shows the changes made to the current source code compared to its version
+ that exists on the hard drive.
+ 
+\end_layout
+
+\begin_layout Subsubsection
+File format 
+\end_layout
+
+\begin_layout Standard
+In this submenu you can select the text encoding as well as the newline
+ format which should be used when the currently active source code is saved
+ to disk.
+ The IDE can handle files in Ascii or UTF-8.
+ The newline formats it can handle are Windows (CRLF), Linux/Unix (LF) and
+ MacOSX (CR).
+ The defaults for newly created source codes can be set in the preferences.
+ 
+\end_layout
+
+\begin_layout Subsubsection
+Preferences 
+\end_layout
+
+\begin_layout Standard
+Here you can change all the settings that control the look & behavior of
+ the IDE.
+ For a detailed description of that see Customizing the IDE.
+ 
+\end_layout
+
+\begin_layout Subsubsection
+Session history 
+\end_layout
+
+\begin_layout Standard
+Session history is a powerful tool which regularly records changes made
+ to any files in a database.
+ A session is created when the IDE launch, and is closed when the IDE quits.
+ This is useful to rollback to a previous version of a file, or to find
+ back a deleted or corrupted file.
+ It's like source backup tool, limited in time (by default one month of
+ recording).
+ It's not aimed to replace a real source code version control system like
+ SVN or GIT.
+ It's complementary to have finer change trace.
+ The source code will be stored without encryption, so if you are working
+ on sensitive source code, be sure to have this database file in a secure
+ location, or disable this feature.
+ To configure the session history tool, see preferences.
+ 
+\end_layout
+
+\begin_layout Subsubsection
+Recent Files 
+\end_layout
+
+\begin_layout Standard
+Here you can see a list of the last accessed files.
+ Selecting a file in this submenu will open it again.
+ 
+\end_layout
+
+\begin_layout Subsubsection
+Quit 
+\end_layout
+
+\begin_layout Standard
+This of course closes the IDE.
+ You will be asked to save any non-saved source codes.
+ 
+\end_layout
+
+\begin_layout Subsection
+Editing features
+\end_layout
+
+\begin_layout Standard
+The PureBasic IDE acts like any other Text Editor when it comes to the basic
+ editing features.
+ The cursor keys as well as Page Up/Page Down, Home and End keys can be
+ used to navigate through the code.
+ Ctrl+Home navigates to the beginning of the file and Ctrl+End to the End.
+ 
+\end_layout
+
+\begin_layout Standard
+The default shortcuts Ctrl+C (copy), Ctrl+X (cut) and Ctrl+V (paste) can
+ be used for editing.
+ The "Insert" key controls whether text is inserted or overwritten.
+ The Delete key does a forward delete.
+ Holding down the Shift key and using the arrow keys selects text.
+ 
+\end_layout
+
+\begin_layout Standard
+The shortcuts Ctrl+Shift+Up and Ctrl+Shift+Down allow you to move a line
+ up or down.
+ 
+\end_layout
+
+\begin_layout Standard
+The shortcut Ctrl+D duplicates a selection.
+ 
+\end_layout
+
+\begin_layout Standard
+In Windows, the shortcuts Ctrl+Plus and Ctrl+Minus allow you to zoom in
+ and out the display of all tabs and Ctrl+0 restores the default zoom.
+ Linux and OSX users can create them themselves.
+ The shortcut Ctrl+mouse wheel only zooms the current tab.
+ 
+\end_layout
+
+\begin_layout Standard
+The shortcuts Ctrl+Tab and Ctrl+Shift+Tab allow you to move around the open
+ tabs.
+ 
+\end_layout
+
+\begin_layout Standard
+There are many shortcuts available, like Ctrl+Shift+U/L/X to change the
+ case, etc.
+ Go to Preferences (menu "Files" / "Preferences / General / Shortcuts".
+ 
+\end_layout
+
+\begin_layout Standard
+Furthermore, the IDE has many extra editing features specific to programming
+ or PureBasic.
+ 
+\end_layout
+
+\begin_layout Subsubsection
+Indentation:
+\end_layout
+
+\begin_layout Standard
+When you press enter, the indentation (number of space/tab at the beginning
+ of the line) of the current and next line will be automatically corrected
+ depending on the keywords that exist on these lines.
+ A "block mode" is also available where the new line simply gets the same
+ indentation as the previous one.
+ The details of this feature can be customized in the preferences.
+ 
+\end_layout
+
+\begin_layout Subsubsection
+Tab characters:
+\end_layout
+
+\begin_layout Standard
+By default, the IDE does not insert a real tab when pressing the Tab key,
+ as many programmers see it as a bad thing to use real tabs in source code.
+ 
+\end_layout
+
+\begin_layout Standard
+It instead inserts two spaces.
+ This behavior can be changed in the Preferences.
+ See Customizing the IDE for more information.
+ 
+\end_layout
+
+\begin_layout Subsubsection
+Special Tab behavior:
+\end_layout
+
+\begin_layout Standard
+When the Tab key is pressed while nothing or only a few characters are selected,
+ the Tab key acts as mentioned above (inserting a number of spaces, or a
+ real tab if configured that way).
+ 
+\end_layout
+
+\begin_layout Standard
+However when one or more full lines are selected, the reaction is different.
+ In that case at the beginning of each selected line, it will insert spaces
+ or a tab (depending on the configuration).
+ This increases the indentation of the whole selected block.
+ 
+\end_layout
+
+\begin_layout Standard
+Marking several lines of text and pressing Shift+Tab reverses this behavior.
+ It removes spaces/tabs at the start of each line in order to reduce the
+ indentation of the whole block.
+ 
+\end_layout
+
+\begin_layout Subsubsection
+Indentation/Alignment of comments:
+\end_layout
+
+\begin_layout Standard
+Similar to the special tab behavior above, the keyboard shortcuts Ctrl+E
+ and Ctrl+Shift+E (CMD+E and CMD+Shift+E on OSX) can be used to change the
+ indentation of only the comments in a selected block of code.
+ This helps in aligning comments at the end of code lines to make the code
+ more readable.
+ The used shortcut can be configured in the preferences.
+ 
+\end_layout
+
+\begin_layout Subsubsection
+Selecting blocks of code:
+\end_layout
+
+\begin_layout Standard
+The shortcut Ctrl+M (CMD+M on OSX) can be used to select the block of code
+ that contains caret position (i.e.
+ the surrounding If block, loop or procedure).
+ Repeated usage of the shortcut selects further surrounding code blocks.
+ 
+\end_layout
+
+\begin_layout Standard
+The shortcut Ctrl+Shift+M (CMD+Shift+M on OSX) reverses the behavior and
+ reverts the selection to the block that was selected before the last usage
+ of the Ctrl+M shortcut.
+ 
+\end_layout
+
+\begin_layout Standard
+The used shortcuts can be configured in the preferences.
+ 
+\end_layout
+
+\begin_layout Subsubsection
+Double-clicking on source text:
+\end_layout
+
+\begin_layout Standard
+Double-clicking on a word selects the whole word as usual.
+ However in some cases, double-clicking has a special meaning: 
+\end_layout
+
+\begin_layout Standard
+When double-clicking on the name of a procedure call, while holding down
+ the Ctrl Key, the cursor automatically jumps to the declaration of this
+ procedure (the source containing this must currently open or part of the
+ same project).
+ 
+\end_layout
+
+\begin_layout Standard
+When double-clicking on an IncludeFile or XincludeFile statement, the IDE
+ will try to open that file.
+ (This is only possible if the included file is written as a literal string,
+ and not through for example a constant.) 
+\end_layout
+
+\begin_layout Standard
+In the same way, if you double-click on an IncludeBinary statement, the
+ IDE will try to display that file in the internal file viewer.
+ 
+\end_layout
+
+\begin_layout Subsubsection
+Marking of matching Braces and Keywords:
+\end_layout
+
+\begin_layout Standard
+When the cursor is on an opening or closing brace the IDE will highlight
+ the other brace that matches it.
+ If a matching brace could not be found (which is a syntax error in PureBasic)
+ the IDE will highlight the current brace in red.
+ This same concept is applied to keywords.
+ If the cursor is on a Keyword such as "If", the IDE will underline this
+ keyword and all keywords that belong to it such as "Else" or "EndIf".
+ If there is a mismatch in the keywords it will be underlined in red.
+ The "Goto matching Keyword" menu entry described below can be used to quickly
+ move between the matching keywords.
+ 
+\end_layout
+
+\begin_layout Standard
+The brace and keyword matching can be configured in the Preferences.
+ 
+\end_layout
+
+\begin_layout Subsubsection
+Command help in the status bar:
+\end_layout
+
+\begin_layout Standard
+While typing, the IDE will show the needed parameters for any PureBasic
+ function whose parameters you are currently typing.
+ This makes it easy to see any more parameters you still have to add to
+ this function.
+ This also works for procedures, prototypes, interfaces or imported functions
+ in your code as long as they are declared in the same source code or project.
+ 
+\end_layout
+
+\begin_layout Subsubsection
+Folding options:
+\end_layout
+
+\begin_layout Standard
+When special folding keywords are encountered (Procedure / EndProcedure
+ by default.
+ More can be added), the IDE marks the region between these keywords on
+ the left side next to the line numbers with a [-] at the starting point,
+ followed by a vertical line to the end point.
+ 
+\end_layout
+
+\begin_layout Standard
+By clicking on the [-], you can hide ("fold") that section of source code
+ to keep a better overview of larger source files.
+ The [-] will turn into a [+].
+ By clicking again, the code will again be shown ("unfolded") again.
+ 
+\end_layout
+
+\begin_layout Standard
+Note: Even though the state of these folded code lines is remembered when
+ you save/reopen the file, the actual created code file always contains
+ all lines.
+ This only affects the display of the code in the IDE, not the code itself.
+ 
+\end_layout
+
+\begin_layout Standard
+Another default fold keyword is ";{" and ";}".
+ Since ";" marks a comment in PB, these will be totally ignored by the compiler.
+ However, they provide the possibility to place custom fold points that
+ do not correspond to a specific PB keyword.
+ 
+\end_layout
+
+\begin_layout Subsubsection
+Auto complete:
+\end_layout
+
+\begin_layout Standard
+So that you do not have to remember the exact name of every command, there
+ is the Auto complete feature to make things easier.
+ 
+\end_layout
+
+\begin_layout Standard
+After you have typed the beginning of a command, a list of possible matches
+ to the word start you have just typed will be displayed.
+ A list of options is also displayed when you typed a structured variable
+ or interface followed by a "
+\backslash
+".
+ 
+\end_layout
+
+\begin_layout Standard
+You can then select one of these words with the up/down keys and insert
+ it at the point you are by pressing the Tab key.
+ You can also continue typing while the list is open.
+ It will select the first match that is still possible after what you typed,
+ and close automatically when either you have just typed an exact match
+ or if there are no more possible matches in the list.
+ 
+\end_layout
+
+\begin_layout Standard
+Escape closes the auto complete list at any time.
+ It also closes if you click with the mouse anywhere within the IDE.
+ 
+\end_layout
+
+\begin_layout Standard
+Note: You can configure what is displayed in the Auto complete list, as
+ well as turning off the automatic popup (requiring a keyboard shortcut
+ such as Ctrl+Space to open list) in the Preferences.
+ See the Auto complete section of Customizing the IDE for more information.
+ 
+\end_layout
+
+\begin_layout Subsubsection
+Tools Panel on the side:
+\end_layout
+
+\begin_layout Standard
+Many tools to make navigating/editing the source code easier can be added
+ to the Tools Panel on the side of the editor window.
+ For an overview of them and how to configure them, see Built-in Tools.
+ 
+\end_layout
+
+\begin_layout Subsubsection
+The Edit Menu:
+\end_layout
+
+\begin_layout Standard
+Following is an explanation of the Items in the Edit menu.
+ Note that many of the Edit menu items are also accessible by right clicking
+ on the source code, which opens a popup menu.
+ Undo 
+\end_layout
+
+\begin_layout Standard
+Undoes the last done action in the code editing area.
+ There is an undo buffer, so several actions can be undone.
+ 
+\end_layout
+
+\begin_layout Paragraph
+Redo 
+\end_layout
+
+\begin_layout Standard
+Redo the last action undone by the undo function.
+ 
+\end_layout
+
+\begin_layout Paragraph
+Cut 
+\end_layout
+
+\begin_layout Standard
+Copy the selected part of the source code to the clipboard and remove it
+ from the code.
+ 
+\end_layout
+
+\begin_layout Paragraph
+Copy 
+\end_layout
+
+\begin_layout Standard
+Copy the selected text to the Clipboard without deleting it from the code.
+ 
+\end_layout
+
+\begin_layout Paragraph
+Paste 
+\end_layout
+
+\begin_layout Standard
+Insert the content of the Clipboard at the current position in the code.
+ If any text is selected before this, it will be removed and replaced with
+ the content of the Clipboard.
+ 
+\end_layout
+
+\begin_layout Paragraph
+Insert comments 
+\end_layout
+
+\begin_layout Standard
+Inserts a comment (";") before every line of the selected code block.
+ This makes commenting large blocks of code easier than putting the ; before
+ each line manually.
+ 
+\end_layout
+
+\begin_layout Paragraph
+Remove comments 
+\end_layout
+
+\begin_layout Standard
+Removes the comment characters at the beginning of each selected line.
+ This reverts the "Insert comments" command, but also works on comments
+ manually set.
+ 
+\end_layout
+
+\begin_layout Paragraph
+Format indentation 
+\end_layout
+
+\begin_layout Standard
+Reformats the indentation of the selected lines to align with the code above
+ them and to reflect the keywords that they contain.
+ The rules for the indentation can be specified in the preferences.
+ 
+\end_layout
+
+\begin_layout Standard
+Select all Selects the whole source code.
+ 
+\end_layout
+
+\begin_layout Paragraph
+Goto 
+\end_layout
+
+\begin_layout Standard
+This lets you jump to a specific line in your source code.
+ 
+\end_layout
+
+\begin_layout Paragraph
+Goto matching Keyword 
+\end_layout
+
+\begin_layout Standard
+If the cursor is currently on a keyword such as "If" this menu option jumps
+ directly to the keyword that matches it (in this case "EndIf").
+ 
+\end_layout
+
+\begin_layout Paragraph
+Goto recent line 
+\end_layout
+
+\begin_layout Standard
+The IDE keeps track of the lines you view.
+ For example if you switch to a different line with the above Goto function,
+ or with the Procedure Browser tool.
+ With this menu option you can jump back to the previous position.
+ 20 such past cursor positions are remembered.
+ 
+\end_layout
+
+\begin_layout Standard
+Note that this only records greater jumps in the code.
+ Not if you just move up/down a few lines with the cursor keys.
+ 
+\end_layout
+
+\begin_layout Paragraph
+Toggle current fold 
+\end_layout
+
+\begin_layout Standard
+This opens/closes the fold point in which the cursor is currently located.
+ 
+\end_layout
+
+\begin_layout Standard
+Toggle all Folds 
+\end_layout
+
+\begin_layout Standard
+This opens/closes all fold points in the current source.
+ Very useful to for example hide all procedures in the code.
+ Or to quickly see the whole code again when some of the code is folded.
+ 
+\end_layout
+
+\begin_layout Paragraph
+Add/Remove Marker 
+\end_layout
+
+\begin_layout Standard
+Markers act like Bookmarks in the source code.
+ There presence is indicated by a little arrow next to the line numbers.
+ You can later jump to these markers with the "Jump to marker" command.
+ 
+\end_layout
+
+\begin_layout Standard
+The "Add/Remove Marker" sets or removes a marker from the current line you
+ are editing.
+ 
+\end_layout
+
+\begin_layout Standard
+Note: You can also set/remove markers by holding down the Ctrl Key and clicking
+ on the border that holds the markers (not the Line-number part of it).
+ 
+\end_layout
+
+\begin_layout Paragraph
+Jump to Marker 
+\end_layout
+
+\begin_layout Standard
+This makes the cursor jump to the next marker position further down the
+ code from the current cursor position.
+ If there is no marker after the cursor position, it jumps to the first
+ on in the source code.
+ So by pressing the "Jump to Marker" shortcut (F2 by default) several times,
+ you can jump to all the markers in the code.
+ 
+\end_layout
+
+\begin_layout Paragraph
+Clear Markers 
+\end_layout
+
+\begin_layout Standard
+This removes all markers from the current source code.
+ 
+\end_layout
+
+\begin_layout Paragraph
+Find/Replace
+\end_layout
+
+\begin_layout Standard
+The find/replace dialog enables you to search for specific words in your
+ code, and also to replace them with something else.
+ 
+\end_layout
+
+\begin_layout Standard
+The "Find Next" button starts the search.
+ The search can be continued after a match is found with the Find Next menu
+ command (F3 by default).
+ 
+\end_layout
+
+\begin_layout Standard
+You can make the search more specific by enabling one of the checkboxes:
+ 
+\end_layout
+
+\begin_layout Standard
+Case Sensitive : Only text that matches the exact case of the search word
+ will be found.
+ 
+\end_layout
+
+\begin_layout Standard
+Whole Words only : Search for the given word as a whole word.
+ Do not display results where the search word is part of another word.
+ 
+\end_layout
+
+\begin_layout Standard
+Don't search in Comments : Any match that is found inside a comment is ignored.
+ 
+\end_layout
+
+\begin_layout Standard
+Don't search in Strings : Any match that is found inside a literal string
+ (in " ") is ignored.
+ 
+\end_layout
+
+\begin_layout Standard
+Search inside Selection only : Searches only the selected region of code.
+ This is really useful only together with the "Replace All" button, in which
+ case it will replace any found match, but only inside the selected region.
+ 
+\end_layout
+
+\begin_layout Standard
+By enabling the "Replace with" checkbox, you go into replace mode.
+ "Find Next" will still only search, but with each click on the "Replace"
+ button, the next match of the search word will be replaced by whatever
+ is inside the "Replace with" box.
+ 
+\end_layout
+
+\begin_layout Standard
+By clicking on "Replace All", all matches from the current position downwards
+ will be replaced (unless "Search inside Selection only" is set).
+ 
+\end_layout
+
+\begin_layout Subparagraph
+Find Next 
+\end_layout
+
+\begin_layout Standard
+This continues the search for the next match of the last search started
+ by the Find/Replace dialog.
+ 
+\end_layout
+
+\begin_layout Subparagraph
+Find Previous 
+\end_layout
+
+\begin_layout Standard
+This continues the search for the previous match of the last search started
+ by the Find/Replace dialog.
+ 
+\end_layout
+
+\begin_layout Subparagraph
+Find in Files
+\end_layout
+
+\begin_layout Standard
+The Find in Files Dialog lets you carry out a search inside many files in
+ a specific directory.
+ 
+\end_layout
+
+\begin_layout Standard
+You have to specify a search keyword, as well as a base directory ("root
+ directory") in which to search.
+ You can customize the searched files by specifying extension filters.
+ Any number of filters can be given separated by ",".
+ (*.* or an empty extension field searches all files).
+ As with "Find/Replace", there are checkboxes to make the search more specific.
+ 
+\end_layout
+
+\begin_layout Standard
+The "Include sub-directories" checkbox makes it search (recursively) inside
+ any subdirectory of the given root directory too.
+ 
+\end_layout
+
+\begin_layout Standard
+When starting the search, a separate window will be opened displaying the
+ search results, giving the file, line number as well as the matched line
+ of each result.
+ 
+\end_layout
+
+\begin_layout Standard
+Double-clicking on an entry in the result window opens that file in the
+ IDE and jumps to the selected result line.
+ 
+\end_layout
+
+\begin_layout Chapter
+Managing projects
+\end_layout
+
+\begin_layout Standard
+The IDE comes with features to easily handle larger projects.
+ These features are completely optional.
+ Programs can be created and compiled without making use of the project
+ management.
+ However, once a program consists of a number of source code and maybe other
+ related files, it can be simpler to handle them all in one project.
+ 
+\end_layout
+
+\begin_layout Subsection
+Project management overview
+\end_layout
+
+\begin_layout Standard
+A project allows the management of multiple source codes and other related
+ files in one place with quick access to the files through the project tool.
+ Source files included in a project can be scanned for AutoComplete even
+ if they are not currently open in the IDE.
+ This way functions, constants, variables etc.
+ from the entire project can be used with AutoComplete.
+ The project can also remember the source files that are open when the project
+ is closed and reopen them the next time to continue working exactly where
+ you left off.
+ 
+\end_layout
+
+\begin_layout Standard
+Furthermore, a project keeps all the compiler settings in one place (the
+ project file) and even allows to manage multiple "compile targets" per
+ project.
+ A compile target is just a set of compiler options.
+ This way multiple versions of the same program, or multiple smaller programs
+ in one project can be easily compiled at once.
+ 
+\end_layout
+
+\begin_layout Standard
+To compile a project from a script or makefile, the IDE provides command-line
+ options to compile a project without opening a user interface.
+ See the section on command-line options for more details.
+ 
+\end_layout
+
+\begin_layout Standard
+All filenames and paths in a project are stored relative to the project
+ file which allows a project to be easily moved to another location as long
+ as the relative directory structure remains intact.
+ 
+\end_layout
+
+\begin_layout Subsection
+The Project menu
+\end_layout
+
+\begin_layout Subparagraph
+New Project 
+\end_layout
+
+\begin_layout Standard
+Creates a new project.
+ If there is a project open at the time it will be closed.
+ The project options window will be opened where the project filename has
+ to be specified and the project can be configured.
+ 
+\end_layout
+
+\begin_layout Subparagraph
+Open Project 
+\end_layout
+
+\begin_layout Standard
+Opens an existing project.
+ If there is a project open at the time it will be closed.
+ Previously open source codes of the project will be opened as well, depending
+ on the project configuration.
+ 
+\end_layout
+
+\begin_layout Subparagraph
+Recent Projects 
+\end_layout
+
+\begin_layout Standard
+This submenu shows a list of recently opened project files.
+ Selecting one of the entries opens this project.
+ 
+\end_layout
+
+\begin_layout Subparagraph
+Close Project 
+\end_layout
+
+\begin_layout Standard
+Closes the currently open project.
+ The settings will be saved and the currently open source files of the project
+ will be closed, depending on the project configuration.
+ 
+\end_layout
+
+\begin_layout Subparagraph
+Project Options 
+\end_layout
+
+\begin_layout Standard
+Opens the project options window.
+ See below for more information.
+ 
+\end_layout
+
+\begin_layout Subparagraph
+Add File to Project 
+\end_layout
+
+\begin_layout Standard
+Adds the currently active source code to the current project.
+ Files belonging to the project are marked with a ">" in the file panel.
+ 
+\end_layout
+
+\begin_layout Subparagraph
+Remove File from Project 
+\end_layout
+
+\begin_layout Standard
+Removes the currently active source from the current project.
+ 
+\end_layout
+
+\begin_layout Subparagraph
+Open Project folder 
+\end_layout
+
+\begin_layout Standard
+Opens the folder that contains the project file in whatever file manager
+ is available on the system.
+ 
+\end_layout
+
+\begin_layout Subparagraph
+The project options window
+\end_layout
+
+\begin_layout Standard
+The project options window is the central configuration for the project.
+ The general project settings as well as the settings for the individual
+ files in the project can me made here.
+ The following settings can be made on the "Project Options" tab: 
+\end_layout
+
+\begin_layout Subparagraph
+Project File 
+\end_layout
+
+\begin_layout Standard
+Shows the filename of the project file.
+ This can only be changed during project creation.
+ 
+\end_layout
+
+\begin_layout Subparagraph
+Project Name 
+\end_layout
+
+\begin_layout Standard
+The name of the project.
+ This name is displayed in the IDE title bar and in the "Recent Projects"
+ menu.
+ 
+\end_layout
+
+\begin_layout Subparagraph
+Comments 
+\end_layout
+
+\begin_layout Standard
+This field allows to add some comments to the project.
+ They will be displayed in the project info tab.
+ 
+\end_layout
+
+\begin_layout Subparagraph
+Set as default project 
+\end_layout
+
+\begin_layout Standard
+The default project will be loaded on every start of the IDE.
+ Only one project can be the default project at a time.
+ If there is no default project, the IDE will load the project that was
+ open when the IDE was closed last time if there was one.
+ 
+\end_layout
+
+\begin_layout Subparagraph
+Close all sources when closing the project 
+\end_layout
+
+\begin_layout Standard
+If enabled, all sources that belong to the project will be closed automatically
+ when the project is closed.
+ 
+\end_layout
+
+\begin_layout Standard
+When opening the project...
+ 
+\series bold
+load all sources that where open last time
+\series default
+ 
+\end_layout
+
+\begin_layout Standard
+When the project is opened, all the sources that were open when the project
+ was closed will be opened again.
+ 
+\end_layout
+
+\begin_layout Subparagraph
+load all sources of the project 
+\end_layout
+
+\begin_layout Standard
+When the project is opened, all (source-)files of the project will be opened.
+ 
+\end_layout
+
+\begin_layout Subparagraph
+load only sources marked in 'Project Files' 
+\end_layout
+
+\begin_layout Standard
+When the project is opened, only the files that are marked in the 'Project
+ Files' tab will be opened.
+ This way you can start a session always with this set of files open.
+ 
+\end_layout
+
+\begin_layout Subparagraph
+load only the main file of the default target 
+\end_layout
+
+\begin_layout Standard
+When the project is opened, the main file of the default target will be
+ opened too.
+ 
+\end_layout
+
+\begin_layout Subparagraph
+load no files 
+\end_layout
+
+\begin_layout Standard
+No source files are opened when the project is opened.
+ The "Project Files" tabs shows the list of files in the project on the
+ right and allows changing their settings.
+ The explorer on the left is for the selection of new files to be added.
+ The buttons on the top have the following function: Add 
+\end_layout
+
+\begin_layout Standard
+Add the selected file(s) in the explorer to the project.
+ 
+\end_layout
+
+\begin_layout Subparagraph
+Remove 
+\end_layout
+
+\begin_layout Standard
+Remove the selected files in the file list from the project.
+ 
+\end_layout
+
+\begin_layout Subparagraph
+New 
+\end_layout
+
+\begin_layout Standard
+Shows a file requester to select a filename for a new source file to create.
+ The new file will be created, opened in the IDE and also added to the project.
+ 
+\end_layout
+
+\begin_layout Standard
+Open 
+\end_layout
+
+\begin_layout Standard
+Shows a file requester to select an existing file to open.
+ The file will be opened in the IDE and added to the project.
+ 
+\end_layout
+
+\begin_layout Standard
+View 
+\end_layout
+
+\begin_layout Standard
+Opens the selected file(s) in the file list in the IDE or if they are binary
+ files in the FileViewer.
+ The checkboxes on the bottom specify the options for the files in the project.
+ They can be applied to a single file or to multiple files at once by selecting
+ the files and changing the state of the checkboxes.
+ The settings have the following meaning: Load file when opening the project
+ 
+\end_layout
+
+\begin_layout Standard
+Files with this option will be loaded when the project is open and the "load
+ only sources marked in 'Project Files'" option is specified on the "Project
+ Options" tab.
+ 
+\end_layout
+
+\begin_layout Standard
+Display a warning if file changed 
+\end_layout
+
+\begin_layout Standard
+When the project is closed, the IDE will calculate a checksum of all files
+ that have this option set and display a warning if the file has been modified
+ when the project is opened the next time.
+ This allows to be notified when a file that is shared between multiple
+ projects has been edited while working on another project.
+ This option should be disabled for large data files to speed up project
+ loading and saving, or for files which are changed frequently to avoid
+ getting a warning every time the project is opened.
+ 
+\end_layout
+
+\begin_layout Standard
+Scan file for AutoComplete 
+\end_layout
+
+\begin_layout Standard
+Files with this option will be scanned for AutoComplete data even when they
+ are not currently loaded in the IDE.
+ This option is on by default for all non-binary files.
+ It should be turned off for all files that do not contain source code as
+ well as for any files where you do not want the items to turn up in the
+ AutoComplete list.
+ 
+\end_layout
+
+\begin_layout Standard
+Show file in Project panel 
+\end_layout
+
+\begin_layout Standard
+Files with this option will be displayed in the project side-panel.
+ If the project has many files it may make sense to hide some of them from
+ the panel to have a better overview and faster access to the important
+ files in the project.
+ 
+\end_layout
+
+\begin_layout Standard
+The project overview
+\end_layout
+
+\begin_layout Standard
+When a project is open, the first tab of the file panel shows an overview
+ of the project and its files.
+ Project Info 
+\end_layout
+
+\begin_layout Standard
+This section shows some general info about the project, such as the project
+ filename, its comments or when and where the project was last opened.
+ 
+\end_layout
+
+\begin_layout Standard
+Project Files 
+\end_layout
+
+\begin_layout Standard
+This section shows all files in the project and their settings from the
+ Project Options window.
+ Double-clicking on one of the files opens the file in the IDE.
+ Right-clicking displays a context menu with further options: Open - Open
+ the file in the IDE.
+ 
+\end_layout
+
+\begin_layout Standard
+Open in FileViewer - Open the file in the FileViewer of the IDE.
+ 
+\end_layout
+
+\begin_layout Standard
+Open in Explorer - Open the file in the operating systems file manager.
+ 
+\end_layout
+
+\begin_layout Standard
+Add File to Project - Add a new file to the project.
+ 
+\end_layout
+
+\begin_layout Standard
+Remove File from Project - Remove the selected file(s) from the project.
+ 
+\end_layout
+
+\begin_layout Standard
+Refresh AutoComplete data - Rescan the file for AutoComplete items.
+ Project Targets 
+\end_layout
+
+\begin_layout Standard
+This section shows all compile targets in the project and some of their
+ settings.
+ Double-clicking on one of the targets opens this target in the compiler
+ options.
+ Right-clicking on one of the targets displays a context menu with further
+ options: Edit target - Open the target in the compiler options.
+ 
+\end_layout
+
+\begin_layout Standard
+Set as default target - Set this target as the default target.
+ 
+\end_layout
+
+\begin_layout Standard
+Enable in 'Build all Targets' - Include this target in the 'Build all Targets'
+ compiler menu option.
+ 
+\end_layout
+
+\begin_layout Standard
+The project panel
+\end_layout
+
+\begin_layout Standard
+There is a sidepanel tool which allows quick access to the files belonging
+ to the project.
+ For more information see the built-in tools section.
+ 
+\end_layout
+
+\end_body
+\end_document

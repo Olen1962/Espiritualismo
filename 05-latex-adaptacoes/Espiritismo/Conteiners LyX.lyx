@@ -1,0 +1,1569 @@
+#LyX 2.3 created this file. For more info see http://www.lyx.org/
+\lyxformat 544
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass extbook
+\use_default_options true
+\maintain_unincluded_children false
+\language portuguese
+\language_package default
+\inputencoding auto
+\fontencoding global
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\spacing single
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder false
+\pdf_colorlinks false
+\pdf_backref page
+\pdf_pdfusetitle true
+\papersize default
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 1
+\use_minted 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style french
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tracking_changes false
+\output_changes false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Container Management
+\end_layout
+
+\begin_layout Standard
+O NixOS permite-lhe executar facilmente outras instâncias do NixOS em containers.
+ Os containers são uma abordagem leve à virtualização que executa software
+ no container à mesma velocidade que no sistema host.
+ Os containers do NixOS compartilham o armazenamento Nix do host, tornando
+ a criação de containers muito eficiente.
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Box Shadowbox
+position "c"
+hor_pos "c"
+has_inner_box 1
+inner_pos "b"
+use_parbox 1
+use_makebox 0
+width "84col%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "5pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+
+\series bold
+\emph on
+\noun on
+\color red
+Aviso: 
+\series default
+\noun default
+\color inherit
+Os containers do NixOS ainda não são completamente isolados do host.
+ Isto significa que um utilizador que tenha acesso, como root, ao container,
+ pode fazer coisas que afectam o host.
+ Esta é a razão porque não se deve dar acesso root a utilizadores não confiáveis.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\noun on
+O
+\noun default
+s containers do NixOS podem ser criados de duas maneiras: imperativamente,
+ através do comando 
+\family typewriter
+\series bold
+\shape italic
+\size small
+\color darkgray
+nixos-container
+\family default
+\series default
+\shape default
+\size default
+\color inherit
+, e 
+\size small
+declarativamente
+\size default
+, 
+\size small
+\color violet
+especificando-os
+\size default
+\color inherit
+ no seu 
+\family typewriter
+\series bold
+\shape italic
+\size small
+\color darkgray
+configuration.nix
+\family default
+\series default
+\shape default
+\size default
+\color inherit
+.
+ A abordagem declarativa implica que os containers são atualizados junto
+ 
+\size small
+\color violet
+com
+\size default
+\color inherit
+ o 
+\family typewriter
+\series bold
+\size small
+\color violet
+sistema
+\family default
+\series default
+\size default
+\color inherit
+ hospedeiro 
+\family typewriter
+\series bold
+\color purple
+quando
+\family default
+\series default
+\color inherit
+ se 
+\family typewriter
+\series bold
+\size small
+\color violet
+executa
+\family default
+\series default
+\size default
+\color inherit
+ o 
+\family typewriter
+\size small
+nixos-rebuild
+\family default
+\size default
+, o que geralmente não é o que se deseja.
+ Em contraste, na abordagem 
+\family typewriter
+\series bold
+\size small
+\color darkgray
+imperativa
+\family default
+\series default
+\size default
+\color inherit
+, os 
+\family typewriter
+\size small
+containers
+\family default
+\size default
+ são 
+\family typewriter
+\series bold
+\size small
+\color darkgray
+configurados
+\family default
+\series default
+\size default
+\color inherit
+ e 
+\series bold
+\size small
+\color violet
+atualizados
+\series default
+\size default
+\color inherit
+ 
+\family typewriter
+\series bold
+\color purple
+independentemente
+\family default
+\series default
+\color inherit
+ do sistema hospedeiro.
+\end_layout
+
+\begin_layout Chapter
+Gestão Imperativa de Containers
+\end_layout
+
+\begin_layout Standard
+Vamos 
+\family typewriter
+cobrir
+\family default
+ primeiro a Gestão Imperativa de Containers através do nixos-container.
+ Tenha em atenção que a gestão de containers, atualmente, só é possível
+ como root.
+\end_layout
+
+\begin_layout Standard
+Cria-se um contentor com o identificador foo da seguinte forma:
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Box Boxed
+position "c"
+hor_pos "c"
+has_inner_box 1
+inner_pos "b"
+use_parbox 0
+use_makebox 0
+width "90col%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "lightgray"
+status open
+
+\begin_layout Plain Layout
+
+\family typewriter
+\size small
+\color black
+# nixos-container create foo
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Isto cria o diretório raíz do container em 
+\family typewriter
+\series bold
+\size small
+\color purple
+/var/lib/nixos-containers/foo
+\family default
+\series default
+\size default
+\color inherit
+ e um pequeno ficheiro de configuração em 
+\family typewriter
+\series bold
+\size small
+\color purple
+/etc/nixos-containers/foo.conmf
+\family default
+\series default
+\size default
+\noun on
+\color inherit
+.
+ 
+\noun default
+Também constrói a configuração do sistema inicial do contentor e armazena-a
+ em 
+\family typewriter
+\series bold
+\size small
+\color purple
+/nix/var/nix/profiles/per-container/foo/system
+\family default
+\series default
+\size default
+\color inherit
+.
+ Pode 
+\size small
+modificar
+\size default
+ a configuração inicial do contentor na linha de comandos.
+ Por exemplo, para criar um contentor que tenha o 
+\family typewriter
+\series bold
+\size small
+\color purple
+sshd
+\family default
+\series default
+\size default
+\color inherit
+ a correr, com a chave pública dada para o root:
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Box Boxed
+position "c"
+hor_pos "c"
+has_inner_box 1
+inner_pos "b"
+use_parbox 0
+use_makebox 0
+width "90col%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "lightgray"
+status open
+
+\begin_layout Plain Layout
+
+\size footnotesize
+# nixos-container create foo --config '
+\end_layout
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+hspace{12pt}
+\end_layout
+
+\end_inset
+
+services.openssh.enable = true;
+\end_layout
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+hspace{12pt}
+\end_layout
+
+\end_inset
+
+users.users.root.openssh.authorizedKeys.keys = ["ssh-dss AAAAB3N…"];
+\end_layout
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+hspace{12pt}
+\end_layout
+
+\end_inset
+
+'
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Por defeito, o próximo endereço livre na sub-rede 10.233.0.0/16 será escolhido
+ como IP do container.
+ Este comportamento pode ser alterado definindo 
+\family typewriter
+\series bold
+\shape italic
+\size small
+\color purple
+--host-address
+\family default
+\series default
+\shape default
+\size default
+\color inherit
+ e 
+\family typewriter
+\series bold
+\shape italic
+\size small
+\color purple
+--local-address
+\family default
+\series default
+\shape default
+\size default
+\color inherit
+:
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Box Boxed
+position "c"
+hor_pos "c"
+has_inner_box 1
+inner_pos "b"
+use_parbox 0
+use_makebox 0
+width "90col%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "lightgray"
+status open
+
+\begin_layout Plain Layout
+
+\size footnotesize
+# nixos-container create test --config-file test-container.nix 
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+hspace{24pt}
+\end_layout
+
+\end_inset
+
+--local-address 10.235.1.2 --host-address 10.235.1.1
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Criar um contêiner não o inicia.
+ Para iniciar o contentor, execute:
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Box Boxed
+position "c"
+hor_pos "c"
+has_inner_box 1
+inner_pos "b"
+use_parbox 0
+use_makebox 0
+width "90col%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "lightgray"
+status open
+
+\begin_layout Plain Layout
+
+\size footnotesize
+# nixos-container start foo
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Este comando regressará assim que o contentor tenha sido inicializado e
+ atingido o 
+\family typewriter
+\series bold
+\shape italic
+\size small
+\color purple
+multi-user.targe
+\family default
+\series default
+\shape default
+\size default
+\color inherit
+t.
+ No host, o container é executado dentro de uma unidade systemd chamada
+ 
+\family typewriter
+\series bold
+\shape italic
+\size small
+\color purple
+container@container-name.service
+\family default
+\series default
+\shape default
+\size default
+\color inherit
+.
+ Assim, se algo correr mal, pode obter informação de estado utilizando o
+ 
+\family typewriter
+\series bold
+\shape italic
+\size small
+\color purple
+systemctl
+\family default
+\series default
+\shape default
+\size default
+\color inherit
+:
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Box Boxed
+position "c"
+hor_pos "c"
+has_inner_box 1
+inner_pos "b"
+use_parbox 0
+use_makebox 0
+width "90col%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "lightgray"
+status open
+
+\begin_layout Plain Layout
+
+\size footnotesize
+# systemctl status container@foo 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Se o contêiner tiver sido inicializado com sucesso, pode fazer o login como
+ root usando a operação 
+\family typewriter
+\series bold
+\shape italic
+\size small
+\color purple
+root-login
+\family default
+\series default
+\shape default
+\size default
+\color inherit
+:
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Box Boxed
+position "c"
+hor_pos "c"
+has_inner_box 1
+inner_pos "b"
+use_parbox 0
+use_makebox 0
+width "90col%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "lightgray"
+status open
+
+\begin_layout Plain Layout
+
+\size footnotesize
+# nixos-container root-login foo
+\end_layout
+
+\begin_layout Plain Layout
+
+\size footnotesize
+[root@foo:~]# 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Note que só o root no host pode fazer isso ( pois não há autenticação).
+ Também é possível obter um prompt de login regular usando a operação de
+ login, que está disponível para todos os utilizadores no hospedeiro:
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Box Boxed
+position "c"
+hor_pos "c"
+has_inner_box 1
+inner_pos "b"
+use_parbox 0
+use_makebox 0
+width "90col%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "lightgray"
+status open
+
+\begin_layout Plain Layout
+
+\size footnotesize
+# nixos-container login foo
+\end_layout
+
+\begin_layout Plain Layout
+
+\size footnotesize
+foo login: nelo
+\end_layout
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Password: ***** 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Com o 
+\family typewriter
+\series bold
+\shape italic
+\size small
+\color purple
+nixos-container run
+\family default
+\series default
+\shape default
+\size default
+\color inherit
+, pode executar comandos arbitrários no co
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Box Boxed
+position "c"
+hor_pos "c"
+has_inner_box 1
+inner_pos "b"
+use_parbox 0
+use_makebox 0
+width "90col%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "lightgray"
+status open
+
+\begin_layout Plain Layout
+
+\size footnotesize
+# nixos-container run foo -- uname -a
+\end_layout
+
+\begin_layout Plain Layout
+
+\size footnotesize
+Linux foo 3.4.82 #1-NixOS SMP Thu Mar 20 14:44:05 UTC 2014 x86_64 GNU/Linux
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Existem várias formas de alterar a configuração do container.
+ Primeiro, no host, pode-se editar o ficheiro 
+\family typewriter
+\series bold
+\shape italic
+\size small
+\color purple
+/var/lib/container/name/etc/nixos/configuration.nix
+\family default
+\series default
+\shape default
+\size default
+\color inherit
+, e executar
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Box Boxed
+position "c"
+hor_pos "c"
+has_inner_box 1
+inner_pos "b"
+use_parbox 0
+use_makebox 0
+width "90col%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "lightgray"
+status open
+
+\begin_layout Plain Layout
+
+\size footnotesize
+# nixos-container update foo
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Isto irá construir e ativar a nova configuração.
+ Também é possível especificar uma nova configuração na linha de comando:
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Box Boxed
+position "c"
+hor_pos "c"
+has_inner_box 1
+inner_pos "b"
+use_parbox 0
+use_makebox 0
+width "90col%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "lightgray"
+status open
+
+\begin_layout Plain Layout
+
+\size footnotesize
+# nixos-container update foo --config '
+\end_layout
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+hspace{12pt}
+\end_layout
+
+\end_inset
+
+services.httpd.enable = true;
+\end_layout
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+hspace{12pt}
+\end_layout
+
+\end_inset
+
+services.httpd.adminAddr = "foo@example.org";
+\end_layout
+
+\begin_layout Plain Layout
+
+\size footnotesize
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+hspace{12pt}
+\end_layout
+
+\end_inset
+
+networking.firewall.allowedTCPPorts = [ 80 ];
+\end_layout
+
+\begin_layout Plain Layout
+
+\size footnotesize
+'
+\end_layout
+
+\begin_layout Plain Layout
+
+\size footnotesize
+# curl http://$(nixos-container show-ip foo)/
+\end_layout
+
+\begin_layout Plain Layout
+
+\size footnotesize
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">…
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Nelo
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Box Boxed
+position "c"
+hor_pos "c"
+has_inner_box 1
+inner_pos "b"
+use_parbox 0
+use_makebox 0
+width "90col%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "lightgray"
+status open
+
+\begin_layout Plain Layout
+
+\size footnotesize
+# nixos-container start foo
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Box Boxed
+position "c"
+hor_pos "c"
+has_inner_box 1
+inner_pos "b"
+use_parbox 0
+use_makebox 0
+width "90col%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "lightgray"
+status open
+
+\begin_layout Plain Layout
+
+\size footnotesize
+# nixos-container start foo
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Box Boxed
+position "c"
+hor_pos "c"
+has_inner_box 1
+inner_pos "b"
+use_parbox 0
+use_makebox 0
+width "90col%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "lightgray"
+status open
+
+\begin_layout Plain Layout
+
+\size footnotesize
+# nixos-container start foo
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Box Boxed
+position "c"
+hor_pos "c"
+has_inner_box 1
+inner_pos "b"
+use_parbox 0
+use_makebox 0
+width "90col%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "lightgray"
+status open
+
+\begin_layout Plain Layout
+
+\size footnotesize
+# nixos-container start foo
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Chapter
+Declarative Container Specification
+\end_layout
+
+\begin_layout Chapter
+Container Networking
+\end_layout
+
+\end_body
+\end_document

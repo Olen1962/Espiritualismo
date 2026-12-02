@@ -1,0 +1,991 @@
+#LyX 2.3 created this file. For more info see http://www.lyx.org/
+\lyxformat 544
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass scrbook
+\begin_preamble
+\usepackage{indentfirst}
+\end_preamble
+\use_default_options true
+\maintain_unincluded_children false
+\language portuguese
+\language_package default
+\inputencoding auto
+\fontencoding global
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format pdf2
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\spacing single
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder true
+\pdf_colorlinks false
+\pdf_backref slide
+\pdf_pdfusetitle false
+\papersize a4paper
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 1
+\use_minted 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 1
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tracking_changes false
+\output_changes false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+\begin_inset CommandInset toc
+LatexCommand tableofcontents
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Addchap
+Preâmbulo
+\end_layout
+
+\begin_layout Standard
+As pessoas que conhecem o Espiritismo apenas de uma forma superficial, costumam
+ fazer certas perguntas, cujas respostas poderiam ser obtidas através de
+ um estudo.
+ No entanto, é comum não terem tempo nem vontade para isso.
+ Querem saber do que se trata para avaliarem de vale a pena, ou não, dedicarem-s
+e a esse estudo.
+ Por este motivo, cremos que é útil apresentar, de forma concisa, as respostas
+ a algumas das principais questões que nos são dirigidas frequentemente.
+ Paa o leitor servirá como uma primeira iniciação e poupa-nos tempo ao evitar
+ que repitamos constante as mesmas informações.
+\end_layout
+
+\begin_layout Standard
+O primeiro capítulo apresenta, sob a forma de entrevista, as respostas às
+ objeções mais comuns daqueles que desconhecem os principais fundamentos
+ da doutrina, além de refutar os respetivos argumentos dos seus opositores.
+ Escolhemos esta forma porque apresenta uma abordagem mais dinâmica, mais
+ envolvente e menos monótona.
+\end_layout
+
+\begin_layout Standard
+O segundo capítulo é dedicado à exposição resumida de partes da ciência
+ prática e experimental nas quais o observador iniciante, diante da ausência
+ de uma instrução completa, deve direcionar a sua atenção para formar um
+ juízo fundamentado.
+ É, de certa forma, um resumo do
+\emph on
+ Livro dos Médiuns
+\emph default
+.
+ As objeções surgem principalmente de ideias falsas que se têm, 
+\emph on
+a priori
+\emph default
+, sobre aquilo que não se conhece; corrigir essas ideias falsas é antecipar
+ as objeções.
+ Esse é o objetivo deste pequeno opúsculo.
+\end_layout
+
+\begin_layout Standard
+O terceiro capítulo pode ser considerado o resumo do 
+\emph on
+Livro dos Espíritos
+\emph default
+.
+ Nele, é apresentada a solução, pela doutrina espírita, de uma série de
+ problemas de grande interesse nos campos psicológico, moral e filosófico,
+ que são colocados diariamente, e para os quais nenhuma outra filosofia
+ ofereceu, ainda, respostas satisfatórias.
+ Se tentarmos resolvê-las com qualquer outra teoria, sem a chave fornecida
+ pelo espiritismo, veremos quais são as respostas mais lógicas e que melhor
+ satisfazem a razão.
+\end_layout
+
+\begin_layout Standard
+Este resumo é útil não só para os iniciantes, que podem obter rapidamente
+ e a baixo custo as noções mais elementares, mas também para os adeptos,
+ pois fornece os meios para responder às principais objeções que lhes serão
+ apresentadas.
+ Além disso, reúne, num contexto limitado e numa única perspectiva, os princípio
+s que jamais devem esquecer.
+\end_layout
+
+\begin_layout Standard
+Para uma resposta pronta e sucinta à questão formulada no título desta obra
+ diremos que:
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+O Espiritismo é, ao mesmo tempo, uma ciência de observação e uma doutrina
+ filosófica.
+ Como ciência prática, envolve as relações que podem ser estabelecidas com
+ os Espíritos; como filosofia, abrange todas as consequências morais que
+ decorrem daquelas relações.
+\end_layout
+
+\begin_layout Standard
+Pode ainda ser dito assim:
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+O Espiritismo é uma ciência que trata da natureza, origem e destino dos
+ Espíritos e das suas relações com o mundo corporal.
+\end_layout
+
+\begin_layout Chapter
+Pequena Conferência Espírita
+\end_layout
+
+\begin_layout Addsec
+Primeira Entrevista - O Crítico.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+Visitante
+\series default
+\emph default
+: - Devo dizer, Senhor, que a minha razão recusa-se a admitir a realidade
+ dos fenómenos estranhos, que são atribuídos aos Espíritos, os quais, acredito
+ firmemente, apenas existem na imaginação.
+ No entanto, perante a evidência, teria de me render e é o que faria se
+ pudesse obter provas irrefutáveis.
+ Por isso, solicito, gentilmente, a sua permissão para assistir apenas a
+ uma ou duas experiências, pois não quero ser inconvenente, a fim de me
+ convencer, caso seja possível.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+Allan Kardec
+\series default
+\emph default
+: - A partir do momento, Senhor, que a sua razão se recusa a admitir aquilo
+ que consideramos como factos estabelecidos, significa que acredita ser
+ superior àqueles que não partilham da sua opinião.
+ Não ponho em dúvida o seu mérito e não pretendo colocar a minha inteligência
+ acima da sua; portanto, peço-lhe que considere a possibilidade de eu estar
+ enganado, uma vez que é a razão que lhe fala, e fiquemos por aqui.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+Visitante: 
+\series default
+\emph default
+- No entanto, se me conseguisse convencer, a mim, que sou conhecido por
+ ser um antagonista das vossas ideias, seria um verdadeiro milagre para
+ a vossa causa.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+Allan Kardec
+\series default
+\emph default
+: - Lamento, Senhor, mas não possuo o dom dos milagres.
+ Acredita que uma ou duas sessões seriam suficientes para convencê-lo? Isso
+ sim, seria um verdadeiro prodígio; eu próprio levei mais de um ano de trabalho
+ para me convencer, o que prova que não tomei a decisão de ânimo leve.
+ Além disso, Senhor, não realizamos sessões e parece haver um equívoco sobre
+ o objetivo das nossas reuniões, uma vez que não realizamos experiências
+ para satisfazer a curiosidade de ninguém.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+Visitante: 
+\series default
+\emph default
+- Então, não pretende fazer prosélitos?
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+Allan Kardec
+\series default
+\emph default
+: - Porque razão haveria eu de pretender convertê-lo , quando não está interessa
+do? Não imponho convicções a ninguém.
+ Quando encontro pessoas sinceramente interessadas em aprender e que me
+ honram ao solicitarem-me esclarecimentos, tenho o prazer e o dever de responder
+, dentro dos limites dos meus conhecimentos.
+ No entanto, em relação aos oponentes com fortes convicções, como a sua,
+ não me dou ao trabalho de dissuadi-los, pois encontro muitas pessoas favoravelm
+ente dispostas, sem perder tempo com aquelas que não o estão.
+ A convicção chegará, cedo ou tarde, por si só, e os mais incrédulos serão
+ arrastados pela corrente.
+ Alguns adeptos a mais ou a menos não fazem diferença no momento atual.
+ Por isso, nunca me verão exaltado para convencer aqueles que têm tão boas
+ razões, como o senhor, para se afastarem das nossas ideias.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+Visitante: 
+\series default
+\emph default
+- No entanto, haveria mais interesse em convencer-me do que julga.
+ Permita-me que me explique com franqueza e promete não ofender-se com as
+ minhas palavras? Trata-se das minhas ideias sobre a coisa e não sobre a
+ pessoa a quem me dirijo; posso respeitar a pessoa sem partilhar da sua
+ opinião.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+Allan Kardec
+\series default
+\emph default
+: - O Espiritismo ensinou-me a desvalorizar as pequenas suscetibilidades
+ do amor-próprio e a não ofender-me com palavras.
+ Se as sua palavras ultrapassam os limites da urbanidade e da decência,
+ concluo que é um homem mal-educado: eis tudo.
+ Quanto a mim, prefiro deixar os erros para os outros em vez de partilhá-los.
+ Só por isso, como pode ver, o Espiritismo serve para alguma coisa.
+\end_layout
+
+\begin_layout Standard
+Já lhe disse, Senhor, que não tenho qualquer intenção de fazer com que partilhe
+ da minha opinião; respeito a sua, se for sincera, tal como desejo que respeitem
+ a minha.
+ Ao tratar o espiritismo como um delírio vazio, certamente pensou ao vir
+ até minha casa: 'Vou ver um maluco'.
+ Confesse-o abertamente, não ficarei ofendido.
+ É opinião comum de que todos os espíritas são malucos.
+ Pois bem, Senhor, já que vê o espiritismo como uma doença mental, fico
+ na dúvida se devo partilhá-lo consigo e surpreende-me que, com tal pensamento,
+ deseje adquirir uma convicção que o colocaria entre os malucos.
+ Se estive convicto, à partida, de não poder ser convencido, então a sua
+ abordagem é inútil, pois tem apenas como objetivo satisfazer a curiosidade.
+ Portanto, vamos diretos ao assunto, pois não tenho tempo a perder com conversas
+ inúteis.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+Visitante: 
+\series default
+\emph default
+- Pode-se estar enganado e ter ilusoes sem que, por isso, seja considerado
+ maluco.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+Allan Kardec
+\series default
+\emph default
+: - Fale sem rodeios; diga, como tantos outros, que se trata de uma moda
+ que durará pouco tempo; mas concordará que uma moda que, em poucos anos,
+ ganhou milhões de adeptos em todos os países, que inclui académicos de
+ todos os tipos, que se difunde preferencialmente entre as classes esclarecidas,
+ é uma mania singular que merece ser examinada.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+Visitante: 
+\series default
+\emph default
+- Tenho as minhas ideias sobre o assunto, é verdade; mas elas não são tão
+ absolutas ao ponto de não estar disposto a sacrificá-las diante da evidência.
+ Por isso eu lhe dizia, Senhor, que poderia haver um certo interesse em
+ convencer-me.
+ Confesso que tenciono publicar um livro onde me proponho demonstrar, de
+ forma inequívoca, o que considero ser um erro; e como esse livro pode ter
+ grande tiragem, por contestar e refutar os Espíritos, se eu fosse convencido,
+ não o publicaria.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+Allan Kardec
+\series default
+\emph default
+: - Lamentaria, senhor, se o privasse de tal benefício de um livro com tamanha
+ influência; aliás, não tenho qualquer interesse em impedi-lo de publicá-lo.
+ Pelo contrário, desejo que tenha ampla divulgação, pois despertará a curiosidad
+e e atrairá a atenção.
+ Quando algo é criticado, cativa o interesse até mesmo de pessoas que não
+ pensavam no assunto.
+ É assim que, sem querer, faz-se propaganda a favor dos que se deseja prejudicar
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Depois dessa entrevista, redigida em 1859, a experiência veio demonstrar
+ claramente a exatidão dessa proposição.
+\end_layout
+
+\end_inset
+
+.
+ A questão dos Espíritos é intrigante e desperta a curiosidade suficiente
+ para que se queira aprofundar o assunto.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+Visitante: 
+\series default
+\emph default
+- Então, na sua opinião, a crítica é inútil, a opinião pública não conta
+ para nada?
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+Allan Kardec
+\series default
+\emph default
+: - Não considero a crítica como expressão da opinião pública, mas sim como
+ uma opinião individual que pode estar equivocada.
+ Leia a história e veja quantas obras-primas foram criticadas quando surgiram,
+ sem que isso as impedisse de permanecerem obras-primas.
+ Quando algo é ruim, todos os elogios possíveis não o tornarão bom.
+
+\series bold
+ Se o espiritismo for um equívoco, cairá por si só; se for uma verdade,
+ todas as críticas não o transformarão em mentira
+\series default
+.
+ O seu livro será uma apreciação meramente pessoal; a verdadeira opinião
+ pública o julgará se está correto.
+ Para isso, as pessoas vão querer ver; e se mais tarde for reconhecido que
+ o senhor estava enganado, o seu livro cairá no ridículo, assim como aqueles
+ que foram publicados no passado contra a teoria da circulação sanguínea,
+ da vacinação, etc.
+\end_layout
+
+\begin_layout Standard
+No entanto, esqueci-me de que deve abordar a questão 
+\emph on
+ex professo
+\emph default
+
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+De forma especializada, tratar do assunto como profissional.
+\end_layout
+
+\end_inset
+
+, o que significa que a estudou todas as vertentes; que viu tudo o que é
+ possível ver, que leu tudo o que foi escrito sobre o assunto, analisou
+ e comparou as diversas opiniões; que se encontrou nas melhores condições
+ para observar por si mesmo; que dedicou anos de vigília; em suma, que nada
+ negligenciou para alcançar a constatação da verdade.
+ Devo admitir que se for assim, o senhor é um homem sério, porque só quem
+ fez tudo isto tem o direito de dizer que fala com conhecimento de causa.
+\end_layout
+
+\begin_layout Standard
+Que pensaria de alguém que se colocasse como crítico de uma obra literária
+ sem conhecer a literatura ou de um quadro sem ter estudado pintura? É de
+ lógica elementar que o crítico deve conhecer, não superficialmente, mas
+ a fundo, o tema sobre o qual fala, caso contrário, a sua opinião não tem
+ valor.
+ Para combater um cálculo, é preciso apresentar outro cálculo, mas para
+ isso é necessário saber calcular.
+ O crítico não deve apenas dizer se algo é bom ou ruim, ele deve fundamentar
+ a sua opinião com uma demonstração clara e categórica, baseada nos próprios
+ princípios da arte ou da ciência.
+ Como pode fazer isso se desconhece esses princípios? Seria capaz de apreciar
+ as qualidades ou defeitos de uma máquina se não conhecesse a mecânica?
+ Não; pois bem, o seu julgamento sobre o espiritismo, que não conhece, não
+ teria mais valor do que aquele que o senhor emitiria sobre essa máquina.
+ Seria constantemente apanhado em flagrante ignorância, pois aqueles que
+ o estudaram reconhecerão de imediato que está completamente descontextualizado;
+ de onde se concluirá que ou não é um homem sério ou não está de boa fé;
+ em qualquer dos casos, expor-se-ia a negações pouco lisonjeiras da sua
+ auto-estima.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+O Visitante
+\series default
+\emph default
+: - É exatamente para evitar esse tipo de equívoco que vim pedir-lhe permissão
+ para assistir a algumas experiências.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+Allan Kardec
+\series default
+\emph default
+: - E acha que isso será suficiente para falar 
+\emph on
+ex-processo
+\emph default
+ sobre o espiritismo? Mas como o senhor poderia compreender essas experiências,
+ e ainda mais, julgá-las, se não estudou os princípios que as fundamentam?
+ Como poderia apreciar o resultado, seja ele satisfatório ou não, de experíência
+s metalúrgicas, por exemplo, você não tem um profundo conhecimento de metalurgia
+? Permita-me dizer, senhor, que o seu projeto é absolutamente como se, sem
+ saber matemática ou astronomia, se dirigisse a um desses senhores do Observatór
+io e dissesse: 
+\begin_inset Quotes fld
+\end_inset
+
+
+\emph on
+Senhor, eu quero escrever um livro sobre astronomia e ainda provar que o
+ seu sistema está errado, mas como não sei absolutamente nada sobre o assunto,
+ deixe-me espreitar pelo seu telescópio uma ou duas vezes; isso será suficiente
+ para eu saber tanto quanto o senhor.
+\emph default
+
+\begin_inset Quotes frd
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A palavra 
+\begin_inset Quotes eld
+\end_inset
+
+
+\series bold
+crítica
+\series default
+
+\begin_inset Quotes erd
+\end_inset
+
+ é sinónimo de censura apenas por extensão de sentido; na sua própria acepção
+ e de acordo com a etimologia, significa 
+\series bold
+julgar
+\series default
+, 
+\series bold
+apreciar
+\series default
+.
+ A crítica pode, portanto, ser favorável ou desfavorável.
+ Fazer a crítica de um livro não significa necessariamente condená-lo; aquele
+ que se propõe a essa tarefa deve fazê-la sem ideias preconcebidas.
+ No entanto, se antes de abrir o livro, já o condenou no seu pensamento,
+ a sua análise não pode ser imparcial.
+\end_layout
+
+\begin_layout Standard
+Esse é o caso da maioria daqueles que falaram sobre o espiritismo.
+ Basearam a sua opinião apenas na palavra e agiram como um juiz que dá um
+ veredicto sem se dar ao trabalho de examinar as provas.
+ O resultado é um juízo equivocado e, em vez de convencer, causaram risos.
+ Quanto àqueles que estudaram seriamente a questão, a maioria mudou de opinião
+ e mais do que um oponente tornou-se adepto quando percebeu que se tratava
+ de algo completamente diferente do que havia imaginado.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+O Visitante
+\series default
+\emph default
+: - Fala sobre a análise de livros em geral.
+ Acha possível um jornalista ler e estudar todos os livros que lhe passam
+ pelas mãos, especialmente quando se trata de teorias novas que ele teria
+ de aprofundar e verificar? Seria como exigir a um tipógrafo que lesse todas
+ as obras que saem das suas prensas.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+Allan Kardec
+\series default
+\emph default
+: - Perante um raciocínio tão sensato, nada tenho a opor, a não ser que
+ quando não se dispõe do tempo necessário para realizar algo em consciência,
+ é mehor não interferir, pois é preferível fazer uma única coisa boa do
+ que realizar dez coisas más.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+O Visitante
+\series default
+\emph default
+: - Não julgue que a minha opinião tenha sido formada levianamente.
+ Testemunhei mesas a rodar e a bater, pessoas que supostamente escreviam
+ sob a influência dos Espíritos, mas estou convencido que se trata de charlatani
+smo.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+Allan Kardec
+\series default
+\emph default
+: - Quanto pagou para ver isso?
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+O Visitante
+\series default
+\emph default
+: - Absolutamente nada.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+Allan Kardec
+\series default
+\emph default
+: - Parece que temos aqui uma espécie singular de charlatães, que poderão
+ reabilitar o termo.
+ Até agora, não havíamos visto charlatães desinteressados.
+ Se, por acaso, algum brincalhão de mau gosto resolver divertir-se, isso
+ significa que as outras pessoas também seriam cúmplices? Mais, qual seria
+ objetivo de se tornarem cúmplices de uma farsa? Para entreter a sociedade,
+ diria.
+ Eu entendo que, podemos participar numa brincadeira um vez ou outra, mas
+ quando essa brincadeira dura meses e anos, acredito que é o próprio mistificado
+r que acaba enganado.
+ Seria provável que, apenas pelo prazer de fazer acreditar em algo que se
+ sabe ser falso, alguém passasse horas a fazer truques numa mesa? O gozo
+ não valeriao esforço.
+\end_layout
+
+\begin_layout Standard
+Seria outra coisa se isso fosse uma especulação, pois a ganância é má conselheir
+a; mas, admitindo que, nesse último caso, um facto de manobra fraudulenta
+ fosse positivamente constatado, isso não provaria nada contra a realidade
+ do princípio, uma vez que tudo pode ser abusado.
+ O facto de haver pessoas que vendem vinhos adulterados não implica que
+ não exista vinho puro.
+ O espiritismo não é mais responsável por aqueles que abusam desse nome
+ e o exploram do que a ciência médica é pelos charlatães que vendem as suas
+ poções, ou a religião pelos padres que abusam do seu ministério.
+\end_layout
+
+\begin_layout Standard
+O espiritismo, pela sua novidade e pela sua própria natureza, está sujeito
+ a abusos; no entanto, ele forneceu os meios para reconhecê-los, definindo
+ claramente o seu verdadeiro caráter e negando qualquer solidariedade com
+ aqueles que o exploram ou desvia-no do seu objetivo exclusivamente moral,
+ transformando-o num negócio, um instrumento de adivinhação ou de pesquisas
+ fúteis.
+\end_layout
+
+\begin_layout Standard
+A partir do momento em que o espiritismo estabelece, por si mesmo, os limites
+ nos quais se confina, especifica o que diz e o que não diz , o que pode
+ e o que não pode, o que está ou não está nas suas atribuições, o que aceita
+ e o que repudia, o erro está naqueles que, sem se darem ao trabalho de
+ estudá-lo, o julgam com base em aparências; aqueles que, porque encontram
+ saltimbancos a fazerem-se passar pelo nome de Espíritas para atrair os
+ transeuntes, dirão gravemente: 
+\begin_inset Quotes eld
+\end_inset
+
+Eis o que é o espiritismo.
+\begin_inset Quotes erd
+\end_inset
+
+ Sobre quem, no final das contas, recai o ridículo? Não é sobre o saltimbanco
+ que exerce a sua profissão, nem sobre o espiritismo cuja doutrina escrita
+ desmente tais afirmações, mas sim sobre os críticos convencidos de falar
+ sobre o que não sabem, ou de alterar conscientemente a verdade.
+ Aqueles que atribuem ao espiritismo o que vai contra a sua essência o fazem,
+ ou por ignorância ou com intenção; no primeiro caso, é leviandade; no segundo,
+ é má-fé.
+ Neste último caso, eles assemelham-se a certos historiadores que alteram
+ os factos históricos no interesse de um partido ou opinião.
+ Um partido sempre se desacredita ao usar tais meios e falha no seu objetivo.
+\end_layout
+
+\begin_layout Standard
+Observe bem, Senhor, que não pretendo afirmar que a crítica deva necessariamente
+ aprovar as nossas ideias, mesmo após tê-las estudado; de forma alguma criticamo
+s aqueles que não pensam como nós.
+ O que é evidente para nós pode não sê-lo para todos; cada um julga as coisas
+ a partir do seu ponto de vista, e do facto mais positivo nem todos tiram
+ as mesmas conclusões.
+ Se um pintor, por exemplo, incluir na sua obra um cavalo branco, alguém
+ poderá muito bem afirmar que esse cavalo causa um efeito desfavorável,
+ e que um cavalo negro seria mais adequado; no entanto, o seu equívoco estaria
+ em afirmar que o cavalo é branco se na verdade é negro; é isso que a maioria
+ dos nossos adversários faz
+\end_layout
+
+\begin_layout Standard
+Em resumo, Senhor, cada um é perfeitamente livre para aprovar ou criticar
+ os princípios do espiritismo, e tirar as consequências boas ou más que
+ lhe agradarem.
+ No entanto, a consciência impõe um dever a todo o crítico sério de não
+ dizer o contrário do que é verdadeiro; para isso, a primeira condição é
+ falar apenas sobre aquilo que se sabe.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+O Visitante
+\series default
+\emph default
+: - Voltemos, peço-lhe, às mesas que se movem e falam.
+ Não seria possível que elas fossem preparadas?
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+Allan Kardec
+\series default
+\emph default
+: - É sempre uma questão de boa fé à qual respondi.
+ Quando a fraude for comprovada, eu a abandonarei; se apontardes os factos
+ comprovados de fraude, charlatanismo, exploração ou abuso de confiança,
+ entrego-os às vossas fustigações, declarando antecipadamente que não os
+ defenderei, pois o espiritismo sério é o primeiro a repudiá-los, e denunciar
+ os abusos é ajudar a preveni-los e prestar-lhe serviço.
+ No entanto, generalizar essas acusações e derramar sobre uma massa de pessoas
+ honráveis a reprovação que merecem alguns indivíduos isolados é um abuso
+ de outra natureza, pois é calúnia.
+\end_layout
+
+\begin_layout Standard
+Supondo, como dissestes, que as mesas fossem preparadas, seria necessário
+ um mecanismo bastante engenhoso para executar movimentos e produzir sons
+ tão variados.
+ Como é possível que ainda não conheçamos o nome do habilidoso fabricante
+ que as confecciona?
+\end_layout
+
+\begin_layout Standard
+De facto, deveria ser uma grande celebridade, já que esses dispositivos
+ estão espalhados pelas cinco partes do mundo.
+ É preciso convir também que o seu procedimento é bem subtil, pois pode
+ adaptar-se a qualquer mesa sem deixar quaisquer vestígios exteriores.
+ Como se explica que, desde Tertuliano, que também falou das mesas dançantes
+ e falantes, até agora, ninguém tenha sido capaz de o ver ou descrever?
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+O Visitante
+\series default
+\emph default
+: - Aí é que vos enganais.
+ Um célebre cirurgião reconheceu que algumas pessoas podem, pela contração
+ de um músculo da perna, produzir um ruído semelhante àquele que atribuis
+ à mesa; e a partir disso, ele conclui que os vossos médiuns divertem-se
+ à custa da credulidade.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+Allan Kardec
+\series default
+\emph default
+: - Assim, se é um estalido muscular, não é a mesa que está preparada.
+ Uma vez que cada um explica essa suposta fraude à sua maneira, é a prova
+ mais evidente de que nem uns nem outros conhecem a verdadeira causa.
+\end_layout
+
+\begin_layout Standard
+Eu respeito a ciência deste eminente cirurgião, porém surgem algumas dificuldade
+s na aplicação, às mesas falantes, que ele menciona.
+ A primeira delas é que é singular esta faculdade, até então excepcional
+ e considerada um caso patológico, ter-se tornado tão comum de repente.
+ A segunda é que é preciso ter uma vontade bastante robusta de ludibriar
+ para fazer estalar o seu músculo durante duas ou três horas seguidas, quando
+ isso não traz nada além de fadiga e dor.
+ A terceira é que não compreendo muito bem como este músculo se relaciona
+ com portas e paredes nas quais os golpes são ouvidos.
+ E, por fim, a quarta é que é necessário a este músculo estalador uma propriedad
+e verdadeiramente maravilhosa para mover uma mesa pesada, levantá-la, abri-la,
+ fechá-la, mantê-la suspensa sem ponto de apoio e, por fim, fazê-la cair
+ e parti-la .
+ Pouco se imaginava que este músculo tivesse tantas virtudes." (Revue Spirite,
+ junho de 1859, página 141: O músculo estalador.)
+\end_layout
+
+\begin_layout Standard
+O célebre cirurgião, de quem falais, estudou o fenómeno da tiptologia naqueles
+ que o produzem? Não; ele constatou um efeito fisiológico anormal em alguns
+ indivíduos, que nunca se ocuparam das mesas falantes, tendo uma certa analogia
+ com o que ocorre nas mesas, e, sem um exame mais aprofundado, conclui,
+ com toda a autoridade da sua ciência, que todos aqueles que fazem 'falar'
+ as mesas devem ter a propriedade de fazer estalar o seu músculo curto peroneiro
+ e são apenas fabricantes de ilusões, quer sejam príncipes ou artesãos,
+ quer sejam remunerados ou não.
+ Ele estudou, pelo menos, o fenómeno da tiptologia em todas as suas fases?
+ Verificou ele se, com a ajuda desse estalido muscular, se podem produzir
+ todos os efeitos tiptológicos? Não, nem isso; caso contrário, ter-se-ia
+ convencido da insuficiência do seu método, o que não o impediu de proclamar
+ a sua descoberta no Instituto.
+ para um cientista isso não é um julgamento sério! O que é que resta dele
+ hoje? Devo confessar que, se tivesse de ser operado, teria muita relutância
+ em confiar neste médico, pois recearia que ele não julgasse a minha doença
+ com mais perspicácia.
+\end_layout
+
+\begin_layout Standard
+Uma vez que se baseia nesse tipo de juízos para contestar o Espiritismo,
+ fico descansado quanto à força dos outros argumentos que vai apresentar,
+ se não os obtiver de fontes mais fidedignas.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+O Visitante
+\series default
+\emph default
+: - No entanto, é possível constatar que a moda das mesas dançantes passou
+ de moda; durante algum tempo fez furor; atualmente, as pessoas já não se
+ preocupam com isso.
+ Porque é que isso acontece, se é uma coisa séria?
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+Allan Kardec
+\series default
+\emph default
+: - Porque das mesas dançantes saiu algo ainda mais sério; surgiu toda uma
+ ciência, toda uma doutrina filosófica, que é muito mais interessante para
+ os homens que pensam.
+ Quando não tinham mais nada a aprender ao ver uma mesa a girar, deixaram
+ de se preocupar com isso.
+ Para as pessoas frívolas que não estudavam nada em profundidade, era um
+ passatempo, um brinquedo que deixaram quando se fartavam; essas pessoas
+ não contam para nada na ciência.
+ O período da curiosidade teve o seu tempo: sucedeu-lhe o período da observação.
+ O Espiritismo entrou então no domínio das pessoas sérias, que não se divertiam
+ com ele, mas que o conheciam.
+ Assim, as pessoas que fazem dele uma coisa séria não se prestam a nenhuma
+ experiência de curiosidade, e menos ainda àquelas que o abordam com pensamentos
+ hostis; como não se divertem, não procuram divertir os outros; e eu sou
+ uma delas.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+O Visitante
+\series default
+\emph default
+: - No entanto, a experiência é a única coisa que pode convencer, mesmo
+ que se parta apenas da curiosidade.
+ Se só actua na presença de pessoas convencidas, permita-me que lhe diga
+ que está a pregar para os convertidos.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+Allan Kardec
+\series default
+\emph default
+: - Outra coisa é ser convencido, ou estar disposto a convencer-se; é a
+ estes últimos que me dirijo, e não àqueles que pensam que estão a humilhar
+ a sua razão ao escutarem aquilo a que chamam devaneios.
+ Não estou minimamente preocupado com esses.
+ Quanto àqueles que afirmam ter um desejo sincero de iluminação, a melhor
+ maneira de o provar é mostrar perseverança; podem ser reconhecidos por
+ outros sinais para além do desejo de ver uma ou duas experiências: querem
+ trabalhar seriamente.
+\end_layout
+
+\begin_layout Standard
+A convicção só se forma com o tempo, através de uma série de observações
+ feitas com particular cuidado.
+ Os fenómenos espíritas diferem essencialmente dos apresentados pelas nossas
+ ciências exactas: não se produzem à vontade; têm de ser apreendidos à medida
+ que passam; é vendo muito e durante muito tempo que se descobre uma série
+ de provas que escapam à primeira vista, sobretudo quando não se conhecem
+ as condições em que se podem encontrar, e mais ainda quando se tem uma
+ mentalidade cautelosa.
+ Para o observador diligente e atento, as provas abundam: para ele, uma
+ palavra, um facto aparentemente insignificante pode ser um raio de luz,
+ uma confirmação; para o observador superficial e passageiro, para o simples
+ curioso, é nulo; é por isso que não me presto a experiências sem resultado
+ provável.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+O Visitante
+\series default
+\emph default
+: -Mas, afinal, para tudo é preciso um começo.
+ O noviço, que é uma folha em branco, que não viu nada, mas que quer iluminar-se
+, como poderá fazê-lo se não lhe derem os meios?
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+Allan Kardec
+\series default
+\emph default
+: - 
+\end_layout
+
+\begin_layout Standard
+Faço uma grande diferença entre o incrédulo por ignorância e o incrédulo
+ por sistema; quando vejo em alguém disposições sinceras, nada me custa
+ esclarecê-lo; mas há pessoas em quem o desejo de se educar é simplesmente
+ fingido: com estes perde-se tempo, porque se eles não encontrarem, antes
+ de tudo, o que parecem procurar, e o que poderiam ficar chateados se encontrass
+em, o pouco que vêem é insuficiente para destruir as seus preconceitos;
+ Julgam-no mal e fazem dele um assunto de escárnio que é inútil fornecer-lhes.
+\end_layout
+
+\begin_layout Standard
+Aqueles que desejam aprender, diria: "Um curso de Espiritismo experimental
+ não pode ser dado da mesma maneira que um curso de Física ou de Química,
+ porque nunca se é senhor de produzir os fenómenos a seu bel-prazer, e as
+ inteligências, que são os seus agentes, frustram, muitas vezes, todas as
+ nossas previsões.
+ Os que vísseis acidentalmente, sem sequência, sem ligação necessária, seriam
+ pouco inteligíveis para vós.
+ Aí aprendereis os princípios, encontrareis a descrição de todos os fenómenos,
+ compreendereis a possibilidade deles pela explicação que vos é dada, e
+ pelo relato de uma série de factos espontâneos que podereis ter presenciado
+ sem o vosso conhecimento e que vos virão à memória; edificar-vos-eis sobre
+ todas as dificuldades que possam surgir, e formareis assim a vossa primeira
+ convicção moral.
+ Depois, quando surgirem as circunstâncias para ver, ou operar por si, compreend
+erá, seja qual for a ordem em que os factos se apresentem, porque nada lhe
+ será estranho."
+\end_layout
+
+\begin_layout Standard
+Voilà, Monsieur, ce que je conseille à toute personne qui dit vouloir s'instruir
+e, et à sa réponse il est aisé de voir s'il y a chez elle autre chose que
+ de la curiosité.
+\end_layout
+
+\end_body
+\end_document

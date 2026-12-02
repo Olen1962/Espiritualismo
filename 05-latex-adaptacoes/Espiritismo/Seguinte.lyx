@@ -1,0 +1,4641 @@
+#LyX 2.3 created this file. For more info see http://www.lyx.org/
+\lyxformat 544
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass book
+\begin_preamble
+\usepackage{indentfirst}
+\usepackage{endnotes}
+\usepackage{titlesec}
+\usepackage{tikz}
+\usepackage{venndiagram}
+\usepackage{ragged2e}
+\usepackage{libertine}
+
+\renewcommand{\theendnote}{(\arabic{endnote})} 
+
+\renewcommand{\notesname}{Notas originais}
+
+% Definindo o estilo da fonte do título do capítulo
+\newcommand{\chaptitlefont}{
+	\normalfont\huge\bfseries
+	}
+
+% Redefinindo o comando para imprimir o título do capítulo
+\titleformat{\chapter}[display]
+  {\centering}
+  {}
+  {0pt}
+  {\chaptitlefont}
+
+% Redefinindo o comando para imprimir o título da seção
+\titleformat{\section}
+  {\centering\bfseries\small} % Tamanho da fonte pequeno e negrito
+  {\thesection}
+  {1em}
+  {}
+
+% Configuração do cabeçalho e rodapé
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{} % Limpa os cabeçalhos e rodapés anteriores
+\fancyhead[L]{\itshape\bfseries\fontsize{8}{10}\selectfont\nouppercase{\leftmark}} % Cabeçalho nas páginas pares
+\fancyhead[R]{\itshape\bfseries\fontsize{8}{10}\selectfont\nouppercase{\rightmark}} % Cabeçalho nas páginas ímpares
+\fancyfoot[C]{\itshape\bfseries\fontsize{8}{10}\selectfont Página \thepage}
+\renewcommand{\headrulewidth}{0.2pt} % linha do cabeçalho
+\renewcommand{\footrulewidth}{0.2pt} % linha do rodapé
+
+\newcommand{\cc}[1]{{\begingroup
+	\vspace{4pt}
+	\setlength{\parindent}{1,5em}
+	\setlength{\leftskip}{12pt}
+	\setlength{\rightskip}{12pt}
+	\fontfamily{garamond}
+%	\fontsize{12}{14}
+	\selectfont
+	#1\par\endgroup}}
+
+% Defina as cores para cada religião
+% Definir cores para cada tradição espiritual
+\definecolor{cristianismo}{RGB}{0,102,204} % Azul
+\definecolor{islamismo}{RGB}{255,51,51} % Vermelho
+\definecolor{budismo}{RGB}{255,204,0} % Amarelo
+\definecolor{hinduismo}{RGB}{153,51,255} % Roxo
+\definecolor{judaismo}{RGB}{0,204,102} % Verde
+\definecolor{espiritismo}{RGB}{255,153,0} % Laranja
+\definecolor{teosofia}{RGB}{255,0,255} % Magenta
+\definecolor{nova_era}{RGB}{255,102,0} % Laranja claro
+\definecolor{xamanismo}{RGB}{102,102,255} % Azul claro
+\definecolor{gnosticismo}{RGB}{204,0,102} % Rosa
+\definecolor{esoterismo}{RGB}{51,204,204} % Azul esverdeado
+\end_preamble
+\options twoside,openright 
+\use_default_options true
+\begin_modules
+tcolorbox
+paralist
+endnotes
+\end_modules
+\maintain_unincluded_children false
+\language portuguese
+\language_package default
+\inputencoding auto
+\fontencoding global
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\spacing single
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered true
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks true
+\pdf_pdfborder true
+\pdf_colorlinks false
+\pdf_backref false
+\pdf_pdfusetitle true
+\papersize a4paper
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 0
+\use_minted 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth -2
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style french
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tracking_changes false
+\output_changes false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+269.
+ L'Esprit peut-il se tromper sur l'efficacité de l'épreuve qu'il choisit
+ ?
+\end_layout
+
+\begin_layout Standard
+• Il peut en choisir une qui soit au-dessus de ses forces, et alors il succombe
+ ; il peut aussi en choisir une qui ne lui profite nullement, comme s'il
+ cherche un genre de vie oisive et inutile ; mais alors, une fois rentré
+ dans le monde des Esprits, il s'aperçoit qu'il n'a rien gagné et il demande
+ à réparer le temps perdu.
+ »
+\end_layout
+
+\begin_layout Standard
+270.
+ A quoi tiennent les vocations de certaines personnes, et leur volonté de
+ suivre une carrière plutôt qu'une autre ?
+\end_layout
+
+\begin_layout Standard
+• Il me semble que vous pouvez répondre vous-mêmes à cette question.
+ N'est-ce pas la conséquence de tout ce que nous avons dit sur le choix
+ des épreuves et sur le progrès accompli dans une existence antérieure ?
+ »
+\end_layout
+
+\begin_layout Standard
+271.
+ Dans l'état errant, l'Esprit étudiant les diverses conditions dans lesquelles
+ il pourra progresser, comment pense-t-il pouvoir le faire en naissant,
+ par exemple, parmi les peuples cannibales ?
+\end_layout
+
+\begin_layout Standard
+• Ce ne sont pas les Esprits déjà avancés qui naissent parmi les cannibales,
+ mais des Esprits de la nature de ceux des cannibales ou qui leur sont inférieur
+s.
+ »
+\end_layout
+
+\begin_layout Standard
+Nous savons que nos anthropophages ne sont pas au dernier degré de l'échelle,
+ et qu'il y a des mondes où l'abrutissement et la férocité n'ont pas d'analogue
+ sur la terre.
+ Ces Esprits sont donc encore inférieurs aux plus inférieurs de notre monde,
+ et venir parmi nos sauvages, c'est pour eux un progrès, comme ce serait
+ un progrès pour nos anthropophages d'exercer parmi nous une profession
+ qui les obligerait à verser le sang.
+ S'ils ne visent pas plus haut, c'est que leur infériorité morale ne leur
+ permet pas de comprendre un progrès plus complet.
+ L'Esprit ne peut avancer que graduellement ; il ne peut franchir d'un bond
+ la distance qui sépare la barbarie de la civilisation, et c'est en cela
+ que nous voyons une des nécessités de la réincarnation, qui est bien véritablem
+ent selon la justice de Dieu ; autrement, que deviendraient ces millions
+ d'êtres qui meurent chaque jour dans le dernier état de dégradation, s'ils
+ n'avaient les moyens d'atteindre à la supériorité ? Pourquoi Dieu les aurait-il
+ déshérités des faveurs accordées aux autres hommes ?
+\end_layout
+
+\begin_layout Standard
+272.
+ Des Esprits venant d'un monde inférieur à la terre, ou d'un peuple très
+ arriéré, comme les cannibales, par exemple, pourraient-ils naître parmi
+ nos peuples civilisés ?
+\end_layout
+
+\begin_layout Standard
+• Oui, il y en a qui se fourvoient en voulant monter trop haut ; mais alors
+ ils sont déplacés parmi vous, parce qu'ils ont des moeurs et des instincts
+ qui jurent avec les vôtres.
+ »
+\end_layout
+
+\begin_layout Standard
+Ces êtres nous donnent le triste spectacle de la férocité au milieu de la
+ civilisation ; en retournant parmi les cannibales, ce ne sera pas une déchéance
+, ils ne feront que reprendre leur place et ils y gagneront peut-être encore.
+\end_layout
+
+\begin_layout Standard
+273.
+ Un homme appartenant à une race civilisée pourrait-il, par expiation, être
+ réincarné dans une race sauvage ?
+\end_layout
+
+\begin_layout Standard
+• Oui, mais cela dépend du genre d'expiation ; un maître qui aura été dur
+ pour ses esclaves pourra devenir esclave à son tour et subir les mauvais
+ traitements qu'il aura fait endurer.
+ Celui qui a commandé à une époque peut, dans une nouvelle existence, obéir
+ à ceux-là mêmes qui se courbaient sous sa volonté.
+ C'est une expiation s'il a abusé de son pouvoir, et Dieu peut la lui imposer.
+ Un bon Esprit peut aussi, pour les faire avancer, choisir une existence
+ influente parmi ces peuples, et alors c'est une mission.
+ »
+\end_layout
+
+\begin_layout Standard
+Relations d'outre-tombe.
+\end_layout
+
+\begin_layout Standard
+274.
+ Les différents ordres d'Esprits établissent-ils entre ceux-ci une hiérarchie
+ de pouvoirs ; y a-t-il parmi eux subordination et autorité ?
+\end_layout
+
+\begin_layout Standard
+• Oui, très grande ; les Esprits ont les uns sur les autres une autorité
+ relative à leur supériorité, et qu'ils exercent par un ascendant moral
+ irrésistible.
+ »
+\end_layout
+
+\begin_layout Standard
+• Les Esprits inférieurs peuvent-ils se soustraire à l'autorité de ceux
+ qui leur sont supérieurs ?
+\end_layout
+
+\begin_layout Standard
+« J'ai dit : irrésistible.
+ »
+\end_layout
+
+\begin_layout Standard
+275.
+ La puissance et la considération dont un homme a joui sur la terre lui
+ donnent-elles une suprématie dans le monde des Esprits ?
+\end_layout
+
+\begin_layout Standard
+• Non ; car les petits seront élevés et les grands abaissés.
+ Lis les psaumes.
+ »
+\end_layout
+
+\begin_layout Standard
+- Comment devons-nous entendre cette élévation et cet abaissement ?
+\end_layout
+
+\begin_layout Standard
+• Ne sais-tu pas que les Esprits sont de différents ordres selon leur mérite
+ ? Eh bien ! le plus grand de la terre peut être au dernier rang parmi les
+ Esprits, tandis que son serviteur sera au premier.
+ Comprends-tu cela ? Jésus n'a-t-il pas dit : Quiconque s'abaisse sera élevé,
+ et quiconque s'élève sera abaissé ? »
+\end_layout
+
+\begin_layout Standard
+276.
+ Celui qui a été grand sur la terre et qui se trouve inférieur parmi les
+ Esprits, en éprouve-t-il de l'humiliation ?
+\end_layout
+
+\begin_layout Standard
+« Souvent une bien grande, surtout s'il était orgueilleux et jaloux.
+ »
+\end_layout
+
+\begin_layout Standard
+277.
+ Le soldat qui, après la bataille, retrouve son général dans le monde des
+ Esprits, le reconnaît-il encore pour son supérieur ?
+\end_layout
+
+\begin_layout Standard
+« Le titre n'est rien, la supériorité réelle est tout.
+ »
+\end_layout
+
+\begin_layout Standard
+278.
+ Les Esprits des différents ordres sont-ils confondus • Oui et non ; c'est-à-dir
+e qu'ils se voient, mais ils se distinguent les uns des autres.
+ Ils se fuient ou se rapprochent, selon l'analogie ou l'antipathie de leurs
+ sentiments, comme cela a lieu parmi vous.
+ C'est tout un monde dont le vôtre est le reflet obscurci.
+ Ceux du même rang se réunissent par une sorte d'affinité et forment des
+ groupes ou familles d'Esprits unis par la sympathie et le but qu'ils se
+ proposent : les bons par le désir de faire le bien, les mauvais par le
+ désir de faire le mal, la honte de leurs fautes et le besoin de se trouver
+ parmi des êtres semblables à eux.
+ »
+\end_layout
+
+\begin_layout Standard
+Telle une grande cité où les hommes de tous rangs et de toutes conditions
+ se voient et se rencontrent sans se confondre ; où les sociétés se forment
+ par l'analogie des goûts ; où le vice et la vertu se coudoient sans se
+ rien dire.
+\end_layout
+
+\begin_layout Standard
+279.
+ Tous les Esprits ont-ils réciproquement accès les uns parmi les autres
+ ?
+\end_layout
+
+\begin_layout Standard
+• Les bons vont partout, et il faut qu'il en soit ainsi pour qu'ils puissent
+ exercer leur influence sur les mauvais ; mais les régions habitées par
+ les bons sont interdites aux Esprits imparfaits, afin que ceux-ci ne puissent
+ y apporter le trouble des mauvaises passions.
+ »
+\end_layout
+
+\begin_layout Standard
+280.
+ Quelle est la nature des relations entre les bons et les mauvais Esprits
+ ?
+\end_layout
+
+\begin_layout Standard
+• Les bons tâchent de combattre les mauvais penchants des autres afin de
+ les aider à monter ; c'est une mission.
+ »
+\end_layout
+
+\begin_layout Standard
+281.
+ Pourquoi les Esprits inférieurs se plaisent-ils à nous porter au
+\end_layout
+
+\begin_layout Standard
+mal ?
+\end_layout
+
+\begin_layout Standard
+• Par jalousie de n'avoir pas mérité d'être parmi les bons.
+ Leur désir est d'empêcher autant qu'il est en eux les Esprits encore inexpérime
+ntés d'arriver au bien suprême ; ils veulent faire éprouver aux autres ce
+ qu'ils éprouvent eux-mêmes.
+ Ne voyez-vous pas aussi cela parmi vous ? »
+\end_layout
+
+\begin_layout Standard
+282.
+ Comment les Esprits se communiquent-ils entre eux ?
+\end_layout
+
+\begin_layout Standard
+• Ils se voient et se comprennent ; la parole est matérielle : c'est le
+ reflet de l'Esprit.
+ Le fluide universel établit entre eux une communication constante ; c'est
+ le véhicule de la transmission de la pensée, comme pour vous l'air est
+ le véhicule du son ; une sorte de télégraphe universel qui relie tous les
+ mondes, et permet aux Esprits de correspondre d'un monde à l'autre.
+ »
+\end_layout
+
+\begin_layout Standard
+283.
+ Les Esprits peuvent-ils se dissimuler réciproquement leurs pensées ; peuvent-il
+s se cacher les uns des autres ?
+\end_layout
+
+\begin_layout Standard
+• Non, pour eux tout est à découvert, surtout lorsqu'ils sont parfaits.
+ Ils peuvent s'éloigner, mais ils se voient toujours.
+ Ceci n'est point cependant une règle absolue, car certains Esprits peuvent
+ très bien se rendre invisibles pour d'autres Esprits, s'ils jugent utile
+ de le faire.
+ »
+\end_layout
+
+\begin_layout Standard
+284.
+ Comment les Esprits, qui n'ont plus de corps, peuvent-ils constater leur
+ individualité et se distinguer des autres êtres spirituels qui les entourent
+ ?
+\end_layout
+
+\begin_layout Standard
+• Ils constatent leur individualité par le périsprit qui en fait des êtres
+ distincts les uns pour les autres, comme le corps parmi les hommes.
+ »
+\end_layout
+
+\begin_layout Standard
+285.
+ Les Esprits se reconnaissent-ils pour avoir cohabité la terre ? Le fils
+ reconnaît-il son père, l'ami son ami ?
+\end_layout
+
+\begin_layout Standard
+« Oui, et ainsi de génération en génération.
+ »
+\end_layout
+
+\begin_layout Standard
+- Comment les hommes qui se sont connus sur terre se reconnaissent-ils dans
+ le monde des Esprits ?
+\end_layout
+
+\begin_layout Standard
+• Nous voyons notre vie passée et nous y lisons comme dans un livre ; en
+ voyant le passé de nos amis et de nos ennemis nous voyons leur passage
+ de la vie à la mort.
+ »
+\end_layout
+
+\begin_layout Standard
+286.
+ L'âme, en quittant sa dépouille mortelle, voit-elle immédiatement ses parents
+ et ses amis qui l'ont précédée dans le monde des Esprits ?
+\end_layout
+
+\begin_layout Standard
+• Immédiatement n'est pas toujours le mot ; car, comme nous l'avons dit,
+ il lui faut quelque temps pour se reconnaître et secouer le voile matériel.
+ »
+\end_layout
+
+\begin_layout Standard
+287.
+ Comment l'âme est-elle accueillie à son retour dans le monde des Esprits
+ ?
+\end_layout
+
+\begin_layout Standard
+• Celle du juste, comme un frère bien-aimé attendu depuis longtemps ; celle
+ du méchant, comme un être que l'on méprise.
+ »
+\end_layout
+
+\begin_layout Standard
+288.
+ Quel sentiment éprouvent les Esprits impurs à la vue d'un autre mauvais
+ Esprit qui leur arrive ?
+\end_layout
+
+\begin_layout Standard
+• Les méchants sont satisfaits de voir des êtres à leur image et privés,
+ comme eux, du bonheur infini, comme l'est, sur la terre, un fripon parmi
+ ses pareils.
+ »
+\end_layout
+
+\begin_layout Standard
+289.
+ Nos parents et nos amis viennent-ils quelquefois à notre rencontre quand
+ nous quittons la terre ?
+\end_layout
+
+\begin_layout Standard
+• Oui, ils viennent au-devant de l'âme qu'ils affectionnent ; ils la félicitent
+ comme au retour d'un voyage, si elle a échappé aux dangers de la route,
+ et l'aident à se dégager des liens corporels.
+ C'est une faveur pour les bons Esprits quand ceux qui les ont affectionnés
+ viennent à leur rencontre, tandis que celui qui est souillé reste dans
+ l'isolement, ou n'est entouré que d'Esprits semblables à lui : c'est une
+ punition.
+ »
+\end_layout
+
+\begin_layout Standard
+290.
+ Les parents et les amis sont-ils toujours réunis après leur mort ?
+\end_layout
+
+\begin_layout Standard
+• Cela dépend de leur élévation et de la route qu'ils suivent pour leur
+ avancement.
+ Si l'un d'eux est plus avancé et marche plus vite que l'autre, ils ne pourront
+ rester ensemble ; ils pourront se voir quelquefois, mais ils ne seront
+ pour toujours réunis que quand ils pourront marcher de front, ou quand
+ ils auront atteint l'égalité dans la perfection.
+ Et puis, la privation de la vue de ses parents et de ses amis est quelquefois
+ une punition.
+ »
+\end_layout
+
+\begin_layout Standard
+Rapports sympathiques et antipathiques des Esprits.
+\end_layout
+
+\begin_layout Standard
+Moitiés éternelles.
+\end_layout
+
+\begin_layout Standard
+291.
+ Outre la sympathie générale de similitude, les Esprits ont-ils entre eux
+ des affections particulières ?
+\end_layout
+
+\begin_layout Standard
+• Oui, comme les hommes ; mais le lien qui unit les Esprits est plus fort
+ quand le corps est absent, parce qu'il n'est plus exposé aux vicissitudes
+ des passions.
+ »
+\end_layout
+
+\begin_layout Standard
+292.
+ Les Esprits ont-ils entre eux des haines ?
+\end_layout
+
+\begin_layout Standard
+• Il n'y a de haines que parmi les Esprits impurs, et ce sont ceux qui soufflent
+ parmi vous les inimitiés et les dissensions.
+ »
+\end_layout
+
+\begin_layout Standard
+293.
+ Deux êtres qui auront été ennemis sur terre conserveront-ils du ressentiment
+ l'un contre l'autre dans le monde des Esprits ?
+\end_layout
+
+\begin_layout Standard
+• Non, ils comprendront que leur haine était stupide et le sujet puéril.
+ Les Esprits imparfaits conservent seuls une sorte d'animosité jusqu'à ce
+ qu'ils se soient épurés.
+ Si ce n'est qu'un intérêt matériel qui les a divisés, ils n'y songeront
+ plus, pour peu qu'ils soient dématérialisés.
+ S'il n'y a pas antipathie entre eux, le sujet de discussion n'existant
+ plus, ils peuvent se revoir avec plaisir.
+ »
+\end_layout
+
+\begin_layout Standard
+Tels deux écoliers parvenus à l'âge de raison, reconnaissent la puérilité
+ des querelles qu'ils ont eues dans leur enfance et cessent de s'en vouloir.
+\end_layout
+
+\begin_layout Standard
+294.
+ Le souvenir des mauvaises actions que deux hommes ont pu commettre à l'égard
+ l'un de l'autre est-il un obstacle à leur sympathie ?
+\end_layout
+
+\begin_layout Standard
+« Oui, il les porte à s'éloigner.
+ »
+\end_layout
+
+\begin_layout Standard
+295.
+ Quel sentiment éprouvent après la mort ceux à qui nous avons fait du mal
+ ici-bas ?
+\end_layout
+
+\begin_layout Standard
+• S'ils sont bons, ils pardonnent selon votre repentir.
+ S'ils sont mauvais, ils peuvent en conserver du ressentiment, et quelquefois
+ vous poursuivre jusque dans une autre existence.
+ Dieu peut le permettre comme châtiment.
+ »
+\end_layout
+
+\begin_layout Standard
+296.
+ Les affections individuelles des Esprits sont elles susceptibles d'altération
+ ?
+\end_layout
+
+\begin_layout Standard
+• Non, car ils ne peuvent se tromper ; ils n'ont plus le masque sous lequel
+ se cachent les hypocrites ; c'est pourquoi leurs affections sont inaltérables
+ quand ils sont purs.
+ L'amour qui les unit est pour eux la source d'une suprême félicité.
+ »
+\end_layout
+
+\begin_layout Standard
+297.
+ L'affection que deux êtres se sont portée sur la terre se continue-t-elle
+ toujours dans le monde des Esprits ?
+\end_layout
+
+\begin_layout Standard
+• Oui, sans doute, si elle est fondée sur une sympathie véritable ; mais
+ si les causes physiques y ont plus de part que la sympathie, elle cesse
+ avec la cause.
+ Les affections parmi les Esprits sont plus solides et plus durables que
+ sur la terre, parce qu'elles ne sont point subordonnées au caprice des
+ intérêts matériels et de l'amour-propre.
+ »
+\end_layout
+
+\begin_layout Standard
+298.
+ Les âmes qui doivent s'unir sont-elles prédestinées à cette union dès leur
+ origine, et chacun de nous a-t-il quelque part dans l'univers sa moitié
+ à laquelle il sera un jour fatalement réuni ?
+\end_layout
+
+\begin_layout Standard
+• Non ; il n'existe pas d'union particulière et fatale entre deux âmes.
+ L'union existe entre tous les Esprits, mais à des degrés différents selon
+ le rang qu'ils occupent, c'est -à-dire selon la perfection qu'ils ont acquise
+ : plus ils sont parfaits, plus ils sont unis.
+ De la discorde naissent tous les maux des humains ; de la concorde résulte
+ le bonheur complet.
+ »
+\end_layout
+
+\begin_layout Standard
+299.
+ Dans quel sens doit-on entendre le mot moitié dont certains Esprits se
+ servent pour désigner les Esprits sympathiques ?
+\end_layout
+
+\begin_layout Standard
+• L'expression est inexacte ; si un Esprit était la moitié d'un autre, séparé
+ de celui-ci, il serait incomplet.
+ »
+\end_layout
+
+\begin_layout Standard
+300.
+ Deux Esprits parfaitement sympathiques, une fois réunis, le sont-ils pour
+ l'éternité, ou bien peuvent-ils se séparer et s'unir à d'autres Esprits
+ ?
+\end_layout
+
+\begin_layout Standard
+• Tous les Esprits sont unis entre eux ; je parle de ceux arrivés à la perfectio
+n.
+ Dans les sphères inférieures, lorsqu'un Esprit s'élève, il n'a plus la
+ même sympathie pour ceux qu'il a quittés.
+ »
+\end_layout
+
+\begin_layout Standard
+301.
+ Deux Esprits sympathiques sont-ils le complément l'un de l'autre, ou bien
+ cette sympathie est-elle le résultat d'une identité parfaite ?
+\end_layout
+
+\begin_layout Standard
+• La sympathie qui attire un Esprit vers un autre est le résultat de la
+ parfaite concordance de leurs penchants, de leurs instincts ; si l'un devait
+ compléter l'autre, il perdrait son individualité.
+ »
+\end_layout
+
+\begin_layout Standard
+302.
+ L'identité nécessaire pour la sympathie parfaite ne consiste-t-elle que
+ dans la similitude de pensées et de sentiments, ou bien encore dans l'uniformit
+é des connaissances acquises ?
+\end_layout
+
+\begin_layout Standard
+« Dans l'égalité des degrés d'élévation.
+ »
+\end_layout
+
+\begin_layout Standard
+303.
+ Les Esprits qui ne sont pas sympathiques aujourd'hui, peuvent-ils le devenir
+ plus tard ?
+\end_layout
+
+\begin_layout Standard
+• Oui, tous le seront.
+ Ainsi l'Esprit qui est aujourd'hui dans telle sphère inférieure, en se
+ perfectionnant parviendra dans la sphère ou réside tel autre.
+ Leur rencontre aura lieu plus promptement, si l'Esprit plus élevé, supportant
+ mal les épreuves auxquelles il s'est soumis, est demeuré dans le même état.
+ »
+\end_layout
+
+\begin_layout Standard
+• Deux Esprits sympathiques peuvent-ils cesser de l'être ? « Certes, si
+ l'un est paresseux.
+ »
+\end_layout
+
+\begin_layout Standard
+La théorie des moitiés éternelles est une figure qui peint l'union de deux
+ Esprits sympathiques ; c'est une expression usitée même dans le langage
+ vulgaire et qu'il ne faut point prendre à la lettre ; les Esprits qui s'en
+ sont servis n'appartiennent assurément point à l'ordre le plus élevé ;
+ la sphère de leurs idées est nécessairement bornée, et ils ont pu rendre
+ leurs pensées par les termes dont ils se seraient servis pendant leur vie
+ corporelle.
+ Il faut donc rejeter cette idée que deux Esprits créés l'un pour l'autre
+ doivent un jour fatalement se réunir dans l'éternité, après avoir été séparés
+ pendant un laps de temps plus ou moins long.
+\end_layout
+
+\begin_layout Standard
+Souvenir de l'existence corporelle.
+\end_layout
+
+\begin_layout Standard
+304.
+ L'Esprit se souvient-il de son existence corporelle ?
+\end_layout
+
+\begin_layout Standard
+• Oui, c'est-à-dire qu'ayant vécu plusieurs fois comme homme, il se rappelle
+ ce qu'il a été, et je t'assure que, parfois, il rit de pitié de lui-même.
+ »
+\end_layout
+
+\begin_layout Standard
+Comme l'homme qui a atteint l'âge de raison rit des folies de sa jeunesse
+ ou des puérilités de son enfance.
+\end_layout
+
+\begin_layout Standard
+305.
+ Le souvenir de l'existence corporelle se présente-t-il à l'Esprit d'une
+ manière complète et inopinée après la mort ?
+\end_layout
+
+\begin_layout Standard
+• Non, il lui revient peu à peu, comme quelque chose qui sort du brouillard,
+ et à mesure qu'il y fixe son attention.
+ »
+\end_layout
+
+\begin_layout Standard
+306.
+ L'Esprit se souvient-il, en détail, de tous les événements de sa vie ;
+ en embrasse-t-il l'ensemble d'un coup d'oeil rétrospectif ?
+\end_layout
+
+\begin_layout Standard
+• Il se souvient des choses en raison des conséquences qu'elles ont sur
+ son état d'Esprit ; mais tu conçois qu'il y a des circonstances de sa vie
+ auxquelles il n'attache aucune importance, et dont il ne cherche même pas
+ à se souvenir.
+ »
+\end_layout
+
+\begin_layout Standard
+- Pourrait-il s'en souvenir s'il le voulait ?
+\end_layout
+
+\begin_layout Standard
+• Il peut se souvenir des détails et des incidents les plus minutieux, soit
+ des événements, soit même de ses pensées ; mais quand c'est sans utilité
+ il ne le fait pas.
+ »
+\end_layout
+
+\begin_layout Standard
+- Entrevoit-il le but de la vie terrestre par rapport à la vie future ?
+\end_layout
+
+\begin_layout Standard
+• Assurément il le voit et le comprend bien mieux que du vivant de son corps
+ ; il comprend le besoin d'épuration pour arriver à l'infini, et il sait
+ qu'à chaque existence il laisse quelques impuretés.
+ »
+\end_layout
+
+\begin_layout Standard
+307.
+ Comment la vie passée se retrace-t-elle à la mémoire de l'Esprit ? Est-ce
+ par un effort de son imagination ou comme un tableau qu'il a devant les
+ yeux ?
+\end_layout
+
+\begin_layout Standard
+• L'un et l'autre ; tous les actes dont il a intérêt à se souvenir sont
+ pour lui comme s'ils étaient présents ; les autres sont plus ou moins dans
+ le vague de la pensée, ou tout à fait oubliés.
+ Plus il est dématérialisé, moins il attache d'importance aux choses matérielles.
+ Tu fais souvent l'évocation d'un Esprit errant qui vient de quitter la
+ terre et qui ne se rappelle pas les noms des personnes qu'il aimait, ni
+ bien des détails qui, pour toi, paraissent importants ; il s'en soucie
+ peu et cela tombe dans l'oubli.
+ Ce dont il se rappelle très bien, ce sont les faits principaux qui l'aident
+ à s'améliorer.
+ »
+\end_layout
+
+\begin_layout Standard
+308.
+ L'Esprit se souvient-il de toutes les existences qui ont précédé la dernière
+ qu'il vient de quitter ?
+\end_layout
+
+\begin_layout Standard
+• Tout son passé se déroule devant lui, comme les étapes qu'a parcourues
+ le voyageur ; mais, nous l'avons dit, il ne se souvient pas d'une manière
+ absolue de tous les actes ; il s'en souvient en raison de l'influence qu'ils
+ ont sur son état présent.
+ Quant aux premières existences, celles qu'on peut regarder comme l'enfance
+ de l'Esprit, elles se perdent dans le vague et disparaissent dans la nuit
+ de l'oubli.
+ »
+\end_layout
+
+\begin_layout Standard
+309.
+ Comment l'Esprit considère-t-il le corps qu'il vient de quitter ?
+\end_layout
+
+\begin_layout Standard
+• Comme un mauvais habit qui le gênait et dont il est heureux d'être débarrassé.
+ »
+\end_layout
+
+\begin_layout Standard
+• Quel sentiment lui fait éprouver la vue de son corps en décomposition
+ ?
+\end_layout
+
+\begin_layout Standard
+• Presque toujours de l'indifférence, comme pour une chose à laquelle il
+ ne tient plus.
+ »
+\end_layout
+
+\begin_layout Standard
+310.
+ Au bout d'un certain laps de temps, l'Esprit reconnaît-il des ossements
+ ou autres objets comme lui ayant appartenu ?
+\end_layout
+
+\begin_layout Standard
+• Quelquefois ; cela dépend du point de vue plus ou moins élevé sous lequel
+ il considère les choses terrestres.
+ »
+\end_layout
+
+\begin_layout Standard
+311.
+ Le respect que l'on a pour les choses matérielles qui restent de l'Esprit
+ attire-t-il son attention sur ces mêmes objets, et voit-il ce respect avec
+ plaisir ?
+\end_layout
+
+\begin_layout Standard
+• L'Esprit est toujours heureux du souvenir qu'on a de lui ; les choses
+ que l'on conserve de lui le rappellent à la mémoire, mais c'est la pensée
+ qui l'attire vers vous, et non ces objets.
+ »
+\end_layout
+
+\begin_layout Standard
+312.
+ Les Esprits conservent-ils le souvenir des souffrances qu'ils ont endurées
+ pendant leur dernière existence corporelle ?
+\end_layout
+
+\begin_layout Standard
+• Souvent ils le conservent, et ce souvenir leur fait mieux sentir le prix
+ de la félicité dont ils peuvent jouir comme Esprits.
+ »
+\end_layout
+
+\begin_layout Standard
+313.
+ L'homme qui a été heureux ici-bas regrette-t-il ses jouissances quand il
+ a quitté la terre ?
+\end_layout
+
+\begin_layout Standard
+• Les Esprits inférieurs seuls peuvent regretter des joies qui sympathisent
+ avec l'impureté de leur nature et qu'ils expient par leurs souffrances.
+ Pour les Esprits élevés, le bonheur éternel est mille fois préférable aux
+ plaisirs éphémères de la terre.
+ »
+\end_layout
+
+\begin_layout Standard
+Tel l'homme adulte qui méprise ce qui faisait les délices de son enfance.
+\end_layout
+
+\begin_layout Standard
+314.
+ Celui qui a commencé de grands travaux dans un but utile, et qu'il voit
+ interrompus par la mort, regrette-t-il, dans l'autre monde, de les avoir
+ laissés inachevés ?
+\end_layout
+
+\begin_layout Standard
+• Non, parce qu'il voit que d'autres sont destinés à les terminer.
+ Au contraire, il tâche d'influencer d'autres Esprits humains à les continuer.
+ Son but, sur la terre, était le bien de l'humanité ; ce but est le même
+ dans le monde des Esprits.
+ »
+\end_layout
+
+\begin_layout Standard
+315.
+ Celui qui a laissé des travaux d'art ou de littérature conserve-t-il pour
+ ses oeuvres l'amour qu'il avait de son vivant ?
+\end_layout
+
+\begin_layout Standard
+• Selon son élévation, il les juge à un autre point de vue, et souvent il
+ blâme ce qu'il admirait le plus.
+ »
+\end_layout
+
+\begin_layout Standard
+316.
+ L'Esprit s'intéresse-t-il encore aux travaux qui se font sur la terre,
+ au progrès des arts et des sciences ?
+\end_layout
+
+\begin_layout Standard
+• Cela dépend de son élévation ou de la mission qu'il peut avoir à remplir.
+ Ce qui vous paraît magnifique est souvent bien peu de choses pour certains
+ Esprits ; ils l'admirent, comme le savant admire l'ouvrage d'un écolier.
+ Il examine ce qui peut prouver l'élévation des Esprits incarnés et leurs
+ progrès.
+ »
+\end_layout
+
+\begin_layout Standard
+317.
+ Les Esprits, après la mort, conservent-ils l'amour de la patrie ?
+\end_layout
+
+\begin_layout Standard
+• C'est toujours le même principe : pour les Esprits élevés la patrie c'est
+ l'univers ; sur la terre, elle est où ils ont le plus de personnes sympathiques.
+ »
+\end_layout
+
+\begin_layout Standard
+La situation des Esprits et leur manière de voir les choses varient à l'infini
+ en raison du degré de leur développement moral et intellectuel.
+ Les Esprits d'un ordre élevé ne font généralement sur la terre que des
+ séjours de courte durée ; tout ce qui s'y fait est si mesquin en comparaison
+ des grandeurs de l'infini, les choses auxquelles les hommes attachent le
+ plus d'importance sont si puériles à leurs yeux, qu'ils y trouvent peu
+ d'attraits, à moins qu'ils n'y soient appelés en vue de concourir au progrès
+ de l'humanité.
+ Les Esprits d'un ordre moyen y séjournent plus fréquemment, quoiqu'ils
+ considèrent les choses d'un point de vue plus élevé que de leur vivant.
+ Les Esprits vulgaires y sont en quelque sorte sédentaires, et constituent
+ la masse de la population ambiante du monde invisible ; ils ont conservé
+ à peu de chose près les mêmes idées, les mêmes goûts et les mêmes penchants
+ qu'ils avaient sous leur enveloppe corporelle ; ils se mêlent à nos réunions,
+ à nos affaires, à nos amusements, auxquels ils prennent une part plus ou
+ moins active, selon leur caractère.
+ Ne pouvant satisfaire leurs passions, ils jouissent de ceux qui s'y abandonnent
+ et les y excitent.
+ Dans le nombre, il en est de plus sérieux qui voient et observent pour
+ s'instruire et se perfectionner.
+\end_layout
+
+\begin_layout Standard
+318.
+ Les idées des Esprits se modifient-elles dans l'état d'esprit ?
+\end_layout
+
+\begin_layout Standard
+• Beaucoup ; elles subissent de très grandes modifications à mesure que
+ l'Esprit se dématérialise ; il peut quelquefois rester longtemps dans les
+ mêmes idées, mais peu à peu l'influence de la matière diminue, et il voit
+ les choses plus clairement ; c'est alors qu'il cherche les moyens de s'améliore
+r.
+ »
+\end_layout
+
+\begin_layout Standard
+319.
+ Puisque l'Esprit a déjà vécu de la vie spirite avant son incarnation, d'où
+ vient son étonnement en rentrant dans le monde des Esprits ?
+\end_layout
+
+\begin_layout Standard
+• Ce n'est que l'effet du premier moment et du trouble qui suit le réveil
+ ; plus tard il se reconnaît parfaitement à mesure que le souvenir du passé
+ lui revient, et que s'efface l'impression de la vie terrestre.
+ » (163 et suiv.)
+\end_layout
+
+\begin_layout Standard
+Commémoration des morts.
+ Funérailles.
+\end_layout
+
+\begin_layout Standard
+320.
+ Les Esprits sont-ils sensibles au souvenir de ceux qu'ils ont aimés sur
+ la terre ?
+\end_layout
+
+\begin_layout Standard
+• Beaucoup plus que vous ne pouvez le croire ; ce souvenir ajoute à leur
+ bonheur s'ils sont heureux ; et s'ils sont malheureux, il est pour eux
+ un adoucissement.
+ »
+\end_layout
+
+\begin_layout Standard
+321.
+ Le jour de la commémoration des morts a-t-il quelque chose de plus solennel
+ pour les Esprits ? Se préparent-ils à venir visiter ceux qui doivent aller
+ prier sur leurs dépouilles ?
+\end_layout
+
+\begin_layout Standard
+• Les Esprits viennent à l'appel de la pensée ce jour-là comme les autres
+ jours.
+ »
+\end_layout
+
+\begin_layout Standard
+- Ce jour est-il pour eux un rendez-vous auprès de leurs sépultures ?
+\end_layout
+
+\begin_layout Standard
+• Ils y sont plus nombreux ce jour-là, parce qu'il y a plus de personnes
+ qui les appellent ; mais chacun d'eux n'y vient que pour ses amis, et non
+ pour la foule des indifférents.
+ »
+\end_layout
+
+\begin_layout Standard
+• Sous quelle forme y viennent-ils et comment les verrait-on s'ils pouvaient
+ se rendre visibles ?
+\end_layout
+
+\begin_layout Standard
+« Celle sous laquelle on les a connus de leur vivant.
+ »
+\end_layout
+
+\begin_layout Standard
+322.
+ Les Esprits oubliés et dont personne ne va visiter les tombes y viennent-ils
+ malgré cela, et éprouvent-ils un regret de ne voir aucun ami se rappeler
+ à leur mémoire ?
+\end_layout
+
+\begin_layout Standard
+• Que leur fait la terre ? On n'y tient que par le coeur.
+ Si l'amour n'y est pas, il n'y a plus rien qui y rattache l'Esprit : il
+ a tout l'univers à lui.
+ »
+\end_layout
+
+\begin_layout Standard
+323.
+ La visite au tombeau procure-t-elle plus de satisfaction à l'Esprit qu'une
+ prière faite chez soi ?
+\end_layout
+
+\begin_layout Standard
+• La visite au tombeau est une manière de manifester qu'on pense à l'Esprit
+ absent : c'est l'image.
+ Je vous l'ai dit, c'est la prière qui sanctifie l'acte du souvenir ; peu
+ importe le lieu, si elle est dite par le coeur.
+ »
+\end_layout
+
+\begin_layout Standard
+324.
+ Les Esprits des personnes auxquelles on élève des statues ou des monuments
+ assistent-ils à ces sortes d'inauguration, et les voient-ils avec plaisir
+ ?
+\end_layout
+
+\begin_layout Standard
+• Beaucoup y viennent lorsqu'ils le peuvent, mais ils sont moins sensibles
+ à l'honneur qu'on leur fait qu'au souvenir.
+ »
+\end_layout
+
+\begin_layout Standard
+325.
+ D'où peut venir à certaines personnes le désir d'être enterrées dans un
+ endroit plutôt que dans un autre ? Y reviennent-elles plus volontiers après
+ leur mort ; et cette importance attachée à une chose matérielle est-elle
+ un signe d'infériorité chez l'Esprit ?
+\end_layout
+
+\begin_layout Standard
+• Affection de l'Esprit pour certains lieux ; infériorité morale.
+ Que fait un coin de terre plutôt qu'un autre pour l'Esprit élevé ? Ne sait-il
+ pas que son âme sera réunie à ceux qu'il aime, quand même leurs os sont
+ séparés ?
+\end_layout
+
+\begin_layout Standard
+• La réunion des dépouilles mortelles de tous les membres d'une même famille
+ doit-elle être considérée comme une chose futile ?
+\end_layout
+
+\begin_layout Standard
+• Non ; c'est un pieux usage et un témoignage de sympathie pour ceux que
+ l'on a aimés ; si cette réunion importe peu aux Esprits, elle est utile
+ aux hommes : les souvenirs sont plus recueillis.
+ »
+\end_layout
+
+\begin_layout Standard
+326.
+ L'âme, rentrant dans la vie spirituelle, est-elle sensible aux honneurs
+ rendus à sa dépouille mortelle ?
+\end_layout
+
+\begin_layout Standard
+• Quand l'Esprit est arrivé déjà à un certain degré de perfection, il n'a
+ plus de vanité terrestre et comprend la futilité de toutes ces choses ;
+ mais sache bien souvent il y a des Esprits qui, au premier moment de leur
+ mort matérielle, goûtent un grand plaisir des honneurs qu'on leur rend,
+ ou un ennui du délaissement de leur enveloppe ; car ils conservent encore
+ quelques-uns des préjugés d'ici-bas.
+ »
+\end_layout
+
+\begin_layout Standard
+327.
+ L'Esprit assiste-t-il à son convoi ?
+\end_layout
+
+\begin_layout Standard
+• Très souvent il y assiste, mais quelquefois il ne se rend pas compte de
+ ce qui s'y passe, s'il est encore dans le trouble.
+ »
+\end_layout
+
+\begin_layout Standard
+• Est-il flatté du concours des assistants à son convoi ? « Plus ou moins
+ selon le sentiment qui les amène.
+ »
+\end_layout
+
+\begin_layout Standard
+328.
+ L'Esprit de celui qui vient de mourir assiste-t-il aux réunions de ses
+ héritiers ?
+\end_layout
+
+\begin_layout Standard
+• Presque toujours ; Dieu le veut pour sa propre instruction et le châtiment
+ des coupables ; c'est là qu'il juge ce que valaient leurs protestations
+ ; pour lui tous les sentiments sont à découvert, et la déception qu'il
+ éprouve en voyant la rapacité de ceux qui se partagent ses dépouilles l'éclaire
+ sur leurs sentiments ; mais leur tour viendra.
+ »
+\end_layout
+
+\begin_layout Standard
+329.
+ Le respect instinctif que l'homme, dans tous les temps et chez tous les
+ peuples, témoigne pour les morts est-il un effet de l'intuition qu'il a
+ de l'existence future ?
+\end_layout
+
+\begin_layout Standard
+• C'en est la conséquence naturelle ; sans cela ce respect serait sans objet.
+ »
+\end_layout
+
+\begin_layout Standard
+CHAPITRE VII
+\end_layout
+
+\begin_layout Standard
+-
+\end_layout
+
+\begin_layout Standard
+RETOUR A LA VIE CORPORELLE
+\end_layout
+
+\begin_layout Standard
+1.
+ Préludes du retour.
+ - 2.
+ Union de l'âme et du corps.
+ Avortement.
+\end_layout
+
+\begin_layout Standard
+3.
+ Facultés morales et intellectuelles de l'homme.
+ - 4.
+ Influence de l'organisme.
+\end_layout
+
+\begin_layout Standard
+5.
+ Idiotisme, folie.
+ - 6.
+ De l'enfance.
+ - 7.
+ Sympathies et antipathies terrestres.
+\end_layout
+
+\begin_layout Standard
+8.
+ Oubli du passé.
+\end_layout
+
+\begin_layout Standard
+Préludes du retour.
+\end_layout
+
+\begin_layout Standard
+330.
+ Les Esprits connaissent-ils l'époque à laquelle ils seront réincarnés ?
+\end_layout
+
+\begin_layout Standard
+• Ils la pressentent, comme un aveugle sent le feu dont il s'approche.
+ Ils savent qu'ils doivent reprendre un corps, comme vous savez que vous
+ devez mourir un jour, mais sans savoir quand cela arrivera.
+ » (166).
+\end_layout
+
+\begin_layout Standard
+• La réincarnation est donc une nécessité de la vie spirite, comme la mort
+ est une nécessité de la vie corporelle ?
+\end_layout
+
+\begin_layout Standard
+« Assurément, il en est ainsi.
+ »
+\end_layout
+
+\begin_layout Standard
+331.
+ Tous les Esprits se préoccupent-ils de leur réincarnation ?
+\end_layout
+
+\begin_layout Standard
+• Il en est qui n'y songent nullement, qui même ne la comprennent pas ;
+ cela dépend de leur nature plus ou moins avancée.
+ Pour quelques-uns l'incertitude où ils sont de leur avenir est une punition.
+ »
+\end_layout
+
+\begin_layout Standard
+332.
+ L'Esprit peut-il rapprocher ou retarder le moment de sa réincarnation ?
+\end_layout
+
+\begin_layout Standard
+• Il peut le rapprocher en l'appelant de ses voeux ; il peut aussi l'éloigner
+ s'il recule devant l'épreuve, car parmi les Esprits il y a aussi des lâches
+ et des indifférents, mais il ne le fait pas impunément ; il en souffre
+ comme celui qui recule devant le remède salutaire qui peut le guérir.
+ »
+\end_layout
+
+\begin_layout Standard
+333.
+ Si un Esprit se trouvait assez heureux d'une condition moyenne parmi les
+ Esprits errants, et qu'il n'eût pas l'ambition de monter, pourrait-il prolonger
+ cet état indéfiniment ? • Non, pas indéfiniment ; l'avancement est un besoin
+ que l'Esprit éprouve tôt ou tard ; tous doivent monter, c'est leur destinée.
+ »
+\end_layout
+
+\begin_layout Standard
+334.
+ L'union de l'âme avec tel ou tel corps est-elle prédestinée, ou bien n'est-ce
+ qu'au dernier moment que le choix se fait ?
+\end_layout
+
+\begin_layout Standard
+• L'Esprit est toujours désigné d'avance.
+ L'Esprit, en choisissant l'épreuve qu'il veut subir, demande à s'incarner
+ ; or Dieu, qui sait tout et voit tout, a su et vu d'avance que telle âme
+ s'unirait à tel corps.
+ »
+\end_layout
+
+\begin_layout Standard
+335.
+ L'Esprit a-t-il le choix du corps dans lequel il doit entrer, ou seulement
+ du genre de vie qui doit lui servir d'épreuve ?
+\end_layout
+
+\begin_layout Standard
+• Il peut aussi choisir le corps, car les imperfections de ce corps sont
+ pour lui des épreuves qui aident à son avancement s'il dompte les obstacles
+ qu'il y rencontre, mais le choix ne dépend pas toujours de lui ; il peut
+ demander.
+ »
+\end_layout
+
+\begin_layout Standard
+• L'Esprit pourrait-il, au dernier moment, refuser d'entrer dans le corps
+ choisi par lui ?
+\end_layout
+
+\begin_layout Standard
+• S'il refusait, il en souffrirait beaucoup plus que celui qui n'aurait
+ tenté aucune épreuve.
+ »
+\end_layout
+
+\begin_layout Standard
+336.
+ Pourrait-il arriver qu'un enfant qui doit naître ne trouvât pas d'Esprit
+ qui voulût s'incarner en lui ?
+\end_layout
+
+\begin_layout Standard
+• Dieu y pourvoirait.
+ L'enfant, lorsqu'il doit naître viable, est toujours prédestiné à avoir
+ une âme ; rien n'a été créé sans dessein.
+ »
+\end_layout
+
+\begin_layout Standard
+337.
+ L'union de l'Esprit avec tel corps peut-elle être imposée par
+\end_layout
+
+\begin_layout Standard
+Dieu ?
+\end_layout
+
+\begin_layout Standard
+• Elle peut être imposée, de même que les différentes épreuves, surtout
+ lorsque l'Esprit n'est pas encore apte à faire un choix avec connaissance
+ de cause.
+ Comme expiation, l'Esprit peut être contraint de s'unir au corps de tel
+ enfant qui, par sa naissance et la position qu'il aura dans le monde, pourra
+ devenir pour lui un sujet de châtiment.
+ »
+\end_layout
+
+\begin_layout Standard
+338.
+ S'il arrivait que plusieurs Esprits se présentassent pour un même corps
+ qui doit naître, qu'est-ce qui déciderait entre eux ?
+\end_layout
+
+\begin_layout Standard
+• Plusieurs peuvent le demander ; c'est Dieu qui juge en pareil cas celui
+ qui est le plus capable de remplir la mission à laquelle l'enfant est destiné
+ ; mais, je l'ai dit, l'Esprit est désigné avant l'instant où il doit s'unir
+ au corps.
+ »
+\end_layout
+
+\begin_layout Standard
+339.
+ Le moment de l'incarnation est-il accompagné d'un trouble semblable à celui
+ qui a lieu à la sortie du corps ?
+\end_layout
+
+\begin_layout Standard
+• Beaucoup plus grand et surtout plus long.
+ A la mort, l'Esprit sort de l'esclavage ; à la naissance, il y rentre.
+ »
+\end_layout
+
+\begin_layout Standard
+340.
+ L'instant où un Esprit doit s'incarner est-il pour lui un instant solennel
+ ? Accomplit-il cet acte comme une chose grave et importante pour lui ?
+\end_layout
+
+\begin_layout Standard
+• Il est comme un voyageur qui s'embarque pour une traversée périlleuse,
+ et qui ne sait s'il ne doit pas trouver la mort dans les vagues qu'il affronte.
+ »
+\end_layout
+
+\begin_layout Standard
+Le voyageur qui s'embarque sait à quels périls il s'expose, mais il ne sait
+ s'il fera naufrage ; il en est ainsi de l'Esprit : il connaît le genre
+ des épreuves auxquelles il se soumet, mais il ne sait s'il succombera.
+\end_layout
+
+\begin_layout Standard
+De même que la mort du corps est une sorte de renaissance pour l'Esprit,
+ la réincarnation est pour celui-ci une sorte de mort, ou plutôt d'exil
+ et de claustration.
+ Il quitte le monde des Esprits pour le monde corporel, comme l'homme quitte
+ le monde corporel pour le monde des Esprits.
+ L'Esprit sait qu'il se réincarnera, comme l'homme sait qu'il mourra ; mais,
+ comme celui-ci, il n'en a conscience qu'au dernier moment, quand le temps
+ voulu est arrivé ; alors, à ce moment suprême, le trouble s'empare de lui,
+ comme chez l'homme qui est à l'agonie, et ce trouble persiste jusqu'à ce
+ que la nouvelle existence soit nettement formée.
+ Les approches de la réincarnation sont une sorte d'agonie pour l'Esprit.
+\end_layout
+
+\begin_layout Standard
+341.
+ L'incertitude où se trouve l'Esprit sur l'éventualité du succès des épreuves
+ qu'il va subir dans la vie, est-elle pour lui une cause d'anxiété avant
+ son incarnation ?
+\end_layout
+
+\begin_layout Standard
+• Une anxiété bien grande, puisque les épreuves de son existence le retarderont
+ ou l'avanceront selon qu'il les aura bien ou mal supportées.
+ »
+\end_layout
+
+\begin_layout Standard
+342.
+ Au moment de sa réincarnation, l'Esprit est-il accompagné par d'autres
+ Esprits de ses amis qui viennent assister à son départ du monde spirite,
+ comme ils viennent le recevoir lorsqu'il y rentre ?
+\end_layout
+
+\begin_layout Standard
+• Cela dépend de la sphère que l'Esprit habite.
+ S'il est dans les sphères où règne l'affection, les Esprits qui l'aiment
+ l'accompagnent jusqu'au dernier moment, l'encouragent, et souvent même
+ le suivent dans la vie.
+ »
+\end_layout
+
+\begin_layout Standard
+343.
+ Les Esprits amis qui nous suivent dans la vie sont-ils parfois ceux que
+ nous voyons en songe, qui nous témoignent de l'affection, et qui se présentent
+ à nous sous des traits inconnus ?
+\end_layout
+
+\begin_layout Standard
+• Très souvent ce sont eux ; ils viennent vous visiter, comme vous allez
+ voir un prisonnier sous les verrous.
+ »
+\end_layout
+
+\begin_layout Standard
+Union de l'âme et du corps.
+\end_layout
+
+\begin_layout Standard
+344.
+ A quel moment l'âme s'unit-elle au corps ?
+\end_layout
+
+\begin_layout Standard
+• L'union commence à la conception, mais elle n'est complète qu'au moment
+ de la naissance.
+ Du moment de la conception, l'Esprit désigné pour habiter tel corps y tient
+ par un lien fluidique qui va se resserrant de plus en plus jusqu'à l'instant
+ où l'enfant voit le jour ; le cri qui s'échappe alors de l'enfant annonce
+ qu'il fait nombre parmi les vivants et les serviteurs de Dieu.
+ »
+\end_layout
+
+\begin_layout Standard
+345.
+ L'union entre l'Esprit et le corps est-elle définitive du moment de la
+ conception ? Pendant cette première période, l'Esprit pourrait-il renoncer
+ à habiter le corps désigné ?
+\end_layout
+
+\begin_layout Standard
+• L'union est définitive, en ce sens qu'un autre Esprit ne pourrait remplacer
+ celui qui est désigné pour ce corps ; mais comme les liens qui l'y tiennent
+ sont très faibles, ils sont facilement rompus, et ils peuvent l'être par
+ la volonté de l'Esprit qui recule devant l'épreuve qu'il a choisie ; mais
+ alors l'enfant ne vit pas.
+ »
+\end_layout
+
+\begin_layout Standard
+346.
+ Qu'arrive-t-il, pour l'Esprit, si le corps qu'il a choisi vient à mourir
+ avant de naître ?
+\end_layout
+
+\begin_layout Standard
+« Il en choisit un autre.
+ »
+\end_layout
+
+\begin_layout Standard
+- Quelle peut être l'utilité de ces morts prématurées ?
+\end_layout
+
+\begin_layout Standard
+• Ce sont les imperfections de la matière qui sont le plus souvent la cause
+ de ces morts.
+ »
+\end_layout
+
+\begin_layout Standard
+347.
+ De quelle utilité peut être pour un Esprit son incarnation dans un corps
+ qui meurt peu de jours après sa naissance ?
+\end_layout
+
+\begin_layout Standard
+• L'être n'a pas la conscience de son existence assez développée ; l'importance
+ de la mort est presque nulle ; c'est souvent, comme nous l'avons dit, une
+ épreuve pour les parents.
+ »
+\end_layout
+
+\begin_layout Standard
+348.
+ L'Esprit sait-il d'avance que le corps qu'il choisit n'a pas de chance
+ de vie ?
+\end_layout
+
+\begin_layout Standard
+• Il le sait quelquefois, mais s'il le choisit pour ce motif, c'est qu'il
+ recule devant l'épreuve.
+ »
+\end_layout
+
+\begin_layout Standard
+349.
+ Lorsqu'une incarnation est manquée pour l'Esprit, par une cause quelconque,
+ y est-il suppléé immédiatement par une autre existence ?
+\end_layout
+
+\begin_layout Standard
+• Pas toujours immédiatement ; il faut à l'Esprit le temps de choisir de
+ nouveau, à moins que la réincarnation instantanée ne provienne d'une déterminat
+ion antérieure.
+ »
+\end_layout
+
+\begin_layout Standard
+350.
+ L'Esprit une fois uni au corps de l'enfant, et alors qu'il n'y a plus à
+ s'en dédire, regrette-t-il quelquefois le choix qu'il a fait ?
+\end_layout
+
+\begin_layout Standard
+• Veux-tu dire si, comme homme, il se plaint de la vie qu'il a ? S'il la
+ voudrait autre ? Oui ; s'il regrette le choix qu'il a fait ? Non ; il ne
+ sait pas qu'il l'a choisie.
+ L'Esprit, une fois incarné, ne peut regretter un choix dont il n'a pas
+ conscience ; mais il peut trouver la charge trop lourde, et s'il la croit
+ au-dessus de ses forces, c'est alors qu'il a recours au suicide.
+ »
+\end_layout
+
+\begin_layout Standard
+351.
+ Dans l'intervalle de la conception à la naissance, l'Esprit jouit-il de
+ toutes ses facultés ?
+\end_layout
+
+\begin_layout Standard
+• Plus ou moins suivant l'époque, car il n'est pas encore incarné, mais
+ attaché.
+ Dès l'instant de la conception, le trouble commence à saisir l'Esprit averti
+ par là que le moment est venu de prendre une nouvelle existence ; ce trouble
+ va croissant jusqu'à la naissance ; dans cet intervalle, son état est à
+ peu près celui d'un Esprit incarné pendant le sommeil du corps ; à mesure
+ que le moment de la naissance approche, ses idées s'effacent ainsi que
+ le souvenir du passé, dont il n'a plus conscience, comme homme, une fois
+ entré dans la vie ; mais ce souvenir lui revient peu à peu à la mémoire
+ dans son état d'Esprit.
+ »
+\end_layout
+
+\begin_layout Standard
+352.
+ Au moment de la naissance, l'Esprit recouvre-t-il immédiatement la plénitude
+ de ses facultés ?
+\end_layout
+
+\begin_layout Standard
+• Non, elles se développent graduellement avec les organes.
+ C'est pour lui une nouvelle existence ; il faut qu'il apprenne à se servir
+ de ses instruments ; les idées lui reviennent peu à peu comme chez un homme
+ qui sort du sommeil et qui se trouve dans une position différente de celle
+ qu'il avait la veille.
+ »
+\end_layout
+
+\begin_layout Standard
+353.
+ L'union de l'Esprit et du corps n'étant complète et définitivement consommée
+ qu'après la naissance, peut-on considérer le foetus comme ayant une âme
+ ?
+\end_layout
+
+\begin_layout Standard
+• L'Esprit qui doit l'animer existe en quelque sorte en dehors de lui ;
+ il n'a donc pas, à proprement parler, une âme, puisque l'incarnation est
+ seulement en voie de s'opérer ; mais il est lié à celle qu'il doit posséder.
+ »
+\end_layout
+
+\begin_layout Standard
+354.
+ Comment expliquer la vie intra-utérine ?
+\end_layout
+
+\begin_layout Standard
+◦ C'est celle de la plante qui végète.
+ L'enfant vit de la vie animale.
+ L'homme possède en lui la vie animale et la vie végétale, qu'il complète
+\end_layout
+
+\begin_layout Standard
+• la naissance par la vie spirituelle.
+ »
+\end_layout
+
+\begin_layout Standard
+355.
+ Y a-t-il, comme l'indique la science, des enfants qui, dès le sein de la
+ mère, ne sont pas nés viables ; et dans quel but cela a-t-il lieu ?
+\end_layout
+
+\begin_layout Standard
+• Ceci arrive souvent, Dieu le permet comme épreuve, soit pour les parents,
+ soit pour l'Esprit désigné à prendre place.
+ »
+\end_layout
+
+\begin_layout Standard
+356.
+ Y a-t-il des enfants mort-nés qui n'ont point été destinés à l'incarnation
+ d'un Esprit ?
+\end_layout
+
+\begin_layout Standard
+• Oui, il y en a qui n'eurent jamais un Esprit destiné pour leur corps :
+ rien ne devait s'accomplir pour eux.
+ C'est alors seulement pour les parents que cet enfant est venu.
+ »
+\end_layout
+
+\begin_layout Standard
+• Un être de cette nature peut-il venir à terme ? « Oui, quelquefois, mais
+ alors il ne vit pas.
+ » • Tout enfant qui survit à sa naissance a donc nécessairement un Esprit
+ incarné en lui ?
+\end_layout
+
+\begin_layout Standard
+« Que serait-il sans cela ? Ce ne serait pas un être humain.
+ »
+\end_layout
+
+\begin_layout Standard
+357.
+ Quelles sont, pour l'Esprit, les conséquences de l'avortement ? « C'est
+ une existence nulle et à recommencer.
+ »
+\end_layout
+
+\begin_layout Standard
+358.
+ L'avortement volontaire est-il un crime, quelle que soit l'époque de la
+ conception ?
+\end_layout
+
+\begin_layout Standard
+◦ Il y a toujours crime du moment que vous transgressez la loi de Dieu.
+ La mère, ou tout autre, commettra toujours un crime en ôtant la vie
+\end_layout
+
+\begin_layout Standard
+• l'enfant avant sa naissance, car c'est empêcher l'âme de supporter les
+ épreuves dont le corps devait être l'instrument.
+ »
+\end_layout
+
+\begin_layout Standard
+359.
+ Dans le cas où la vie de la mère serait en danger par la naissance de l'enfant,
+ y a-t-il crime à sacrifier l'enfant pour sauver la mère ?
+\end_layout
+
+\begin_layout Standard
+« Il vaut mieux sacrifier l'être qui n'existe pas à l'être qui existe.
+ »
+\end_layout
+
+\begin_layout Standard
+360.
+ Est-il rationnel d'avoir pour le foetus les mêmes égards que pour le corps
+ d'un enfant qui aurait vécu ?
+\end_layout
+
+\begin_layout Standard
+• Dans tout ceci, voyez la volonté de Dieu et son ouvrage ; ne traitez donc
+ pas légèrement des choses que vous devez respecter.
+ Pourquoi ne pas respecter les ouvrages de la création, qui sont incomplets
+ quelquefois par la volonté du Créateur ? Ceci entre dans ses desseins que
+ personne n'est appelé à juger.
+ »
+\end_layout
+
+\begin_layout Standard
+Facultés morales et intellectuelles.
+\end_layout
+
+\begin_layout Standard
+361.
+ D'où viennent à l'homme ses qualités morales, bonnes ou mauvaises ?
+\end_layout
+
+\begin_layout Standard
+• Ce sont celles de l'Esprit qui est incarné en lui ; plus cet Esprit est
+ pur, plus l'homme est porté au bien.
+ »
+\end_layout
+
+\begin_layout Standard
+• Il semble résulter de là que l'homme de bien est l'incarnation d'un bon
+ Esprit, et l'homme vicieux celle d'un mauvais Esprit ?
+\end_layout
+
+\begin_layout Standard
+• Oui, mais dis plutôt que c'est un Esprit imparfait, autrement on pourrait
+ croire à des Esprits toujours mauvais, à ce que vous appelez démons.
+ »
+\end_layout
+
+\begin_layout Standard
+362.
+ Quel est le caractère des individus dans lesquels s'incarnent les Esprits
+ follets et légers ?
+\end_layout
+
+\begin_layout Standard
+« Des étourdis, des espiègles, et quelquefois des êtres malfaisants.
+ »
+\end_layout
+
+\begin_layout Standard
+363.
+ Les Esprits ont-ils des passions qui n'appartiennent pas à l'humanité ?
+\end_layout
+
+\begin_layout Standard
+« Non, autrement ils vous les auraient communiquées.
+ »
+\end_layout
+
+\begin_layout Standard
+364.
+ Est-ce le même Esprit qui donne à l'homme les qualités morales et celles
+ de l'intelligence ?
+\end_layout
+
+\begin_layout Standard
+• Assurément c'est le même, et cela en raison du degré auquel il est parvenu.
+ L'homme n'a pas deux Esprits en lui.
+ »
+\end_layout
+
+\begin_layout Standard
+365.
+ Pourquoi des hommes très intelligents, ce qui annonce en eux un Esprit
+ supérieur, sont-ils quelquefois, en même temps, profondément vicieux ?
+\end_layout
+
+\begin_layout Standard
+• C'est que l'Esprit incarné n'est pas assez pur, et l'homme cède à l'influence
+ d'autres Esprits plus mauvais.
+ L'Esprit progresse par une marche ascendante insensible, mais le progrès
+ ne s'accomplit pas simultanément en tous sens ; dans une période, il peut
+ avancer en science, dans une autre en moralité.
+ »
+\end_layout
+
+\begin_layout Standard
+366.
+ Que penser de l'opinion d'après laquelle les différentes facultés intellectuell
+es et morales de l'homme seraient le produit d'autant d'Esprits divers incarnés
+ en lui, et ayant chacun une aptitude spéciale ?
+\end_layout
+
+\begin_layout Standard
+• En réfléchissant, on reconnaît qu'elle est absurde.
+ L'Esprit doit avoir toutes les aptitudes ; pour pouvoir progresser, il
+ lui faut une volonté unique ; si l'homme était un amalgame d'Esprits, cette
+ volonté n'existerait pas, et il n'y aurait point pour lui d'individualité,
+ puisqu'à sa mort tous ces Esprits seraient comme une volée d'oiseaux échappés
+ d'une cage.
+ L'homme se plaint souvent de ne pas comprendre certaines choses, et il
+ est curieux de voir comme il multiplie les difficultés, tandis qu'il a
+ sous la main une explication toute simple et toute naturelle.
+ C'est encore là prendre l'effet pour la cause ; c'est faire pour l'homme
+ ce que les païens faisaient pour Dieu.
+ Ils croyaient à autant de dieux qu'il y a de phénomènes dans l'univers,
+ mais parmi eux les gens sensés ne voyaient dans ces phénomènes que des
+ effets ayant pour cause un Dieu unique.
+ »
+\end_layout
+
+\begin_layout Standard
+Le monde physique et le monde moral nous offrent sur ce sujet de nombreux
+ points de comparaison.
+ On a cru à l'existence multiple de la matière, tant qu'on s'est arrêté
+ à l'apparence des phénomènes ; aujourd'hui on comprend que ces phénomènes
+ si variés peuvent très bien n'être que des modifications d'une matière
+ élémentaire unique.
+ Les diverses facultés sont des manifestations d'une même cause qui est
+ l'âme, ou de l'Esprit incarné, et non de plusieurs âmes, comme les différents
+ sons de l'orgue sont le produit d'une même espèce d'air, et non d'autant
+ de sortes d'airs qu'il y a de sons.
+ Il résulterait de ce système que lorsqu'un homme perd ou acquiert certaines
+ aptitudes, certains penchants, ce serait le fait d'autant d'Esprits qui
+ viennent ou qui s'en vont, ce qui ferait de lui un être multiple sans individua
+lité, et par conséquent sans responsabilité.
+ Il est en outre contredit par les exemples si nombreux de manifestations
+ par lesquels les Esprits prouvent leur personnalité et leur identité.
+\end_layout
+
+\begin_layout Standard
+Influence de l'organisme.
+\end_layout
+
+\begin_layout Standard
+367.
+ L'Esprit, en s'unissant au corps, s'identifie-t-il avec la matière ?
+\end_layout
+
+\begin_layout Standard
+• La matière n'est que l'enveloppe de l'Esprit, comme l'habit est l'enveloppe
+ du corps.
+ L'Esprit, en s'unissant au corps, conserve les attributs de la nature spirituel
+le.
+ »
+\end_layout
+
+\begin_layout Standard
+368.
+ Les facultés de l'Esprit s'exercent-elles en toute liberté après son union
+ avec le corps ?
+\end_layout
+
+\begin_layout Standard
+• L'exercice des facultés dépend des organes qui leur servent d'instrument
+ ; elles sont affaiblies par la grossièreté de la matière.
+ »
+\end_layout
+
+\begin_layout Standard
+• D'après cela, l'enveloppe matérielle serait un obstacle à la libre manifestati
+on des facultés de l'Esprit, comme un verre opaque s'oppose à la libre émission
+ de la lumière ?
+\end_layout
+
+\begin_layout Standard
+« Oui, et très opaque.
+ »
+\end_layout
+
+\begin_layout Standard
+On peut encore comparer l'action de la matière grossière du corps sur l'Esprit
+ à celle d'une eau bourbeuse qui ôte la liberté des mouvements au corps
+ qui s'y trouve plongé.
+\end_layout
+
+\begin_layout Standard
+369.
+ Le libre exercice des facultés de l'âme est-il subordonné au développement
+ des organes ?
+\end_layout
+
+\begin_layout Standard
+• Les organes sont les instruments de la manifestation des facultés de l'âme
+ ; cette manifestation se trouve subordonnée au développement et au degré
+ de perfection de ces mêmes organes, comme la bonté d'un travail à la bonté
+ de l'outil.
+ »
+\end_layout
+
+\begin_layout Standard
+370.
+ Peut-on induire de l'influence des organes un rapport entre le développement
+ des organes cérébraux et celui des facultés morales et intellectuelles
+ ?
+\end_layout
+
+\begin_layout Standard
+• Ne confondez pas l'effet avec la cause.
+ L'Esprit a toujours les facultés qui lui sont propres ; or, ce ne sont
+ pas les organes qui donnent les facultés, mais les facultés qui poussent
+ au développement des organes.
+ »
+\end_layout
+
+\begin_layout Standard
+• D'après cela, la diversité des aptitudes chez l'homme tient uniquement
+ à l'état de l'Esprit ?
+\end_layout
+
+\begin_layout Standard
+• Uniquement n'est pas tout à fait exact ; les qualités de l'Esprit, qui
+ peut être plus ou moins avancé, c'est là le principe ; mais il faut tenir
+ RETOUR A LA VIE CORPORELLE 159
+\end_layout
+
+\begin_layout Standard
+compte de l'influence de la matière qui entrave plus ou moins l'exercice
+ de ses facultés.
+ »
+\end_layout
+
+\begin_layout Standard
+L'Esprit, en s'incarnant, apporte certaines prédispositions, et si l'on
+ admet pour chacune un organe correspondant dans le cerveau, le développement
+ de ces organes sera un effet et non une cause.
+ Si les facultés avaient leur principe dans les organes, l'homme serait
+ une machine sans libre arbitre et sans responsabilité de ses actes.
+ Il faudrait admettre que les plus grands génies, savants, poètes, artistes,
+ ne sont des génies que parce que le hasard leur a donné des organes spéciaux,
+ d'où il suit que, sans ces organes, ils n'auraient pas été des génies,
+ et que le dernier imbécile aurait pu être un Newton, un Virgile ou un Raphaël
+ s'il avait été pourvu de certains organes ; supposition plus absurde encore
+ quand on l'applique aux qualités morales.
+ Ainsi d'après ce système, saint Vincent de Paul, doué par la nature de
+ tel ou tel organe, aurait pu être un scélérat, et il ne manquerait au plus
+ grand scélérat qu'un organe pour être un saint Vincent de Paul.
+ Admettez au contraire que les organes spéciaux, si tant est qu'ils existent,
+ sont consécutifs, qu'ils se développent par l'exercice de la faculté, comme
+ les muscles par le mouvement, et vous n'aurez rien d'irrationnel.
+ Prenons une comparaison triviale à force de vérité.
+ A certains signes physiognomoniques, vous reconnaissez l'homme adonné à
+ la boisson ; sont-ce ces signes qui le rendent ivrogne, ou l'ivrognerie
+ qui fait naître ces signes ? On peut dire que les organes reçoivent l'empreinte
+ des facultés.
+\end_layout
+
+\begin_layout Standard
+Idiotisme, folie.
+\end_layout
+
+\begin_layout Standard
+371.
+ L'opinion selon laquelle les crétins et les idiots auraient une âme d'une
+ nature inférieure est-elle fondée ?
+\end_layout
+
+\begin_layout Standard
+• Non, ils ont une âme humaine, souvent plus intelligente que vous ne pensez,
+ et qui souffre de l'insuffisance des moyens qu'elle a pour se communiquer,
+ comme le muet souffre de ne pouvoir parler.
+ »
+\end_layout
+
+\begin_layout Standard
+372.
+ Quel est le but de la Providence en créant des êtres disgraciés comme les
+ crétins et les idiots ?
+\end_layout
+
+\begin_layout Standard
+• Ce sont des Esprits en punition qui habitent des corps d'idiots.
+ Ces Esprits souffrent de la contrainte qu'ils éprouvent et de l'impuissance
+ où ils sont de se manifester par des organes non développés ou détraqués.
+ »
+\end_layout
+
+\begin_layout Standard
+• Il n'est donc pas exact de dire que les organes sont sans influence sur
+ les facultés ?
+\end_layout
+
+\begin_layout Standard
+• Nous n'avons jamais dit que les organes fussent sans influence ; ils en
+ ont une très grande sur la manifestation des facultés, mais ils ne donnent
+ pas les facultés ; là est la différence.
+ Un bon musicien avec un mauvais instrument ne fera pas de bonne musique,
+ et cela ne l'empêchera pas d'être un bon musicien.
+ »
+\end_layout
+
+\begin_layout Standard
+Il faut distinguer l'état normal de l'état pathologique.
+ Dans l'état normal, le moral surmonte l'obstacle que lui oppose la matière
+ ; mais il est des cas où la matière offre une résistance telle que les
+ manifestations sont entravées ou dénaturées, comme dans l'idiotie et la
+ folie ; ce sont des cas pathologiques, et dans cet état l'âme ne jouissant
+ pas de toute sa liberté, la loi humaine elle-même l'affranchit de la responsabi
+lité de ses actes.
+\end_layout
+
+\begin_layout Standard
+373.
+ Quel peut être le mérite de l'existence pour des êtres qui, comme les idiots
+ et les crétins, ne pouvant faire ni bien ni mal, ne peuvent progresser
+ ?
+\end_layout
+
+\begin_layout Standard
+• C'est une expiation imposée à l'abus que l'on a pu faire de certaines
+ facultés ; c'est un temps d'arrêt.
+ »
+\end_layout
+
+\begin_layout Standard
+• Un corps d'idiot peut ainsi renfermer un Esprit qui aurait animé un homme
+ de génie dans une précédente existence ?
+\end_layout
+
+\begin_layout Standard
+« Oui, le génie devient parfois un fléau quand on en abuse.
+ »
+\end_layout
+
+\begin_layout Standard
+La supériorité morale n'est pas toujours en raison de la supériorité intellectue
+lle, et les plus grands génies peuvent avoir beaucoup à expier ; de là souvent
+ pour eux une existence inférieure à celle qu'ils ont déjà accomplie, et
+ une cause de souffrances ; les entraves que l'Esprit éprouve dans ses manifesta
+tions sont pour lui comme les chaînes qui compriment les mouvements d'un
+ homme vigoureux.
+ On peut dire que le crétin et l'idiot sont estropiés par le cerveau, comme
+ le boiteux l'est par les jambes, l'aveugle par les yeux.
+\end_layout
+
+\begin_layout Standard
+374.
+ L'idiot, à l'état d'Esprit, a-t-il la conscience de son état mental ?
+\end_layout
+
+\begin_layout Standard
+• Oui, très souvent ; il comprend que les chaînes qui entravent son essor
+ sont une épreuve et une expiation.
+ »
+\end_layout
+
+\begin_layout Standard
+375.
+ Quelle est la situation de l'Esprit dans la folie ?
+\end_layout
+
+\begin_layout Standard
+• L'Esprit, à l'état de liberté, reçoit directement ses impressions et exerce
+ directement son action sur la matière ; mais, incarné, il se trouve dans
+ des conditions toutes différentes, et dans la nécessité de ne le faire
+ qu'à l'aide d'organes spéciaux.
+ Qu'une partie ou l'ensemble de ces organes soit altéré, son action ou ses
+ impressions, en ce qui concerne ces organes, sont interrompues.
+ S'il perd les yeux, il devient aveugle ; si c'est l'ouïe, il devient sourd,
+ etc..
+ Imagine maintenant que l'organe qui préside aux effets de l'intelligence
+ et de la volonté soit partiellement ou entièrement attaqué ou modifié,
+ il te sera facile de comprendre que l'Esprit n'ayant plus à son service
+ que des organes incomplets ou dénaturés, il en doit résulter une perturbation
+ dont l'Esprit, par lui-même et dans son for intérieur, a parfaite conscience,
+ mais dont il n'est pas maître d'arrêter le cours.
+ »
+\end_layout
+
+\begin_layout Standard
+- C'est alors toujours le corps et non l'Esprit qui est désorganisé ?
+\end_layout
+
+\begin_layout Standard
+• Oui, mais il ne faut pas perdre de vue que, de même que l'Esprit agit
+ sur la matière, celle-ci réagit sur lui dans une certaine mesure, et que
+ l'Esprit peut se trouver momentanément impressionné par l'altération des
+ organes par lesquels il se manifeste et reçoit ses impressions.
+ Il peut arriver qu'à la longue, quand la folie a duré longtemps, la répétition
+ des mêmes actes finisse par avoir sur l'Esprit une influence dont il n'est
+ délivré qu'après sa complète séparation de toute impression matérielle.
+ »
+\end_layout
+
+\begin_layout Standard
+376.
+ D'où vient que la folie porte quelquefois au suicide ?
+\end_layout
+
+\begin_layout Standard
+• L'Esprit souffre de la contrainte qu'il éprouve et de l'impuissance où
+ il est de se manifester librement, c'est pourquoi il cherche dans la mort
+ un moyen de briser ses liens.
+ »
+\end_layout
+
+\begin_layout Standard
+377.
+ L'Esprit de l'aliéné se ressent-il après la mort du dérangement de ses
+ facultés ?
+\end_layout
+
+\begin_layout Standard
+• Il peut s'en ressentir quelque temps après la mort jusqu'à ce qu'il soit
+ complètement dégagé de la matière, comme l'homme qui s'éveille se ressent
+ quelque temps du trouble où le sommeil l'a plongé.
+ »
+\end_layout
+
+\begin_layout Standard
+378.
+ Comment l'altération du cerveau peut-elle réagir sur l'Esprit après la
+ mort ?
+\end_layout
+
+\begin_layout Standard
+• C'est un souvenir ; un poids pèse sur l'Esprit, et comme il n'a pas eu
+ l'intelligence de tout ce qui s'est passé durant sa folie, il lui faut
+ toujours un certain temps pour se remettre au courant ; c'est pour cela
+ que plus a duré la folie pendant la vie, plus longtemps dure la gêne, la
+ contrainte après la mort.
+ L'Esprit dégagé du corps se ressent quelque temps de l'impression de ses
+ liens.
+ »
+\end_layout
+
+\begin_layout Standard
+De l'enfance.
+\end_layout
+
+\begin_layout Standard
+379.
+ L'Esprit qui anime le corps d'un enfant est-il aussi développé que celui
+ d'un adulte ? 162 LIVRE II.
+ - CHAPITRE VII.
+\end_layout
+
+\begin_layout Standard
+• Il peut l'être davantage s'il a plus progressé ; ce ne sont que les organes
+ imparfaits qui l'empêchent de se manifester.
+ Il agit en raison de l'instrument à l'aide duquel il peut se produire.
+ »
+\end_layout
+
+\begin_layout Standard
+380.
+ Dans un enfant en bas âge, l'Esprit, en dehors de l'obstacle que l'imperfection
+ des organes oppose à sa libre manifestation, pense-t-il comme un enfant
+ ou comme un adulte ?
+\end_layout
+
+\begin_layout Standard
+• Lorsqu'il est enfant, il est naturel que les organes de l'intelligence,
+ n'étant pas développés, ne peuvent pas lui donner toute l'intuition d'un
+ adulte ; il a, en effet, l'intelligence très bornée, en attendant que l'âge
+ ait mûri sa raison.
+ Le trouble qui accompagne l'incarnation ne cesse pas subitement au moment
+ de la naissance ; il ne se dissipe que graduellement avec le développement
+ des organes.
+ »
+\end_layout
+
+\begin_layout Standard
+Une observation vient à l'appui de cette réponse : c'est que les rêves chez
+ un enfant n'ont pas le caractère de ceux d'un adulte ; leur objet est presque
+ toujours puéril, ce qui est un indice de la nature des préoccupations de
+ l'Esprit.
+\end_layout
+
+\begin_layout Standard
+381.
+ A la mort de l'enfant, l'Esprit reprend-il immédiatement sa vigueur première
+ ?
+\end_layout
+
+\begin_layout Standard
+• Il le doit, puisqu'il est débarrassé de son enveloppe charnelle ; cependant
+ il ne reprend sa lucidité première que lorsque la séparation est complète,
+ c'est-à-dire lorsqu'il n'existe plus aucun lien entre l'Esprit et le corps.
+ »
+\end_layout
+
+\begin_layout Standard
+382.
+ L'Esprit incarné souffre-t-il, pendant l'enfance, de la contrainte que
+ lui impose l'imperfection de ses organes ?
+\end_layout
+
+\begin_layout Standard
+• Non ; cet état est une nécessité, il est dans la nature et selon les vues
+ de la Providence ; c'est un temps de repos pour l'Esprit.
+ »
+\end_layout
+
+\begin_layout Standard
+383.
+ Quelle est, pour l'Esprit, l'utilité de passer par l'état d'enfance ?
+\end_layout
+
+\begin_layout Standard
+• L'Esprit s'incarnant en vue de se perfectionner, est plus accessible,
+ pendant ce temps, aux impressions qu'il reçoit et qui peuvent aider à son
+ avancement, auquel doivent contribuer ceux qui sont chargés de son éducation.
+ »
+\end_layout
+
+\begin_layout Standard
+384.
+ Pourquoi les premiers cris de l'enfant sont-ils des pleurs ?
+\end_layout
+
+\begin_layout Standard
+• Pour exciter l'intérêt de la mère et provoquer les soins qui lui sont
+ nécessaires.
+ Ne comprends-tu pas que s'il n'avait que des cris de joie, alors qu'il
+ ne sait pas encore parler, on s'inquiéterait peu de ce dont il a besoin
+ ? Admirez donc en tout la sagesse de la Providence.
+ »
+\end_layout
+
+\begin_layout Standard
+385.
+ D'où vient le changement qui s'opère dans le caractère à un certain âge,
+ et particulièrement au sortir de l'adolescence ; est-ce l'Esprit qui se
+ modifie ?
+\end_layout
+
+\begin_layout Standard
+« C'est l'Esprit qui reprend sa nature et se montre ce qu'il était.
+\end_layout
+
+\begin_layout Standard
+Vous ne connaissez pas le secret que cachent les enfants dans leur innocence
+ ; vous ne savez ce qu'ils sont, ni ce qu'ils ont été, ni ce qu'ils seront
+ ; et pourtant vous les aimez, vous les chérissez comme s'ils étaient une
+ partie de vous-mêmes, tellement que l'amour d'une mère pour ses enfants
+ est réputé le plus grand amour qu'un être puisse avoir pour un autre être.
+ D'où vient cette douce affection, cette tendre bienveillance que les étrangers
+ eux -mêmes éprouvent envers un enfant ? Le savez-vous ? Non ; c'est cela
+ que je vais vous expliquer.
+\end_layout
+
+\begin_layout Standard
+Les enfants sont les êtres que Dieu envoie dans de nouvelles existences
+ ; et pour qu'ils ne puissent pas lui reprocher une sévérité trop grande,
+ il leur donne toutes les apparences de l'innocence ; même chez un enfant
+ d'un mauvais naturel, on couvre ses méfaits de la non-conscience de ses
+ actes.
+ Cette innocence n'est pas une supériorité réelle sur ce qu'ils étaient
+ avant ; non, c'est l'image de ce qu'ils devraient être, et s'ils ne le
+ sont pas, c'est sur eux seuls qu'en retombe la peine.
+\end_layout
+
+\begin_layout Standard
+Mais ce n'est pas seulement pour eux que Dieu leur a donné cet aspect, c'est
+ aussi et surtout pour leurs parents dont l'amour est nécessaire à leur
+ faiblesse, et cet amour serait singulièrement affaibli par la vue d'un
+ caractère acariâtre et revêche, tandis que, croyant leurs enfants bons
+ et doux, ils leur donnent toute leur affection, et les entourent des soins
+ les plus délicats.
+ Mais lorsque les enfants n'ont plus besoin de cette protection, de cette
+ assistance qui leur a été donnée pendant quinze à vingt années, leur caractère
+ réel et individuel reparaît dans toute sa nudité : il reste bon s'il était
+ fondamentalement bon ; mais il s'irise toujours de nuances qui étaient
+ cachées par la première enfance.
+\end_layout
+
+\begin_layout Standard
+Vous voyez que les voies de Dieu sont toujours les meilleures, et que lorsqu'on
+ a le coeur pur, l'explication en est facile à concevoir.
+\end_layout
+
+\begin_layout Standard
+En effet, songez bien que l'Esprit des enfants qui naissent parmi vous peut
+ venir d'un monde où il a pris des habitudes toutes différentes ; comment
+ voudriez-vous que fût au milieu de vous ce nouvel être qui vient avec des
+ passions tout autres que celles que vous possédez, avec des inclinations,
+ des goûts entièrement opposés aux vôtres ; comment voudriez -vous qu'il
+ s'incorporât dans vos rangs autrement que comme Dieu l'a voulu, c'est-à-dire
+ par le tamis de l'enfance ? Là viennent se confondre toutes les pensées,
+ tous les caractères, toutes les variétés d'êtres engendrés par cette foule
+ de mondes dans lesquels grandissent les créatures.
+ Et vous-mêmes, en mourant, vous vous trouverez dans une sorte d'enfance,
+ au milieu de nouveaux frères ; et dans votre nouvelle existence non terrestre,
+ vous ignorerez les habitudes, les moeurs, les rapports de ce monde nouveau
+ pour vous ; vous manierez avec peine une langue que vous ne serez pas habitués
+ à parler, langue plus vive que n'est aujourd'hui votre pensée.
+ (319).
+\end_layout
+
+\begin_layout Standard
+L'enfance a encore une autre utilité : les Esprits n'entrent dans la vie
+ corporelle que pour se perfectionner, s'améliorer ; la faiblesse du jeune
+ âge les rend flexibles, accessibles aux conseils de l'expérience et de
+ ceux qui doivent les faire progresser ; c'est alors qu'on peut réformer
+ leur caractère et réprimer leurs mauvais penchants ; tel est le devoir
+ que Dieu a confié à leurs parents, mission sacrée dont ils auront à répondre.
+\end_layout
+
+\begin_layout Standard
+C'est ainsi que l'enfance est non seulement utile, nécessaire, indispensable,
+ mais encore qu'elle est la suite naturelle des lois que Dieu a établies
+ et qui régissent l'univers.
+ »
+\end_layout
+
+\begin_layout Standard
+Sympathies et antipathies terrestres.
+\end_layout
+
+\begin_layout Standard
+386.
+ Deux êtres qui se sont connus et aimés peuvent-ils se retrouver dans une
+ autre existence corporelle et se reconnaître ?
+\end_layout
+
+\begin_layout Standard
+• Se reconnaître, non ; mais être attirés l'un vers l'autre, oui ; et souvent
+ des liaisons intimes fondées sur une affection sincère n'ont pas d'autre
+ cause.
+ Deux êtres sont rapprochés l'un de l'autre par des circonstances fortuites
+ en apparence, mais qui sont le fait de l'attraction des deux Esprits qui
+ se cherchent à travers la foule.
+ »
+\end_layout
+
+\begin_layout Standard
+- Ne serait-il pas plus agréable pour eux de se reconnaître ?
+\end_layout
+
+\begin_layout Standard
+• Pas toujours ; le souvenir des existences passées aurait des inconvénients
+ plus grands que vous ne croyez.
+ Après la mort, ils se reconnaîtront, ils sauront le temps qu'ils ont passé
+ ensemble.
+ » (392).
+\end_layout
+
+\begin_layout Standard
+387.
+ La sympathie a-t-elle toujours pour principe une connaissance antérieure
+ ?
+\end_layout
+
+\begin_layout Standard
+• Non ; deux Esprits qui se conviennent se recherchent naturellement sans
+ qu'ils se soient connus comme hommes.
+ »
+\end_layout
+
+\begin_layout Standard
+388.
+ Les rencontres que l'on fait quelquefois de certaines personnes et que
+ l'on attribue au hasard, ne seraient-elles pas l'effet d'une sorte de rapports
+ sympathiques ?
+\end_layout
+
+\begin_layout Standard
+• Il y a entre les êtres pensants des liens que vous ne connaissez pas encore.
+ Le magnétisme est le pilote de cette science que vous comprendrez mieux
+ plus tard.
+ »
+\end_layout
+
+\begin_layout Standard
+389.
+ D'où vient la répulsion instinctive que l'on éprouve pour certaines personnes
+ à la première vue ?
+\end_layout
+
+\begin_layout Standard
+• Esprits antipathiques qui se devinent et se reconnaissent sans se parler.
+ »
+\end_layout
+
+\begin_layout Standard
+390.
+ L'antipathie instinctive est-elle toujours un signe de mauvaise nature
+ ?
+\end_layout
+
+\begin_layout Standard
+• Deux Esprits ne sont pas nécessairement mauvais, parce qu'ils ne sont
+ pas sympathiques ; l'antipathie peut naître d'un manque de similitude dans
+ la pensée ; mais à mesure qu'ils s'élèvent, les nuances s'effacent et l'antipat
+hie disparaît.
+ »
+\end_layout
+
+\begin_layout Standard
+391.
+ L'antipathie de deux personnes naît-elle en premier lieu chez celle dont
+ l'Esprit est le plus mauvais ou le meilleur ?
+\end_layout
+
+\begin_layout Standard
+• Chez l'une et chez l'autre, mais les causes et les effets sont différents.
+ Un Esprit mauvais a de l'antipathie contre quiconque peut le juger et le
+ démasquer ; en voyant une personne pour la première fois, il sait qu'il
+ va être désapprouvé ; son éloignement se change en haine, en jalousie et
+ lui inspire le désir de faire le mal.
+ Le bon Esprit a de la répulsion pour le mauvais, parce qu'il sait qu'il
+ n'en sera pas compris et qu'ils ne partagent pas les mêmes sentiments ;
+ mais, fort de sa supériorité, il n'a contre l'autre ni haine, ni jalousie
+ : il se contente de l'éviter et de le plaindre.
+ »
+\end_layout
+
+\begin_layout Standard
+Oubli du passé.
+\end_layout
+
+\begin_layout Standard
+392.
+ Pourquoi l'Esprit incarné perd-il le souvenir de son passé ?
+\end_layout
+
+\begin_layout Standard
+• L'homme ne peut ni ne doit tout savoir ; Dieu le veut ainsi dans sa sagesse.
+ Sans le voile qui lui couvre certaines choses, l'homme serait ébloui, comme
+ celui qui passe sans transition de l'obscurité à la lumière.
+ Par l'oubli du passé il est plus lui-même.
+ »
+\end_layout
+
+\begin_layout Standard
+393.
+ Comment l'homme peut-il être responsable d'actes et racheter des fautes
+ dont il n'a pas le souvenir ? Comment peut-il profiter de l'expérience
+ acquise dans des existences tombées dans l'oubli ? On concevrait que les
+ tribulations de la vie fussent une leçon pour lui s'il se rappelait ce
+ qui a pu les lui attirer ; mais du moment qu'il ne s'en souvient pas, chaque
+ existence est pour lui comme si elle était la première, et c'est ainsi
+ toujours à recommencer.
+ Comment concilier cela avec la justice de Dieu ?
+\end_layout
+
+\begin_layout Standard
+• A chaque existence nouvelle, l'homme a plus d'intelligence et peut mieux
+ distinguer le bien et le mal.
+ Où serait le mérite, s'il se rappelait tout le passé ? Lorsque l'Esprit
+ rentre dans sa vie primitive (la vie spirite), toute sa vie passée se déroule
+ devant lui ; il voit les fautes qu'il a commises et qui sont cause de sa
+ souffrance, et ce qui aurait pu l'empêcher de les commettre ; il comprend
+ que la position qui lui est donnée est juste, et cherche alors l'existence
+ qui pourrait réparer celle qui vient de s'écouler.
+ Il cherche des épreuves analogues à celles par lesquelles il a passé, ou
+ les luttes qu'il croit propres à son avancement, et demande à des Esprits
+ qui lui sont supérieurs de l'aider dans cette nouvelle tâche qu'il entreprend,
+ car il sait que l'Esprit qui lui sera donné pour guide dans cette nouvelle
+ existence cherchera à lui faire réparer ses fautes en lui donnant une espèce
+ d'intuition de celles qu'il a commises.
+ Cette même intuition est la pensée, le désir criminel qui vous vient souvent,
+ et auquel vous résistez instinctivement, attribuant la plupart du temps
+ votre résistance aux principes que vous avez reçus de vos parents, tandis
+ que c'est la voix de la conscience qui vous parle, et cette voix est le
+ souvenir du passé, voix qui vous avertit de ne pas retomber dans les fautes
+ que vous avez déjà commises.
+ L'Esprit entré dans cette nouvelle existence, s'il subit ces épreuves avec
+ courage et s'il résiste, s'élève et monte dans la hiérarchie des Esprits,
+ lorsqu'il revient parmi eux.
+ »
+\end_layout
+
+\begin_layout Standard
+Si nous n'avons pas, pendant la vie corporelle, un souvenir précis de ce
+ que nous avons été, et de ce que nous avons fait de bien ou de mal dans
+ nos existences antérieures, nous en avons l'intuition, et nos tendances
+ instinctives sont une réminiscence de notre passé, auxquelles notre conscience,
+ qui est le désir que nous avons conçu de ne plus commettre les mêmes fautes,
+ nous avertit de résister.
+\end_layout
+
+\begin_layout Standard
+394.
+ Dans les mondes plus avancés que le nôtre, où l'on n'est point en proie
+ à tous nos besoins physiques, à nos infirmités, les hommes comprennent-ils
+ qu'ils sont plus heureux que nous ? Le bonheur, en général, est relatif
+ ; on le sent par comparaison avec un état moins heureux.
+ Comme en définitive quelques-uns de ces mondes, quoique meilleurs que le
+ nôtre, ne sont pas à l'état de perfection, les hommes qui les habitent
+ doivent avoir des sujets d'ennui dans leur genre.
+ Parmi nous, le riche, de ce qu'il n'a pas les angoisses des besoins matériels
+ comme le pauvre, n'en a pas moins des tribulations qui rendent sa vie amère.
+ Or, je demande si, dans leur position, les habitants de ces mondes ne se
+ croient pas aussi malheureux que nous et ne se plaignent pas de leur sort,
+ n'ayant pas le souvenir d'une existence inférieure pour comparaison ?
+\end_layout
+
+\begin_layout Standard
+• A cela, il faut faire deux réponses différentes.
+ Il y a des mondes, parmi ceux dont tu parles, dont les habitants ont un
+ souvenir très net et très précis de leurs existences passées ; ceux-là,
+ tu le comprends, peuvent et savent apprécier le bonheur que Dieu leur permet
+ de savourer ; mais il y en a d'autres où les habitants placés, comme tu
+ le dis, dans de meilleures conditions que vous, n'en ont pas moins de grands
+ ennuis, des malheurs même ; ceux-là n'apprécient pas leur bonheur par cela
+ même qu'ils n'ont pas le souvenir d'un état encore plus malheureux.
+ S'ils ne l'apprécient pas comme hommes, ils l'apprécient comme Esprits.
+ »
+\end_layout
+
+\begin_layout Standard
+N'y a-t -il pas dans l'oubli de ces existences passées, alors surtout qu'elles
+ ont été pénibles, quelque chose de providentiel, et où se révèle la sagesse
+ divine ? C'est dans les mondes supérieurs, lorsque le souvenir des existences
+ malheureuses n'est plus qu'un mauvais rêve, qu'elles se présentent à la
+ mémoire.
+ Dans les mondes inférieurs, les malheurs présents ne seraient-ils pas aggravés
+ par le souvenir de tous ceux que l'on a pu endurer ? Concluons donc de
+ là que tout ce que Dieu a fait est bien fait, et qu'il ne nous appartient
+ pas de critiquer ses oeuvres, et de dire comment il aurait dû régler l'univers.
+\end_layout
+
+\begin_layout Standard
+Le souvenir de nos individualités antérieures aurait des inconvénients très
+ graves ; il pourrait, dans certains cas, nous humilier étrangement ; dans
+ d'autres, exalter notre orgueil, et, par cela même, entraver notre libre
+ arbitre.
+ Dieu nous a donné, pour nous améliorer, juste ce qui nous est nécessaire
+ et peut nous suffire : la voix de la conscience et nos tendances instinctives
+ ; il nous ôte ce qui pourrait nous nuire.
+ Ajoutons encore que si nous avions le souvenir de nos actes antérieurs
+ personnels, nous aurions également celui des actes d'autrui, et que cette
+ connaissance pourrait avoir les plus fâcheux effets sur les relations sociales
+ ; n'ayant pas toujours lieu de nous glorifier de notre passé, il est souvent
+ heureux qu'un voile soit jeté dessus.
+ Ceci concorde parfaitement avec la doctrine des Esprits sur les mondes
+ supérieurs au nôtre.
+ Dans ces mondes, où ne règne que le bien, le souvenir du passé n'a rien
+ de pénible ; voilà pourquoi on s'y souvient de son existence précédente
+ comme nous nous souvenons de ce que nous avons fait la veille.
+ Quant au séjour qu'on a pu faire dans les mondes inférieurs, ce n'est plus,
+ comme nous l'avons dit, qu'un mauvais rêve.
+\end_layout
+
+\begin_layout Standard
+395.
+ Pouvons-nous avoir quelques révélations sur nos existences antérieures
+ ?
+\end_layout
+
+\begin_layout Standard
+• Pas toujours.
+ Plusieurs savent cependant ce qu'ils ont été et ce qu'ils faisaient ; s'il
+ leur était permis de le dire hautement, ils feraient de singulières révélations
+ sur le passé.
+ »
+\end_layout
+
+\begin_layout Standard
+396.
+ Certaines personnes croient avoir un vague souvenir d'un passé inconnu
+ qui se présente à elles comme l'image fugitive d'un songe que l'on cherche
+ en vain à saisir.
+ Cette idée n'est-elle qu'une illusion ?
+\end_layout
+
+\begin_layout Standard
+• C'est quelquefois réel ; mais souvent aussi c'est une illusion contre
+ laquelle il faut se mettre en garde, car cela peut être l'effet d'une imaginati
+on surexcitée.
+ »
+\end_layout
+
+\begin_layout Standard
+397.
+ Dans les existences corporelles d'une nature plus élevée que la nôtre,
+ le souvenir des existences antérieures est-il plus précis ?
+\end_layout
+
+\begin_layout Standard
+• Oui, à mesure que le corps est moins matériel on se souvient mieux.
+ Le souvenir du passé est plus clair pour ceux qui habitent les mondes d'un
+ ordre supérieur.
+ »
+\end_layout
+
+\begin_layout Standard
+398.
+ Les tendances instinctives de l'homme étant une réminiscence de son passé,
+ s'ensuit-il que, par l'étude de ces tendances, il puisse connaître les
+ fautes qu'il a commises ?
+\end_layout
+
+\begin_layout Standard
+• Sans doute, jusqu'à un certain point ; mais il faut tenir compte de l'améliora
+tion qui a pu s'opérer dans l'Esprit et des résolutions qu'il a prises à
+ l'état errant ; l'existence actuelle peut être de beaucoup meilleure que
+ la précédente.
+ »
+\end_layout
+
+\begin_layout Standard
+• Peut-elle être plus mauvaise ; c'est-à-dire l'homme peut-il commettre
+ dans une existence des fautes qu'il n'a pas commises dans l'existence précédent
+e ?
+\end_layout
+
+\begin_layout Standard
+• Cela dépend de son avancement ; s'il ne sait pas résister aux épreuves,
+ il peut être entraîné à de nouvelles fautes qui sont la conséquence de
+ la position qu'il a choisie ; mais en général, ces fautes accusent plutôt
+ un état stationnaire qu'un état rétrograde, car l'Esprit peut avancer ou
+ s'arrêter, mais il ne recule pas.
+ »
+\end_layout
+
+\begin_layout Standard
+399.
+ Les vicissitudes de la vie corporelle étant à la fois une expiation pour
+ les fautes passées et des épreuves pour l'avenir, s'ensuit-il que, de la
+ nature de ces vicissitudes on puisse en induire le genre de l'existence
+ antérieure ?
+\end_layout
+
+\begin_layout Standard
+• Très souvent, puisque chacun est puni par où il a péché ; cependant, il
+ ne faudrait pas en faire une règle absolue ; les tendances instinctives
+ sont un indice plus certain, car les épreuves que subit l'Esprit sont autant
+ pour l'avenir que pour le passé.
+ »
+\end_layout
+
+\begin_layout Standard
+Arrivé au terme marqué par la Providence pour sa vie errante, l'Esprit choisit
+ lui-même les épreuves auxquelles il veut se soumettre pour hâter son avancement
+, c'est-à-dire le genre d'existence qu'il croit le plus propre à lui en
+ fournir les moyens, et ces épreuves sont toujours en rapport avec les fautes
+ qu'il doit expier.
+ S'il en triomphe, il s'élève ; s'il succombe, c'est à recommencer.
+\end_layout
+
+\begin_layout Standard
+L'Esprit jouit toujours de son libre arbitre ; c'est en vertu de cette liberté
+ qu'à l'état d'Esprit il choisit les épreuves de la vie corporelle, et qu'à
+ l'état d'incarnation il délibère s'il fera ou s'il ne fera pas, et choisit
+ entre le bien et le mal.
+ Dénier à l'homme le libre arbitre, serait le réduire à l'état de machine.
+\end_layout
+
+\begin_layout Standard
+Rentré dans la vie corporelle, l'Esprit perd momentanément le souvenir de
+ ses existences antérieures, comme si un voile les lui dérobait ; toutefois,
+ il en a quelquefois une vague conscience, et elles peuvent même lui être
+ révélées en certaines circonstances ; mais alors ce n'est que par la volonté
+ des Esprits supérieurs qui le font spontanément, dans un but utile, et
+ jamais pour satisfaire une vaine curiosité.
+\end_layout
+
+\begin_layout Standard
+Les existences futures ne peuvent être révélées dans aucun cas, par la raison
+ qu'elles dépendent de la manière dont on accomplit l'existence présente,
+ et du choix ultérieur de l'Esprit.
+\end_layout
+
+\begin_layout Standard
+L'oubli des fautes commises n'est pas un obstacle à l'amélioration de l'Esprit,
+ car s'il n'en a pas un souvenir précis, la connaissance qu'il en avait
+ à l'état errant et le désir qu'il a conçu de les réparer, le guident par
+ intuition et lui donnent la pensée de résister au mal ; cette pensée est
+ la voix de la conscience, dans laquelle il est secondé par les Esprits
+ qui l'assistent s'il écoute les bonnes inspirations qu'ils lui suggèrent.
+\end_layout
+
+\begin_layout Standard
+Si l'homme ne connaît pas les actes mêmes qu'il a commis dans ses existences
+ antérieures, il peut toujours savoir de quel genre de fautes il s'est rendu
+ coupable et quel était son caractère dominant.
+ Il lui suffit de s'étudier lui-même, et il peut juger de ce qu'il a été,
+ non par ce qu'il est, mais par ses tendances.
+\end_layout
+
+\begin_layout Standard
+Les vicissitudes de la vie corporelle sont à la fois une expiation pour
+ les fautes passées et des épreuves pour l'avenir.
+ Elles nous épurent et nous élèvent, selon que nous les subissons avec résignati
+on et sans murmure.
+\end_layout
+
+\begin_layout Standard
+La nature des vicissitudes et des épreuves que nous subissons peut aussi
+ nous éclairer sur ce que nous avons été et sur ce que nous avons fait,
+ comme ici-bas nous jugeons les faits d'un coupable par le châtiment que
+ lui inflige la loi.
+ Ainsi, tel sera châtié dans son orgueil par l'humiliation d'une existence
+ subalterne ; le mauvais riche et l'avare, par la misère ; celui qui a été
+ dur pour les autres, par les duretés qu'il subira ; le tyran, par l'esclavage
+ ; le mauvais fils, par l'ingratitude de ses enfants ; le paresseux, par
+ un travail forcé, etc..
+\end_layout
+
+\begin_layout Standard
+CHAPITRE VIII
+\end_layout
+
+\begin_layout Standard
+-
+\end_layout
+
+\begin_layout Standard
+EMANCIPATION DE L'AME
+\end_layout
+
+\begin_layout Standard
+1.
+ Le sommeil et les rêves.
+ - 2.
+ Visites spirites entre personnes vivantes.
+\end_layout
+
+\begin_layout Standard
+3.
+ Transmission occulte de la pensée.
+ - 4.
+ Léthargie, catalepsie.
+ Morts apparentes.
+ - 5.
+ Somnambulisme.
+ - 6.
+ Extase.
+ - 7.
+ Seconde vue.
+\end_layout
+
+\begin_layout Standard
+8.
+ Résumé théorique du somnambulisme, de l'extase et de la seconde vue.
+\end_layout
+
+\begin_layout Standard
+Le sommeil et les rêves.
+\end_layout
+
+\begin_layout Standard
+400.
+ L'Esprit incarné demeure-t-il volontiers sous son enveloppe corporelle
+ ?
+\end_layout
+
+\begin_layout Standard
+• C'est comme si tu demandais si le prisonnier se plaît sous les verrous.
+ L'Esprit incarné aspire sans cesse à la délivrance, et plus l'enveloppe
+ est grossière, plus il désire en être débarrassé.
+ »
+\end_layout
+
+\begin_layout Standard
+401.
+ Pendant le sommeil, l'âme se repose-t-elle comme le corps ?
+\end_layout
+
+\begin_layout Standard
+• Non, l'Esprit n'est jamais inactif.
+ Pendant le sommeil, les liens qui l'unissent au corps sont relâchés, et
+ le corps n'ayant pas besoin de lui, il parcourt l'espace, et entre en relation
+ plus directe avec les autres Esprits.
+ »
+\end_layout
+
+\begin_layout Standard
+402.
+ Comment pouvons-nous juger de la liberté de l'Esprit pendant le sommeil
+ ?
+\end_layout
+
+\begin_layout Standard
+• Par les rêves.
+ Crois bien que lorsque le corps repose, l'Esprit a plus de facultés que
+ dans la veille ; il a le souvenir du passé et quelquefois prévision de
+ l'avenir ; il acquiert plus de puissance et peut entrer en communication
+ avec les autres Esprits, soit dans ce monde, soit dans un autre.
+ Souvent, tu dis : J'ai fait un rêve bizarre, un rêve affreux, mais qui
+ n'a aucune vraisemblance ; tu te trompes ; c'est souvent un souvenir des
+ lieux et des choses que tu as vus ou que tu verras dans une autre existence
+ ou à un autre moment.
+ Le corps étant engourdi, l'Esprit tâche de briser sa chaîne en cherchant
+ dans le passé ou dans l'avenir.
+\end_layout
+
+\begin_layout Standard
+Pauvres hommes, que vous connaissez peu les phénomènes les plus ordinaires
+ de la vie ! Vous croyez être bien savants, et les choses les plus vulgaires
+ vous embarrassent ; à cette question de tous les enfants : qu'est-ce que
+ nous faisons quand nous dormons ? Qu'est-ce que c'est que les rêves ? Vous
+ restez interdits.
+\end_layout
+
+\begin_layout Standard
+Le sommeil délivre en partie l'âme du corps.
+ Quand on dort, on est momentanément dans l'état où l'on se trouve d'une
+ manière fixe après la mort.
+ Les Esprits qui sont tôt dégagés de la matière à leur mort ont eu des sommeils
+ intelligents ; ceux-là, quand ils dorment, rejoignent la société des autres
+ êtres supérieurs à eux : ils voyagent, causent et s'instruisent avec eux
+ ; ils travaillent même à des ouvrages qu'ils trouvent tout faits en mourant.
+ Ceci doit vous apprendre une fois de plus
+\end_layout
+
+\begin_layout Standard
+• ne pas craindre la mort, puisque vous mourez tous les jours selon la parole
+ d'un saint.
+\end_layout
+
+\begin_layout Standard
+Voilà pour les Esprits élevés ; mais pour la masse des hommes qui, à la
+ mort, doivent rester de longues heures dans ce trouble, dans cette incertitude
+ dont ils vous ont parlé, ceux-là vont, soit dans des mondes inférieurs
+ à la terre, où d'anciennes affections les rappellent, soit chercher des
+ plaisirs peut -être encore plus bas que ceux qu'ils ont ici ; ils vont
+ puiser des doctrines encore plus viles, plus ignobles, plus nuisibles que
+ celles qu'ils professent au milieu de vous.
+ Et ce qui engendre la sympathie sur la terre n'est pas autre chose que
+ ce fait qu'on se sent, au réveil, rapproché par le coeur de ceux avec qui
+ on vient de passer huit à neuf heures de bonheur ou de plaisir.
+ Ce qui explique aussi ces antipathies invincibles, c'est qu'on sait au
+ fond de son coeur que ces gens -là ont une autre conscience que la nôtre,
+ parce qu'on les connaît sans les avoir jamais vus avec les yeux.
+ C'est encore ce qui explique l'indifférence, puisqu'on ne tient pas à faire
+ de nouveaux amis, lorsqu'on sait qu'on en a d'autres qui nous aiment et
+ nous chérissent.
+ En un mot, le sommeil influe plus que vous ne pensez sur votre vie.
+\end_layout
+
+\begin_layout Standard
+Par l'effet du sommeil, les Esprits incarnés sont toujours en rapport avec
+ le monde des Esprits, et c'est ce qui fait que les Esprits supérieurs consenten
+t, sans trop de répulsion, à s'incarner parmi vous.
+ Dieu a voulu que pendant leur contact avec le vice, ils pussent aller se
+ retremper à la source du bien, pour ne pas faillir eux-mêmes, eux qui venaient
+ instruire les autres.
+ Le sommeil est la porte que Dieu leur a ouverte vers leurs amis du ciel
+ ; c'est la récréation après le travail, en attendant la grande délivrance,
+ la libération finale qui doit les rendre à leur vrai milieu.
+\end_layout
+
+\begin_layout Standard
+Le rêve est le souvenir de ce que votre Esprit a vu pendant le sommeil ;
+ mais remarquez que vous ne rêvez pas toujours, parce que vous ne vous souvenez
+ pas toujours de ce que vous avez vu, ou de tout ce que vous avez vu.
+ Ce n'est pas votre âme dans tout son développement ; ce n'est souvent que
+ le souvenir du trouble qui accompagne votre départ ou votre rentrée, auquel
+ se joint celui de ce que vous avez fait ou de ce qui vous préoccupe dans
+ l'état de veille ; sans cela, comment expliqueriez-vous ces rêves absurdes
+ que font les plus savants comme les plus simples ? Les mauvais Esprits
+ se servent aussi des rêves pour tourmenter les âmes faibles et pusillanimes.
+\end_layout
+
+\begin_layout Standard
+Au reste, vous verrez dans peu se développer une autre espèce de rêves ;
+ elle est aussi ancienne que celle que vous connaissez, mais vous l'ignorez.
+ Le rêve de Jeanne, le rêve de Jacob, le rêve des prophètes juifs et de
+ quelques devins indiens : ce rêve-là est le souvenir de l'âme entièrement
+ dégagée du corps, le souvenir de cette seconde vie dont je vous parlais
+ tout à l'heure.
+\end_layout
+
+\begin_layout Standard
+Cherchez bien à distinguer ces deux sortes de rêves dans ceux dont vous
+ vous souviendrez ; sans cela vous tomberiez dans des contradictions et
+ dans des erreurs qui seraient funestes à votre foi.
+ »
+\end_layout
+
+\begin_layout Standard
+Les rêves sont le produit de l'émancipation de l'âme rendue plus indépendante
+ par la suspension de la vie active et de relation.
+ De là une sorte de clairvoyance indéfinie qui s'étend aux lieux les plus
+ éloignés ou que l'on n'a jamais vus, et quelquefois même à d'autres mondes.
+ De là encore le souvenir qui retrace à la mémoire les événements accomplis
+ dans l'existence présente ou dans les existences antérieures ; l'étrangeté
+ des images de ce qui se passe ou s'est passé dans des mondes inconnus,
+ entremêlées des choses du monde actuel, forment ces ensembles bizarres
+ et confus qui semblent n'avoir ni sens ni liaison.
+\end_layout
+
+\begin_layout Standard
+L'incohérence des rêves s'explique encore par les lacunes que produit le
+ souvenir incomplet de ce qui nous est apparu en songe.
+ Tel serait un récit dont on aurait tronqué au hasard des phrases ou des
+ parties de phrases : les fragments qui resteraient étant réunis perdraient
+ toute signification raisonnable.
+\end_layout
+
+\begin_layout Standard
+403.
+ Pourquoi ne se rappelle-t-on pas toujours les rêves ?
+\end_layout
+
+\begin_layout Standard
+• Dans ce que tu appelles le sommeil, ce n'est que le repos du corps, car
+ l'Esprit est toujours en mouvement ; là, il recouvre un peu de sa liberté,
+ et correspond avec ceux qui lui sont chers, soit dans ce monde, soit dans
+ d'autres ; mais comme le corps est une matière lourde et grossière, il
+ conserve difficilement les impressions qu'a reçues l'Esprit, parce que
+ l'Esprit ne les a pas perçues par les organes du corps.
+ »
+\end_layout
+
+\begin_layout Standard
+404.
+ Que penser de la signification attribuée aux rêves ?
+\end_layout
+
+\begin_layout Standard
+• Les rêves ne sont point vrais comme l'entendent les diseurs de bonne aventure,
+ car il est absurde de croire que rêver de telle chose annonce telle chose.
+ Ils sont vrais en ce sens qu'ils présentent des images réelles pour l'Esprit,
+ mais qui souvent n'ont pas de rapport avec ce qui se passe dans la vie
+ corporelle ; souvent aussi, comme nous l'avons dit, c'est un souvenir ;
+ ce peut être enfin quelquefois un pressentiment de l'avenir, si Dieu le
+ permet, ou la vue de ce qui se passe à ce moment dans un autre lieu et
+ où l'âme se transporte.
+ N'avez-vous pas de nombreux exemples que des personnes apparaissent en
+ songe et viennent avertir leurs parents ou leurs amis de ce qui leur arrive
+ ? Qu'est-ce que c'est que ces apparitions, sinon l'âme ou l'Esprit de ces
+ personnes qui vient communiquer avec le vôtre ? Quand vous acquérez la
+ certitude que ce que vous avez vu a réellement eu lieu, n'est-ce pas une
+ preuve que l'imagination n'y est pour rien, si surtout cette chose n'était
+ nullement dans votre pensée pendant la veille ? »
+\end_layout
+
+\begin_layout Standard
+405.
+ On voit souvent en rêve des choses qui semblent des pressentiments et qui
+ ne s'accomplissent pas ; d'où cela vient-il ?
+\end_layout
+
+\begin_layout Standard
+• Elles peuvent s'accomplir pour l'Esprit, sinon pour le corps, c'est-à-dire
+ que l'Esprit voit la chose qu'il désire parce qu'il va la trouver.
+ Il ne faut pas oublier que, pendant le sommeil, l'âme est toujours plus
+ ou moins sous l'influence de la matière, et que, par conséquent, elle ne
+ s'affranchit jamais complètement des idées terrestres ; il en résulte que
+ les préoccupations de la veille peuvent donner à ce que l'on voit l'apparence
+ de ce que l'on désire ou de ce que l'on craint ; c'est là véritablement
+ ce que l'on peut appeler un effet de l'imagination.
+ Lorsqu'on est fortement préoccupé d'une idée, on y rattache tout ce que
+ l'on voit.
+ »
+\end_layout
+
+\begin_layout Standard
+406.
+ Lorsque nous voyons en rêve des personnes vivantes, que nous connaissons
+ parfaitement, accomplir des actes auxquels elles ne songent nullement,
+ n'est-ce pas un effet de pure imagination ?
+\end_layout
+
+\begin_layout Standard
+• Auxquels elles ne songent nullement, qu'en sais-tu ? Leur Esprit peut
+ venir visiter le tien, comme le tien peut visiter le leur, et tu ne sais
+ pas toujours à quoi il pense.
+ Et puis souvent aussi vous appliquez à des personnes que vous connaissez,
+ et selon vos désirs, ce qui s'est passé ou se passe dans d'autres existences.
+ »
+\end_layout
+
+\begin_layout Standard
+407.
+ Le sommeil complet est-il nécessaire pour l'émancipation de l'Esprit ?
+\end_layout
+
+\begin_layout Standard
+• Non l'Esprit recouvre sa liberté quand les sens s'engourdissent ; il profite,
+ pour s'émanciper, de tous les instants de répit que lui laisse le corps.
+ Dès qu'il y a prostration des forces vitales, l'Esprit se dégage, et plus
+ le corps est faible, plus l'Esprit est libre.
+ »
+\end_layout
+
+\begin_layout Standard
+C'est ainsi que le demi -sommeil, ou un simple engourdissement des sens,
+ présente souvent les mêmes images que le rêve.
+\end_layout
+
+\begin_layout Standard
+408.
+ Il nous semble quelquefois entendre en nous-mêmes des mots prononcés distinctem
+ent et qui n'ont aucun rapport avec ce qui nous préoccupe, d'où cela vient-il
+ ?
+\end_layout
+
+\begin_layout Standard
+• Oui, et même des phrases tout entières, surtout quand les sens commencent
+ à s'engourdir.
+ C'est quelquefois un faible écho d'un Esprit qui veut communiquer avec
+ toi.
+ »
+\end_layout
+
+\begin_layout Standard
+409.
+ Souvent, dans un état qui n'est pas encore le demi-sommeil, lorsque nous
+ avons les yeux fermés, nous voyons des images distinctes, des figures dont
+ nous saisissons les plus minutieux détails ; est-ce un effet de vision
+ ou d'imagination ?
+\end_layout
+
+\begin_layout Standard
+• Le corps étant engourdi, l'Esprit cherche à briser sa chaîne : il se transport
+e et voit ; si le sommeil était complet, ce serait un rêve.
+ »
+\end_layout
+
+\begin_layout Standard
+410.
+ On a quelquefois pendant le sommeil ou le demi-sommeil des idées qui semblent
+ très bonnes, et qui, malgré les efforts que l'on fait pour se les rappeler,
+ s'effacent de la mémoire ; d'où viennent ces idées ?
+\end_layout
+
+\begin_layout Standard
+• Elles sont le résultat de la liberté de l'Esprit qui s'émancipe et jouit
+ de plus de facultés pendant ce moment.
+ Ce sont souvent aussi des conseils que donnent d'autres Esprits.
+ »
+\end_layout
+
+\begin_layout Standard
+• A quoi servent ces idées et ces conseils, puisqu'on en perd le souvenir
+ et qu'on ne peut en profiter ?
+\end_layout
+
+\begin_layout Standard
+• Ces idées appartiennent quelquefois plus au monde des Esprits qu'au monde
+ corporel ; mais le plus souvent si le corps oublie, l'Esprit se souvient,
+ et l'idée revient au moment nécessaire comme une inspiration du moment.
+ »
+\end_layout
+
+\begin_layout Standard
+411.
+ L'Esprit incarné, dans les moments où il est dégagé de la matière et agit
+ comme Esprit, sait-il l'époque de sa mort ?
+\end_layout
+
+\begin_layout Standard
+• Souvent il la pressent ; quelquefois il en a la conscience très nette,
+ et c'est ce qui, dans l'état de veille, lui en donne l'intuition ; de là
+ vient que certaines personnes prévoient quelquefois leur mort avec une
+ grande exactitude.
+ »
+\end_layout
+
+\begin_layout Standard
+412.
+ L'activité de l'Esprit pendant le repos ou le sommeil du corps, peut-elle
+ faire éprouver de la fatigue à ce dernier ?
+\end_layout
+
+\begin_layout Standard
+• Oui, car l'Esprit tient au corps, comme le ballon captif tient au poteau
+ ; or, de même que les secousses du ballon ébranlent le poteau, l'activité
+ de l'Esprit réagit sur le corps, et peut lui faire éprouver de la fatigue.
+ »
+\end_layout
+
+\begin_layout Standard
+Visites spirites entre personnes vivantes.
+\end_layout
+
+\begin_layout Standard
+413.
+ Du principe de l'émancipation de l'âme pendant le sommeil, il semble résulter
+ que nous avons une double existence simultanée : celle du corps qui nous
+ donne la vie de relation extérieure, et celle de l'âme qui nous donne la
+ vie de relation occulte ; cela est-il exact ?
+\end_layout
+
+\begin_layout Standard
+• Dans l'état d'émancipation la vie du corps cède à la vie de l'âme ; mais
+ ce ne sont pas, à proprement parler, deux existences ; ce sont plutôt deux
+ phases de la même existence, car l'homme ne vit pas doublement.
+ »
+\end_layout
+
+\begin_layout Standard
+414.
+ Deux personnes qui se connaissent peuvent-elles se visiter pendant le sommeil
+ ?
+\end_layout
+
+\begin_layout Standard
+• Oui, et beaucoup d'autres qui croient ne pas se connaître se réunissent
+ et se parlent.
+ Tu peux avoir, sans t'en douter, des amis dans un autre pays.
+ Le fait d'aller voir, pendant le sommeil, des amis, des parents, des connaissan
+ces, des gens qui peuvent vous être utiles, est tellement fréquent, que
+ vous l'accomplissez vous-mêmes presque toutes les nuits.
+ »
+\end_layout
+
+\begin_layout Standard
+415.
+ Quelle peut être l'utilité de ces visites nocturnes, puisqu'on ne s'en
+ souvient pas ?
+\end_layout
+
+\begin_layout Standard
+• Il en reste ordinairement une intuition au réveil, et c'est souvent l'origine
+ de certaines idées qui viennent spontanément sans qu'on se les explique,
+ et qui ne sont autres que celles que l'on a puisées dans ces entretiens.
+ »
+\end_layout
+
+\begin_layout Standard
+416.
+ L'homme peut-il provoquer les visites spirites par sa volonté ? Peut-il,
+ par exemple, dire en s'endormant : Cette nuit je veux me rencontrer en
+ Esprit avec telle personne, lui parler et lui dire telle chose ?
+\end_layout
+
+\begin_layout Standard
+• Voici ce qui se passe.
+ L'homme s'endort, son Esprit se réveille, et ce que l'homme avait résolu,
+ l'Esprit est souvent bien loin de le suivre, car la vie de l'homme intéresse
+ peu l'Esprit quand il est dégagé de la matière.
+ Ceci est pour les hommes déjà assez élevés, les autres passent tout autrement
+ leur existence spirituelle ; ils s'adonnent à leurs passions ou restent
+ dans l'inactivité.
+ Il peut donc se faire que, selon le motif qu'on se propose, l'Esprit aille
+ visiter les personnes qu'il désire ; mais de ce qu'il en a la volonté étant
+ éveillé, ce n'est pas une raison pour qu'il le fasse.
+ »
+\end_layout
+
+\begin_layout Standard
+417.
+ Un certain nombre d'Esprits incarnés peuvent-ils se réunir ainsi et former
+ des assemblées ?
+\end_layout
+
+\begin_layout Standard
+• Sans aucun doute ; les liens de l'amitié, anciens ou nouveaux, réunissent
+ souvent ainsi divers Esprits heureux de se trouver ensemble.
+ »
+\end_layout
+
+\begin_layout Standard
+Par le mot ancien, il faut entendre les liens d'amitié que l'on avait contractés
+ dans d'autres existences antérieures.
+ Nous rapportons au réveil une intuition des idées que nous avons puisées
+ dans ces entretiens occultes, mais dont nous ignorons la source.
+\end_layout
+
+\begin_layout Standard
+418.
+ Une personne qui croirait un de ses amis mort, tandis qu'il ne le serait
+ pas, pourrait-elle se rencontrer avec lui en Esprit et savoir ainsi qu'il
+ est vivant ? Pourrait-elle, dans ce cas, en avoir l'intuition au réveil
+ ?
+\end_layout
+
+\begin_layout Standard
+• Comme Esprit elle peut certainement le voir et connaître son sort ; s'il
+ ne lui est pas imposé comme épreuve de croire à la mort de son ami, elle
+ aura un pressentiment de son existence, comme elle pourra avoir celui de
+ sa mort.
+ »
+\end_layout
+
+\begin_layout Standard
+Transmission occulte de la pensée.
+\end_layout
+
+\begin_layout Standard
+419.
+ D'où vient que la même idée, celle d'une découverte, par exemple, se produit
+ sur plusieurs points à la fois ?
+\end_layout
+
+\begin_layout Standard
+• Nous avons déjà dit que pendant le sommeil les Esprits se communiquent
+ entre eux ; eh bien ! quand le corps se réveille, l'Esprit se rappelle
+ ce qu'il a appris, et l'homme croit l'avoir inventé.
+ Ainsi plusieurs peuvent trouver la même chose à la fois.
+ Quand vous dites qu'une idée est dans l'air, c'est une figure plus juste
+ que vous ne croyez ; chacun contribue à la propager sans s'en douter.
+ »
+\end_layout
+
+\begin_layout Standard
+Notre Esprit révèle ainsi souvent lui- même à d'autres Esprits, et à notre
+ insu, ce qui faisait l'objet de nos préoccupations pendant la veille.
+\end_layout
+
+\begin_layout Standard
+420.
+ Les Esprits peuvent-ils se communiquer si le corps est complètement éveillé
+ ?
+\end_layout
+
+\begin_layout Standard
+• L'Esprit n'est pas renfermé dans le corps comme dans une boîte : il rayonne
+ tout alentour ; c'est pourquoi il peut se communiquer à d'autres Esprits,
+ même dans l'état de veille, quoiqu'il le fasse plus difficilement.
+ »
+\end_layout
+
+\begin_layout Standard
+421.
+ D'où vient que deux personnes, parfaitement éveillées, ont souvent instantanéme
+nt la même pensée ?
+\end_layout
+
+\begin_layout Standard
+• Ce sont deux Esprits sympathiques qui se communiquent et voient réciproquement
+ leur pensée, même quand le corps ne dort pas.
+ »
+\end_layout
+
+\begin_layout Standard
+Il y a entre les Esprits qui se rencontrent une communication de pensées
+ qui fait que deux personnes se voient et se comprennent sans avoir besoin
+ des signes extérieurs du langage.
+ On pourrait dire qu'elles se parlent le langage des Esprits.
+\end_layout
+
+\begin_layout Standard
+Léthargie, catalepsie, morts apparentes.
+\end_layout
+
+\begin_layout Standard
+422.
+ Les léthargiques et les cataleptiques voient et entendent généralement
+ ce qui se passe autour d'eux, mais ne peuvent le manifester ; est-ce par
+ les yeux et les oreilles du corps ?
+\end_layout
+
+\begin_layout Standard
+• Non, c'est par l'Esprit ; l'Esprit se reconnaît, mais il ne peut se communique
+r.
+ »
+\end_layout
+
+\begin_layout Standard
+- Pourquoi ne peut-il pas se communiquer ?
+\end_layout
+
+\begin_layout Standard
+• L'état du corps s'y oppose ; cet état particulier des organes vous donne
+ la preuve qu'il y a en l'homme autre chose que le corps, puisque le corps
+ ne fonctionne plus et que l'Esprit agit.
+ »
+\end_layout
+
+\begin_layout Standard
+423.
+ Dans la léthargie, l'Esprit peut-il se séparer entièrement du corps, de
+ manière à donner à celui-ci toutes les apparences de la mort et y revenir
+ ensuite ?
+\end_layout
+
+\begin_layout Standard
+• Dans la léthargie, le corps n'est pas mort, puisqu'il y a des fonctions
+ qui s'accomplissent ; la vitalité y est à l'état latent, comme dans la
+ chrysalide, mais elle n'est point anéantie ; or, l'Esprit est uni au corps
+ tant que celui-ci vit ; une fois les liens rompus par la mort réelle et
+ la désagrégation des organes, la séparation est complète et l'Esprit n'y
+ revient plus.
+ Quand un homme qui a les apparences de la mort revient à la vie, c'est
+ que la mort n'était pas complète.
+ »
+\end_layout
+
+\begin_layout Standard
+424.
+ Peut-on, par des soins donnés en temps utile, renouer des liens prêts à
+ se rompre et rendre à la vie un être qui, faute de secours, serait mort
+ définitivement ?
+\end_layout
+
+\begin_layout Standard
+• Oui, sans doute, et vous en avez tous les jours la preuve.
+ Le magnétisme est souvent, dans ce cas, un puissant moyen, parce qu'il
+ rend au corps le fluide vital qui lui manque et qui était insuffisant pour
+ entretenir le jeu des organes.
+ »
+\end_layout
+
+\begin_layout Standard
+La léthargie et la catalepsie ont le même principe, qui est la perte momentanée
+ de la sensibilité et du mouvement par une cause physiologique encore inexpliqué
+e ; elles diffèrent en ce que, dans la léthargie, la suspension des forces
+ vitales est générale et donne au corps toutes les apparences de la mort
+ ; dans la catalepsie, elle est localisée et peut affecter une partie plus
+ ou moins étendue du corps, de manière à laisser l'intelligence libre de
+ se manifester, ce qui ne permet pas de la confondre avec la mort.
+ La léthargie est toujours naturelle ; la catalepsie est quelquefois spontanée,
+ mais elle peut être provoquée et détruite artificiellement par l'action
+ magnétique.
+\end_layout
+
+\begin_layout Standard
+Somnambulisme.
+\end_layout
+
+\begin_layout Standard
+425.
+ Le somnambulisme naturel a-t-il du rapport avec les rêves ? Comment peut-on
+ l'expliquer ?
+\end_layout
+
+\begin_layout Standard
+• C'est une indépendance de l'âme plus complète que dans le rêve, et alors
+ ses facultés sont plus développées ; elle a des perceptions qu'elle n'a
+ pas dans le rêve, qui est un état de somnambulisme imparfait.
+\end_layout
+
+\begin_layout Standard
+Dans le somnambulisme, l'Esprit est tout entier à lui-même ; les organes
+ matériels, étant en quelque sorte en catalepsie, ne reçoivent plus les
+ impressions extérieures .
+ Cet état se manifeste surtout pendant le sommeil ; c'est le moment où l'Esprit
+ peut quitter provisoirement le corps, celui-ci étant livré au repos indispensab
+le à la matière.
+ Quand les faits de somnambulisme se produisent, c'est que l'Esprit, préoccupé
+ d'une chose ou d'une autre, se livre à une action quelconque qui nécessite
+ l'usage de son corps, dont il se sert alors d'une façon analogue à l'emploi
+ qu'il fait d'une table ou de tout autre objet matériel dans le phénomène
+ des manifestations physiques, ou même de votre main dans celui des communicatio
+ns écrites.
+ Dans les rêves dont on a conscience, les organes, y compris ceux de la
+ mémoire, commencent à s'éveiller ; ceux-ci reçoivent imparfaitement les
+ impressions produites par les objets ou les causes extérieures et les communiqu
+ent à l'Esprit qui, en repos alors lui-même, n'en perçoit que des sensations
+ confuses et souvent décousues, et sans aucune raison d'être apparente,
+ mélangées qu'elles sont de vagues souvenirs, soit de cette existence, soit
+ d'existences antérieures.
+ Il est alors facile de comprendre pourquoi les somnambules n'ont aucun
+ souvenir, et pourquoi les rêves, dont on conserve la mémoire, n'ont le
+ plus souvent aucun sens.
+ Je dis le plus souvent, car il arrive qu'ils sont la conséquence d'un souvenir
+ précis d'événements d'une vie antérieure, et quelquefois même une sorte
+ d'intuition de l'avenir.
+ »
+\end_layout
+
+\begin_layout Standard
+426.
+ Le somnambulisme appelé magnétique a-t-il du rapport avec le somnambulisme
+ naturel ?
+\end_layout
+
+\begin_layout Standard
+« C'est la même chose, si ce n'est qu'il est provoqué.
+ »
+\end_layout
+
+\begin_layout Standard
+427.
+ Quelle est la nature de l'agent appelé fluide magnétique ?
+\end_layout
+
+\begin_layout Standard
+• Fluide vital, électricité animalisée, qui sont des modifications du fluide
+ universel.
+ »
+\end_layout
+
+\begin_layout Standard
+428.
+ Quelle est la cause de la clairvoyance somnambulique ? « Nous l'avons dit
+ : c'est l'âme qui voit.
+ »
+\end_layout
+
+\begin_layout Standard
+429.
+ Comment le somnambule peut-il voir à travers les corps opaques ?
+\end_layout
+
+\begin_layout Standard
+• Il n'y a de corps opaques que pour vos organes grossiers ; n'avons-nous
+ pas dit que, pour l'Esprit, la matière n'est point un obstacle, puisqu'il
+ la traverse librement.
+ Souvent il vous dit qu'il voit par le front, par le genou, etc., parce que
+ vous, entièrement dans la matière, vous ne comprenez pas qu'il puisse voir
+ sans le secours des organes ; lui-même, par le désir que vous avez, croit
+ avoir besoin de ces organes, mais si vous le laissiez libre, il comprendrait
+ qu'il voit par toutes les parties de son corps, ou, pour mieux dire, c'est
+ en dehors de son corps qu'il voit.
+ »
+\end_layout
+
+\begin_layout Standard
+430.
+ Puisque la clairvoyance du somnambule est celle de son âme ou de son Esprit,
+ pourquoi ne voit-il pas tout, et pourquoi se trompe-t-il souvent ?
+\end_layout
+
+\begin_layout Standard
+• D'abord il n'est pas donné aux Esprits imparfaits de tout voir et de tout
+ connaître ; tu sais bien qu'ils participent encore de vos erreurs et de
+ vos préjugés ; et puis, quand ils sont attachés à la matière, ils ne jouissent
+ pas de toutes leurs facultés d'Esprit.
+ Dieu a donné à l'homme cette faculté dans un but utile et sérieux, et non
+ pour lui apprendre ce qu'il ne doit pas savoir ; voilà pourquoi les somnambules
+ ne peuvent pas tout dire.
+ »
+\end_layout
+
+\begin_layout Standard
+431.
+ Quelle est la source des idées innées du somnambule, et comment peut-il
+ parler avec exactitude de choses qu'il ignore à l'état de veille, qui sont
+ même au-dessus de sa capacité intellectuelle ?
+\end_layout
+
+\begin_layout Standard
+• Il arrive que le somnambule possède plus de connaissances que tu ne lui
+ en connais ; seulement elles sommeillent, parce que son enveloppe est trop
+ imparfaite pour qu'il puisse s'en souvenir.
+ Mais en définitive, qu'est-il ? Comme nous, Esprit qui est incarné dans
+ la matière pour accomplir sa mission, et l'état dans lequel il entre le
+ réveille de cette léthargie.
+ Nous t'avons dit bien souvent que nous revivons plusieurs fois ; c'est
+ ce changement qui lui fait perdre matériellement ce qu'il a pu apprendre
+ dans une existence précédente ; en entrant dans l'état que tu appelles
+ crise, il se rappelle, mais pas toujours d'une manière complète ; il sait,
+ mais ne pourrait pas dire d'où il sait, ni comment il possède ces connaissances.
+ La crise passée, tout souvenir s'efface et il rentre dans l'obscurité.
+ »
+\end_layout
+
+\begin_layout Standard
+L'expérience montre que les somnambules reçoivent aussi des communications
+ d'autres Esprits qui leur transmettent ce qu'ils doivent dire, et suppléent
+ à leur insuffisance ; cela se voit surtout dans les prescriptions médicales
+ : l'Esprit du somnambule voit le mal, un autre lui indique le remède.
+ Cette double action est quelquefois patente, et se révèle, en outre, par
+ ces expressions assez fréquentes : on me dit de dire, ou l'on me défend
+ de dire telle chose.
+ Dans ce dernier cas, il y a toujours du danger à insister pour obtenir
+ une révélation refusée, parce qu'alors on donne prise aux Esprits légers
+ qui parlent de tout sans scrupule et sans se soucier de la vérité.
+\end_layout
+
+\begin_layout Standard
+432.
+ Comment expliquer la vue à distance chez certains somnambules ?
+\end_layout
+
+\begin_layout Standard
+• L'âme ne se transporte-t-elle pas pendant le sommeil ? C'est la même chose
+ dans le somnambulisme.
+ »
+\end_layout
+
+\begin_layout Standard
+433.
+ Le développement plus ou moins grand de la clairvoyance somnambulique tient-il
+ à l'organisation physique ou à la nature de l'Esprit incarné ? • A l'une
+ et à l'autre ; il y a des dispositions physiques qui permettent à l'Esprit
+ de se dégager plus ou moins facilement de la matière.
+ »
+\end_layout
+
+\begin_layout Standard
+434.
+ Les facultés dont jouit le somnambule sont-elles les mêmes que celles de
+ l'Esprit après la mort ?
+\end_layout
+
+\begin_layout Standard
+• Jusqu'à un certain point, car il faut tenir compte de l'influence de la
+ matière à laquelle il est encore lié.
+ »
+\end_layout
+
+\begin_layout Standard
+435.
+ Le somnambule peut-il voir les autres Esprits ?
+\end_layout
+
+\begin_layout Standard
+• La plupart les voient très bien ; cela dépend du degré et de la nature
+ de leur lucidité ; mais quelquefois ils ne s'en rendent pas compte tout
+ d'abord, et les prennent pour des êtres corporels ; cela arrive surtout
+ à ceux qui n'ont aucune connaissance du spiritisme ; ils ne comprennent
+ pas encore l'essence des Esprits ; cela les étonne, et c'est pourquoi ils
+ croient voir des vivants.
+ »
+\end_layout
+
+\begin_layout Standard
+Le même effet se produit au moment de la mort chez ceux qui se croient encore
+ vivants.
+ Rien autour d'eux ne leur paraît changé, les Esprits leur semblent avoir
+ des corps pareils aux nôtres, et ils prennent l'apparence de leur propre
+ corps pour un corps réel.
+\end_layout
+
+\begin_layout Standard
+436.
+ Le somnambule qui voit à distance, voit-il du point où est son corps, ou
+ de celui où est son âme ?
+\end_layout
+
+\begin_layout Standard
+• Pourquoi cette question, puisque c'est l'âme qui voit et non pas le corps
+ ? »
+\end_layout
+
+\begin_layout Standard
+437.
+ Puisque c'est l'âme qui se transporte, comment le somnambule peut-il éprouver
+ dans son corps les sensations de chaud ou de froid du lieu où se trouve
+ son âme, et qui est quelquefois très loin de son corps ?
+\end_layout
+
+\begin_layout Standard
+• L'âme n'a point quitté entièrement le corps ; elle y tient toujours par
+ le lien qui l'unit à lui ; c'est ce lien qui est le conducteur des sensations.
+ Quand deux personnes correspondent d'une ville à l'autre par l'électricité,
+ c'est l'électricité qui est le lien entre leurs pensées ; c'est pourquoi
+ elles se communiquent comme si elles étaient l'une à côté de l'autre.
+ »
+\end_layout
+
+\begin_layout Standard
+438.
+ L'usage qu'un somnambule fait de sa faculté influe-t-il sur l'état de son
+ Esprit après sa mort ?
+\end_layout
+
+\begin_layout Standard
+• Beaucoup, comme l'usage bon ou mauvais de toutes les facultés que Dieu
+ a données à l'homme.
+ »
+\end_layout
+
+\begin_layout Standard
+Extase.
+\end_layout
+
+\begin_layout Standard
+439.
+ Quelle différence y a-t-il entre l'extase et le somnambulisme ?
+\end_layout
+
+\begin_layout Standard
+• C'est un somnambulisme plus épuré ; l'âme de l'extatique est encore plus
+ indépendante.
+ »
+\end_layout
+
+\begin_layout Standard
+440.
+ L'Esprit de l'extatique pénètre-t-il réellement dans les mondes supérieurs
+ ?
+\end_layout
+
+\begin_layout Standard
+• Oui, il les voit et comprend le bonheur de ceux qui y sont ; c'est pourquoi
+ il voudrait y rester ; mais il est des mondes inaccessibles aux Esprits
+ qui ne sont pas assez épurés.
+ »
+\end_layout
+
+\begin_layout Standard
+441.
+ Lorsque l'extatique exprime le désir de quitter la terre, parle-t-il sincèremen
+t, et n'est-il pas retenu par l'instinct de conservation ?
+\end_layout
+
+\begin_layout Standard
+• Cela dépend du degré d'épuration de l'Esprit ; s'il voit sa position future
+ meilleure que sa vie présente, il fait des efforts pour rompre les liens
+ qui l'attachent à la terre.
+ »
+\end_layout
+
+\begin_layout Standard
+442.
+ Si l'on abandonnait l'extatique à lui-même, son âme pourrait-elle définitivemen
+t quitter son corps ?
+\end_layout
+
+\begin_layout Standard
+• Oui, il peut mourir ; c'est pourquoi il faut le rappeler par tout ce qui
+ peut le rattacher ici-bas, et surtout en lui faisant entrevoir que s'il
+ brisait la chaîne qui le retient ici, ce serait le vrai moyen de ne pas
+ rester là où il voit qu'il serait heureux.
+ »
+\end_layout
+
+\begin_layout Standard
+443.
+ Il est des choses que l'extatique prétend voir, et qui sont évidemment
+ le produit d'une imagination frappée par les croyances et les préjugés
+ terrestres.
+ Tout ce qu'il voit n'est donc pas réel ?
+\end_layout
+
+\begin_layout Standard
+• Ce qu'il voit est réel pour lui ; mais comme son Esprit est toujours sous
+ l'influence des idées terrestres, il peut le voir à sa manière, ou, pour
+ mieux dire, l'exprimer dans un langage approprié à ses préjugés et aux
+ idées dont il a été bercé, ou aux vôtres, afin de mieux se faire comprendre
+ ; c'est en ce sens surtout qu'il peut errer.
+ »
+\end_layout
+
+\begin_layout Standard
+444.
+ Quel degré de confiance peut-on ajouter aux révélations des extatiques
+ ?
+\end_layout
+
+\begin_layout Standard
+• L'extatique peut très souvent se tromper, surtout quand il veut pénétrer
+ ce qui doit rester un mystère pour l'homme, car alors il s'abandonne à
+ ses propres idées, ou bien il est le jouet d'Esprits trompeurs qui profitent
+ de son enthousiasme pour le fasciner.
+ »
+\end_layout
+
+\begin_layout Standard
+445.
+ Quelles conséquences peut-on tirer des phénomènes du somnambulisme et de
+ l'extase ? Ne seraient-ils pas une sorte d'initiation
+\end_layout
+
+\begin_layout Standard
+• la vie future ?
+\end_layout
+
+\begin_layout Standard
+• Ou pour mieux dire, c'est la vie passée et la vie future que l'homme entrevoit.
+ Qu'il étudie ces phénomènes, et il y trouvera la solution de plus d'un
+ mystère que sa raison cherche inutilement à pénétrer.
+ »
+\end_layout
+
+\begin_layout Standard
+446.
+ Les phénomènes du somnambulisme et de l'extase pourraient-ils s'accorder
+ avec le matérialisme ?
+\end_layout
+
+\begin_layout Standard
+• Celui qui les étudie de bonne foi et sans prévention ne peut être ni matériali
+ste, ni athée.
+ »
+\end_layout
+
+\begin_layout Standard
+Seconde vue.
+\end_layout
+
+\begin_layout Standard
+447.
+ Le phénomène désigné sous le nom de seconde vue a-t-il du rapport avec
+ le rêve et le somnambulisme ?
+\end_layout
+
+\begin_layout Standard
+• Tout cela n'est qu'une même chose ; ce que tu appelles seconde vue, c'est
+ encore l'Esprit qui est plus libre, quoique le corps ne soit pas endormi.
+ La seconde vue est la vue de l'âme.
+ »
+\end_layout
+
+\begin_layout Standard
+448.
+ La seconde vue est-elle permanente ?
+\end_layout
+
+\begin_layout Standard
+• La faculté, oui ; l'exercice, non.
+ Dans les mondes moins matériels que le vôtre, les Esprits se dégagent plus
+ facilement et entrent en communication par la seule pensée, sans exclure,
+ toutefois, le langage articulé ; aussi la double vue y est-elle pour la
+ plupart une faculté permanente ; leur état normal peut être comparé à celui
+ de vos somnambules lucides, et c'est aussi la raison pour laquelle ils
+ se manifestent à vous plus aisément que ceux qui sont incarnés dans des
+ corps plus grossiers.
+ »
+\end_layout
+
+\begin_layout Standard
+449.
+ La seconde vue se développe-t-elle spontanément ou à la volonté de celui
+ qui en est doué ?
+\end_layout
+
+\begin_layout Standard
+• Le plus souvent, elle est spontanée, mais souvent aussi la volonté y joue
+ un grand rôle.
+ Ainsi, prends pour exemple certaines gens que l'on appelle diseurs de bonne
+ aventure et dont quelques-uns ont cette puissance, et tu verras que c'est
+ la volonté qui les aide à entrer dans cette seconde vue, et dans ce que
+ tu appelles vision.
+ »
+\end_layout
+
+\begin_layout Standard
+450.
+ La seconde vue est-elle susceptible de se développer par l'exercice ?
+\end_layout
+
+\begin_layout Standard
+• Oui, le travail amène toujours le progrès, et le voile qui couvre les
+ choses s'éclaircit.
+ »
+\end_layout
+
+\begin_layout Standard
+- Cette faculté tient-elle à l'organisation physique ?
+\end_layout
+
+\begin_layout Standard
+• Certes, l'organisation y joue un rôle ; il y a des organisations qui y
+ sont rebelles.
+ »
+\end_layout
+
+\begin_layout Standard
+451.
+ D'où vient que la seconde vue semble héréditaire dans certaines familles
+ ?
+\end_layout
+
+\begin_layout Standard
+• Similitude d'organisation qui se transmet comme les autres qualités physiques
+ ; et puis développement de la faculté par une sorte d'éducation qui se
+ transmet aussi de l'un à l'autre.
+ »
+\end_layout
+
+\begin_layout Standard
+452.
+ Est-il vrai que certaines circonstances développent la seconde
+\end_layout
+
+\begin_layout Standard
+vue ?
+\end_layout
+
+\begin_layout Standard
+• La maladie, l'approche d'un danger, une grande commotion peuvent la développer.
+ Le corps est quelquefois dans un état particulier qui permet à l'Esprit
+ de voir ce que vous ne pouvez voir avec les yeux du corps.
+ »
+\end_layout
+
+\begin_layout Standard
+Les temps de crise et de calamités, les grandes émotions, toutes les causes
+ qui surexcitent le moral, provoquent quelquefois le développement de la
+ seconde vue.
+ Il semble que la Providence, en présence du danger, nous donne le moyen
+ de le conjurer.
+ Toutes les sectes et tous les partis persécutés en offrent de nombreux
+ exemples.
+\end_layout
+
+\begin_layout Standard
+453.
+ Les personnes douées de la seconde vue en ont-elles toujours conscience
+ ?
+\end_layout
+
+\begin_layout Standard
+• Pas toujours ; c'est pour elles une chose toute naturelle, et beaucoup
+ croient que si tout le monde s'observait, chacun devrait être de même.
+ »
+\end_layout
+
+\begin_layout Standard
+454.
+ Pourrait-on attribuer à une sorte de seconde vue la perspicacité de certaines
+ personnes qui, sans rien avoir d'extraordinaire, jugent les choses avec
+ plus de précision que d'autres ?
+\end_layout
+
+\begin_layout Standard
+• C'est toujours l'âme qui rayonne plus librement et qui juge mieux que
+ sous le voile de la matière.
+ »
+\end_layout
+
+\begin_layout Standard
+• Cette faculté peut-elle, dans certains cas, donner la prescience des choses
+ ?
+\end_layout
+
+\begin_layout Standard
+• Oui ; elle donne aussi les pressentiments, car il y a plusieurs degrés
+ dans cette faculté, et le même sujet peut avoir tous les degrés, ou n'en
+ avoir que quelques-uns.
+ »
+\end_layout
+
+\begin_layout Standard
+Résumé théorique du somnambulisme,
+\end_layout
+
+\begin_layout Standard
+de l'extase et de la seconde vue.
+\end_layout
+
+\begin_layout Standard
+455.
+ Les phénomènes du somnambulisme naturel se produisent spontanément et sont
+ indépendants de toute cause extérieure connue ; mais chez certaines personnes
+ douées d'une organisation spéciale, ils peuvent être provoqués artificiellement
+ par l'action de l'agent magnétique.
+\end_layout
+
+\begin_layout Standard
+L'état désigné sous le nom de somnambulisme magnétique ne diffère du somnambulis
+me naturel que parce que l'un est provoqué, tandis que l'autre est spontané.
+\end_layout
+
+\begin_layout Standard
+Le somnambulisme naturel est un fait notoire que personne ne songe à révoquer
+ en doute, malgré le merveilleux des phénomènes qu'il présente.
+ Qu'a donc de plus extraordinaire ou de plus irrationnel le somnambulisme
+ magnétique, parce qu'il est produit artificiellement, comme tant d'autres
+ choses ? Des charlatans, dit-on, l'ont exploité ; raison de plus pour ne
+ pas le laisser entre leurs mains.
+ Quand la science se le sera approprié, le charlatanisme aura bien moins
+ de crédit sur les masses ; mais en attendant, comme le somnambulisme naturel
+ ou artificiel est un fait, et que contre un fait il n'y a pas de raisonnement
+ possible, il s'accrédite malgré le mauvais vouloir de quelques-uns, et
+ cela dans la science même où il entre par une multitude de petites portes
+ au lieu de passer par la grande ; quand il y sera en plein, il faudra bien
+ lui accorder droit de cité.
+\end_layout
+
+\begin_layout Standard
+Pour le spiritisme, le somnambulisme est plus qu'un phénomène physiologique,
+ c'est une lumière jetée sur la psychologie ; c'est là qu'on peut étudier
+ l'âme, parce qu'elle s'y montre à découvert ; or, un des phénomènes par
+ lesquels elle se caractérise, c'est la clairvoyance indépendante des organes
+ ordinaires de la vue.
+ Ceux qui contestent ce fait se fondent sur ce que le somnambule ne voit
+ pas toujours, et à la volonté de l'expérimentateur, comme avec les yeux.
+ Faut-il s'étonner que les moyens étant différents, les effets ne soient
+ plus les mêmes ? Est-il rationnel de demander des effets identiques quand
+ l'instrument n'existe plus ? L'âme a ses propriétés comme l'oeil a les
+ siennes ; il faut les juger en elles-mêmes, et non par analogie.
+\end_layout
+
+\begin_layout Standard
+La cause de la clairvoyance du somnambule magnétique et du somnambule naturel
+ est identiquement la même : c'est un attribut de l'âme, une faculté inhérente
+ à toutes les parties de l'être incorporel qui est en nous, et qui n'a de
+ limites que celles qui sont assignées à l'âme elle-même.
+ Il voit partout où son âme peut se transporter, quelle que soit la distance.
+\end_layout
+
+\begin_layout Standard
+Dans la vue à distance, le somnambule ne voit pas les choses du point où
+ est son corps, et comme par un effet télescopique.
+ Il les voit présentes et comme s'il était sur le lieu où elles existent,
+ parce que son âme y est en réalité ; c'est pourquoi son corps est comme
+ anéanti et semble privé de sentiment, jusqu'au moment où l'âme vient en
+ reprendre possession.
+ Cette séparation partielle de l'âme et du corps est un état anormal qui
+ peut avoir une durée plus ou moins longue, mais non indéfinie ; c'est la
+ cause de la fatigue que le corps éprouve après un certain temps, surtout
+ quand l'âme se livre à un travail actif.
+\end_layout
+
+\begin_layout Standard
+La vue de l'âme ou de l'Esprit n'étant pas circonscrite et n'ayant pas de
+ siège déterminé, c'est ce qui explique pourquoi les somnambules ne peuvent
+ lui assigner d'organe spécial ; ils voient parce qu'ils voient, sans savoir
+ ni pourquoi ni comment, la vue n'ayant pas de foyer propre pour eux comme
+ Esprit.
+ S'ils se reportent à leur corps, ce foyer leur semble être dans les centres
+ où l'activité vitale est la plus grande, principalement au cerveau, dans
+ la région épigastrique, ou dans l'organe qui, pour eux, est le point de
+ liaison le plus tenace entre l'Esprit et le corps.
+\end_layout
+
+\begin_layout Standard
+La puissance de la lucidité somnambulique n'est point indéfinie.
+ L'Esprit, même complètement libre, est borné dans ses facultés et dans
+ ses connaissances selon le degré de perfection auquel il est parvenu ;
+ il l'est plus encore quand il est lié à la matière dont il subit l'influence.
+ Telle est la cause pour laquelle la clairvoyance somnambulique n'est ni
+ universelle, ni infaillible.
+ On peut d'autant moins compter sur son infaillibilité qu'on la détourne
+ du but que s'est proposé la nature, et qu'on en fait un objet de curiosité
+ et d'expérimentation.
+ Dans l'état de dégagement où se trouve l'Esprit du somnambule, il entre
+ en communication plus facile avec les autres Esprits incarnés ou non incarnés
+ ; cette communication s'établit par le contact des fluides qui composent
+ les périsprits et servent de transmission à la pensée comme le fil électrique.
+ Le somnambule n'a donc pas besoin que la pensée soit articulée par la parole
+ : il la sent et la devine ; c'est ce qui le rend éminemment impressionnable
+ et accessible aux influences de l'atmosphère morale dans laquelle il se
+ trouve placé.
+ C'est aussi pourquoi un concours nombreux de spectateurs, et surtout de
+ curieux plus ou moins malveillants, nuit essentiellement au développement
+ de ses facultés qui se replient pour ainsi dire sur elles-mêmes, et ne
+ se déploient en toute liberté que dans l'intimité et dans un milieu sympathique.
+ La présence de personnes malveillantes ou antipathiques produit sur lui
+ l'effet du contact de la main sur la sensitive.
+\end_layout
+
+\begin_layout Standard
+Le somnambule voit à la fois son propre Esprit et son corps ; ce sont, pour
+ ainsi dire, deux êtres qui lui représentent la double existence spirituelle
+ et corporelle, et pourtant se confondent par les liens qui les unissent.
+ Le somnambule ne se rend pas toujours compte de cette situation, et cette
+ dualité fait que souvent il parle de lui comme s'il parlait d'une personne
+ étrangère ; c'est que tantôt c'est l'être corporel qui parle à l'être spirituel
+, tantôt c'est l'être spirituel qui parle à l'être corporel.
+\end_layout
+
+\begin_layout Standard
+L'Esprit acquiert un surcroît de connaissance et d'expérience à chacune
+ de ses existences corporelles.
+ Il les oublie en partie pendant son incarnation dans une matière trop grossière
+, mais il s'en souvient comme Esprit.
+ C'est ainsi que certains somnambules révèlent des connaissances supérieures
+ au degré de leur instruction et même de leurs capacités intellectuelles
+ apparentes.
+ L'infériorité intellectuelle et scientifique du somnambule à l'état de
+ veille ne préjuge donc rien sur les connaissances qu'il peut révéler à
+ l'état lucide.
+ Selon les circonstances et le but qu'on se propose, il peut les puiser
+ dans sa propre expérience, dans la clairvoyance des choses présentes, ou
+ dans les conseils qu'il reçoit d'autres Esprits ; mais comme son propre
+ Esprit peut être plus ou moins avancé, il peut dire des choses plus ou
+ moins justes.
+\end_layout
+
+\begin_layout Standard
+Par les phénomènes du somnambulisme, soit naturel, soit magnétique, la Providenc
+e nous donne la preuve irrécusable de l'existence et de l'indépendance de
+ l'âme, et nous fait assister au spectacle sublime de son émancipation ;
+ par là elle nous ouvre le livre de notre destinée.
+ Lorsque le somnambule décrit ce qui se passe à distance, il est évident
+ qu'il le voit, et cela non pas par les yeux du corps ; il s'y voit lui-même,
+ et s'y sent transporté ; il y a donc là-bas quelque chose de lui, et ce
+ quelque chose, n'étant pas son corps, ne peut être que son âme ou son Esprit.
+ Tandis que l'homme s'égare dans les subtilités d'une métaphysique abstraite
+ et inintelligible pour courir à la recherche des causes de notre existence
+ morale, Dieu met journellement sous ses yeux et sous sa main les moyens
+ les plus simples et les plus patents pour l'étude de la psychologie expérimenta
+le.
+\end_layout
+
+\begin_layout Standard
+L'extase est l'état dans lequel l'indépendance de l'âme et du corps se manifeste
+ de la manière la plus sensible et devient en quelque sorte palpable.
+\end_layout
+
+\begin_layout Standard
+Dans le rêve et le somnambulisme, l'âme erre dans les mondes terrestres
+ ; dans l'extase, elle pénètre dans un monde inconnu, dans celui des Esprits
+ éthérés avec lesquels elle entre en communication, sans toutefois pouvoir
+ dépasser certaines limites qu'elle ne saurait franchir sans briser totalement
+ les liens qui l'attachent au corps.
+ Un état resplendissant tout nouveau l'environne, des harmonies inconnues
+ sur la terre la ravissent, un bien-être indéfinissable la pénètre : elle
+ jouit par anticipation de la béatitude céleste, et l'on peut dire qu'elle
+ pose un pied sur le seuil de l'éternité.
+\end_layout
+
+\begin_layout Standard
+Dans l'état d'extase, l'anéantissement du corps est presque complet ; il
+ n'a plus, pour ainsi dire, que la vie organique, et l'on sent que l'âme
+ n'y tient plus que par un fil qu'un effort de plus ferait rompre sans retour.
+\end_layout
+
+\begin_layout Standard
+Dans cet état, toutes les pensées terrestres disparaissent pour faire place
+ au sentiment épuré qui est l'essence même de notre être immatériel.
+ Tout entier à cette contemplation sublime, l'extatique n'envisage la vie
+ que comme une halte momentanée ; pour lui les biens et les maux, les joies
+ grossières et les misères d'ici-bas ne sont que les incidents futiles d'un
+ voyage dont il est heureux de voir le terme.
+\end_layout
+
+\begin_layout Standard
+Il en est des extatiques comme des somnambules : leur lucidité peut être
+ plus ou moins parfaite, et leur propre Esprit, selon qu'il est plus ou
+ moins élevé, est aussi plus ou moins apte à connaître et à comprendre les
+ choses.
+ Il y a quelquefois chez eux plus d'exaltation que de véritable lucidité,
+ ou, pour mieux dire, leur exaltation nuit à leur lucidité ; c'est pourquoi
+ leurs révélations sont souvent un mélange de vérités et d'erreurs, de choses
+ sublimes et de choses absurdes ou même ridicules.
+ Des Esprits inférieurs profitent souvent de cette exaltation, qui est toujours
+ une cause de faiblesse quand on ne sait pas la maîtriser, pour dominer
+ l'extatique, et à cet effet, ils revêtent à ses yeux des apparences qui
+ l'entretiennent dans ses idées ou préjugés de la veille.
+ C'est là un écueil, mais tous ne sont pas de même ; c'est à nous de juger
+ froidement, et de peser leurs révélations dans la balance de la raison.
+\end_layout
+
+\begin_layout Standard
+L'émancipation de l'âme se manifeste quelquefois à l'état de veille et produit
+ le phénomène désigné sous le nom de seconde vue qui donne à ceux qui en
+ sont doués la faculté de voir, d'entendre et de sentir au-delà des limites
+ de nos sens.
+ Ils perçoivent les choses absentes partout où l'âme étend son action ;
+ ils les voient pour ainsi dire à travers la vue ordinaire et comme par
+ une sorte de mirage.
+\end_layout
+
+\begin_layout Standard
+Dans le moment où se produit le phénomène de la seconde vue, l'état physique
+ est sensiblement modifié ; l'oeil a quelque chose de vague : il regarde
+ sans voir ; toute la physionomie reflète une sorte d'exaltation.
+ On constate que les organes de la vue y sont étrangers, en ce que la vision
+ persiste, malgré l'occlusion des yeux.
+\end_layout
+
+\begin_layout Standard
+Cette faculté paraît à ceux qui en jouissent naturelle comme celle de voir
+ ; c'est pour eux un attribut de leur être qui ne leur semble pas faire
+ exception.
+ L'oubli suit le plus souvent cette lucidité passagère dont le souvenir,
+ de plus en plus vague, finit par disparaître comme celui d'un songe.
+\end_layout
+
+\begin_layout Standard
+La puissance de la seconde vue varie depuis la sensation confuse jusqu'à
+ la perception claire et nette des choses présentes ou absentes.
+ A l'état rudimentaire, elle donne à certaines gens le tact, la perspicacité,
+ une sorte de sûreté dans leurs actes qu'on peut appeler la justesse du
+ coup d'oeil moral.
+ Plus développée, elle éveille les pressentiments ; plus développée encore,
+ elle montre les événements accomplis ou sur le point de s'accomplir.
+\end_layout
+
+\begin_layout Standard
+Le somnambulisme naturel et artificiel, l'extase et la seconde vue ne sont
+ que des variétés ou modifications d'une même cause ; ces phénomènes, de
+ même que les rêves, sont dans la nature ; c'est pourquoi ils ont existé
+ de tout temps ; l'histoire nous montre qu'ils ont été connus, et même exploités
+ dès la plus haute antiquité, et l'on y trouve l'explication d'une foule
+ de faits que les préjugés ont fait regarder comme surnaturels.
+\end_layout
+
+\begin_layout Standard
+CHAPITRE IX
+\end_layout
+
+\begin_layout Standard
+-
+\end_layout
+
+\begin_layout Standard
+INTERVENTION DES ESPRITS
+\end_layout
+
+\begin_layout Standard
+DANS LE MONDE CORPOREL
+\end_layout
+
+\begin_layout Standard
+1.
+ Pénétration de notre pensée par les Esprits.
+ - 2.
+ Influence occulte des Esprits sur nos pensées et sur nos actions.
+ - 3.
+ Des possédés.
+ - 4.
+ Convulsionnaires.
+ - 5.
+ Affection des Esprits pour certaines personnes.
+ - 6.
+ Anges gardiens ; Esprits protecteurs, familiers ou sympathiques.
+ -
+\end_layout
+
+\begin_layout Standard
+7.
+ Influence des Esprits sur les événements de la vie.
+ - 8.
+ Action des Esprits sur les phénomènes de la nature.
+ - 9.
+ Les Esprits pendant les combats.
+ -
+\end_layout
+
+\begin_layout Standard
+10.
+ Des pactes.
+ - 11.
+ Pouvoir occulte.
+ Talismans.
+ Sorciers.
+ - 12.
+ Bénédiction et malédiction.
+\end_layout
+
+\begin_layout Standard
+Pénétration de notre pensée par les Esprits.
+\end_layout
+
+\begin_layout Standard
+456.
+ Les Esprits voient-ils tout ce que nous faisons ?
+\end_layout
+
+\begin_layout Standard
+• Ils peuvent le voir, puisque vous en êtes sans cesse entourés ; mais chacun
+ ne voit que les choses sur lesquelles il porte son attention ; car pour
+ celles qui lui sont indifférentes, il ne s'en occupe pas.
+ »
+\end_layout
+
+\begin_layout Standard
+457.
+ Les Esprits peuvent-ils connaître nos plus secrètes pensées ?
+\end_layout
+
+\begin_layout Standard
+• Souvent, ils connaissent ce que vous voudriez vous cacher à vous-mêmes
+ ; ni actes, ni pensées ne peuvent leur être dissimulés.
+ »
+\end_layout
+
+\begin_layout Standard
+• D'après cela, il semblerait plus facile de cacher une chose à une personne
+ vivante, que nous ne pouvons le faire à cette même personne après sa mort
+ ?
+\end_layout
+
+\begin_layout Standard
+• Certainement, et quand vous vous croyez bien cachés, vous avez souvent
+ une foule d'Esprits à côté de vous qui vous voient.
+\end_layout
+
+\begin_layout Standard
+458.
+ Que pensent de nous les Esprits qui sont autour de nous et qui nous observent
+ ?
+\end_layout
+
+\begin_layout Standard
+• Cela dépend.
+ Les Esprits follets se rient des petites tracasseries qu'ils vous suscitent
+ et se moquent de vos impatiences.
+ Les Esprits sérieux vous plaignent de vos travers et tâchent de vous aider.
+ »
+\end_layout
+
+\begin_layout Standard
+Influence occulte des Esprits sur nos pensées et sur nos actions.
+\end_layout
+
+\begin_layout Standard
+459.
+ Les Esprits influent-ils sur nos pensées et sur nos actions ?
+\end_layout
+
+\begin_layout Standard
+• Sous ce rapport leur influence est plus grande que vous ne croyez, car
+ bien souvent ce sont eux qui vous dirigent.
+ »
+\end_layout
+
+\begin_layout Standard
+460.
+ Avons-nous des pensées qui nous sont propres, et d'autres qui nous sont
+ suggérées ?
+\end_layout
+
+\begin_layout Standard
+• Votre âme est un Esprit qui pense ; vous n'ignorez pas que plusieurs pensées
+ vous arrivent à la fois sur un même sujet, et souvent bien contraires les
+ unes aux autres ; eh bien ! il y en a toujours de vous et de nous ; c'est
+ ce qui vous met dans l'incertitude, parce que vous avez en vous deux idées
+ qui se combattent.
+ »
+\end_layout
+
+\begin_layout Standard
+461.
+ Comment distinguer les pensées qui nous sont propres de celles qui nous
+ sont suggérées ?
+\end_layout
+
+\begin_layout Standard
+• Lorsqu'une pensée est suggérée, c'est comme une voix qui vous parle.
+ Les pensées propres sont en général celles du premier mouvement.
+ Du reste, il n'y a pas un grand intérêt pour vous dans cette distinction,
+ et il est souvent utile de ne pas le savoir : l'homme agit plus librement
+ ; s'il se décide pour le bien, il le fait plus volontiers ; s'il prend
+ le mauvais chemin, il n'en a que plus de responsabilité.
+ »
+\end_layout
+
+\begin_layout Standard
+462.
+ Les hommes d'intelligence et de génie puisent-ils toujours leurs idées
+ dans leur propre fonds ?
+\end_layout
+
+\begin_layout Standard
+• Quelquefois, les idées viennent de leur propre Esprit, mais souvent elles
+ leur sont suggérées par d'autres Esprits qui les jugent capables de les
+ comprendre et dignes de les transmettre.
+ Quand ils ne les trouvent pas en eux, ils font appel à l'inspiration ;
+ c'est une évocation qu'ils font sans s'en douter.
+ »
+\end_layout
+
+\begin_layout Standard
+S'il eût été utile que nous puissions distinguer clairement nos pensées
+ propres de celles qui nous sont suggérées, Dieu nous en eût donné le moyen,
+ comme il nous donne celui de distinguer le jour et la nuit.
+ Quand une chose est dans le vague, c'est que cela doit être pour le bien.
+\end_layout
+
+\begin_layout Standard
+463.
+ On dit quelquefois que le premier mouvement est toujours bon ; cela est-il
+ exact ?
+\end_layout
+
+\begin_layout Standard
+• Il peut être bon ou mauvais selon la nature de l'Esprit incarné.
+ Il est toujours bon chez celui qui écoute les bonnes inspirations.
+ »
+\end_layout
+
+\begin_layout Standard
+464.
+ Comment distinguer si une pensée suggérée vient d'un bon ou d'un mauvais
+ Esprit ? • Etudiez la chose ; les bons Esprits ne conseillent que le bien
+ ; c'est à vous de distinguer.
+ »
+\end_layout
+
+\begin_layout Standard
+465.
+ Dans quel but les Esprits imparfaits nous poussent-ils au mal ? « Pour
+ vous faire souffrir comme eux.
+ » - Cela diminue-t-il leurs souffrances ?
+\end_layout
+
+\begin_layout Standard
+« Non, mais ils le font par jalousie de voir des êtres plus heureux.
+ » - Quelle nature de souffrance veulent-ils faire éprouver ? « Celles qui
+ résultent d'être d'un ordre inférieur et éloigné de Dieu.
+ »
+\end_layout
+
+\begin_layout Standard
+466.
+ Pourquoi Dieu permet-il que des Esprits nous excitent au mal ?
+\end_layout
+
+\begin_layout Standard
+◦ Les Esprits imparfaits sont des instruments destinés à éprouver la foi
+ et la constance des hommes dans le bien.
+ Toi, étant Esprit, tu dois progresser dans la science de l'infini, c'est
+ pour cela que tu passes par les épreuves du mal pour arriver au bien.
+ Notre mission est de te mettre dans le bon chemin, et quand de mauvaises
+ influences agissent sur toi, c'est que tu les appelles par le désir du
+ mal, car les Esprits inférieurs viennent
+\end_layout
+
+\begin_layout Standard
+• ton aide dans le mal quand tu as la volonté de le commettre ; ils ne peuvent
+ t'aider dans le mal que quand tu veux le mal.
+ Si tu es enclin au meurtre, eh bien ! tu auras une nuée d'Esprits qui entretien
+dront cette pensée en toi ; mais aussi tu en as d'autres qui tâcheront de
+ t'influencer en bien, ce qui fait que cela rétablit la balance et te laisse
+ le maître.
+ »
+\end_layout
+
+\begin_layout Standard
+C'est ainsi que Dieu laisse à notre conscience le choix de la route que
+ nous devons suivre, et la liberté de céder à l'une ou à l'autre des influences
+ contraires qui s'exercent sur nous.
+\end_layout
+
+\begin_layout Standard
+467.
+ Peut-on s'affranchir de l'influence des Esprits qui sollicitent au
+\end_layout
+
+\begin_layout Standard
+mal ?
+\end_layout
+
+\begin_layout Standard
+• Oui, car ils ne s'attachent qu'à ceux qui les sollicitent par leurs désirs
+ ou les attirent par leurs pensées.
+ »
+\end_layout
+
+\begin_layout Standard
+468.
+ Les Esprits dont l'influence est repoussée par la volonté renoncent-ils
+ à leurs tentatives ?
+\end_layout
+
+\begin_layout Standard
+• Que veux-tu qu'ils fassent ? Quand il n'y a rien à faire, ils cèdent la
+ place ; cependant, ils guettent le moment favorable, comme le chat guette
+ la souris.
+ » 469.
+ Par quel moyen peut-on neutraliser l'influence des mauvais Esprits ?
+\end_layout
+
+\begin_layout Standard
+• En faisant le bien, et en mettant toute votre confiance en Dieu, vous
+ repoussez l'influence des Esprits inférieurs et vous détruisez l'empire
+ qu'ils voulaient prendre sur vous.
+ Gardez-vous d'écouter les suggestions des Esprits qui suscitent en vous
+ de mauvaises pensées, qui soufflent la discorde entre vous, et qui excitent
+ en vous toutes les mauvaises passions.
+ Défiez-vous surtout de ceux qui exaltent votre orgueil, car ils vous prennent
+ par votre faible.
+ Voilà pourquoi Jésus vous fait dire dans l'oraison dominicale : Seigneur
+ ! ne nous laissez pas succomber à la tentation, mais délivrez-nous du mal.
+ »
+\end_layout
+
+\begin_layout Standard
+470.
+ Les Esprits qui cherchent à nous induire au mal, et qui mettent ainsi à
+ l'épreuve notre fermeté dans le bien, ont-ils reçu mission de le faire,
+ et si c'est une mission qu'ils accomplissent en ont-ils la responsabilité
+ ?
+\end_layout
+
+\begin_layout Standard
+• Nul Esprit ne reçoit la mission de faire le mal ; quand il le fait, c'est
+ de sa propre volonté, et par conséquent il en subit les conséquences.
+ Dieu peut le lui laisser faire pour vous éprouver, mais il ne le lui commande
+ pas, et c'est à vous de le repousser.
+ »
+\end_layout
+
+\begin_layout Standard
+471.
+ Lorsque nous éprouvons un sentiment d'angoisse, d'anxiété indéfinissable
+ ou de satisfaction intérieure sans cause connue, cela tient-il uniquement
+ à une disposition physique ?
+\end_layout
+
+\begin_layout Standard
+• C'est presque toujours un effet des communications que vous avez à votre
+ insu avec les Esprits, ou que vous avez eues avec eux pendant le sommeil.
+ »
+\end_layout
+
+\begin_layout Standard
+472.
+ Les Esprits qui veulent nous exciter au mal ne font-ils que profiter des
+ circonstances où nous nous trouvons, ou peuvent-ils faire naître ces circonstan
+ces ?
+\end_layout
+
+\begin_layout Standard
+• Ils profitent de la circonstance, mais souvent ils la provoquent en vous
+ poussant à votre insu vers l'objet de votre convoitise.
+ Ainsi, par exemple, un homme trouve sur son chemin une somme d'argent :
+ ne crois pas que ce sont les Esprits qui ont apporté l'argent en cet endroit,
+ mais ils peuvent donner à l'homme la pensée de se diriger de ce côté, et
+ alors la pensée lui est suggérée par eux de s'en emparer, tandis que d'autres
+ lui suggèrent celle de rendre cet argent à celui à qui il appartient.
+ Il en est de même de toutes les autres tentations.
+ »
+\end_layout
+
+\begin_layout Standard
+Possédés.
+\end_layout
+
+\begin_layout Standard
+473.
+ Un Esprit peut-il momentanément revêtir l'enveloppe d'une personne vivante,
+ c'est-à-dire s'introduire dans un corps animé et agir au lieu et place
+ de celui qui s'y trouve incarné ?
+\end_layout
+
+\begin_layout Standard
+• L'Esprit n'entre pas dans un corps comme tu entres dans une maison ; il
+ s'assimile avec un Esprit incarné qui a les mêmes défauts et les mêmes
+ qualités pour agir conjointement ; mais c'est toujours l'Esprit incarné
+ qui agit comme il veut sur la matière dont il est revêtu.
+ Un Esprit ne peut se substituer à celui qui est incarné, car l'Esprit et
+ le corps sont liés jusqu'au temps marqué pour le terme de l'existence matériell
+e.
+ »
+\end_layout
+
+\begin_layout Standard
+474.
+ S'il n'y a pas possession proprement dite, c'est-à-dire cohabitation de
+ deux Esprits dans le même corps, l'âme peut-elle se trouver dans la dépendance
+ d'un autre Esprit, de manière à en être subjuguée ou obsédée, au point
+ que sa volonté en soit en quelque sorte paralysée ?
+\end_layout
+
+\begin_layout Standard
+• Oui, et ce sont là les vrais possédés ; mais sache bien que cette domination
+ ne se fait jamais sans la participation de celui qui la subit, soit par
+ sa faiblesse, soit par son désir.
+ On a souvent pris pour des possédés des épileptiques ou des fous qui avaient
+ plus besoin de médecin que d'exorcisme.
+ »
+\end_layout
+
+\begin_layout Standard
+Le mot possédé, dans son acception vulgaire, suppose l'existence de démons,
+ c'est-à-dire d'une catégorie d'êtres de mauvaise nature, et la cohabitation
+ de l'un de ces êtres avec l'âme dans le corps d'un individu.
+ Puisqu'il n'y a pas de démons dans ce sens, et que deux Esprits ne peuvent
+ habiter simultanément le même corps, il n'y a pas de possédés selon l'idée
+ attachée à ce mot.
+ Le mot possédé ne doit s'entendre que de la dépendance absolue où l'âme
+ peut se trouver à l'égard d'Esprits imparfaits qui la subjuguent.
+\end_layout
+
+\begin_layout Standard
+475.
+ Peut-on soi-même éloigner les mauvais Esprits et s'affranchir de leur dominatio
+n ?
+\end_layout
+
+\begin_layout Standard
+« On peut toujours secouer un joug quand on en a la ferme volonté.
+ »
+\end_layout
+
+\begin_layout Standard
+476.
+ Ne peut-il arriver que la fascination exercée par le mauvais Esprit soit
+ telle que la personne subjuguée ne s'en aperçoive pas ; alors, une tierce
+ personne peut-elle faire cesser la sujétion, et dans ce cas, quelle condition
+ doit-elle remplir ?
+\end_layout
+
+\begin_layout Standard
+• Si c'est un homme de bien, sa volonté peut aider en appelant le concours
+ des bons Esprits, car plus on est homme de bien, plus on a de pouvoir sur
+ les Esprits imparfaits pour les éloigner et sur les bons pour les attirer.
+ Cependant, il serait impuissant si celui qui est subjugué ne s'y prête
+ pas ; il y a des gens qui se plaisent dans une dépendance qui flatte leurs
+ goûts et leurs désirs.
+ Dans tous les cas, celui dont le coeur n'est pas pur ne peut avoir aucune
+ influence ; les bons Esprits le méprisent, et les mauvais ne le craignent
+ pas.
+ »
+\end_layout
+
+\begin_layout Standard
+477.
+ Les formules d'exorcisme ont-elles quelque efficacité sur les mauvais Esprits
+ ?
+\end_layout
+
+\begin_layout Standard
+• Non ; quand ces Esprits voient quelqu'un prendre la chose au sérieux,
+ ils en rient et s'obstinent.
+ »
+\end_layout
+
+\begin_layout Standard
+478.
+ Il y a des personnes animées de bonnes intentions et qui n'en sont pas
+ moins obsédées ; quel est le meilleur moyen de se délivrer des Esprits
+ obsesseurs ?
+\end_layout
+
+\begin_layout Standard
+• Lasser leur patience, ne tenir aucun compte de leurs suggestions, leur
+ montrer qu'ils perdent leur temps ; alors, quand ils voient qu'ils n'ont
+ rien à faire, ils s'en vont.
+ »
+\end_layout
+
+\begin_layout Standard
+479.
+ La prière est-elle un moyen efficace pour guérir de l'obsession ?
+\end_layout
+
+\begin_layout Standard
+• La prière est d'un puissant secours en tout ; mais croyez bien qu'il ne
+ suffit pas de murmurer quelques paroles pour obtenir ce qu'on désire.
+ Dieu assiste ceux qui agissent, et non ceux qui se bornent à demander.
+ Il faut donc que l'obsédé fasse de son côté ce qui est nécessaire pour
+ détruire en lui-même la cause qui attire les mauvais Esprits.
+ »
+\end_layout
+
+\begin_layout Standard
+480.
+ Que faut-il penser de l'expulsion des démons dont il est parlé dans l'Evangile
+ ?
+\end_layout
+
+\begin_layout Standard
+• Cela dépend de l'interprétation.
+ Si vous appelez démon un mauvais Esprit qui subjugue un individu, quand
+ son influence sera détruite, il sera véritablement chassé.
+ Si vous attribuez une maladie au démon, quand vous aurez guéri la maladie,
+ vous direz aussi que vous avez chassé le démon.
+ Une chose peut être vraie ou fausse suivant le sens qu'on attache aux mots.
+ Les plus grandes vérités peuvent paraître absurdes quand on ne regarde
+ que la forme, et quand on prend l'allégorie pour la réalité.
+ Comprenez bien ceci, et retenez-le ; c'est d'une application générale.
+ »
+\end_layout
+
+\begin_layout Standard
+Convulsionnaires.
+\end_layout
+
+\begin_layout Standard
+481.
+ Les Esprits jouent-ils un rôle dans les phénomènes qui se produisent chez
+ les individus désignés sous le nom de convulsionnaires ?
+\end_layout
+
+\begin_layout Standard
+• Oui, un très grand, ainsi que le magnétisme qui en est la première source
+ ; mais le charlatanisme a souvent exploité et exagéré ces effets, ce qui
+ les a fait tourner en ridicule.
+ »
+\end_layout
+
+\begin_layout Standard
+• De quelle nature sont, en général, les Esprits qui concourent à ces sortes
+ de phénomènes ?
+\end_layout
+
+\begin_layout Standard
+• Peu élevée ; croyez-vous que des Esprits supérieurs s'amusent à de pareilles
+ choses ? »
+\end_layout
+
+\begin_layout Standard
+482.
+ Comment l'état anormal des convulsionnaires et des crisiaques peut-il se
+ développer subitement dans toute une population ?
+\end_layout
+
+\begin_layout Standard
+• Effet sympathique ; les dispositions morales se communiquent très facilement
+ dans certains cas ; vous n'êtes pas assez étranger aux effets magnétiques
+ pour ne pas comprendre cela et la part que certains Esprits doivent y prendre
+ par sympathie pour ceux qui les provoquent.
+ »
+\end_layout
+
+\begin_layout Standard
+Parmi les facultés étranges que l'on remarque chez les convulsionnaires,
+ on en reconnaît sans peine dont le somnambulisme et le magnétisme offrent
+ de nombreux exemples : telles sont, entre autres, l'insensibilité physique,
+ la connaissance de la pensée, la transmission sympathique des douleurs,
+ etc..
+ On ne peut donc douter que ces crisiaques ne soient dans une sorte d'état
+ de somnambulisme éveillé, provoqué par l'influence qu'ils exercent les
+ uns sur les autres.
+ Ils sont à la fois magnétiseurs et magnétisés à leur insu.
+\end_layout
+
+\begin_layout Standard
+483.
+ Quelle est la cause de l'insensibilité physique que l'on remarque soit
+ chez certains convulsionnaires, soit chez d'autres individus soumis aux
+ tortures les plus atroces ?
+\end_layout
+
+\begin_layout Standard
+• Chez quelques-uns c'est un effet exclusivement magnétique qui agit sur
+ le système nerveux de la même manière que certaines substances.
+ Chez d'autres, l'exaltation de la pensée émousse la sensibilité parce que
+ la vie semble s'être retirée du corps pour se porter dans l'Esprit.
+ Ne savez-vous pas que lorsque l'Esprit est fortement préoccupé d'une chose,
+ le corps ne sent, ne voit et n'entend rien ?
+\end_layout
+
+\begin_layout Standard
+L'exaltation fanatique et l'enthousiasme offrent souvent, dans les supplices,
+ l'exemple d'un calme et d'un sang-froid qui ne sauraient triompher d'une
+ douleur aiguë, si l'on n'admettait que la sensibilité se trouve neutralisée
+ par une sorte d'effet anesthésique.
+ On sait que dans la chaleur du combat on ne s'aperçoit souvent pas d'une
+ blessure grave, tandis que, dans les circonstances ordinaires, une égratignure
+ ferait tressaillir.
+\end_layout
+
+\begin_layout Standard
+Puisque ces phénomènes dépendent d'une cause physique et de l'action de
+ certains Esprits, on peut se demander comment il a pu dépendre de l'autorité
+ de les faire cesser dans certains cas.
+ La raison en est simple.
+ L'action des Esprits n'est ici que secondaire ; ils ne font que profiter
+ d'une disposition naturelle.
+ L'autorité n'a pas supprimé cette disposition, mais la cause qui l'entretenait
+ et l'exaltait ; d'active, elle l'a rendue latente, et elle a eu raison
+ d'agir ainsi, parce qu'il en résultait abus et scandale.
+ On sait, du reste, que cette intervention est impuissante quand l'action
+ des Esprits est directe et spontanée.
+\end_layout
+
+\end_body
+\end_document

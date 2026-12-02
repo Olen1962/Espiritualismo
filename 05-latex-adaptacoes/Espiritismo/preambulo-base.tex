@@ -1,0 +1,65 @@
+% =========================
+% PREÂMBULO BASE (REUTILIZÁVEL)
+% =========================
+
+
+% IDIOMA E FONTE
+\usepackage[T1]{fontenc}
+\usepackage[portuguese]{babel}
+
+% TIPOGRAFIA
+\usepackage{lmodern}
+\usepackage{microtype}
+
+
+% INTERFACE DE GLOSSÁRIO (Carregar sempre ANTES do \input)
+\usepackage{glossaries}
+\makeglossaries
+ 
+% =========================
+% SISTEMA LEXICAL (GLOSSÁRIO)
+% =========================
+\input{gloss.tex}
+\glsaddall
+
+\usepackage{indentfirst}
+
+% =========================
+% AMBIENTES E COMANDOS PERSONALIZADOS
+% =========================
+
+% Define o ambiente "dialogue" nativo para a classe memoir
+\newenvironment{dialogue}%
+{\begin{adjustwidth}{1.5cm}{1.5cm}\itshape}% Recua 1.5cm à esquerda e à direita, e aplica itálico
+	{\end{adjustwidth}}                        % Fecha o bloco de margens
+
+% Se precisares do comando \ass, define-o corretamente aqui. 
+% Caso não o uses, podes apagar a linha abaixo:
+\newcommand{\ass}[1]{\textbf{\textit{#1}}}
+
+% =========================
+% LAYOUT TEXTUAL
+% =========================
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0pt}
+
+% HIPERLINKS (PDF / EPUB)
+\usepackage[hidelinks]{hyperref}
+
+% =========================
+% NOTAS DE CONTEXTO
+% =========================
+\usepackage[hang,flushmargin]{footmisc}
+\renewcommand{\footnotelayout}{\raggedright\footnotesize}
+
+\newcommand{\nota}[1]{\footnote{\textit{Contexto: }#1}}
+
+% =========================
+% CAPÍTULOS (ESTILO BASE)
+% =========================
+
+\chapterstyle{hangnum}
+\renewcommand{\chaptitlefont}{\normalfont\Large\scshape}
+
+% Forçar o alinhamento de todo o bloco do capítulo à direita:
+\renewcommand{\printchaptertitle}[1]{\flushright\chaptitlefont #1}

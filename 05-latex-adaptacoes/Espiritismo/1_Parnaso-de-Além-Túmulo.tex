@@ -1,0 +1,1202 @@
+\documentclass[twoside, 14pt, openright, portuguese]{book}
+\usepackage[T1]{fontenc}
+\usepackage[latin9]{inputenc}
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{3}
+\usepackage{babel}
+\usepackage[unicode=true, pdfusetitle, bookmarks=true, bookmarksnumbered=false, bookmarksopen=false, breaklinks=true, pdfborder={0 0 1}, backref=section, colorlinks=true]{hyperref}
+\usepackage{tikz}
+\usetikzlibrary{calc, decorations.pathmorphing}
+\usepackage{pgfornament}
+\usepackage[a4paper, width=150mm, top=25mm, bottom=25mm, headheight=30pt, bindingoffset=15mm]{geometry}
+\usepackage{parskip}
+\setlength{\parskip}{10pt}
+\setlength{\parindent}{20pt}
+\usepackage{indentfirst}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{afterpage}
+\hyphenpenalty=10000
+\sloppy 
+
+% Declarando o título, subtítulo e autor do documento
+\newcommand{\documentCapa}{Parnaso de além-túmulo}
+\newcommand{\documentTitle}{Parnaso de além-túmulo}
+\newcommand{\documentSubtitle}{\textbf{Espíritos Diversos}}
+\newcommand{\documentAuthor}{Franscisco Cândido Xavier}
+\newcommand{\documentAno}{1932}
+
+% Pacote para personalizar o cabeçalho e o rodapé
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LO,RE]{\textbf{\documentAuthor}}
+\fancyhead[LE,RO]{\textbf{\documentTitle}}
+
+% Configuração do Capítulo
+\titleformat{\chapter}[display]
+{\normalfont\fontsize{35.86}{32}\selectfont\bfseries\filcenter}{\MakeUppercase{\chaptertitlename\ \thechapter}}{40pt}{\fontsize{36}{40}\selectfont\bfseries}
+	
+\titlespacing*{\chapter}{0pt}{80pt}{50pt}
+
+% Configuração do rodapé
+\fancyfoot[C]{%
+	\thepage % Número da página
+}
+\pagestyle{fancy}
+
+% Estilo personalizado para a seção
+\titleformat{\section}[display]
+{\normalfont\filcenter}{\thesection}{15pt}{\Large}
+
+\begin{document}
+	
+	\frontmatter
+	
+	\begin{titlepage}
+		\begin{tikzpicture}[remember picture, overlay]
+			\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight]{capa.jpg}};
+			\node[align=center,font=\fontsize{35.83}{96}\selectfont\bfseries] at ($(current page.north)+(0,-0.2\paperheight)$) {\MakeUppercase{\documentCapa}};
+			\node[align=center,font=\fontsize{29.86}{80}\selectfont] at ($(current page.center)+(0,1cm)$) {\documentSubtitle};		
+			\node[align=center,font=\fontsize{35.83}{40}\selectfont\itshape] at ($(current page.center)+(0,-5cm)$) {\textbf{\documentAuthor}};
+			
+			\node[align=center,font=\fontsize{35.83}{80}\selectfont] at ($(current page.center)+(0,-8cm)$) {\textbf{\documentAno}};
+		\end{tikzpicture}
+	\end{titlepage}
+	
+	\afterpage{\thispagestyle{empty}\null\newpage}
+	
+	\mainmatter
+	
+	\chapter*{À guisa de prefácio}
+	
+	A teoria, tanto quanto a prática espírita, apresenta, aos leigos e inscientes, aspetos e modismos inéditos, imprevistos, bizarros, surpreendentes...
+
+	Nos domínios da mediunidade, então, o reservatório de surpresas parece inesgotável,  desconcertante e surpreende, inclusive, os observadores mais argutos e avisados.
+
+	Se fôssemos pormenorizar e aprofundar o assunto até às mais profundas raízes, poderíamos concluir que a troca entre encarnados e desencarnados, tão velha quanto o mundo, indicia--se, mais ou menos latente ou ostensivo, em todos os atos e feitos da Humanidade.
+
+	Inspirações, ideias súbitas ou persistente, sonhos, premonições e atos, tido como espontâneos e apropriadamente naturais, radicam muito e mais na influencia dos Espíritos que nos cercam --  por força e derivativo da mesma lei de afinidade incoercível no plano físico, quanto no psíquico -- do que a muitos poderia parecer.
+	
+	E do  mesmo modo que um átomo não se desloca nem se precipita, isoladamente, no concerto sideral dos mundos infinitos, também não há pensamento, ideia ou sentimento, isolados no conceito consciencial dos seres inteligentes, que atualizam e vivificam o pensamento divino, em ascese indefinida -- \textit{semper ascendens...}
+	
+	É o que fazia dizer a Luísa Michel:  "um ser que morre, uma folha que cai, um mundo que desaparece, não são, nas harmonias eternas, mais que um silêncio necessário a um ritmo que não conhecemos ainda".
+
+	Mas, daí não se conclui que a criatura humana fique reduzida à condição de autómato, sem vontade e sem arbítrio, porque nada se verifica à revelia da Lei  e no jogo dessa atuação constante, o ascendente dos desencarnados não vai além das limites assinadas pela Providência; não ultrapassa, jamais, a capacidade recetiva do percipiente, seja para o bem, seja para o mal.
+
+\begin{center}
+* * *
+\end{center}
+	
+	Não é, contudo, desse mediunismo subtil, intrínseco, consubstancial à natureza humana, que importa tratar aqui.
+	
+	Nem remontaríamos aos filões da História para considerar-lhe a identidade aos tempos da Índia, do Egito, da Grécia, das Gálias e de Roma. em trânsito para a Idade Média, na qual os médiuns eram imolados ao mais estúpido dos fanatismos -- o religioso. Hoje, a fogueira e os instrumentos de tortura foram substituídos pela difamação, pelo ridículo estupidificante, pago em boa espécie monetária, ou ainda pelo cerco de sofismas e interditório de quaisquer vantagens sociais.
+	
+	A luta., hoje, faz-se sem sangue, mas, nem por isso, é menos áspera e disputável.
+	
+	Espalha-se que a mediunidade é fonte de mercantilismo: entretanto, nenhum grande médium, que o saibamos, chegou a acumular fortuna e rendimentos.
+	
+	Muitos, pelo contrário, como Home, Slade, Eusápia e d'Espérance, morreram paupérrimos e, ainda por cima, tendem a cobrir-lhes a memória com a calúnia na reputação de alguém; mancha infamante; desonra de charlatães.
+	
+	Mas se houvesse, de facto, esse mercantilismo, nunca se justificaria senão por abusivo e ilegítimo, uma vez que a Doutrina o não autoriza, nem sequer por hipótese.
+	
+	Porque, na verdade, assim se escreve a História e o maior dos médiuns, o Médium de Deus, só escapou ao estigma da posteridade pela porta escusa do concílio de Niceia, numa divinização comodista e rentável ao prurido parasitário e ilimitado dos Constantinos, que, ainda hoje, exploram os seus feitos e o seu augusto nome, com bulas políticas de astuta retórica, produzidos artificialmente com inquietante e grosseira mistificação, em idolatrias de cimento armado.
+	
+	Entretanto, a confirmar a tradição ?os Santos Apóstolos foram, na sua maioria, humildes pescadores? ? e não só a tradição como a sentença de que os últimos seriam os primeiros ?, não vêm hoje os porta-estandartes da Verdade trazê-la aos magnatas da Terra, aos príncipes dos sacerdotes, escribas e fariseus modernos, disputantes à compita da magnífica carapuça e eles talhada e ajustada, de vinte séculos, no capítulo 23 de Mateus.
+	
+	Ao contrário, essas sentinelas do Além parece preferirem os operários modestos, modestos e rústicos, rústicos e bons, como tão subtilmente os define o Eça em magistral mensagem:
+	
+	?Tipos originais, mãos calosas que se entregam aos rudes trabalhos braçais, a fazerem a literatura do além-túmulo; homens, que a hipocrisia apelida de bruxos e que o médico qualifica de tolos, mistificadores, ou simples casos patológicos a estudar..."
+	
+	Tudo isso é verdade; mas, convenhamos, também o é para maior glória de Deus.
+
+	Não ignoramos que homens de alta cultura e renome científico têm versado o assunto, investigado, estudado e proclamado a verdade, acima e além das conveniências e preconceitos políticos, científicos, religiosos. Nomeá-los aqui, seria tão fastidioso quanto inútil.
+	
+	O vulgo que não lê, ou que lê pela cartilha do Sr. vigário nos conselhos privados da família beata, não deitaria os seus olhares de Serafim a estas páginas e seguiria, clamoroso ou contente, de qualquer forma inconsciente, --\textit{ infinitus stultorum numerus} -- a derrota do seu calvário, no melhor dos mundos, à Pangloss\footnote{Doutor Pangloss, figura criada por Voltaire para satirizar o idealismo clássico alemão, é personagem da obra \textit{"Candide, ou l'optimisme"}, publicada em 1759}
+	
+	O outro, o vulgo que lê e compreende, mas para o qual o\textit{ magister dixit\footnote{O mestre falou.}} é a melhor fórmula de concessão e acomodação para consigo mesmo, estômago e vísceras em função, sofra a quem sofrer, doa a quem doer -- esse, bazofiando ciência em gestos largos de animalidade superior, se estas linhas chegasse a ler, haveria de esboçar aquele sorriso fino e bom que Bonnemére não sabia definir se seria de Voltaire, ou do mais refinado dos idiotas...
+
+\begin{center}
+		* * *
+\end{center}
+	
+	Adiante, pois, na tarefa nada espartana de apresentar esta prova fértil das esmolas de luz que chegam-nos em revoada de graças, a encher-nos o coração de \textit{boas novas} de esperanças.
+	
+	Quem quiser certezas maiores, explicações técnicas e eruditas do fenómeno em apreço, que as procure no livro -- Do País da Luz --, obra similar, editada há uma vintena de anos, psicografada pelo médium português Fernando de Lacerda, e que fez, nas rodas profanas de Lisboa, o mais ruidoso sucesso.
+
+	Nessa obra, o ilustre Dr. Sousa Couto, em magistral prefácio, esgotou o assunto ao encará-lo sob todos os prismas de uma severa crítica, para concluir pela transcendência do fenómeno, rebelde a todos os métodos de classificação científica e, sem embargo, realíssimo na sua especificidade.
+	
+	Pois, a nosso ver, maior é o mérito, por mais opulenta que seja a polpa mediúnica desta obra.
+	
+	É que lá em -- Do País da Luz --, avulta a prosa, com raras exceções; ao passo que aqui desborda o verso, mais original, mais difícil, mais precioso como índice de autenticidade autoral.
+	
+	Lá, as mensagens características são exclusivas de escritores lusos, únicas que podem, a rigor, identificar, pelo estilo, os seus autores.
+	
+	As de Napoleão 1º, Teresa de Jesus, etc., são incontestavelmente belas no fundo e na forma, mas não características de tais entidades.
+	
+	Aqui, pelo contrário, não só concorrem poetas brasileiros e portugueses, como retinem cristalinas e contrastantes as mais variadas formas literárias, como a facilitarem de conjunto a identificação de cada um.
+	
+	
+	Romantismo, Condoreirismo\footnote{Escola de poesia brasileira da última fase romântica, marcada por ideias igualitárias e em geral com um tom oratório e grandiloquente.}, Parnasianismo, Simbolismo, aí se ostentam em louçanias de sons e de cores, para afirmar não mais subjetiva, mas objetivamente, a sobrevivência dos seus intérpretes.
+	
+	É ler Casimiro e reviver \textit{Primaveras}; é recitar Castro Alves e sentir \textit{Espumas Flutuantes}; é declamar Junqueiro e lembrar a \textit{Morte de Dom João}; é frasear Augusto dos Anjos e evocar \textit{Eu}.
+	
+	Senão, vejamos:
+
+	\begin{verse}
+	\setlength{\parindent}{6.5em}
+	
+	\hspace{8em}Oh! que clarão dentro d'alma.\\
+	Constantemente cismando.\\
+	O pensamento sonhando\\
+	E o coração a cantar,\\
+	Na delicada harmonia\\
+	Que nascia da beleza,\\
+	Do verde da Natureza,\\
+	Do verde do lindo mar!
+
+
+	\textbf{\textit{É Casimiro\dots}}
+
+	
+	Há mistérios peregrinos\\
+	No mistério dos destinos\\
+	Que nos mandam renascer;\\
+	Da luz do Criador nascemos.\\
+	Múltiplas vidas vivemos,\\
+	Para à mesma luz volver.
+
+	\textbf{\textit{	É Castro Alves\dots}}
+	
+	Pairava na amplidão estranho resplendor.\\	
+	A Natureza inteira em lúcida poesia\\	
+	Repousava, feliz, nas preces da harmonia!...\\	
+	Era o festim do amor,
+	
+	No firmamento em luz,\\	
+	Que celebrava\\	
+	A grandeza de uma alma que voltava\\	
+	Ao redil de Jesus.
+	
+	\textit{\textbf{É Junqueiro\dots}}
+		
+	
+	Descansa, agora vibrião das ruínas.\\	
+	Esquece o verme, as carnes, os estrumes.\\	
+	Retempera-te em meio dos perfumes\\	
+	Cantando à luz das amplidões divinas.
+	
+	\textit{\textbf{É Augusto dos Anjos\dots}}
+	
+\end{verse}
+	
+	E todos, todos os mais, aí estão vivos, ardentes, inconfundíveis na modulação de suas liras encantadas e decantadas.
+	
+	E na prosa -- exceto a Fernando de Lacerda, cujo estilo não temos elementos para identificar -- o mesmo traço de originalidade personalíssima se impõe.
+	
+	Duvidamos que o mais sagaz jornalista, o mais intelectual dos nossos literatos consiga imitar, sequer, ainda que premeditadamente, esta produção.
+	
+	E isto o dizemos porque o médium Xavier, um quase adolescente, sem de grande cultura nem treino poético, recebe-a de jato e mais -- quando de alguns autores não conhece uma estrofe!
+	
+	É extraordinário, será maravilhoso, mas é a verdade nua e crua; verdade que, qual Luz, não pode ficar debaixo do alqueire.
+	
+	Foi por assim pensarmos que conseguimos vencer a relutância do médium na sua natural modéstia para lançar ao público, em geral, e aos confrades, em particular, esta obra mediúnica, que, estamos certos, ficará como baliza fulgurante, na história a tracejar do Espiritismo em nossa pátria.
+
+\begin{center}
+		***
+\end{center}
+	
+	
+	Mas, perguntarão: ? quem é Francisco Cândido Xavier? Será um rapaz culto, um bacharel formado, um académico, um rotulado desses que por ai vão felicitando a Família, a Pátria e a Humanidade?
+	
+	Nada disso.
+	
+	O médium polígrafo Xavier é um rapaz de 21 anos, um quase adolescente, nascido em Pedro Leopoldo, pequeno lugarejo do Estado de Minas. Filho de pais pobres, não pôde ir além da escola primária dessa pedagogia incipiente e rotineira, que faz do mestre-escola, em tese, um galopim eleitoral e não vai, também em tese, muito além das quatro operações e da leitura corrida, com borrifos de catecismo católico, de contrapeso.
+	
+	Órfão de mãe aos 5 anos, com o pai de costas voltadas à literatura, porque tinha tempo exclusivamente para lutar pelo ganha-pão, é bem de se ver que não teve, nem podia ter qualquer estímulo ambiente, nem uma problemática hereditariedade, nem um cêntimo que o conduzisse por tortuosos e torturantes labirintos de acesso aos altos paços do Olimpo para o idílico convívio de Caliope e Polímnia.
+	
+	Tudo isso é o próprio médium quem no-lo diz, em linguagem eloquente, porque simples como a própria alma cedo esfolhada de sonhos e ilusões, para não pretender colimar renomes literários.
+		
+	Ao lhe formularmos um questionário que nos habilitasse a pôr de plano estes detalhes essenciais ? de vez que, em obra deste quilate o que se impõe não é a apresentação dos operários, mas da ferramenta por eles utilizada, tanto quanto do seu manuseio; e não querendo, por outro lado, endossar um fenómeno cuja ascendência sobejamente conhecemos para não recusar, mas, cujo flagrante não presenciamos ? ele, o médium, veio ?candidamente? ao nosso encontro com ?Palavras Minhas?, nas quais estereotipa a sua figura moral, tanto quanto retrata as impressões psicofísicas que lhe causa o fenómeno.
+	
+	
+	Nós mesmo vimos, certa vez, em São Paulo, o médium Mirabelli cobrir dezoito laudas de papel almaço, no exíguo tempo de 13 minutos marcados a relógio, enquanto connosco discreteava em idioma diverso da mensagem escrita.
+	
+	
+	
+	É um facto. Do seu mecanismo intrínseco e extrínseco, porém, nada nos disse o médium.
+	
+	
+	
+	Agora, diz-nos este que também as produções são recebidas de jato.
+	
+	
+	
+	Não há ideias prévias, não há encadeamento de raciocínios, fixação de imagens.
+	
+	
+	
+	É tudo inesperado, explosivo, torrencial!
+	
+	
+	
+	Do que escreve e sabe que está escrevendo, também sabe que não pensou e não seria capaz de escrever.
+	
+	
+	
+	Há vocábulos de étimo que desconhece; há factos e recursos de hermenêutica, figuras de retórica, que ignora; teorias científicas, doutrinas, conceções filosóficas das quais nunca ouviu falar, de autores também ignorados e jamais lidos!
+	
+	
+	
+	Como explicar, como definir e transfixar a captação, a realização essencial do fenómeno?
+	
+	
+	
+	Só o médium poderia fazê-lo, e isso ele o faz a seguir, de maneira impressionante, e de modo a satisfazer aos familiares da Doutrina.
+	
+	
+	
+	Aos outros, aos céticos, fica-lhes a liberdade de conjeturar, para melhor explicar, sem contudo negar, porque o facto aí está na plenitude de sua realidade, e um facto, por mais insólito que seja, vale sempre por mil e uma teorias, que nada explicam, antes complicam...
+	
+	
+	
+	***
+	
+	
+	
+	Como nota final aos argos da crítica, Catões e Zoilos de compasso e metro, faisqueiros de nugas e nicas, na volúpia de escandir quand même, diremos que, encarregado de apresentar esta obra, não nos dispusemos a escoimá-la de possíveis defeitos de técnica,não só por nos falecer autoridade e competência, como por julgar que tal ousio seria uma profanação.
+	
+	
+	
+	Trata-se, precipuamente, de um trabalho de identificação autoral, e de entidades hoje mais lúcidas e respeitáveis do que porventura o foram aqui na Terra.
+	
+	
+	
+	Tal como no-lo deram, esse trabalho melhor corresponde à sua finalidade altíssima, e o que a legítima ética doutrinária aponta é que quaisquer lacunas, ou taliscas, devem ser atribuídas ou irrogadas ao possivelmente precário aparelhamento de transmissão, ou a fatores outros, em suma, que mal podemos imaginar e que, no entanto, racional e logicamente devem existir, mais subtis e delicados do que esses que, amiúde, ocorrem na telepatia, na radiofonia, em tudo, enfim, que participa do meio físico contingente.
+	
+	
+	
+	Que os arautos da Boa Nova aqui escalonados, por vindos de tão alto, nos perdoem a vacuidade e a insulsice destas linhas e que os leitores de boa vontade as desprezem como inúteis, para só apreçarem a obra que ora lhes apresentamos, na pauta evangélica que diz: ? A árvore se conhece pelo fruto.
+	
+	
+	
+	M. Quintão
+	
+	
+	
+	Francisco Cândido Xavier
+	
+	NASCEU em Pedro Leopoldo, Minas Gerais, em 2 de abril de 1910, onde residiu até dezembro de 1958. Transferiu-se para Uberaba, Minas Gerais, em janeiro de 1959. Filho de João Cândido Xavier e de Maria João de Deus, desencarnados em 1960 e 1915, respetivamente. Aposentou-se como funcionário público federal. Médium de atividade ininterrupta há quase meio século, publicou, através da Casa-Máter do Espiritismo ? a Federação Espírita Brasileira ?, em julho de 1932, o ?Parnaso de Além-Túmulo?, primeiro livro de suas faculdades mediúnicas e já em 9º edição. Seguiram-se-lhe mais de 110 livros mediúnicos, diversos deles publicados em Esperanto, Castelhano, Japonês, Inglês e Francês. Os romances psicografados (entre eles ?Paulo e Estêvão?, ?Há Dois Mil Anos...? e ?Renúncia?) são periodicamente radiofonizados e televisionados. Criatura simples, afável e operosa, jamais se beneficiou dos direitos de autor da sua vasta produção mediúnica. Respeitado e estimado em todo o Brasil, onde é popularíssimo, goza ele ainda de sincera admiração em outros países. Viajou para o exterior algumas vezes, sempre no exercício do seu mediunato.
+	
+	
+	
+	Palavras minhas
+	
+	
+	
+	Nasci em Pedro Leopoldo, Minas Gerais, em 1910. E até aqui, julgo que os meus atos perante a sociedade da minha terra são expressões do pensamento de uma alma sincera e leal, que acima de tudo ama a verdade; e creio mesmo que todos os que me conhecem podem dar testemunho da minha vida repleta de árduas dificuldades e mesmo de sofrimentos.
+	
+	Filho de um lar muito pobre, órfão de mãe aos cinco anos, tenho experimentado toda a classe de aborrecimentos na vida e não venho ao campo da publicidade para fazer um nome, porque a dor há muito já me convenceu da inutilidade das bagatelas que são ainda tão estimadas neste mundo.
+	
+	E, se decidi escrever estas modestas palavras no limiar deste livro, é apenas com o intuito de elucidar o leitor, quanto à sua formação.
+	
+	Começarei por dizer-lhe que sempre tive o mais pronunciado pendor para a literatura; constantemente, a melhor boa vontade animou-me para o estudo. Mas, estudar como?
+	
+	Matriculando-me, quando contava oito anos, num grupo escolar, pude chegar até ao fim do curso primário, estudando apenas uma pequena parte do dia e trabalhando numa fábrica de tecidos, das quinze horas às duas da manhã; cheguei quase a adoecer com um regime tão rigoroso; porém, essa situação modificou-se em 1923, quando então consegui um emprego no comércio, com um salário diminuto, onde o serviço dura das sete às vinte horas, mas onde o trabalho é menos rude, prolongando-se esta minha situação até os dias da atualidade.
+	
+	Nunca pude aprender senão alguns rudimentos de aritmética, história e vernáculo, como o são as lições das escolas primárias. É verdade que, em casa, sempre estudei o que pude, mas meu pai era completamente avesso à minha vocação para as letras e muitas vezes tive o desprazer de ver os meus livros e revistas queimados.
+	
+	Jamais tive autores prediletos; aprazem-me todas as leituras e mesmo nunca pude estudar estilos dos outros, por diferençar muito pouco essas questões. Também o meio em que tenho vivido foi sempre árido, para mim, neste ponto. Os meus familiares não estimulavam, como verdadeiramente não podem, os meus desejos de estudar, sempre a braços, como eu. com uma vida de múltiplos trabalhos e obrigações e nunca se me ofereceu ocasião de conviver com os intelectuais da minha terra.
+	
+	O meu ambiente, pois, foi sempre alheio à literatura; ambiente de pobreza, de desconforto, de penosos deveres, sobrecarregado de trabalhos para angariar o pão quotidiano, onde se não pode pensar em letras.
+	
+	Assim têm-se passado os dias sem que eu tenha podido, até hoje, realizar as minhas esperanças.
+	
+	Prosseguindo nas minhas explicações, devo esclarecer que minha família era católica e eu não podia escapar aos sentimentos dos meus. Fui pois criado com as teorias da igreja, freqüentando-a mesmo com amor, desde os tempos de criança; quando ia às aulas de catecismo era para mim um prazer.
+	
+	Até 1927, todos nós não admitíamos outras verdades além das proclamadas pelo Catolicismo; mas, eis que uma das minhas irmãs, em maio do ano referido, foi acometida de terrível obsessão; a medicina foi impotente para conceder-lhe uma pequenina melhora, sequer. Vários dias consecutivos foram, para nossa casa, pioras de amargos padecimentos morais. Foi quando decidimos solicitar o auxílio de um distinto amigo, espírita convicto, o Sr. José Hermínio Perácio, que caridosamente se prontificou a ajudar-nos com a sua boa vontade e o seu esforço. Verdadeiro discípulo do Evangelho, ofereceu-nos até a sua residência. bem distante da nossa, tanto à sua família, onde então, num ambiente totalmente modificado, poderia ela estudar as bases da doutrina espírita, orientando-se quanto aos seus deveres, desenvolvendo, simultaneamente, as suas faculdades mediúnicas. Aí, sob os seus caridosos cuidados e da sua excelentíssima esposa Dona Carmen Pena Perácio, médium dotada de raras faculdades, minha irmã hauria, para nosso benefício, os ensinamentos sublimes da formosa doutrina dos mensageiros divinos; foi nesse ambiente onde imperavam os sentimentos cristãos de dois corações profundamente generosos, como o são os daqueles confrades a que me referi, que a minha mãe, que regressara ao Além em 1915, deixando-nos mergulhados em imorredoura saudade, começou a ditar-nos os seus conselhos salutares, por intermédio da esposa do nosso amigo, entrando em pormenores da nossa vida íntima, que essa senhora desconhecia. Até a grafia era absolutamente igual à que a nossa progenitora usava, quando na Terra.
+	
+	Sobre esses factos e essas provas irrefutáveis solidificamos a nossa fé, que se tornou inabalável. Em breve minha irmã regressava ao nosso lar cheia de saúde e feliz, integrada no conhecimento da luz que deveria daí por diante nortear os nossos passos na vida.
+	
+	Resolvemos, então, com ingentes sacrifícios, reunir um núcleo de crentes para estudo e difusão da doutrina, e foi nessas reuniões que me desenvolvi como médium escrevente, semi-mecânico, sentindo-me muito feliz por se me apresentar essa oportunidade de progredir, datando daí o ingresso do meu humilde nome nos jornais espíritas, para onde comecei a escrever sob a inspiração dos bondosos mentores espirituais que nos assistiam17.
+	
+	Daí a pouco, a nossa alegria aumentava, pois o nosso confrade José Hermínio Perácio, em companhia da sua esposa, deliberou fixar residência junto a nós e as nossas reuniões tiveram resultados melhores, controladas pela sua senhora, alma nobilíssima, ornada das mais superiores qualidades morais e que, entre as suas mediunidades, conta com mais desenvolvimento a clariaudiência. Nossas reuniões contavam, assim, grande número de assistentes, porém, a moral profunda que era ensinada, baseada nas páginas esplendorosas do Evangelho de Jesus, parece que pesava muito, como acontece na opinião de grande maioria de almas da nossa época, quase sempre inclinadas para as futilidades mundanas, e, decorridos dois anos, os assistentes de nossas sessões de estudos escassearam, chegando ao número de quatro ou cinco pessoas, o que perdura até hoje.
+	
+	
+	
+	Não desanimamos, contudo, prosseguindo em nossas reuniões, constituindo para nós uma fonte de consolações isolarmo-nos das coisas terrenas em nosso recanto de prece, para a comunhão com os nossos desvelados amigos do Além. Continuei recebendo as ideias dos mesmos amigos de sempre, nas reuniões, psicografando-as, e que eram continuamente fragmentos de prosa sobre os Evangelhos. Somente duas vezes recebi comunicações em versos simples.
+	
+	
+	
+	Em agosto, porém, do corrente ano, apesar de muito a contragosto da minha parte, porque jamais nutri a pretensão de entrar em contacto com essas entidades elevadas, por conhecer as minhas imperfeições, comecei a receber a série de poesias que aqui vão publicadas, assinadas por nomes respeitáveis.
+	
+	
+	
+	Serão das personalidades que as assinam? ? é o que não posso afiançar, O que posso afirmar, categoricamente, é que, em consciência, não posso dizer que são minhas, porque não despendi nenhum esforço intelectual ao grafá-las no papel. A sensação que sempre senti, ao escrevê-las, era a de que vigorosa mão impulsionava a minha. Doutras vezes, parecia-me ter em frente um volume imaterial, onde eu as lia e copiava; e, doutras, que alguém mas ditava aos ouvidos, experimentando sempre no braço, ao psicografá-las, a sensação de fluidos elétricos que o envolvessem, acontecendo o mesmo com o cérebro, que se me afigurava invadido por incalculável número de vibrações indefiníveis. Certas vezes, esse estado atingia o auge, e o interessante é que parecia-me haver ficado sem o corpo, não sentindo, por momentos, as menores impressões físicas; é o que experimento, fisicamente, quanto ao fenómeno que se produz frequentemente comigo.
+	
+	
+	
+	Julgo do meu dever declarar que nunca evoquei quem quer que fosse; essas produções chegaram-me sempre espontaneamente, sem que eu ou meus companheiros de trabalhos as provocássemos e jamais se pronunciou, em particular, o nome de qualquer dos comunicantes, em nossas preces. Passavam-se às vezes mais de dez dias, sem que se produzisse escrito algum, e dia houve em que se receberam mais de três produções literárias de uma só vez.
+	
+	
+	
+	Grande parte delas foram escritas fora das reuniões e tenho tido ocasião de observar que, quanto menor o número de assistentes, melhor o resultado obtido.
+	
+	
+	
+	Muitas vezes, ao recebermos uma destas páginas, era necessário recorrermos a dicionários, para sabermos os respetivos sinónimos das palavras nela empregadas, porque tanto eu como os meus companheiros as desconhecíamos em nossa ignorância, julgando minha obrigação, frisar aqui também, que, apesar de todo o meu bom desejo, jamais obtive outra coisa, na fenomenologia espírita, a não ser esses escritos18.
+	
+	
+	
+	Devo salientar o precioso concurso da bondosa médium Sra. Cármen P. Perácio, que através da sua maravilhosa clariaudiência me auxiliou muitíssimo, transmitindo-me as advertências e opiniões dos nossos caros mentores espirituais e, ainda, o carinhoso interesse do distinto confrade Sr. M. Quintão, que tem sido de uma boa vontade admirável para comigo, não poupando esforços para que este despretensioso volume viesse à luz da publicidade.
+	
+	
+	
+	E aqui termino.
+	
+	
+	
+	Terei feito compreender, a quem me lê, a verdade como de facto ela é? Creio que não. Em alguns despertarei sentimentos de piedade e, noutros, rizinhos ridiculizadores. Há de haver, porém, alguém que encontre consolação nestas páginas humildes. Um desses que haja, entre mil dos primeiros, e dou-me por compensado do meu trabalho.
+	
+	
+	
+	A todos eles, todavia, os meus saudares, com os meus agradecimentos intraduzíveis aos boníssimos mentores do Além, que inspiraram esta obra, que generosamente se dignaram não reparar as minhas incontáveis imperfeições, transmitindo, por intermédio de instrumento tão mesquinho, os seus salutares ensinamentos.
+	
+	
+	
+	Pedro Leopoldo, dezembro de 1931.
+	
+	Francisco Cândido Xavier
+	
+	
+	
+	De pé, os mortos!
+	
+	Pede-me você uma palavra para o introito do ?Parnaso de Além-Túmulo?, que aparecerá brevemente em nova edição19.
+	
+	A tarefa é difícil. Nas minhas atuais condições de vida, tenho de destoar da opinião que já expendi nas contingências da carne.
+	
+	Os vivos do Além e os vivos da Terra não podem enxergar as coisas através de prismas idênticos. Imagine se o aparelho visual do homem fosse acomodado, segundo a potencialidade dos raios X: as cidades estariam povoadas de esqueletos, os campos se apresentariam como desertos, o mundo constituiria um conjunto de aspetos inverossímeis e inesperados.
+	
+	Cada esfera da vida está subordinada a certo determinismo, no domínio do conhecimento e da sensação.
+	
+	Decerto, os que receberem novamente o ?Parnaso de Além-Túmulo? dirão mais ou menos o que eu disse20. Hão de estranhar que os mortos prossigam com as mesmas tendências, tangendo os mesmos assuntos que aí constituíam a série de suas preocupações.
+	
+	Existem até os que reclamam contra a nossa liberdade. Desejariam que estivéssemos algemados nos tormentos do inferno, em recompensa dos nossos desequilíbrios no mundo, como se os nossos amargores, daí não bastassem para nos inclinar à verdade compassiva.
+	
+	Individualmente, é indubitável que possuímos no Além o reflexo das nossas virtudes ou das nossas misérias.
+	
+	Mas é razoável que apareçamos no mundo, gritando como alucinados?
+	
+	Os habitantes dos reinos da Morte ainda apreciam o decoro e a decência, e o nosso presente é sempre a experiência do passado e a esperança no futuro.
+	
+	?Parnaso de Além-Túmulo? sairá de novo, como a mensagem harmoniosa dos poetas que amaram e sofreram. Cármen Cinira aí está com os seus sonhos desfeitos, de mulher e de menina. Casimiro com a sua sensibilidade infantil, Junqueiro com a sua ironia, Antero com a sua rima austera e dolorosa.
+	
+	Todos aí estão dentro das suas características.
+	
+	Os mortos falam e a Humanidade está ansiosa, aguardando a sua palavra.
+	
+	Conta-se que na guerra russo-japonesa, terminada a batalha de Tsushima, o grande Togo reuniu os seus soldados no cemitério de Oogama, e na tristeza majestosa do ambiente, em nome da nacionalidade, dirigiu-se aos mortos em termos comovedores; concitou-os a auxiliar as manobras militares, a visitar os cruzadores de guerra, levantando o ânimo dos companheiros que haviam ficado nas pelejas.
+	
+	Uma claridade nova cantou as energias espirituais do valente adversário da pátria de Stoessel e os filhos de Yoritomo venceram.
+	
+	Na atualidade, afigura-se-nos que os brados de todos os sofredores e infelizes da Terra se concentram numa súplica grandiosa que invade as vastidões como o grito do valoroso almirante.
+	
+	? De pé, os mortos!... ? exclama-se ? porque os vivos da Terra se perdem nos abismos tenebrosos.
+	
+	Os institutos da Civilização têm sido impotentes para resolver o problema do nosso ser e dos nossos destinos.
+	
+	As filosofias e as religiões estenderam sobre nós o manto carinhoso das suas conceções, mas esses mantos estão rotos!? Temos frio, temos fome, temos sede!
+	
+	E os considerados mortos falam ao mundo na sua linguagem de estranha purificação. A Ciência, zelosa de suas conquistas, ainda não ouviu a sua vibração misteriosa, mas os filhos do infortúnio sentem-se envolvidos na onda divina de um novo Glória inexcelsis, e a Humanidade sofredora sente-se no caminho consolador da sublime esperança.
+	
+	Humberto de Campos (Espírito)
+	
+	
+	
+	Abel Gomes
+	
+	
+	
+	ESCRITOR, poeta e professor, nascido em Minas Gerais a 30 de dezembro de 1877 e falecido a 16 de agosto de 1934. Espírito dinâmico, posto que fisicamente inválido, deixou alguns livros inéditos, dos quais dois já editados pela Federação, além de copiosa obra esparsa.
+	
+	
+	
+	Temos Jesus
+	
+	Desaba o Velho Mundo em treva densa
+	
+	E a guerra, como lobo carniceiro,
+	
+	Ameaça a verdade e humilha a crença,
+	
+	Nas torturas de um novo cativeiro.
+	
+	Mas vós, no turbilhão da sombra imensa,
+	
+	
+	
+	Tendes convosco o Excelso Companheiro,
+	
+	Que ama o trabalho e esquece a recompensa
+	
+	No serviço do bem ao mundo inteiro.
+	
+	
+	
+	Eis que a Terra tem crimes e tiranos,
+	
+	Ambições, desvarios, desenganos,
+	
+	Asperezas dos homens da caverna;
+	
+	
+	
+	Mas vós tendes Jesus em cada dia.
+	
+	Trabalhemos na dor ou na alegria,
+	
+	Na conquista de luz da Vida Eterna.
+	
+	Morte
+	
+	Silenciosa madona da tristeza,
+	
+	A morte abriu-me as catedrais radiosas,
+	
+	Onde pairam as formas vaporosas
+	
+	Do país ignorado da Beleza.
+	
+	
+	
+	Num dilúvio de lírios e de rosas,
+	
+	Filhos da luz de uma outra Natureza,
+	
+	Que entornavam no espaço a subtileza
+	
+	Dos incensos das naves harmoniosas!
+	
+	
+	
+	Monja de olhar piedoso, calmo e austero,
+	
+	Que traz à Terra um ténue reverbero
+	
+	Da mansão das estrelas erradias. . .
+	
+	
+	
+	Irmã da paz e da serenidade,
+	
+	Que abriu meus olhos na imortalidade,
+	
+	À esperança de todos os meus dias!
+	
+	
+	
+	Albérico Lobo
+	
+	NASCIDO na cidade do Rio de Janeiro em 1865 e desencarnado em fevereiro de 1942. Funcionário público, colaborou ativamente na imprensa e deixou opulenta obra esparsa, em prosa e em verso. . .
+	
+	
+	
+	Do meu porto
+	
+	Ao caro amigo M. Quintão
+	
+	Viajor vacilante e extenuado,
+	
+	Depois de atravessar a sombra imensa,
+	
+	Encontrei o país abençoado
+	
+	Onde vive a celeste recompensa.
+	
+	
+	
+	Adeus mágoas da noite estranha e densa,
+	
+	Das angústias e sonhos do passado,
+	
+	Não conservo senão o Amor e a Crença,
+	
+	Ante o novo caminho ilimitado.
+	
+	
+	
+	É doce descansar após a lida,
+	
+	Banhar o coração na luz da vida,
+	
+	Rememorando as dores que passaram. . .
+	
+	
+	
+	E dos quadros risonhos do meu porto,
+	
+	Rogo a Jesus conceda reconforto
+	
+	Aos corações amados que ficaram!
+	
+	
+	
+	Alberto de Oliveira
+	
+	FLUMINENSE, nascido em Palmital de Saquarema, em 1859, e falecido em Niterói, em 1937. Farmacêutico, dedicou-se principalmente ao Magistério. Membro fundador da Academia Brasileira de Letras, parnasiano de escol, foi tido como Príncipe dos Poetas de sua geração.
+	
+	
+	
+	Jesus
+	
+	Quanta vez, neste mundo, em rumo escuro e incerto,
+	
+	O homem vive a tatear na treva em que se cria!
+	
+	Em torno, tudo é vão, sobre a estrada sombria,
+	
+	No pavor de esperar a angústia que vem perto!. . .
+	
+	
+	
+	Entre as vascas da morte, o peito exangue e aberto,
+	
+	Desgraçado viajor rebelado ao seu guia,
+	
+	Desespera, soluça, anseia e balbucia
+	
+	A suprema oração da dor do seu deserto.
+	
+	
+	
+	Nessa grande amargura, a alma pobre, entre escombros,
+	
+	Sente o Mestre do Amor que lhe mostra nos ombros
+	
+	A grandeza da cruz que ilumina e socorre;
+	
+	
+	
+	Do mundo é a escuridão, que sepulta a quimera?
+	
+	E no escuro bulcão só Jesus persevera,
+	
+	Como a luz imortal do amor que nunca morre.
+	
+	
+	
+	Ajuda e passa
+	
+	Estende a mão fraterna ao que ri e ao que chora:
+	
+	O palácio e a choupana, o ninho e a sepultura,
+	
+	Tudo o que vibra espera a luz que resplendora,
+	
+	Na eterna lei de amor que consagra a criatura.
+	
+	
+	
+	Planta a bênção da paz, como raios de aurora,
+	
+	Nas trevas do ladrão, na dor da alma perjura;
+	
+	Irradia o perdão e atende, mundo afora,
+	
+	Onde clame a revolta e onde exista a amargura.
+	
+	
+	
+	Agora, hoje e amanhã, compreende, ajuda e passa;
+	
+	Esclarece a alegria e consola a desgraça,
+	
+	Guarda o anseio do bem que é lume peregrino?
+	
+	
+	
+	Não troques mal por mal, foge à sombra e à vingança,
+	
+	Não te aflija a miséria, arrima-te à esperança.
+	
+	Seja a bênção de amor a luz do teu destino.
+	
+	
+	
+	Do último dia
+	
+	O homem, no último dia, abatido em seu horto,
+	
+	Sente o extremo pavor que a morte lhe revela;
+	
+	Seu coração é um mar que se apruma e encapela,
+	
+	No pungente estertor do peito quase morto.
+	
+	
+	
+	Tudo o que era vaidade, agora é desconforto.
+	
+	Toda a nau da ilusão se destroça e esfacela
+	
+	Sob as ondas fatais da indómita procela,
+	
+	Do pobre coração, que é náufrago sem porto.
+	
+	
+	
+	Somente o que venceu nesse mundo mesquinho,
+	
+	Conservando Jesus por verdade e caminho,
+	
+	Rompe a treva do abismo enganoso e perverso!
+	
+	
+	
+	Onde vais, homem vão? Cala em ti todo alarde,
+	
+	Foge dessa tormenta antes que seja tarde:
+	
+	Só Jesus tem nas mãos o farol do Universo.
+	
+	
+	
+	Alfredo Nora
+	
+	ALFREDO José dos Santos Nora nasceu em 18 de novembro de 1881, no município de Piraí, Estado do Rio, e desencarnou em 13 de novembro de 1948. Depois de estudar Engenharia até ao 4º ano do curso, tornou-se funcionário da Central do Brasil, aposentando-se como Agente de 1ª classe. Poeta e jornalista, colaborou em várias revistas e jornais.
+	
+	
+	
+	Carta ligeira
+	
+	Meu Lasneau, não é bilhete,
+	
+	Não é ofício, nem ata.
+	
+	É o coração que desata
+	
+	Meus pesares num lembrete.
+	
+	
+	
+	I
+	
+	
+	
+	Lasneau amigo, esta choça,
+	
+	Onde a carne, breve, passa,
+	
+	Cheia de lama e fumaça,
+	
+	É minúscula palhoça.
+	
+	
+	
+	A Terra, ante o sol da Graça,
+	
+	É feio talhão de roça,
+	
+	Detendo por balda nossa
+	
+	Descrença, guerra e cachaça.
+	
+	
+	
+	Agora é que entendo isso,
+	
+	Mas é triste a fé sem viço
+	
+	Que o sepulcro impõe à pressa. . .
+	
+	
+	
+	Espere sem alvoroço,
+	
+	Além da prisão de osso,
+	
+	A vida real começa.
+	
+	
+	
+	II
+	
+	
+	
+	Oh! meu caro, se eu pudesse
+	
+	Dizer tudo o que não disse,
+	
+	Sem a velha esquisitice
+	
+	Que inda agora me entontece!
+	
+	
+	
+	Entretanto, é clara a messe
+	
+	Da sementeira de asnice.
+	
+	Perdi tempo em maluquice
+	
+	E o tempo me desconhece.
+	
+	
+	
+	É natural que padeça
+	
+	A minha pobre cabeça
+	
+	Perante a Luz, face a face.
+	
+	
+	
+	Não me olvide em sua prece,
+	
+	Desejo que a luta cesse,
+	
+	Que a coisa melhore e... passe.
+	
+	
+	
+	Alphonsus de Guimarães
+	
+	AFONSO Henrique da Costa Guimarães, poeta mineiro, natural de Ouro Preto. Nasceu aos 24 de julho de 1870 e desencarnou em 15 de julho de 1921. Magistrado, jornalista e poeta, notabilizou-se principalmente pela tonalidade mística do seu astro, qual se afirma nas suas obras: Dona Mística, Setenário das Dores, Kiriale, Escada de Jacob, etc.
+	
+	
+	
+	Aos crentes
+	
+	Ó crentes de uma outra vida,
+	
+	Que andais no mundo exilados,
+	
+	Nos caminhos enevoados,
+	
+	Lendo o missal da amargura!
+	
+	
+	
+	Esperai a sepultura,
+	
+	Ó crentes de uma outra vida! . . .
+	
+	
+	
+	Tangei harpas de esperança,
+	
+	Nas lutas de vossa esfera,
+	
+	Porque a Morte é a primavera
+	
+	Luminosa, eterna e imensa. . .
+	
+	
+	
+	Filhos da paz e da crença
+	
+	Tangei harpas de esperança!. . .
+	
+	
+	
+	Redivivo
+	
+	Sou o cantor das místicas baladas
+	
+	Que, em volutas de flores e de incenso,
+	
+	Achou, no Espaço luminoso e imenso,
+	
+	O perfume das hóstias consagradas.
+	
+	
+	
+	Almas que andais gemendo nas estradas
+	
+	Da amargura e da dor, eu vos pertenço,
+	
+	Atravessai o nevoeiro denso
+	
+	Em que viveis no mundo, amortalhadas.
+	
+	
+	
+	Almas tristes de freiras e sórores,
+	
+	Sobre quem a saudade despetala
+	
+	Os seus lírios de pálidos fulgores;
+	
+	
+	
+	Eu ressurjo nos místicos prazeres,
+	
+	De vos cantar, na sombra onde se exala
+	
+	Um perfume de altar e misereres. . .
+	
+	Sinos
+	
+	Escuto ainda a voz dos campanários
+	
+	Entre aromas de rosas e açucenas,
+	
+	Vozes de sinos pelos santuários,
+	
+	Enchendo as grandes vastidões serenas...
+	
+	
+	
+	E seguindo outros seres solitários,
+	
+	Retomo velhos quadros, velhas cenas,
+	
+	Rezando as orações dos Septenários,
+	
+	Dos Ofícios, dos Terços, das Novenas. . .
+	
+	
+	
+	A morte que nos salva não nos priva
+	
+	De ir ao pé de um sacrário abandonado,
+	
+	Chorar, como inda faz a alma cativa!
+	
+	
+	
+	Ó sinos dolorosos e plangentes,
+	
+	Cantai, como cantáveis no passado,
+	
+	Dizendo a mesma Fé que salva os crentes!
+	
+	
+	
+	Santa Virgo Vírginum
+	
+	Sobe da Terra, em ondas luminosas,
+	
+	Um turbilhão de vozes e de lírios,
+	
+	Buscando-vos nas Luzes Harmoniosas,
+	
+	Oh! Virgem da Pureza e dos Martírios!
+	
+	
+	
+	Imagens de turíbulos e rosas
+	
+	Aromatizam todos os empíreos...
+	
+	Há na Terra canções maravilhosas
+	
+	Entre as luzes e as lágrimas dos círios.
+	
+	
+	
+	Senhora, o mundo inteiro vos festeja,
+	
+	Em magnificência ampla e radiosa,
+	
+	Nos altares simbólicos da Igreja!
+	
+	
+	
+	Eis, porém, que vos vejo nos caminhos,
+	
+	Onde a vossa virtude carinhosa
+	
+	Consola e ampara os fracos pobrezinhos?
+	
+	Alma Eros
+	
+	O cálice
+	
+	A chuva benéfica e abundante cai dos céus
+	
+	Mitigando a sede da terra.
+	
+	Assim também, o Amado faz chover sobre os homens
+	
+	Os poderes e as bênçãos.
+	
+	No entanto, choras e desesperas...
+	
+	Por que não recolheste a tempo a tua parte?
+	
+	? Nada vi ? responderás...
+	
+	É porque teus olhos estavam nevoados na atmosfera do sonho.
+	
+	
+	
+	O Senhor passa todos os dias,
+	
+	Distribuindo os dons celestiais,
+	
+	Mas as ânforas do teu coração
+	
+	vivem transbordando de substâncias estranhas.
+	
+	
+	
+	Aqui, guardas o vinagre dos desenganos,
+	
+	Acolá, o envenenado licor dos caprichos.
+	
+	O Amado é incapaz de violentar a tua alma.
+	
+	Seu carinho aguarda a confiança espontânea,
+	
+	Seu coração freme de júbilo,
+	
+	Na expectativa de entregar-te os tesouros eternos...
+	
+	Mas, até agora,
+	
+	Persegues a fantasia e alimentas curiosamente a ilusão.
+	
+	Todavia, o Amado espera.
+	
+	E dia virá,
+	
+	Na estrada longa do destino,
+	
+	Em que estenderás ao seu amor infinito
+	
+	O cálice do coração lavado e vazio.
+	
+	
+	
+	O irmão
+	
+	Por que ajuízas com ironia,
+	
+	Sobre as obscuridades do irmão
+	
+	que sobe dificilmente a montanha?
+	
+	
+	
+	Quando atravessava a floresta
+	
+	O pobrezinho julgou que o Amado
+	
+	lhe falava à mente pela voz do trovão
+	
+	
+	
+	E lhe erigiu altares
+	
+	Enfeitados de flechas.
+	
+	Depois,
+	
+	Quando penetrou noutros círculos,
+	
+	Acreditou que o Senhor pertencia somente ao seu grupo
+	
+	E que as outras comunidades humanas eram condenadas?
+	
+	
+	
+	Lutou, sofreu, feriu-se em dolorosas experiências.
+	
+	O Amado, porém, jamais o deserdou por isso.
+	
+	Deu-lhe novas forças,
+	
+	Concedeu-lhe oportunidades diferentes.
+	
+	Por vezes,
+	
+	Buscou-o no fundo dos abismos,
+	
+	Como pai carinhoso,
+	
+	Em busca da criancinha abandonada.
+	
+	
+	
+	De tempos a tempos,
+	
+	Fê-lo dormir no regaço,
+	
+	Ao influxo do bendito esquecimento,
+	
+	
+	
+	Para que o sol do trabalho lhe sorrisse outra vez.
+	
+	Não observas em seu caminho áspero a tua própria história?
+	
+	Não atormentes com palavras amargas o irmão que se eleva
+	
+	Laboriosamente,
+	
+	Dando ao mundo o que possui de melhor.
+	
+	Ama-o, faze-lhe o bem que possas.
+	
+	Se já atingiste
+	
+	Algum topo de colina,
+	
+	Contempla as culminâncias que te aguardam
+	
+	Entre as nuvens,
+	
+	E estende as mãos fraternas
+	
+	Àquele que ainda não pode ver o que já vês.
+	
+	
+	
+	Álvaro Teixeira de Macedo
+	
+	ÁLVARO Teixeira de Macedo nasceu no Recife em 13 de janeiro de 1807 e desencarnou em 7 de dezembro de 1849, na Bélgica, onde era encarregado dos negócios do Governo Imperial do Brasil. Publicou, em livro, um poema heróico-burlesco ? ?A Festa de Baldo?.
+	
+	Depois da festa
+	
+	Não te entregues na Terra à vil mentira,
+	
+	Desfaze a teia da filáucia humana,
+	
+	Que a Morte, em breve, humilha e desengana
+	
+	A demência da carne que delira. . .
+	
+	
+	
+	O gozo desfalece à própria gana,
+	
+	Toda vaidade ao báratro se atira,
+	
+	Sob a ilusão mendaz chameja a pira
+	
+	Da verdade, celeste, soberana.
+	
+	
+	
+	Finda a festa de baldo riso infando,
+	
+	A alma transpõe o túmulo chorando,
+	
+	Qual folha solta ao furacão violento.
+	
+	
+	
+	E quem da luz não fez templo e guarida,
+	
+	Desce gemendo, de alma consumida,
+	
+	Ao turbilhão de cinza e esquecimento.
+	
+	
+	
+	O mistério da morte
+	
+	O mistério da morte é o mistério da vida,
+	
+	Que abandona a matéria exânime e cansada;
+	
+	Que traz a treva em si e abre a porta dourada
+	
+	De um mundo que entre nós é a luz desconhecida.
+	
+	
+	
+	Também tive a minhalma outrora perturbada,
+	
+	De dúvida, incerteza e angústias consumida,
+	
+	Mas a morte sanou-me a última ferida
+	
+	Desfazendo as lições utópicas do Nada.
+	
+	
+	
+	A morte é simplesmente o lúcido processo
+	
+	Desassimilador das formas acessíveis
+	
+	A luz do vosso olhar, empobrecido e incerto.
+	
+	
+	
+	Venho testemunhar a luz de onde regresso,
+	
+	Incitando vossa alma aos planos invisíveis,
+	
+	Onde vive e se expande o Espírito liberto.
+	
+	
+	
+	1Limites.
+	
+	
+	2Em sangue.
+	
+	
+	3Persistente.
+	
+	
+	4Mácula.
+	
+	
+	5Ilegítimo.
+	
+	
+	6Que se acomoda facilmente.
+	
+	
+	7Lucrativa.
+	
+	
+	8Prurido.
+	
+	
+	9Que é de todos os modos.
+	
+	
+	10Porta-estandarte.
+	
+	
+	11Sentinela avançada.
+	
+	
+	12Velhaco; Hipócrita. Devoto fingido.
+	
+	
+	13Médico
+	
+	
+	14Relativo aos serafins.
+	
+	
+	15O mestre falou.
+	
+	
+	16Prolífica; excelente; rica; abundante; fértil.
+	
+	
+	17Só nos últimos dias de 1931, com a graça de Deus, desenvolveram-se em mim, de maneira clara e mais intensamente, a vidência, a audição e outras faculdades mediúnicas. (Nota do médium para a 4ª edição, em 1944.)
+	
+	
+	
+	
+	18Ao escrever estas palavras, o Autor não se lembrou de que as suas relações constantes com Espíritos desencarnados, mantidas desde os 5 anos de idade, pertencem igualmente à fenomenologia espírita. Pensou em fenomenologia somente como prática consciente da mediunidade nas sessões espíritas; mas todas as pessoas da sua intimidade sabem que ele, desde a infância, confunde os habitantes dos dois mundos e muitas vezes pergunta ao amigo que esteja passeando com ele ?Estás vendo ali um homem de barbas brancas, etc.?? Pela resposta do companheiro é que ele fica sabendo se está, diante de um habitante do nosso mundo ou de habitante do mundo espiritual. Também isso são fenómenos espíritas. (Nota da Editora)
+	
+	
+	
+	
+	19Refere-se à 2ª edição, publicada em 1935. (Nota da Editora)
+	
+	
+	20Alude às crónicas que ele, quando encarnado, escrevera no Diário Carioca, em julho de 1932, ao surgir a 1ª edição do Parnaso. (Nota da Editora.)
+	
+	
+		
+\end{document}
+

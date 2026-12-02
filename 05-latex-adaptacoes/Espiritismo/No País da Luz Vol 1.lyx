@@ -1,0 +1,552 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass scrbook
+\begin_preamble
+\usepackage{indentfirst}
+\end_preamble
+\use_default_options true
+\maintain_unincluded_children no
+\language portuguese
+\language_package default
+\inputencoding utf8
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize default
+\spacing single
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks true
+\pdf_pdfborder true
+\pdf_colorlinks false
+\pdf_backref page
+\pdf_pdfusetitle true
+\papersize a5
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 1
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\spellchecker_ignore portuguese Emmanuel
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style french
+\dynamic_quotes 1
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content true
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Addchap
+A minha mãe
+\end_layout
+
+\begin_layout Standard
+Deixa que eu te dedique o meu trabalho nesta obra.
+\end_layout
+
+\begin_layout Standard
+Quando abandonaste este mundo,
+ eu ainda acreditava que de ti não ficaria mais do que a saudade no coração dos que te adoravam.
+\end_layout
+
+\begin_layout Standard
+A fé religiosa que me ensinaste em pequeno não pôde resistir às correntes dominantes no meio em que me encontrei ao sair de sob a tua vista.
+\end_layout
+
+\begin_layout Standard
+Um dia,
+ porém,
+ permitiu Deus que se fizesse luz no meu espírito.
+ Fui então forçado a crer na existência da Alma,
+ que antes negara.
+ O meu primeiro —
+ o meu maior —
+ desejo foi fazer por merecer ver-te e falar-te uma vez só que fosse,
+ em qualquer época da minha existência,
+ aqui ou lá onde as tuas virtudes de santa te deram lugar.
+\end_layout
+
+\begin_layout Standard
+Tu sabes,
+ mãe,
+ como Deus tem sido generoso para comigo na satisfação desse meu desejo.
+\end_layout
+
+\begin_layout Standard
+Agora,
+ que faço a abjuração pública do meu erro,
+ deixa que me acolha à tua proteção.
+ Deixa que,
+ ao abrir a primeira série destas estranhas comunicações,
+ eu ponha o teu nome como escudo.
+ Sê tu a minha fiança de que não falto à verdade,
+ que todo o homem honrado deve a si e aos outros.
+\end_layout
+
+\begin_layout Standard
+Todos tiveram mãe,
+ e creio que nenhum espírito bem formado admitirá que possa enganar quem evoca —
+ como garantia —
+ a memória santa de sua mãe.
+\end_layout
+
+\begin_layout Standard
+Ajuda-me,
+ para que eu continue a merecer a Deus o favor de ter nascido teu filho.
+\end_layout
+
+\begin_layout Standard
+\align right
+
+\series bold
+\emph on
+Fernando de Lacerda.
+\end_layout
+
+\begin_layout Addchap
+Aos meus pequeninos
+\end_layout
+
+\begin_layout Standard
+Aos meus pequeninos
+\end_layout
+
+\begin_layout Standard
+Fernando e Laura
+\end_layout
+
+\begin_layout Standard
+Quero ligar os vossos nomes a esta obra.
+ Quero prendê-los assim a ela,
+ como vos tenho presos ao meu coração.
+\end_layout
+
+\begin_layout Standard
+Praze a Deus que ela vos sirva de guia através da vida.
+\end_layout
+
+\begin_layout Standard
+Quando as vicissitudes da sorte vos fizerem sofrer,
+ correi a ela,
+ onde encontrareis sempre o melhor conselho e o mais amigo amparo.
+\end_layout
+
+\begin_layout Standard
+Que Deus vos proteja sempre.
+\end_layout
+
+\begin_layout Standard
+\align right
+
+\series bold
+\emph on
+Todo vosso,
+\end_layout
+
+\begin_layout Standard
+\align right
+
+\series bold
+\emph on
+Fernando de Lacerda.
+\end_layout
+
+\begin_layout Addchap
+Prólogo
+\end_layout
+
+\begin_layout Standard
+Prefaciar uma obra desta índole é,
+ sob múltiplos aspetos,
+ tarefa tão delicada que seria temerário não começar por reconhecer as enormes dificuldades que a envolvem.
+\end_layout
+
+\begin_layout Standard
+Os escritos que se vão ler a seguir constituem uma exceção estranha no contexto das produções literárias do nosso meio:
+ a doutrina contida nestas páginas,
+ a fórmula inusitada por vezes usada na denúncia de realidades insuspeitadas,
+ a novidade na maneira da sua produção —
+ faceta interessantíssima de uma psicologia que se vai esboçando com riquíssimas promessas —
+,
+ perspetivas abruptas abertas à ansiedade de tantos,
+ mas também de tantos descrentes ou opositores.
+ Tudo isto,
+ se por um lado nos interessa profundamente,
+ por outro nos embaraça,
+ pela razão natural de que a maioria,
+ alheia à matéria,
+ arroga para si o juízo e,
+ sem provas nem exame,
+ sentencia de forma definitiva.
+\end_layout
+
+\begin_layout Standard
+Daqui resulta que apresentar uma publicação desta natureza não seja tarefa facilmente aceite por todos —
+ tão espinhoso o assunto se revela,
+ ainda alheio à corrente dominante,
+ e tão debatido há-de ser quem nele intervier!
+\end_layout
+
+\begin_layout Standard
+Damos por adquirido quanto possa dizer-se:
+ não nos falta firme coragem moral para o fazer,
+ nem vimos expor ideias sem o amparo animador de um largo estudo,
+ tanto teórico como experimental.
+\end_layout
+
+\begin_layout Standard
+Por mais interessantes que sejam as comunicações contidas nesta obra,
+ o que mais despertará a curiosidade do leitor é,
+ sem dúvida,
+ o fenómeno psíquico que lhes dá origem.
+ É também,
+ particularmente,
+ esse aspeto que procuraremos examinar,
+ para que,
+ 
+\emph on
+a priori
+\emph default
+ e de forma anti científica,
+ não se condene aquilo que se não conhece.
+\end_layout
+
+\begin_layout Standard
+Esse fenómeno chamará a nossa atenção.
+\end_layout
+
+\begin_layout Standard
+Não estando todos igualmente preparados para o interpretar,
+ julgamos de grande valia dissecar elementos,
+ informar pormenores,
+ salientar circunstâncias e lembrar precedentes que muito poderão contribuir para a elucidação do sucesso,
+ ou,
+ pelo menos,
+ para a certeza de que não é tão novo quanto parece.
+\end_layout
+
+\begin_layout Standard
+Julgamos ser necessário dar relevo a algumas considerações tendentes a assegurar,
+ firmemente,
+ que este trabalho se funda na mais incontestada boa-fé e na sinceridade mais pura.
+\end_layout
+
+\begin_layout Standard
+O móbil de qualquer produção literária,
+ como é óbvio,
+ costuma ser o interesse monetário ou o renome do seu autor —
+ e não raro,
+ ambas as causas se conjugam para estimular essa produção.
+\end_layout
+
+\begin_layout Standard
+Pois bem,
+ na publicação dos escritos que vão ler-se,
+ nenhum daqueles incentivos se encontra presente.
+\end_layout
+
+\begin_layout Standard
+Por quanto temos ouvido a Fernando de Lacerda,
+ e por quanto,
+ em acurado e refletido exame,
+ temos colhido sobre a genuinidade do fenómeno e a psicologia da intenção —
+ pela sua declaração expressa,
+ uniforme e repetida —
+ estamos autorizados a declarar,
+ do modo mais perentório,
+ que o produto desta publicação,
+ por elevado que seja,
+ terá um destino altruísta,
+ especialmente de instrução e caridade.
+\end_layout
+
+\begin_layout Standard
+E quanto à glória literária,
+ Lacerda declina-a incondicionalmente,
+ com a despretensão singela que todos lhe reconhecem,
+ e com aquela naturalidade convincente que só a consciência da verdade pode dar.
+\end_layout
+
+\begin_layout Standard
+E não é pouco,
+ esta dupla renúncia:
+ é,
+ na verdade,
+ um grande e eloquente testemunho de isenção e de carácter —
+ a moeda de César é para César,
+ a plumagem bela é para quem a tem de natureza.
+\end_layout
+
+\begin_layout Standard
+Instrumento passivo,
+ como a si próprio se reconhece,
+ de uma génese intelectual estranha,
+ não quer,
+ por empréstimo,
+ valorizar em falso as suas faculdades reais.
+\end_layout
+
+\begin_layout Standard
+Nem todos o fariam assim,
+ mas também é certo que nem todos mereceriam este raro condão.
+\end_layout
+
+\begin_layout Standard
+\align center
+* * *
+\end_layout
+
+\begin_layout Standard
+Seria ingénuo supor que os escritos devidos à mediunidade de Lacerda obterão,
+ perante todos os paladares e critérios,
+ o mesmo acolhimento;
+ não poderia ser.
+\end_layout
+
+\begin_layout Standard
+A impreparação atual da grande maioria,
+ a novidade do insólito facto,
+ a ideia dominante sobre a impossibilidade de tão anómalo e incompreensível caso —
+ elementos objetores fomentados por doutrinas hoje ainda conceituadas,
+ mas que as modernas descobertas vão corroendo —
+,
+ a falta de estudo e de experiência e,
+ sobretudo,
+ o desconhecimento de episódios análogos,
+ que pudessem conferir a este precedência ou plausibilidade,
+ tudo isso conspirará para se dizer:
+ —
+ não creio;
+ ou:
+ —
+ não dou importância.
+\end_layout
+
+\begin_layout Standard
+É,
+ como sempre,
+ o bloco hereditário e preconceituoso do passado a opor-se às promessas do futuro.
+\end_layout
+
+\begin_layout Standard
+Quem ousa esta publicação tem já averbados,
+ no seu balanço,
+ o sorriso,
+ o desdém,
+ a troça,
+ a ignorância,
+ o ar superior dos que se julgam fidelíssimos depositários de todo o saber,
+ e até o escárnio ou a piedade afetada que alguns hão-de mostrar,
+ como se condoídos da insensatez humana.
+\end_layout
+
+\begin_layout Standard
+E,
+ contudo,
+ o livro vai ser publicado,
+ e servirá para meditação e até edificação de muitos.
+\end_layout
+
+\begin_layout Standard
+É,
+ sem dúvida,
+ no nosso meio,
+ um gesto temerário,
+ ao qual os chamados prudentes não se aventurariam.
+\end_layout
+
+\begin_layout Standard
+Mas a prudência nem sempre se eleva a virtude;
+ é preciso que haja também coragem,
+ sobretudo,
+ a coragem moral,
+ a coragem sincera da consciência.
+\end_layout
+
+\begin_layout Standard
+Será má ou será boa,
+ a doutrina que nestes escritos se encerra?
+\end_layout
+
+\begin_layout Standard
+Será autêntica,
+ genuína,
+ a fonte donde parecem dimanar?
+\end_layout
+
+\begin_layout Standard
+Quanto à doutrina,
+ digam o que disserem as escolas e confissões atuais,
+ é incontestável que alguma coisa de grande,
+ de belo e de útil aí se encontra:
+ lição salutar,
+ catequese muito fértil,
+ onde o ensino se eleva à mesma altura que a emoção e a forma.
+\end_layout
+
+\begin_layout Standard
+Muito há aí que aprender,
+ muito a ponderar,
+ pela nova situação das personagens,
+ mais ainda do que se com o punho vivo escrevessem.
+\end_layout
+
+\begin_layout Standard
+Que o fruto aí existe,
+ já sazonado,
+ não resta dúvida;
+ a questão consiste em colhê-lo e aproveitá-lo a tempo.
+\end_layout
+
+\begin_layout Standard
+Poderão muitos ler e desprezar;
+ outros poderão ler e duvidar.
+ É quanto basta —
+ a dúvida é gérmen vivaz;
+ dela nascerá o exame e a reflexão,
+ sem os quais nenhuma convicção proveitosa se alcança.
+\end_layout
+
+\begin_layout Standard
+Mas ainda os mais refratários à crença neste extraordinário fenómeno,
+ ao percorrerem essas páginas interessantíssimas,
+ hão-de,
+ por vezes,
+ sentir que nelas perpassa estranho sopro,
+ um 
+\emph on
+quid
+\emph default
+ vivificante e misterioso,
+ vozes de origem incógnita,
+ que seria forçado e ilógico atribuir à subconsciência de Fernando de Lacerda.
+\end_layout
+
+\begin_layout Standard
+Dizemos sentir,
+ para não empregar outra palavra —
+ o que principalmente temos em vista,
+ nestas páginas de apresentação,
+ é ante-familiarizar um pouco o leitor com fenómenos desta natureza,
+ habilitando-o,
+ ao menos,
+ à compreensão da sua possibilidade.
+\end_layout
+
+\begin_layout Standard
+Já na revista da nossa direção,
+ Estudos Psíquicos,
+ tratámos de analisar o presente caso de maneira extensa;
+ mas agora temos de o estudar sumariamente,
+ considerando-o no seu instrumento,
+ na sua espontaneidade,
+ na sua interpretação e no confronto com casos análogos,
+ há muito tempo e em várias partes observados.
+\end_layout
+
+\begin_layout Standard
+
+\end_layout
+
+\begin_layout Standard
+Poderão alguns leitores não crer;
+ mas o que nos parece indubitável é que nenhum,
+ alguma vez,
+ deixará de se emocionar perante algumas esquisitas e sugestivas passagens desta literatura nova —
+ e tão nova,
+ que quem a escreve afirma e insiste sempre:
+ “Isto não é produto da minha inteligência;
+ não fui eu quem ditou estes escritos —
+ fui apenas o instrumento de uma inteligência alheia;
+ portanto,
+ o mérito não me pertence.”
+\end_layout
+
+\begin_layout Standard
+
+\end_layout
+
+\begin_layout Standard
+Esta afirmação constante só pode interpretar-se como verdade incontestada.
+\end_layout
+
+\begin_layout Standard
+Quem fosse capaz de escrever assim,
+ lançando correntemente ao papel ideias e estilos tão elevados e diversos,
+ assuntos tão profunda e variadamente tratados,
+ com tal fecundidade de conceitos e primor de formas —
+ decerto não alienaria de si o legítimo mérito,
+ que é o orgulho legítimo do escritor.
+\end_layout
+
+\begin_layout Standard
+Avalie cada um por si.
+\end_layout
+
+\end_body
+\end_document

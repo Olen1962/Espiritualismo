@@ -1,0 +1,31 @@
+\usepackage[Conny]{fncychap}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+    \renewcommand{\chaptermark}[1]{%
+        \markboth{#1}{}}
+    \fancyhead{}
+    \fancyfoot{}
+    \fancyhead[C]{\bfseries{\textit{Nosso Lar - \leftmark}}}
+    \fancyfoot[C]{\bfseries\textit{\thepage}}
+    \fancyfoot[LE, RO]{\bfseries\textit{Chico Xavier}}
+    \fancyfoot[RE, LO]{\bfseries\textit{André Luiz}}
+    \renewcommand{\headrulewidth}{0.4pt}
+    \renewcommand{\footrulewidth}{0.4pt}
+
+% personalizar Índice
+\usepackage{tocloft}
+\tocloftpagestyle{empty} % toc sem cabeçalho nem rodapé
+\addto\captionsportuguese{\renewcommand{\contentsname}{Índice}}
+
+% Personalizar Titulos
+\usepackage{titlesec}
+\usepackage{titletoc}
+
+% Comandos personalizados
+% ---- \addto\captionsportuguese{\renewcommand\chaptername{(palavra que substitui capitulo}
+
+\addto\captionsportuguese{\renewcommand\chaptername{}}
+\addto\captionsportuguese{\renewcommand\thechapter{}}
+\newcommand{\tib}[1]{\textbf{\textit{#1}}}
+\newcommand{\nae}{(Nota do Autor Espiritual)}

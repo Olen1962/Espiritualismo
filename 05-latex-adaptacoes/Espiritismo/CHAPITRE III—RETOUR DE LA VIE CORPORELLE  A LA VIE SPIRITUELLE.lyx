@@ -1,0 +1,646 @@
+#LyX 2.3 created this file. For more info see http://www.lyx.org/
+\lyxformat 544
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass extbook
+\begin_preamble
+\usepackage[a4paper,width=150mm,top=25mm,bottom=25mm,headheight=28pt,bindingoffset=6mm]{geometry}
+\usepackage[pagestyles]{titlesec}
+\usepackage{fancyhdr}
+
+
+\titleformat{\chapter}[display]
+  {\normalfont\bfseries}{}{10pt}{\Huge\center}
+
+\titleformat{\section}[display]
+  {\normalfont\bfseries}{}{10pt}{\Large\center}
+\end_preamble
+\use_default_options true
+\maintain_unincluded_children false
+\language portuguese
+\language_package babel
+\inputencoding auto
+\fontencoding global
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\spacing single
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder false
+\pdf_colorlinks false
+\pdf_backref false
+\pdf_pdfusetitle true
+\papersize default
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 1
+\use_minted 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tracking_changes false
+\output_changes false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\end_header
+
+\begin_body
+
+\begin_layout Section*
+CHAPITRE III
+\begin_inset Newline linebreak
+\end_inset
+
+—
+\begin_inset Newline linebreak
+\end_inset
+
+RETOUR DE LA VIE CORPORELLE  A LA VIE SPIRITUELLE
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset toc
+LatexCommand tableofcontents
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+phantomsection
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section*
+L'âme après la mort, son individualité.
+ Vie éternelle
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+addcontentsline{toc}{section}{L'âme après la mort, son individualité.
+ Vie éternelle}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+149. Que devient l'âme à l'instant de la mort ?
+\end_layout
+
+\begin_layout Standard
+« Elle redevient Esprit, c'est-à-dire qu'elle rentre dans le monde des Esprits
+ qu'elle avait quitté momentanément. »
+\end_layout
+
+\begin_layout Standard
+150. L'âme, après la mort, conserve-t-elle son individualité ?
+\end_layout
+
+\begin_layout Standard
+« Oui, elle ne la perd jamais.
+ Que serait-elle si elle ne la conservait pas ? »
+\end_layout
+
+\begin_layout Standard
+- Comment l'âme constate-t-elle son individualité, puisqu'elle n'a plus
+ son corps matériel ?
+\end_layout
+
+\begin_layout Standard
+« Elle a encore un fluide qui lui est propre, qu'elle puise dans l'atmosphère
+ de sa planète et qui représente l'apparence de sa dernière incarnation :
+ son périsprit. »
+\end_layout
+
+\begin_layout Standard
+- L'âme n'emporte-t-elle rien avec elle d'ici-bas ?
+\end_layout
+
+\begin_layout Standard
+« Rien que le souvenir, et le désir d'aller dans un monde meilleur.
+ Ce souvenir est plein de douceur ou d'amertume, selon l'emploi qu'elle
+ a fait de la vie ; plus elle est pure, plus elle comprend la futilité de
+ ce qu'elle laisse sur la terre. »
+\end_layout
+
+\begin_layout Standard
+151. Que penser de cette opinion qu'après la mort l'âme rentre dans le tout
+ universel ?
+\end_layout
+
+\begin_layout Standard
+« Est-ce que l'ensemble des Esprits ne forme pas un tout ? N'est-ce pas
+ tout un monde ? Quand tu es dans une assemblée, tu es partie intégrante
+ de cette assemblée, et pourtant tu as toujours ton individualité. »
+\end_layout
+
+\begin_layout Standard
+152. Quelle preuve pouvons-nous avoir de l'individualité de l'âme après la
+ mort ?
+\end_layout
+
+\begin_layout Standard
+« N'avez-vous pas cette preuve par les communications que vous obtenez ?
+ Si vous n'êtes pas aveugles vous verrez ; et si vous n'êtes pas sourds,
+ vous entendrez, car bien souvent une voix vous parle qui vous révèle l'existenc
+e d'un être en dehors de vous. »
+\end_layout
+
+\begin_layout Standard
+ 
+\end_layout
+
+\begin_layout Standard
+Ceux qui pensent qu'à la mort l'âme rentre dans le tout universel sont dans
+ l'erreur s'ils entendent par là que, semblable à une goutte d'eau qui tombe
+ dans l'Océan, elle y perd son individualité ; ils sont dans le vrai s'ils
+ entendent par le tout universel l'ensemble des êtres incorporels dont chaque
+ âme ou Esprit est un élément.
+\end_layout
+
+\begin_layout Standard
+Si les âmes étaient confondues dans la masse, elles n'auraient que des qualités
+ de l'ensemble, et rien ne les distinguerait les unes des autres ; elles
+ n'auraient ni intelligence, ni qualités propres ; tandis que, dans toutes
+ les communications, elles accusent la conscience du moi et une volonté
+ distincte ; la diversité infinie qu'elles présentent sous tous les rapports
+ est la conséquence même des individualités.
+ S'il n'y avait, après la mort que ce qu'on appelle le grand Tout absorbant
+ toutes les individualités, ce Tout serait uniforme, et dès lors toutes
+ les communications que l'on recevrait du monde invisible seraient identiques.
+ Puisqu'on y rencontre des êtres bons, d'autres mauvais, des savants et
+ des ignorants, des heureux et des malheureux ; qu'il y en a de tous les
+ caractères : de gais et de tristes, de légers et de profonds, etc., c'est
+ évidemment que ce sont des êtres distincts.
+ L'individualité devient plus évidente encore quand ces êtres prouvent leur
+ identité par des signes incontestables, des détails personnels relatifs
+ à leur vie terrestre et que l'on peut constater ; elle ne peut être révoquée
+ en doute quand ils se manifestent à la vue dans les apparitions.
+ L'individualité de l'âme nous était enseignée, en théorie, comme un article
+ de foi ; le spiritisme la rend patente, et en quelque sorte matérielle.
+\end_layout
+
+\begin_layout Standard
+ 
+\end_layout
+
+\begin_layout Standard
+153. Dans quel sens doit-on entendre la vie éternelle ?
+\end_layout
+
+\begin_layout Standard
+« C'est la vie de l'Esprit qui est éternelle ; celle du corps est transitoire
+ et passagère.
+ Quand le corps meurt, l'âme rentre dans la vie éternelle. »
+\end_layout
+
+\begin_layout Standard
+- Ne serait-il pas plus exact d'appeler vie éternelle celle des purs Esprits,
+ de ceux qui, ayant atteint le degré de perfection, n'ont plus d'épreuves
+ à subir ?
+\end_layout
+
+\begin_layout Standard
+« C'est plutôt le bonheur éternel, mais ceci est une question de mots ;
+ appelez les choses comme vous voudrez, pourvu que vous vous entendiez. »
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+phantomsection
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section*
+Séparation de l'âme et du corps
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+addcontentsline{toc}{section}{Séparation de l'âme et du corps}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+154. La séparation de l'âme et du corps est-elle douloureuse ?
+\end_layout
+
+\begin_layout Standard
+« Non, le corps souffre souvent plus pendant la vie qu'au moment de la mort :
+ l'âme n'y est pour rien.
+ Les souffrances que l'on éprouve quelquefois au moment de la mort sont une
+ jouissance pour l'Esprit, qui voit arriver le terme de son exil. »
+\end_layout
+
+\begin_layout Standard
+ 
+\end_layout
+
+\begin_layout Standard
+Dans la mort naturelle, celle qui arrive par l'épuisement des organes à
+ la suite de l'âge, l'homme quitte la vie sans s'en apercevoir : c'est une
+ lampe qui s'éteint faute d'aliment.
+\end_layout
+
+\begin_layout Standard
+ 
+\end_layout
+
+\begin_layout Standard
+155. Comment s'opère la séparation de l'âme et du corps ?
+\end_layout
+
+\begin_layout Standard
+« Les liens qui la retenaient étant rompus, elle se dégage. »
+\end_layout
+
+\begin_layout Standard
+- La séparation s'opère-t-elle instantanément et par une brusque transition ?
+ Y a-t-il une ligne de démarcation nettement tranchée entre la vie et la
+ mort ?
+\end_layout
+
+\begin_layout Standard
+« Non, l'âme se dégage graduellement et ne s'échappe pas comme un oiseau
+ captif rendu subitement à la liberté.
+ Ces deux états se touchent et se confondent ; ainsi l'Esprit se dégage
+ peu à peu de ses liens : ils se dénouent et ne se brisent pas. »
+\end_layout
+
+\begin_layout Standard
+ 
+\end_layout
+
+\begin_layout Standard
+Pendant la vie, l'Esprit tient au corps par son enveloppe semi-matérielle
+ ou périsprit ; la mort est la destruction du corps seul et non de cette
+ seconde enveloppe qui se sépare du corps, quand cesse en celui-ci la vie
+ organique.
+ L'observation prouve qu'à l'instant de la mort le dégagement du périsprit
+ n'est pas subitement complet ; il ne s'opère que graduellement et avec
+ une lenteur très variable selon les individus ; chez les uns, il est assez
+ prompt, et l'on peut dire que le moment de la mort est celui de la délivrance,
+ à quelques heures près ; mais chez d'autres, ceux surtout dont la vie a
+ été toute matérielle et sensuelle, le dégagement est beaucoup moins rapide
+ et dure quelquefois des jours, des semaines et même des mois, ce qui n'implique
+ pas dans le corps la moindre vitalité, ni la possibilité d'un retour à
+ la vie, mais une simple affinité entre le corps et l'Esprit, affinité qui
+ est toujours en raison de la prépondérance que, pendant la vie, l'Esprit
+ a donnée à la matière.
+ Il est rationnel de concevoir, en effet, que plus l'Esprit s'est identifié
+ avec la matière, plus il a de peine à s'en séparer ; tandis que l'activité
+ intellectuelle et morale, l'élévation des pensées, opèrent un commencement
+ de dégagement même pendant la vie du corps et, quand arrive la mort, il
+ est presque instantané.
+ Tel est le résultat des études faites sur tous les individus observés au
+ moment de la mort.
+ Ces observations prouvent encore que l'affinité qui, chez certains individus,
+ persiste entre l'âme et le corps, est quelquefois très pénible, car l'Esprit
+ peut éprouver l'horreur de la décomposition.
+ Ce cas est exceptionnel et particulier à certains genres de vie et à certains
+ genres de mort ; il se présente chez quelques suicidés.
+\end_layout
+
+\begin_layout Standard
+ 
+\end_layout
+
+\begin_layout Standard
+156. La séparation définitive de l'âme et du corps peut-elle avoir lieu avant
+ la cessation complète de la vie organique ?
+\end_layout
+
+\begin_layout Standard
+« Dans l'agonie, l'âme a déjà quelquefois quitté le corps : il n'y a plus
+ que la vie organique.
+ L'homme n'a plus la conscience de lui-même, et pourtant il lui reste encore
+ un souffle de vie.
+ Le corps est une machine que le coeur fait mouvoir ; il existe tant que
+ le coeur fait circuler le sang dans les veines, et n'a pas besoin de l'âme
+ pour cela. »
+\end_layout
+
+\begin_layout Standard
+157. Au moment de la mort, l'âme a-t-elle quelquefois une aspiration ou extase
+ qui lui fait entrevoir le monde où elle va rentrer ?
+\end_layout
+
+\begin_layout Standard
+« Souvent l'âme sent se briser les liens qui l'attachent au corps ; elle
+ fait alors tous ses efforts pour les rompre entièrement.
+ Déjà en partie dégagée de la matière, elle voit l'avenir se dérouler devant
+ elle et jouit, par anticipation, de l'état d'Esprit. »
+\end_layout
+
+\begin_layout Standard
+158. L'exemple de la chenille qui, d'abord, rampe sur la terre, puis s'enferme
+ dans sa chrysalide sous une mort apparente pour renaître d'une existence
+ brillante, peut-il nous donner une idée de la vie terrestre, puis du tombeau,
+ et enfin de notre nouvelle existence ?
+\end_layout
+
+\begin_layout Standard
+« Une idée en petit.
+ La figure est bonne ; il ne faudrait cependant pas la prendre à la lettre,
+ comme cela vous arrive souvent. »
+\end_layout
+
+\begin_layout Standard
+159. Quelle sensation éprouve l'âme au moment où elle se reconnaît dans le
+ monde des Esprits ?
+\end_layout
+
+\begin_layout Standard
+« Cela dépend ; si tu as fait le mal avec le désir de le faire, tu te trouves
+ au premier moment tout honteux de l'avoir fait.
+ Pour le juste, c'est bien différent : elle est comme soulagée d'un grand
+ poids, car elle ne craint aucun regard scrutateur. »
+\end_layout
+
+\begin_layout Standard
+160. L'Esprit retrouve-t-il immédiatement ceux qu'il a connus sur la terre
+ et qui sont morts avant lui ?
+\end_layout
+
+\begin_layout Standard
+« Oui selon l'affection qu'il avait pour eux et celle qu'ils avaient pour
+ lui ; souvent, ils viennent le recevoir à sa rentrée dans le monde des
+ Esprits, et ils aident à le dégager des langes de la matière ; comme aussi
+ il en est beaucoup qu'il retrouve et qu'il avait perdus de vue pendant
+ son séjour sur la terre ; il voit ceux qui sont errants ; ceux qui sont
+ incarnés, il va les visiter. »
+\end_layout
+
+\begin_layout Standard
+161. Dans la mort violente et accidentelle, alors que les organes n'ont point
+ encore été affaiblis par l'âge ou les maladies, la séparation de l'âme
+ et la cessation de la vie ont-elles lieu simultanément ?
+\end_layout
+
+\begin_layout Standard
+« Il en est généralement ainsi, mais dans tous les cas l'instant qui les
+ sépare est très court. »
+\end_layout
+
+\begin_layout Standard
+162. Après la décapitation, par exemple, l'homme conserve-t-il pendant quelques
+ instants la conscience de lui-même ?
+\end_layout
+
+\begin_layout Standard
+« Souvent il la conserve pendant quelques minutes jusqu'à ce que la vie
+ organique soit complètement éteinte.
+ Mais souvent aussi l'appréhension de la mort lui a fait perdre cette conscience
+ avant l'instant du supplice. »
+\end_layout
+
+\begin_layout Standard
+ 
+\end_layout
+
+\begin_layout Standard
+Il n'est ici question que de la conscience que le supplicié peut avoir de
+ lui-même, comme homme et par l'intermédiaire des organes, et non comme
+ Esprit.
+ S'il n'a pas perdu cette conscience avant le supplice, il peut donc la
+ conserver quelques instants, mais qui sont de très courte durée, et elle
+ cesse nécessairement avec la vie organique du cerveau, ce qui n'implique
+ pas, pour cela, que le périsprit soit entièrement dégagé du corps, au contraire
+ ; dans tous les cas de mort violente, quand elle n'est pas amenée par l'extinct
+ion graduelle des forces vitales, les liens qui unissent le corps au périsprit
+ sont plus tenaces, et le dégagement complet est plus lent.
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+phantomsection
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section*
+Trouble spirite
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+addcontentsline{toc}{section}{Trouble spirite}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+163. L'âme, en quittant le corps, a-t-elle immédiatement conscience d'elle-même ?
+\end_layout
+
+\begin_layout Standard
+« Conscience immédiate n'est pas le mot ; elle est quelque temps dans le
+ trouble. »
+\end_layout
+
+\begin_layout Standard
+164. Tous les Esprits éprouvent-ils, au même degré et pendant la même durée,
+ le trouble qui suit la séparation de l'âme et du corps ?
+\end_layout
+
+\begin_layout Standard
+« Non, cela dépend de leur élévation.
+ Celui qui est déjà purifié se reconnaît presque immédiatement, parce qu'il
+ s'est déjà dégagé de la matière pendant la vie du corps, tandis que l'homme
+ charnel, celui dont la conscience n'est pas pure, conserve bien plus longtemps
+ l'impression de cette matière. »
+\end_layout
+
+\begin_layout Standard
+165. La connaissance du spiritisme exerce-t-elle une influence sur la durée,
+ plus ou moins longue, du trouble ?
+\end_layout
+
+\begin_layout Standard
+« Une influence très grande, puisque l'Esprit comprenait d'avance sa situation ;
+ mais la pratique du bien et la conscience pure sont ce qui a le plus d'influenc
+e. »
+\end_layout
+
+\begin_layout Standard
+ 
+\end_layout
+
+\begin_layout Standard
+Au moment de la mort, tout est d'abord confus ; il faut à l'âme quelque
+ temps pour se reconnaître ; elle est comme étourdie, et dans l'état d'un
+ homme sortant d'un profond sommeil et qui cherche à se rendre compte de
+ sa situation.
+ La lucidité des idées et la mémoire du passé lui reviennent à mesure que
+ s'efface l'influence de la matière dont elle vient de se dégager, et que
+ se dissipe l'espèce de brouillard qui obscurcit ses pensées.
+\end_layout
+
+\begin_layout Standard
+La durée du trouble qui suit la mort est très variable ; il peut être de
+ quelques heures, comme de plusieurs mois, et même de plusieurs années.
+ Ceux chez lesquels il est le moins long sont ceux qui se sont identifiés
+ de leur vivant avec leur état futur, parce qu'alors ils comprennent immédiateme
+nt leur position.
+\end_layout
+
+\begin_layout Standard
+Ce trouble présente des circonstances particulières selon le caractère des
+ individus et surtout selon le genre de mort.
+ Dans les morts violentes, par suicide, supplice, accident, apoplexie, blessures
+, etc., l'Esprit est surpris, étonné et ne croit pas être mort ; il le soutient
+ avec opiniâtreté ; pourtant il voit son corps, il sait que ce corps est
+ le sien, et il ne comprend pas qu'il en soit séparé ; il va auprès des
+ personnes qu'il affectionne, leur parle et ne conçoit pas pourquoi elles
+ ne l'entendent pas.
+ Cette illusion dure jusqu'à l'entier dégagement du périsprit ; alors seulement
+ l'Esprit se reconnaît et comprend qu'il ne fait plus partie des vivants.
+ Ce phénomène s'explique aisément.
+ Surpris à l'improviste par la mort, l'Esprit est étourdi du brusque changement
+ qui s'est opéré en lui ; pour lui, la mort est encore synonyme de destruction,
+ d'anéantissement ; or, comme il pense, qu'il voit, qu'il entend, à son
+ sens il n'est pas mort ; ce qui augmente son illusion, c'est qu'il se voit
+ un corps semblable au précédent pour la forme, mais dont il n'a pas encore
+ eu le temps d'étudier la nature éthérée ; il le croit solide et compact
+ comme le premier ; et quand on appelle son attention sur ce point, il s'étonne
+ de ne pas pouvoir se palper.
+ Ce phénomène est analogue à celui des nouveaux somnambules qui ne croient
+ pas dormir.
+ Pour eux, le sommeil est synonyme de suspension des facultés ; or, comme
+ ils pensent librement et qu'ils voient, pour eux ils ne dorment pas.
+ Certains Esprits présentent cette particularité, quoique la mort ne soit
+ pas arrivée inopinément ; mais elle est toujours plus générale chez ceux
+ qui, quoique malades, ne pensaient pas à mourir.
+ On voit alors le singulier spectacle d'un Esprit assistant à son convoi
+ comme à celui d'un étranger, et en parlant comme d'une chose qui ne le
+ regarde pas, jusqu'au moment où il comprend la vérité.
+\end_layout
+
+\begin_layout Standard
+Le trouble qui suit la mort n'a rien de pénible pour l'homme de bien ; il
+ est calme et en tout semblable à celui qui accompagne un réveil paisible.
+ Pour celui dont la conscience n'est pas pure, il est plein d'anxiété et
+ d'angoisses qui augmentent à mesure qu'il se reconnaît.
+\end_layout
+
+\begin_layout Standard
+Dans les cas de mort collective, il a été observé que tous ceux qui périssent
+ en même temps ne se revoient pas toujours immédiatement.
+ Dans le trouble qui suit la mort, chacun va de son côté, ou ne se préoccupe
+ que de ceux qui l'intéressent.
+\end_layout
+
+\end_body
+\end_document

@@ -1,0 +1,52 @@
+\documentclass[11pt,twoside,a5paper]{memoir}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[portuguese]{babel}
+
+% --- AJUSTE DE MARGENS (Estilo Livro de Bolso) ---
+\setlrmarginsandblock{2cm}{1.5cm}{*}
+\setulmarginsandblock{2cm}{2cm}{*}
+\checkandfixthelayout
+
+% --- CABEÇALHOS (Usando os recursos nativos do Memoir) ---
+\makepagestyle{estilo_kardec}
+\makeevenhead{estilo_kardec}{\thepage}{}{\small\scshape O Livro dos Espíritos}
+\makeoddhead{estilo_kardec}{\small\itshape\rightmark}{}{\thepage}
+\makeheadrule{estilo_kardec}{\textwidth}{0pt} % Sem linha para visual limpo
+
+% Forçar cabeçalho em páginas de início de capítulo
+\aliaspagestyle{chapter}{estilo_kardec}
+\pagestyle{estilo_kardec}
+
+% --- AMBIENTE DE PERGUNTAS AUTOM	ÁTICAS ---
+\newcounter{perguntaNum}
+\newcommand{\pergunta}[1]{%
+	\stepcounter{perguntaNum}%
+	\vspace{1.5em}\noindent\textbf{\theperguntaNum. #1}\par\vspace{0.5em}}
+
+% --- AMBIENTE PARA COMENTÁRIOS PESSOAIS ---
+\newenvironment{comentario}{%
+	\begin{quote}\small\itshape%
+	}{%
+\end{quote}}
+
+% --- ESTILO DE CAPÍTULO (Sóbrio e centralizado) ---
+\chapterstyle{thatcher}
+
+\begin{document}
+	
+	\chapter{Causas Primárias}
+	\section{Deus e o Infinito}
+	
+	\pergunta{Que é Deus?}
+	Deus é a inteligência suprema, causa primária de todas as coisas.
+	
+	\begin{comentario}
+		Aqui entra o teu comentário pessoal. O LaTeX agora numera as perguntas 
+		sozinho e mantém o cabeçalho no topo, mesmo nesta página de abertura.
+	\end{comentario}
+	
+	\pergunta{Que se deve entender por infinito?}
+	O que não tem início nem fim: o desconhecido; tudo o que é desconhecido é infinito.
+	
+\end{document}

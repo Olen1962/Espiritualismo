@@ -1,0 +1,385 @@
+#LyX 2.3 created this file. For more info see http://www.lyx.org/
+\lyxformat 544
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass scrbook
+\begin_preamble
+\renewcommand{\descriptionlabel}[1]{\hspace\labelsep\upshape\bfseries #1:}
+\renewenvironment{description}{\list{}{%
+  \setlength{\itemsep}{-2pt}
+  \advance\leftmargini6\p@ \itemindent-12\p@
+  \labelwidth\z@ \let\makelabel\descriptionlabel}%
+}{
+  \endlist
+}
+\usepackage{amsmath}
+\newcommand{\vv}{\textbf{Avó: -- }}
+\newcommand{\jj}{\textbf{Jefferson: -- }}
+\end_preamble
+\use_default_options true
+\maintain_unincluded_children false
+\begin_local_layout
+Style Description
+LabelIndent           MM
+LeftMargin            MMMMMxx
+End
+\end_local_layout
+\language portuguese
+\language_package default
+\inputencoding auto
+\fontencoding global
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype true
+\use_dash_ligatures true
+\graphics default
+\default_output_format pdf2
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 1
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 0
+\use_minted 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 2.5cm
+\topmargin 2cm
+\rightmargin 3cm
+\bottommargin 2.5cm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 1
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tracking_changes false
+\output_changes false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Avó Isilda falou:
+\end_layout
+
+\begin_layout Chapter
+Perfeição
+\end_layout
+
+\begin_layout Standard
+Avó Isilda: – O jovem que queria conversar? (Coisas de uma era moderna.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Refere-se à comunicação à distância com o interlocutor.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Jefferson: – A senhora está a ouvir bem?
+\end_layout
+
+\begin_layout Standard
+Avó Isilda: – Estou sim irmão, estou sim.
+\end_layout
+
+\begin_layout Standard
+Jefferson: É grande satisfação ter a oportunidade de dialogar com a senhora.
+\end_layout
+
+\begin_layout Standard
+Avó Isilda: – Igualmente, igualmente.
+ Também é uma satisfação dialogar com 
+\begin_inset Quotes xld
+\end_inset
+
+a senhora
+\begin_inset Quotes xrd
+\end_inset
+
+
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Com esta alusão, a entidade deixa antever que pretende desconstruir as matizes
+ mentais instauradas no ser humano
+\end_layout
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Jefferson: – Estamos aqui concentramos a dialogar consigo, através dos filtros
+ da matéria, e, como tal, tenha um pouco de indulgência com as nossas imperfeiçõ
+es.
+\end_layout
+
+\begin_layout Standard
+Avó Isilda: – Não é necessária nenhuma indulgência porque a Perfeição é
+ um conceito puramente mental.
+ Tudo é perfeito porque cumpre aquilo para o qual foi criado.
+ 
+\end_layout
+
+\begin_layout Standard
+Jefferson: – Então, a perfeição consiste em cumprir o objetivo para o que
+ se foi criado conforme a capacidade que se tem no momento da existência.
+\end_layout
+
+\begin_layout Standard
+Avó Isilda: – A capacidade é concedida justamente de acordo com o propósito
+ que existe para a criação de determinada coisa.
+ Aqui fomos acostumados a considerar Perfeição como um produto das ações,
+ como um produto do esforço, como uma forma de qualificação.
+ Uma qualificação, obviamente, relativa, porque quem é este ou esta que
+ pode determinar os referenciais da Perfeição?.
+ Se não houver alguém a quem se conceda poder e autoridade, não há ninguém
+ que possa dizer o que é perfeito, mais ou menos perfeito.
+ De modo que, quando silenciamos, quando olhamos para natureza e, através
+ deste livro, deste livro aberto, nos comungamos com aquilo que é real,
+ com aquilo que é eterno, por detrás de todas as aparências, descobrimos
+ que a Perfeição é a essência de todas as coisas e que a Perfeição não pode
+ ser encontradas nas coisas, mas sim naquilo que as sustenta, naquilo que
+ subsiste a todas as coisas.
+\end_layout
+
+\begin_layout Standard
+Jefferson: – Quando ouvimos falar de Perfeição, obviamente por conta do
+ nosso condicionamento cultural e das coisas que vamos aprendendo ao longo
+ da vida, sobretudo no meu caso, que sou Espírita, entendemos que a 
+\emph on
+Perfeição é o conhecimento de todas as coisas, a felicidade dos eleitos
+\emph default
+.
+ A senhora pode comentar um pouco sobre esta Perfeição ou sobre esta ideia
+ de Perfeição?
+\end_layout
+
+\begin_layout Standard
+Avó Isilda: – A ideia de Perfeição que você tem?
+\end_layout
+
+\begin_layout Standard
+Jefferson: – Sim, essa que acabei de citar.
+ Está um pouco distante da realidade, parece-me, do que a senhora falou.
+\end_layout
+
+\begin_layout Standard
+Avó Isilda: – Hu mmm...
+ Isso...
+ isso é bom que prestemos atenção, Como você disse 
+\begin_inset Quotes xld
+\end_inset
+
+é a perfeição da qual eu falei
+\begin_inset Quotes xrd
+\end_inset
+
+, esta é a perfeição que concerne a minha realidade, mas não necessariamente
+ significa que esta ideia de perfeição se refira à sua realidade.
+ Se você tomar o meu referencial de perfeição, de novo concede autoridade
+ a alguém exterior, a um objeto exterior, a uma abstração exterior da sua
+ mente, e de novo mantém-se preso a conceitos, a ideias, que não nasceram
+ da sua própria experiência.
+ Ainda assim, se quiser comparar estes referenciais de realidade, poderemos
+ fazê-lo.
+ Você referiu-se a uma ideia de perfeição que nasce da cultura, que nasce
+ de um condicionamento religioso e que está ligado ao conhecimento e à felicidad
+e.
+ Foi isso que disse?
+\end_layout
+
+\begin_layout Standard
+Jefferson: – Sim, foi isso.
+\end_layout
+
+\begin_layout Standard
+Avó Isilda: – Se formos considerar que alguma coisa é perfeita pelo conhecimento
+ que possui ou pela felicidade que goza, então devemos limitar a perfeição
+ unicamente ao reino humano.
+ Desta forma você não pode julgar o conhecimento de uma pedra nem a felicidade
+ que uma pedra goza.
+ E, no entanto, posso afirmar-lhe que uma pedra vive vinte e quatro horas
+ de felicidade plena e possui um conhecimento ilimitado a respeito das coisas
+ e é por isso que ela vive parada e silenciosa.
+ Hum, Hum, Hum?
+\end_layout
+
+\begin_layout Standard
+Jefferson: – Uma pedra, hã?
+\end_layout
+
+\begin_layout Standard
+Avó Isilda: – Você percebe, então, que as coisas mais banais, como as considerad
+as pela mente humana, nesta era, são as que guardam as chaves para a realização
+ do ser.
+ Hum? Uma pedra, que valor tem uma pedra.
+ O que esta pedra pode revelar em relação à minha essência, ao que eu sou?
+ Simples.
+ Se olhar com outros olhos, se deslocalizar-se desta posição humana e efémera,
+ então vai perceber esta perfeição da qual eu falo, como a essência de todas
+ as coisas e a pedra ao invés de um objeto, sem utilidade, sem valor, descartáve
+l e às vezes mesmo um incómodo quando está dentro do sapato, forma um grande
+ mestre.
+ Hum? Ensina-nos grandes lições.
+ Ensina-nos que o silencio é a causa da felicidade plena, ou, pelo menos,
+ um estado muito propício a realizar esta felicidade plena.
+\end_layout
+
+\begin_layout Standard
+Jefferson: – Ficamos com a ideia de que esse 
+\begin_inset Quotes xld
+\end_inset
+
+
+\emph on
+estar
+\emph default
+
+\begin_inset Quotes xld
+\end_inset
+
+ e esse 
+\begin_inset Quotes xld
+\end_inset
+
+
+\emph on
+ser
+\emph default
+
+\begin_inset Quotes xrd
+\end_inset
+
+ que aprendemos com a pedra, trata de uma unidade que lhe confere uma certa
+ plenitude.
+ Seria isso?
+\end_layout
+
+\begin_layout Standard
+Avó Isilda: – Quando falamos do reino mineral, falamos, de facto, de uma
+ unidade que é plenitude absoluta, mas é claro que, no caso, teremos de
+ aceitar que há uma consciência também por detrás da aparência inorgânica.
+ Mas não se confunda, não se confunda.
+ Não é tornar-se uma pedra que o vai levar à felicidade plena.
+ A pedra está aí, a viver a sua felicidade plena, servindo ao propósito
+ para o qual o corpo dela foi criado.
+ Considerando o exposto, ela pode servir como referencial para que nos nos
+ redescubramos com a mesma consciência absoluta e plena que é a consciência
+ da pedra.
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+jj
+\end_layout
+
+\end_inset
+
+Eu quero falar mais sobre isso, mas antes de continuar esse assunto, queria
+ pedir-lhe o nome da senhora, e saber se concorda quanto à ideia de lhe
+ chamar avó, pois é assim que é vista, pelo médium, na idade mais madura
+ que, eventualmente teve numa das suas ultimas encarnações.
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vv
+\end_layout
+
+\end_inset
+
+ Este nome ou esta chave vibral que eu apresentei aos irmãos aqui neste
+ grupo é Isilda.
+ Este não é o nome que foi utilizado pela personalidade durante a encarnação,
+ por motivos óbvios, pois foi uma encarnação muito recente e, por isso,
+ certas coisas podem ser preservadas, até para evitar estimular a curiosidade
+ inútil que é uma característica da mente humana que eu conheço muito bem.
+ Quanto a chamar de avó, sinta-se à vontade.
+ Apenas não acredite nos referenciais que este termo avó podem construir
+ na sua mente, porque a consciência é multidimensional, é versátil, às vezes
+ mós todos nos revelamos com doçura e suavidade, mas certas vezes é necessário
+ ter pulso firme para dar prosseguimento à dança na matéria.
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+jj
+\end_layout
+
+\end_inset
+
+ Agora voltando ao tema sobre a pedra e o tema.
+ Leon Denis disse 
+\end_layout
+
+\end_body
+\end_document

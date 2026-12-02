@@ -1,0 +1,544 @@
+#LyX 2.3 created this file. For more info see http://www.lyx.org/
+\lyxformat 544
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass paper
+\begin_preamble
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[outline]{contour}
+\end_preamble
+\use_default_options true
+\maintain_unincluded_children false
+\language portuguese
+\language_package babel
+\inputencoding auto
+\fontencoding default
+\font_roman "times" "default"
+\font_sans "NotoSans-TLF" "default"
+\font_typewriter "courier" "default"
+\font_math "auto" "auto"
+\font_default_family rmdefault
+\use_non_tex_fonts false
+\font_sc false
+\font_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype true
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize 10
+\spacing single
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered true
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder true
+\pdf_colorlinks false
+\pdf_backref page
+\pdf_pdfusetitle true
+\papersize a4paper
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 1
+\use_minted 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 3.5cm
+\topmargin 2cm
+\rightmargin 3cm
+\bottommargin 3cm
+\secnumdepth 2
+\tocdepth 2
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style plain
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 2
+\paperpagestyle default
+\tracking_changes false
+\output_changes false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+begin{titlepage}
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+centering
+\end_layout
+
+\begin_layout Plain Layout
+
+    % Inserir a imagem de fundo
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+begin{tikzpicture}[remember picture,overlay]
+\end_layout
+
+\begin_layout Plain Layout
+
+        
+\backslash
+node[inner sep=0] at (current page.center) {
+\backslash
+includegraphics[width=
+\backslash
+paperwidth,height=
+\backslash
+paperheight]{NossoLar.jpg}};
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+end{tikzpicture}
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\end_layout
+
+\begin_layout Plain Layout
+
+    % Título na parte superior da página
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+vspace*{-3em}
+\end_layout
+
+\begin_layout Plain Layout
+
+    {
+\backslash
+fontsize{20}{30}
+\backslash
+selectfont
+\backslash
+textbf{
+\backslash
+textcolor{gray!50}{``Série
+\begin_inset Quotes qrd
+\end_inset
+
+}}
+\backslash
+par}
+\end_layout
+
+\begin_layout Plain Layout
+
+    {
+\backslash
+fontsize{25}{60}
+\backslash
+selectfont
+\backslash
+textbf{
+\backslash
+textcolor{white}{A Vida no Mundo Espiritual}}
+\backslash
+par}
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+vspace*{-20em}
+\end_layout
+
+\begin_layout Plain Layout
+
+    {
+\backslash
+fontsize{150}{250}
+\backslash
+selectfont
+\backslash
+contour{cyan!60}{
+\backslash
+textbf{
+\backslash
+textit{
+\backslash
+textcolor{cyan!20}{
+\backslash
+begin{tabular}{c}
+\backslash
+
+\backslash
+[0.2ex] Lar
+\backslash
+end{tabular}}}}}
+\backslash
+par}
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+vspace*{-33em}
+\end_layout
+
+\begin_layout Plain Layout
+
+	{
+\backslash
+fontsize{50}{250}
+\backslash
+selectfont
+\backslash
+contour{cyan!60}{
+\backslash
+textbf{
+\backslash
+textit{
+\backslash
+textcolor{cyan!20}{
+\backslash
+begin{tabular}{c}
+\backslash
+hspace{110px}Nosso
+\backslash
+
+\backslash
+[0.2ex] 
+\backslash
+end{tabular}}}}}
+\backslash
+par}
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+    % Espaço vertical
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+vspace{15em}
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\end_layout
+
+\begin_layout Plain Layout
+
+    % Psicografado por e nome
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+begin{minipage}[t]{5.5
+\backslash
+textwidth}
+\end_layout
+
+\begin_layout Plain Layout
+
+        {
+\backslash
+fontsize{20}{24}
+\backslash
+selectfont
+\backslash
+textcolor{gray!100}{
+\backslash
+textbf{Psicografia de:}}
+\backslash
+par}
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+end{minipage}
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+begin{minipage}[t]{5.5
+\backslash
+textwidth}
+\end_layout
+
+\begin_layout Plain Layout
+
+        {
+\backslash
+fontsize{40}{48}
+\backslash
+selectfont
+\backslash
+textcolor{white}{Francisco Cândido Xavier}
+\backslash
+par}
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+end{minipage}
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\end_layout
+
+\begin_layout Plain Layout
+
+    % Espaço vertical
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+vspace{3cm}
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\end_layout
+
+\begin_layout Plain Layout
+
+    % Ditado pelo Espírito e nome
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+begin{minipage}[t]{5.5
+\backslash
+textwidth}
+\end_layout
+
+\begin_layout Plain Layout
+
+        {
+\backslash
+fontsize{20}{24}
+\backslash
+selectfont
+\backslash
+textcolor{gray!100}{
+\backslash
+textbf{Pelo Espírito:}}
+\backslash
+par}
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+end{minipage}
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+begin{minipage}[t]{5.5
+\backslash
+textwidth}
+\end_layout
+
+\begin_layout Plain Layout
+
+        {
+\backslash
+fontsize{40}{48}
+\backslash
+selectfont
+\backslash
+textcolor{white}{André Luiz}
+\backslash
+par}
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+end{minipage}
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+    % Frase no fundo à direita
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+vfill
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+hspace*{
+\backslash
+fill}
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+begin{minipage}[b]{0.5
+\backslash
+textwidth}
+\end_layout
+
+\begin_layout Plain Layout
+
+        
+\backslash
+raggedleft
+\end_layout
+
+\begin_layout Plain Layout
+
+        {
+\backslash
+Large
+\backslash
+textcolor{cyan!50}{
+\backslash
+textbf{Quando o trabalhador está pronto}}
+\backslash
+par}
+\end_layout
+
+\begin_layout Plain Layout
+
+        {
+\backslash
+Large
+\backslash
+textcolor{cyan!50}{
+\backslash
+textbf{o serviço aparece}}
+\backslash
+par}
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\backslash
+end{minipage}
+\end_layout
+
+\begin_layout Plain Layout
+
+    
+\end_layout
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{titlepage}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_body
+\end_document

@@ -1,0 +1,2020 @@
+#LyX 2.3 created this file. For more info see http://www.lyx.org/
+\lyxformat 544
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass scrbook
+\begin_preamble
+\makeatletter
+\DeclareOldFontCommand{\rm}{\normalfont\rmfamily}{\mathrm}
+\DeclareOldFontCommand{\sf}{\normalfont\sffamily}{\mathsf}
+\DeclareOldFontCommand{\tt}{\normalfont\ttfamily}{\mathtt}
+\DeclareOldFontCommand{\bf}{\normalfont\bfseries}{\mathbf}
+\DeclareOldFontCommand{\it}{\normalfont\itshape}{\mathit}
+\DeclareOldFontCommand{\sl}{\normalfont\slshape}{\@nomath\sl}
+\DeclareOldFontCommand{\sc}{\normalfont\scshape}{\@nomath\sc}
+\DeclareRobustCommand*\cal{\@fontswitch\relax\mathcal}
+\DeclareRobustCommand*\mit{\@fontswitch\relax\mathnormal}
+
+
+\usepackage{indentfirst}
+\usepackage{hyphenat}
+
+\renewcommand{\theHsection}{\thepart.section.\thesection}
+
+\usepackage[Bjornstrup]{fncychap} %      Sonny     Conny     Lenny     Glenn     Renje     Bjarne     Bjornstrup
+
+\usepackage{fancyhdr}
+	\pagestyle{fancy}
+	\fancyhead{}
+	\fancyfoot{}
+
+
+\addto\captionsportuges{
+	\renewcommand{\partname}{Livro}
+	\renewcommand{\thepart}{\arabic{part}}
+	\renewcommand{\thesection}{\arabic{section}}
+	}
+
+
+\fancyhead[C]{\nouppercase{\leftmark}}
+\fancyfoot[C]{\textbf\thepage}
+
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{1.0pt}
+
+\counterwithin*{chapter}{part}
+\end_preamble
+\use_default_options true
+\maintain_unincluded_children false
+\language portuguese
+\language_package default
+\inputencoding iso8859-15
+\fontencoding global
+\font_roman "beraserif" "default"
+\font_sans "berasans" "default"
+\font_typewriter "beramono" "default"
+\font_math "auto" "auto"
+\font_default_family rmdefault
+\use_non_tex_fonts false
+\font_sc false
+\font_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype true
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command makeindex
+\paperfontsize 12
+\spacing onehalf
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered true
+\pdf_bookmarksopen true
+\pdf_bookmarksopenlevel 2
+\pdf_breaklinks false
+\pdf_pdfborder true
+\pdf_colorlinks false
+\pdf_backref page
+\pdf_pdfusetitle true
+\papersize a4paper
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 1
+\use_minted 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 3cm
+\topmargin 3cm
+\rightmargin 2cm
+\bottommargin 2cm
+\headsep 2cm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation 1cm
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 2
+\paperpagestyle headings
+\tracking_changes false
+\output_changes false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\end_header
+
+\begin_body
+
+\begin_layout Part
+Evolução em Dois Mundos
+\end_layout
+
+\begin_layout Addchap
+Conceitos de Allan kardec
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Indicados pelo Autor espiritual.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+André Luiz refere, para a presente obra as seguintes citações de Allan Kardec:
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+A marcha dos Espíritos é progressiva, jamais retrógrada
+\series default
+\emph default
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Quotes eld
+\end_inset
+
+Livro dos Espíritos
+\begin_inset Quotes erd
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+* * *
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+No conhecimento do perispírito está a chave de inúmeros problemas até hoje
+ insolúveis.
+\end_layout
+
+\begin_layout Standard
+“O Livro dos Médiuns”
+\end_layout
+
+\begin_layout Standard
+\align center
+* * *
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\emph on
+O Espiritismo mostra que a vida terrestre não passa de um elo no harmonioso
+ e magnífico conjunto da Obra do Criador.
+\end_layout
+
+\begin_layout Standard
+“O Evangelho Segundo o Espiritismo”
+\end_layout
+
+\begin_layout Standard
+\align center
+* * *
+\end_layout
+
+\begin_layout Standard
+No intervalo das existências humanas o Espírito torna a entrar no mundo
+ espiritual, onde é feliz ou desventurado segundo o bem ou o mal que fez.
+\end_layout
+
+\begin_layout Standard
+“O Céu e o Inferno”
+\end_layout
+
+\begin_layout Standard
+\align center
+* * *
+\end_layout
+
+\begin_layout Standard
+O Espiritismo e a Ciência completam-se reciprocamente; a Ciência, sem o
+ Espiritismo, acha-se na impossibilidade de explicar certos fenómenos apenas
+ pelas leis da matéria; o Espiritismo, sem a Ciência, faltaria o apoio e
+ a comprovação.
+\end_layout
+
+\begin_layout Standard
+“A Gênese”
+\end_layout
+
+\begin_layout Addchap
+Anotação
+\end_layout
+
+\begin_layout Standard
+Escrevendo acerca do corpo espiritual, que Allan Kardec denominou perispírito,
+ não se propõe André Luiz traçar esse ou aquele estudo mais profundo, fazendo
+ a discriminação dos princípios que o estruturam, com o fim de equacionar
+ debatidos problemas da filosofia e da religião.
+\end_layout
+
+\begin_layout Standard
+Desde tempos remotos, a Humanidade reconheceu-lhe a existência como organismo
+ sutil ou mediador plástico, entre o Espírito e o corpo carnal.
+\end_layout
+
+\begin_layout Standard
+No Egito, era o Ka para os sacerdotes; na Grécia era o eidolon, na evocação
+ das sibilas.
+\end_layout
+
+\begin_layout Standard
+Ontem, Paracelso designava-o como sendo o corpo sidéreo e, não faz muito
+ tempo, foi nomeado como somod nas investigações de Baraduc.
+\end_layout
+
+\begin_layout Standard
+André Luiz, porém, busca apenas acordar em nós outros a noção da imortalidade,
+ principalmente destacando-o, aos companheiros encarnados, qual forma viva
+ da própria criatura humana, presidindo, com a orientação da mente, o dinamismo
+ do casulo celular em que o Espírito – viajor da Eternidade – se demora
+ por algum tempo na face da Terra, em trabalho evolutivo, quando não seja
+ no duro labor da própria regeneração.
+ E assim procedeu, acima de tudo, para salientar que, atingindo a maioridade
+ moral pelo raciocínio, cabe a nós mesmos aprimorar-lhe as manifestações
+ e enriquecer-lhe os atributos, porque todos os nossos sentimentos e pensamentos
+, palavras e obras, nele se refletem, gerando conseqüências felizes ou infelizes
+, pelas quais entramos na intimidade da luz ou da sombra, da alegria ou
+ do sofrimento.
+\end_layout
+
+\begin_layout Standard
+Apreciando-lhe a evolução, nosso amigo simplesmente esclarece que o homem
+ não está sentenciado ao pó da Terra e que da imobilidade do sepulcro se
+ reerguerá para o movimento triunfan-te, transportando consigo o céu ou
+ o inferno que plasmou em si mesmo.
+\end_layout
+
+\begin_layout Standard
+Em suma, espera tão-somente encarecer que o Espírito responsável, renascendo
+ no arcabouço das células físicas, é mergulhado na carne, qual a imagem
+ na câmara escura, em fotografia, recolhendo, por seus atos, nessa posição
+ negativa, todos os característicos que lhe expressarão a figura exata,
+ no banho de reações químicas efetuado pela morte, de que extrai a soma
+ de experiências para a sua apresentação positiva na realidade maior.
+\end_layout
+
+\begin_layout Standard
+O apóstolo Paulo, no versículo 44 do capítulo 15º de sua primeira Epístola
+ aos Coríntios, asseverou, convincente:
+\end_layout
+
+\begin_layout Standard
+– “Semeia-se corpo animal, ressuscitará corpo espiritual.
+ Se há corpo animal, há também corpo espiritual.”
+\end_layout
+
+\begin_layout Standard
+Nessa preciosa síntese, encontramos no verbo “semear” a idéia da evolução
+ filogenética do ser e, dentro dela, o corpo físico e o corpo espiritual
+ como veículos da mente em sua peregrinação ascensional para Deus.
+\end_layout
+
+\begin_layout Standard
+É para semelhante verdade que André Luiz nos convida a atenção, a fim de
+ que por nossa conduta reta de hoje possamos encontrar a felicidade pura
+ e sublime, ao sol de amanhã.
+\end_layout
+
+\begin_layout Standard
+EMMANUEL
+\end_layout
+
+\begin_layout Standard
+Pedro Leopoldo, 21 de julho de 1958.
+\end_layout
+
+\begin_layout Addchap
+Nota ao Leitor
+\end_layout
+
+\begin_layout Standard
+Ajustadas a supremo conforto, no oceano das facilidades materiais, não se
+ forram as criaturas humanas contra os pesares da solidão e da angústia.
+\end_layout
+
+\begin_layout Standard
+Nesse navio prodigioso a que chamamos civilização, estruturado em largueza
+ de conhecimento e primor de técnica, instalam-se os homens, demandando
+ o porto que já alcançamos pelo impulso da morte.
+\end_layout
+
+\begin_layout Standard
+Contudo, isso não impede regressemos ao bojo da nave imponente para alertar
+ o ânimo dos viajores nossos irmãos, com passaporte imprescritível para
+ o mesmo país da Verdade que os espera amanhã, quanto ontem nos aguardava.
+\end_layout
+
+\begin_layout Standard
+E voltamos porque a suntuosidade da embarcação não está livre do nevoeiro
+ da ignorância a lhe facilitar a incursão entre os rochedos do crime, nem
+ segura contra a violência das tempestades que lhe convulsionam a organização
+ e ameaçam a estrutura.
+\end_layout
+
+\begin_layout Standard
+Realmente, dentro dela atingimos luminosa culminância no setor da cultura,
+ em tudo o que tange à proteção da vida física.
+\end_layout
+
+\begin_layout Standard
+Sabemos equilibrar a circulação do sangue para garantir a segurança do ciclo
+ cardíaco, mas ignoramos como libertar o coração do cárcere de sombras em
+ que jaz, muitas vezes, mergulhado na poça das lágrimas, quando não seja
+ algemado aos monstros da delinqüência.
+\end_layout
+
+\begin_layout Standard
+Identificamos a neurite óptica com eliminação progressiva dos campos visuais
+ e medicamo-la com a vantagem possível, na preservação dos olhos; entretanto,
+ desconhecemos como arrancar a visão às trevas do Espírito.
+\end_layout
+
+\begin_layout Standard
+Ofertamos braços e pernas artificiais aos mutilados; contudo, somos francamente
+ incapazes de remediar as lesões do sentimento.
+\end_layout
+
+\begin_layout Standard
+Interferimos com vasta margem de êxito nos processos patológicos das células
+ nervosas, auscultando as deficiências de vitaminas e enzimas, que ocasionam
+ a diminuição da taxa metabólica do cérebro; todavia, estamos inabilitados
+ a qualquer anulação das síndromes espirituais de aflição e desespero que
+ agravam a psicastenia e a loucura.
+\end_layout
+
+\begin_layout Standard
+Achamo-nos convictos de que a hidrocefalia congênita provém da acumulação
+ indébita do líquido céfalo-raquiano, impondo dilatação no espaço por ele
+ mesmo ocupado na província intracraniana; no entanto, não percebemos a
+ causa fundamental que a provoca.
+\end_layout
+
+\begin_layout Standard
+Ainda assim, não voltamos para confabular com aqueles que se sintam acomodados
+ ao desequilíbrio.
+\end_layout
+
+\begin_layout Standard
+Retornamos à convivência dos que contemplam o horizonte entre a inquietação
+ e a fadiga perguntando, em pranto, sobre o fim da viagem.
+\end_layout
+
+\begin_layout Standard
+De espírito voltado para eles, os torturados do coração e da inteligência,
+ aspiramos a escrever um livro simples sobre a evolução da alma nos dois
+ planos, interligados no berço e no túmulo, nos quais se nos entretece a
+ senda para Deus...
+ Notas em que o despretensioso médico desencarnado que somos – tomando para
+ alicerce de suas observações o material básico já conquistado pela própria
+ ciência terrestre, material por vezes colhido em obras de respeitáveis
+ estudiosos –, pudesse algo dizer do corpo espiritual, em cujas células
+ sutis a nossa própria vontade situa as causas de nosso destino sobre a
+ Terra.
+\end_layout
+
+\begin_layout Standard
+Páginas em que conseguíssemos aliar o conceito rígido da ciência, compreensivelm
+ente armada contra todas as afirmações que não possa esposar pela experimentação
+ fria, e a mensagem consoladora do Evangelho de Jesus-Cristo de que o Espiritism
+o contemporâneo se faz o mais alto representante na atualidade do mundo...
+ Um pequeno conjunto de definições sintéticas sobre nossa própria alma imortal,
+ à face do Universo...
+\end_layout
+
+\begin_layout Standard
+Todavia, para tal empreendimento, carecíamos de instrumentação mais ampla,
+ motivo pelo qual nos utilizamos de dois médiuns diferentes2, em lugares
+ distintos, dois corações amigos que se prontificaram a receber-nos os textos
+ humildes, dos quais se compõe a nossa apagada oferta.
+\end_layout
+
+\begin_layout Standard
+Foi assim, meu amigo, que este livro nasceu por missiva de irmão aos irmãos
+ que lutam e choram.
+\end_layout
+
+\begin_layout Standard
+Se não sentes o frio da noite sobre o revolto mar das provações humanas,
+ entorpecido na ilusão que te faz escarnecer da própria verdade, nossa lembrança
+ em tuas mãos traz errado endereço.
+\end_layout
+
+\begin_layout Standard
+Mas se guardas contigo o estigma do sofrimento, indagando pela solução dos
+ velhos problemas do ser e da dor, se percebes a nuvem que prenuncia a tormenta
+ e o vórtice traiçoeiro das ondas em que navegas, vem conosco!...
+ Estudemos a rota de nossa multimilenária romagem no tempo para sentirmos
+ o calor da flama de nosso próprio espírito a palpitar imorredouro na Eternidade
+ e, acendendo o lume da esperança, perceberemos, juntos, em exaltação de
+ alegria, que Deus, o Pai de Infinita Bondade, nos traçou a divina destinação
+ para além das estrelas
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+A convite do Espírito André Luiz, os médiuns Francisco Cândido Xavier e
+ Waldo Vieira receberam os textos deste livro nas noites de domingos e quartas-f
+eiras, respectivamente nas cidades de Pedro Leopoldo e Uberaba, Estado de
+ Minas Gerais - Brasil.
+ As páginas psicografadas por um e outro podem ser identificadas pela data
+ característica de cada texto.
+ (Nota dos médiuns)
+\end_layout
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+ANDRÉ LUIZ, Uberaba, 23/7/58.
+\end_layout
+
+\begin_layout Chapter
+Primeira Parte
+\end_layout
+
+\begin_layout Section
+1 - Fluído cósmico
+\end_layout
+
+\begin_layout Subsection
+Plasma divino
+\end_layout
+
+\begin_layout Standard
+O fluído cósmico é o plasma divino, hausto do Criador ou força nervosa do
+ Todo-Sábio.
+\end_layout
+
+\begin_layout Standard
+Nesse elemento primordial, vibram e vivem constelações e sóis, mundos e
+ seres, como peixes no oceano.
+\end_layout
+
+\begin_layout Subsection
+Co-criação em plano maior
+\end_layout
+
+\begin_layout Standard
+Nessa substância original, ao influxo do próprio Senhor Supremo, operam
+ as Inteligências Divinas a Ele agregadas, em processo de comunhão indestrutível
+, os grandes Devas da teologia hindu ou os Arcanjos da interpretação de
+ variados templos religiosos, extraindo desse hálito espiritual os celeiros
+ da energia com que constroem os sistemas da Imensidade, em serviço de Co-criaçã
+o em plano maior, de conformidade com os desígnios do Todo-Misericordioso,
+ que faz deles agentes orientadores da Criação Excelsa.
+\end_layout
+
+\begin_layout Standard
+Essas Inteligências Gloriosas tomam o plasma divino e convertem-no em habitações
+ cósmicas, de múltiplas expressões, radiantes ou obscuras, gaseificadas
+ ou sólidas, obedecendo a leis predeterminadas, quais moradias que perduram
+ por milênios e milênios, mas que se desgastam e se transformam, por fim,
+ de vez que o Espírito Criado pode formar ou co-criar, mas só Deus é o Criador
+ de Toda a Eternidade.
+\end_layout
+
+\begin_layout Subsection
+Impérios estelares
+\end_layout
+
+\begin_layout Standard
+Devido à atuação desses Arquitetos Maiores, surgem nas galáxias as organizações
+ estelares como vastos continentes do Universo em evolução e as nebulosas
+ intragalácticas como imensos domínios do Universo, encerrando a evolução
+ em estado potencial, todas gravitando ao redor de pontos atrativos, com
+ admirável uniformidade coordenadora.
+\end_layout
+
+\begin_layout Standard
+É aí, no seio dessas formações assombrosas, que se estruturam, inter-relacionado
+s, a matéria, o espaço e o tempo, a se renovarem constantes, oferecendo
+ campos gigantescos ao progresso do Espírito.
+\end_layout
+
+\begin_layout Standard
+Cada galáxia quanto cada constelação guardam no cerne a força centrífuga
+ própria, controlando a força gravítica, com determinado teor energético,
+ apropriado a certos fins.
+\end_layout
+
+\begin_layout Standard
+A Engenharia Celeste equilibra rotação e massa, harmonizando energia e movimento
+, e mantêm-se, desse modo, na vastidão sideral, magnificentes florestas
+ de estrelas, cada qual transportando consigo os planetas constituídos e
+ em formação, que se lhes vinculam magneticamente ao fulcro central, como
+ os elétrons se conjugam ao núcleo atômico, em trajetos perfeitamente ordenados
+ na órbita que se lhes assinala de início.
+\end_layout
+
+\begin_layout Subsection
+Nossa Galáxia
+\end_layout
+
+\begin_layout Standard
+Para idearmos, de algum modo, a grandeza inconcebível da Criação, comparemos
+ a nossa galáxia a grande cidade, perdida entre incontáveis grandes cidades
+ de um país cuja extensão não conseguimos prever.
+\end_layout
+
+\begin_layout Standard
+Tomando o Sol e os mundos nossos vizinhos como apartamentos de nosso edifício,
+ reconheceremos que em derredor repontam outros edifícios em todas as direções.
+\end_layout
+
+\begin_layout Standard
+Assestando instrumentos de longo alcance da nossa sala de estudo, perceberemos
+ que nossa casa não é a mais humilde, mas que inúmeras outras lhe superam
+ as expressões de magnitude e beleza.
+\end_layout
+
+\begin_layout Standard
+Aprendemos que, além de nossa edificação, salientam-se palácios e arranha-céus
+ como Betelgeuze, no distrito de Órion, Canópus, na região do Navio, Arctúrus,
+ no conjunto do Boieiro, Antares, no centro do Escorpião, e outras muitas
+ residências senhoriais, imponentes e belas, exibindo uma glória perante
+ a qual todos os nossos valores se apagariam.
+\end_layout
+
+\begin_layout Standard
+Por processos ópticos, verificamos que a nossa cidade apresenta uma forma
+ espiralada e que a onda de rádio, avançando com a velocidade da luz, gasta
+ mil séculos terrenos para percorrer-lhe o diâmetro.
+ Nela surpreenderemos milhões de lares, nas mais diversas dimensões e feitios,
+ instituídos de há muito, recém-organizados, envelhecidos ou em vias de
+ instalação, nos quais a vida e a experiência enxameiam vitoriosas.
+\end_layout
+
+\begin_layout Subsection
+Forças atômicas
+\end_layout
+
+\begin_layout Standard
+Toda essa riqueza de plasmagem, nas linhas da Criação, ergue-se à base de
+ corpúsculos sob irradiações da mente, corpúsculos e irradiações que, no
+ estado atual dos nossos conhecimentos, embora estejamos fora do plano físico,
+ não podemos definir em sua multiplicidade e configuração, porquanto a morte
+ apenas dilata as nossas concepções e nos aclara a introspecção, iluminando-nos
+ o senso moral, sem resolver, de maneira absoluta, os problemas que o Universo
+ nos propõe a cada passo, com os seus espetáculos de grandeza.
+\end_layout
+
+\begin_layout Standard
+Sob a orientação das Inteligências Superiores, congregam-se os átomos em
+ colméias imensas e, sob a pressão, espiritualmente dirigida, de ondas eletromag
+néticas, são controladamente reduzidas as áreas espaciais intra-atômicas,
+ sem perda de movimento, para que se transformem na massa nuclear adensada,
+ de que se esculpem os planetas, em cujo seio as mônadas celestes encontra-
+ rão adequado berço ao desenvolvimento.
+\end_layout
+
+\begin_layout Standard
+Semelhantes mundos servem à finalidade a que se destinam, por longas eras
+ consagradas à evolução do Espírito, até que, pela sobrepressão sistemática,
+ sofram o colapso atômico pelo qual se transmutam em astros cadaverizados.
+ Essas esferas mortas, contudo, volvem a novas diretrizes dos Agentes Divinos,
+ que dispõem sobre a desintegração dos materiais de superfície, dando ensejo
+ a que os elementos comprimidos se libertem através de explosão ordenada,
+ surgindo novo acervo corpuscular para a reconstrução das moradias celestes,
+ nas quais a obra de Deus se estende e perpetua, em sua glória criativa.
+\end_layout
+
+\begin_layout Subsection
+Luz e calor
+\end_layout
+
+\begin_layout Standard
+Os mundos ou campos de desenvolvimento da alma, com as suas diversas faixas
+ de matéria em variada expressão vibratória, ao influxo ainda dos Tutores
+ Espirituais, são acalentados por irradiações luminosas e caloríficas, sem
+ nos referirmos às forças de outra espécie que são arrojadas do Espaço Cósmico
+ sobre a Terra e o homem, garantindo-lhes a estabilidade e a existência.
+\end_layout
+
+\begin_layout Standard
+Temos, assim, a luz e o calor, que teoricamente classificamos entre as irradiaçõ
+es nascidas dos átomos supridos de energia.
+ São estes que, excitados na íntima estrutura, despedem as ondas eletromagnética
+s.
+\end_layout
+
+\begin_layout Standard
+Todavia, não obstante tatearmos com relativa segurança as realidades da
+ matéria, definindo a natureza corpuscular do calor e da luz, e embora saibamos
+ que outras oscilações eletromagnéticas se associam, insuspeitadas por nós,
+ na vastidão universal, aquém do infravermelho e além do ultravioleta, completam
+ente fora da zona de nossas percepções, confessamos com humildade que não
+ sabemos ainda, principalmente no que se refere à elaboração da luz, qual
+ seja a força que provoca a agitação inteligente dos átomos, compelindo-os
+ a produzir irradiações capazes de lançar ondas no Universo com a velocidade
+ de 300.000 quilômetros por segundo, preferindo reconhecer, em toda a parte,
+ com a obrigação de estudarmos e progredirmos sempre, o hálito divino do
+ Criador.
+\end_layout
+
+\begin_layout Subsection
+Co-criação em plano menor
+\end_layout
+
+\begin_layout Standard
+Em análogo alicerce, as Inteligências humanas que ombreiam conosco utilizam
+ o mesmo fluído cósmico, em permanente circulação no Universo, para a Co-criação
+ em plano menor, assimilando os corpúsculos da matéria com a energia espiritual
+ que lhes é própria, formando assim o veículo fisiopsicossomático em que
+ se exprimem ou cunhando as civilizações que abrangem no mundo a humanidade
+ Encarnada e a Humanidade Desencarnada.
+ Dentro das mesmas bases, plasmam também os lugares entenebrecidos pela
+ purgação infernal, gerados pelas mentes desequilibradas ou criminosas nos
+ círculos inferiores e abismais, e que valem por aglutinações de duração
+ breve, no microcosmo em que estagiam, sob o mesmo princípio de comando
+ mental com que as Inteligências Maiores modelam as edificações macrocósmicas,
+ que desafiam a passagem dos milênios.
+\end_layout
+
+\begin_layout Standard
+Cabe-nos assinalar, desse modo, que, na essência, toda a matéria é energia
+ tornada visível e que toda a energia, originariamente, é força divina de
+ que nos apropriamos para interpor os nossos propósitos aos propósitos da
+ Criação, cujas leis nos conservam e prestigiam o bem praticado, constrangendo-n
+os a transformar o mal de nossa autoria no bem que devemos realizar, porque
+ o Bem de Todos é o seu Eterno Princípio.
+\end_layout
+
+\begin_layout Standard
+Compete-nos, pois, anotar que o fluído cósmico ou plasma divino é a força
+ em que todos vivemos, nos ângulos variados da Natureza, motivo pelo qual
+ já se afirmou, e com toda a razão, que “em Deus nos movemos e existimos”
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+Paulo de Tarso, em Atos, capítulo 17º, versículo 28.
+ (Nota do Autor espiritual)
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Corpo espiritual
+\end_layout
+
+\begin_layout Subsection
+Retrato do corpo mental
+\end_layout
+
+\begin_layout Standard
+Para definirmos, de alguma sorte, o corpo espiritual, é preciso considerar,
+ antes de tudo, que ele não é reflexo do corpo físico, porque, na realidade,
+ é o corpo físico que o reflete, tanto quanto ele próprio, o corpo espiritual,
+ retrata em si o corpo mental
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+O corpo mental, assinalado experimentalmente por diversos estudiosos, é
+ o envoltório sutil da mente e que, por agora, não podemos definir com mais
+ amplitude de conceituação, além daquela em que tem sido apresentado pelos
+ pesquisadores encarnados, e isto por falta de terminologia adequada no
+ dicionário terrestre.
+ (Nota do Autor espiritual)
+\end_layout
+
+\end_inset
+
+ que lhe preside a formação.
+\end_layout
+
+\begin_layout Standard
+Do ponto de vista da constituição e função em que se caracteriza na esfera
+ imediata ao trabalho do homem, após a morte, é o corpo espiritual o veículo
+ físico por excelência, com sua estrutura eletromagnética, algo modificado
+ no que tange aos fenômenos genésicos e nutritivos, de acordo, porém, com
+ as aquisições da mente que o maneja.
+\end_layout
+
+\begin_layout Standard
+Todas as alterações que apresenta, depois do estágio berço-túmulo, verificam-se
+ na base da conduta espiritual da criatura quese despede do arcabouço terrestre
+ para continuar a jornada evolutiva nos domínios da experiência.
+\end_layout
+
+\begin_layout Standard
+Claro está, portanto, que é ele santuário vivo em que a consciência imortal
+ prossegue em manifestação incessante, além do sepulcro, formação sutil,
+ urdida em recursos dinâmicos, extremamente porosa e plástica, em cuja tessitura
+ as células, noutra faixa vibratória, à face do sistema de permuta visceralmente
+ renovado, se distribuem mais ou menos à feição das partículas colóides,
+ com a respectiva carga elétrica, comportando-se no espaço segundo a sua
+ condição específica e apresentando estados morfológicos conforme o campo
+ mental a que se ajusta.
+\end_layout
+
+\begin_layout Subsection
+Centros vitais
+\end_layout
+
+\begin_layout Standard
+Estudado no plano em que nos encontramos, na posição de criaturas desencarnadas,
+ o corpo espiritual ou psicossoma é, assim, o veículo físico, relativamente
+ definido pela ciência humana, com os centros vitais que essa mesma ciência,
+ por enquanto, não pode perquirir e reconhecer.
+\end_layout
+
+\begin_layout Standard
+Nele possuímos todo o equipamento de recursos automáticos que governam os
+ bilhões de entidades microscópicas a serviço da Inteligência, nos círculos
+ de ação em que nos demoramos, recursos esses adquiridos vagarosamente pelo
+ ser, em milênios e milênios de esforço e recapitulação, nos múltiplos setores
+ da evolução anímica.
+\end_layout
+
+\begin_layout Standard
+É assim que, regendo a atividade funcional dos órgãos relacionados pela
+ fisiologia terrena, nele identificamos o centro coronário, instalado na
+ região central do cérebro, sede da mente, centro que assimila os estímulos
+ do Plano Superior e orienta a forma, o movimento, a estabilidade, o metabolismo
+ orgânico e a vida consciencial da alma encarnada ou desencarnada, nas cintas
+ de aprendizado que lhe corresponde no abrigo planetário.
+ O centro coronário supervisiona, ainda, os outros centros vitais que lhe
+ obedecem ao impulso, procedente do Espírito, assim como as peças secundinas
+ de uma usina respondem ao comando da peça-motor de que se serve o tirocínio
+ do homem para concatená-las e dirigi-las.
+\end_layout
+
+\begin_layout Standard
+Desses centros secundários, entrelaçados no psicossoma e, conseqüentemente,
+ no corpo físico, por redes plexiformes, destacamos o centro cerebral contíguo
+ ao coronário, com influência decisiva sobre os demais, governando o córtice
+ encefálico na sustentação dos sentidos, marcando a atividade das glândulas
+ endocrínicas e administrando o sistema nervoso, em toda a sua organização,
+ coordenação, atividade e mecanismo, desde os neurônios sensitivos até as
+ células efetoras; o centro laríngeo, controlando notadamente a respiração
+ e a fonação; o centro cardíaco, dirigindo a emotividade e a circulação
+ das forças de base; o centro esplênico, determinando todas as atividades
+ em que se exprime o sistema hemático, dentro das variações de meio e volume
+ sangüíneo; o centro gástrico, responsabilizando-se pela digestão e absorção
+ dos alimentos densos ou menos densos que, de qualquer modo, representam
+ concentrados fluídicos penetrando-nos a organização, e o centro genésico,
+ guiando a modelagem de novas formas entre os homens ou o estabelecimento
+ de estímulos criadores, com vistas ao trabalho, à associação e à realização
+ entre as almas.
+\end_layout
+
+\begin_layout Subsection
+Centro coronário
+\end_layout
+
+\begin_layout Standard
+Temos particularmente no centro coronário o ponto de interação entre as
+ forças determinantes do espírito e as forças fisiopsicossomáticas organizadas.
+\end_layout
+
+\begin_layout Standard
+Dele parte, desse modo, a corrente de energia vitalizante formada de estímulos
+ espirituais com ação difusível sobre a matéria mental que o envolve, transmitin
+do aos demais centros da alma os reflexos vivos de nossos sentimentos, idéias
+ e ações, tanto quanto esses mesmos centros, interdependentes entre si,
+ imprimem semelhantes reflexos nos órgãos e demais implementos de nossa
+ constituição particular, plasmando em nós próprios os efeitos agradáveis
+ ou desagradáveis de nossa influência e conduta.
+\end_layout
+
+\begin_layout Standard
+A mente elabora as criações que lhe fluem da vontade, apropriando-se dos
+ elementos que a circundam, e o centro coronário incumbe-se automaticamente
+ de fixar a natureza da responsabilidade que lhes diga respeito, marcando
+ no próprio ser as conseqüências felizes ou infelizes de sua movimentação
+ consciencial no campo do destino.
+\end_layout
+
+\begin_layout Subsection
+Estrutura mental das células
+\end_layout
+
+\begin_layout Standard
+É importante considerar, todavia, que nós, os desencarnados, na esfera que
+ nos é própria, estudamos, presentemente, a estrutura mental das células,
+ de modo a iniciarmo-nos em aprendizado superior, com mais amplitude de
+ conhecimento, acerca dos fluídos que nos integram o clima de manifestação,
+ todos eles de origem mental e todos entretecidos na essência da matéria
+ primária, ou Hausto Corpuscular de Deus, de que se compõe a base do Universo
+ Infinito.
+\end_layout
+
+\begin_layout Subsection
+Centros vitais e células
+\end_layout
+
+\begin_layout Standard
+Os centros vitais são fulcros energéticos que, sob a direção automática
+ da alma, imprimem às células a especialização extrema, pela qual o homem
+ possui no corpo denso, e detemos todos no corpo espiritual em recursos
+ equivalentes, as células que produzem fosfato e carbonato de cálcio para
+ a construção dos ossos, as que se distendem para a recobertura do intestino,
+ as que desempenham complexas funções químicas no fígado, as que se transformam
+ em filtros do sangue na intimidade dos rins e outras tantas que se ocupam
+ do fabrico de substâncias indispensáveis à conservação e defesa da vida
+ nas glândulas, nos tecidos e nos órgãos que nos constituem o cosmo vivo
+ de manifestação.
+\end_layout
+
+\begin_layout Standard
+Essas células que obedecem às ordens do Espírito, diferenciando-se e adaptando-s
+e às condições por ele criadas, procedem do elemento primitivo, comum, de
+ que todos provimos em laboriosa marcha no decurso dos milênios, desde o
+ seio tépido do oceano, quando as formações protoplásmicas nos lastrearam
+ as manifestações primeiras.
+\end_layout
+
+\begin_layout Standard
+Tanto quanto a célula individual, a personalizar-se na ameba, ser unicelular
+ que reclama ambiente próprio e nutrição adequada para crescer e reproduzir-se,
+ garantindo a sobrevivência da espécie no oceano em que respira, os bilhões
+ de células que nos servem ao veículo de expressão, agora domesticadas,
+ na sua quase totalidade em funções exclusivas, necessitam de substâncias
+ especiais, água, oxigênio e canais de exoneração excretória para se multiplicar
+em no trabalho específico que nosso espírito lhes traça, encontrando, porém,
+ esse clima, que lhes é indispensável, na estrutura aquosa de nossa constituição
+ fisiopsicossomática, a expressar-se nos líquidos extracelulares, formados
+ pelo líquido intersticial e pelo plasma sangüíneo.
+\end_layout
+
+\begin_layout Subsection
+Exteriorização dos centros vitais
+\end_layout
+
+\begin_layout Standard
+Observando o corpo espiritual ou psicossoma, desse modo em nossa rápida
+ síntese, como veículo eletromagnético, qual o próprio corpo físico vulgar,
+ reconheceremos facilmente que, como acontece na exteriorização da sensibilidade
+ dos encarnados, operada pelos magnetizadores comuns, os centros vitais
+ a que nos referimos são também exteriorizáveis, quando a criatura se encontre
+ no campo da encarnação, fenômeno esse a que atendem habitualmente os médicos
+ e enfermeiros desencarnados, durante o sono vulgar, no auxílio a doentes
+ físicos de todas as latitudes da Terra, plasmando renovações e transformações
+ no comportamento celular, mediante intervenções no corpo espiritual, segundo
+ a lei do merecimento, recursos esses que se popularizarão na medicina terrestre
+ do grande futuro.
+\end_layout
+
+\begin_layout Subsection
+Corpo espiritual depois da morte 
+\end_layout
+
+\begin_layout Standard
+Em suma, o psicossoma é ainda corpo de duração variável, segundo o equilíbrio
+ emotivo e o avanço cultural daqueles que o governam, além do carro fisiológico,
+ apresentando algumas transformações fundamentais, depois da morte carnal,
+ principalmente no centro gástrico, pela diferenciação dos alimentos de
+ que se provê, e no centro genésico, quando há sublimação do amor, na comunhão
+ das almas que se reúnem no matrimônio divino das próprias forças, gerando
+ novas fórmulas de aperfeiçoamento e progresso para o reino do Espírito.
+\end_layout
+
+\begin_layout Standard
+Esse corpo que evolve e se aprimora nas experiências de ação e reação, no
+ plano terrestre e nas regiões espirituais que lhe são fronteiriças, é suscetíve
+l de sofrer alterações múltiplas, com alicerces na adinamia proveniente
+ da nossa queda mental no remorso, ou na hiperdinamia imposta pelos delírios
+ da imaginação, a se responsabilizarem por disfunções inúmeras da alma,
+ nascidas do estado de hipo e hipertensão no movimento circulatório das
+ forças que lhe mantém o organismo sutil, e pode também desgastar-se, na
+ esfera imediata à esfera física, para nela se refazer, através do renascimento,
+ segundo o molde mental preexistente, ou ainda restringir-se a fim de se
+ reconstituir de novo, no vaso uterino, para a recapitulação dos ensinamentos
+ e experiências de que se mostre necessitado, de acordo com as falhas da
+ consciência perante a Lei.
+\end_layout
+
+\begin_layout Standard
+Outros aspectos do psicossoma examinaremos quando as circunstâncias nos
+ induzam a apreciar-lhe o comportamento nas regiões espirituais vizinhas
+ da Terra, dentro das sociedades afins, em que as almas se reúnem conforme
+ os ideais e as tarefas nobres que abraçam, ou segundo as culpas dilacerantes
+ ou tendências inferiores em que se sintonizam, geralmente preparando novos
+ eventos, alusivos às necessidades e problemas que lhes são peculiares nos
+ domínios da reencarnação imprescindível.
+\end_layout
+
+\begin_layout Standard
+\align right
+
+\series bold
+\emph on
+Pedro Leopoldo, 19/1/58
+\end_layout
+
+\begin_layout Section
+Evolução e corpo espiritual
+\end_layout
+
+\begin_layout Subsection
+Primórdios da vida
+\end_layout
+
+\begin_layout Standard
+Procurando fixar idéias seguras acerca do corpo espiritual, será preciso
+ remontarmos, de algum modo, aos primórdios da vida na Terra, quando mal
+ cessavam as convulsões telúricas, pelas quais os Ministros Angélicos da
+ Sabedoria Divina, com a supervisão do Cristo de Deus, lançaram os fundamentos
+ da vida no corpo ciclópico do Planeta.
+\end_layout
+
+\begin_layout Standard
+A matéria elementar, de que o eletrão é um dos corpúsculos base
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Na Esfera Espiritual, em que estagiamos, o eletrão é também partícula atômica
+ dissociável.
+ (Nota do Autor espiritual)
+\end_layout
+
+\end_inset
+
+, na faixa de experiência evolutiva sob nossa análise, acumulada sobre si
+ mesma, ao sopro criador da Eterna Inteligência, dera nascimento à província
+ terrestre, no Estado Solar a que pertencemos, cujos fenômenos de formação
+ original não conseguimos por agora abordar em sua mais íntima estrutura.
+\end_layout
+
+\begin_layout Standard
+A imensa fornalha atômica estava habilitada a receber as sementes da vida
+ e, sob o impulso dos Gênios Construtores, que operavam no orbe nascituro,
+ vemos o seio da Terra recoberto de mares mornos, invadido por gigantesca
+ massa viscosa a espraiar-se no colo da paisagem primitiva.
+\end_layout
+
+\begin_layout Standard
+Dessa geléia cósmica verte o princípio inteligente, em suas primeiras manifestaç
+ões...
+\end_layout
+
+\begin_layout Standard
+Trabalhadas, no transcurso de milênios, pelos operários espirituais que
+ lhes magnetizam os valores, permutando-os entre si, sob a ação do calor
+ interno e do frio exterior, as mônadas celestes exprimem-se no mundo através
+ da rede filamentosa do protoplasma de que se lhes derivaria a existência
+ organizada no Globo constituído.
+\end_layout
+
+\begin_layout Standard
+Séculos de atividade silenciosa perpassam, sucessivos...
+\end_layout
+
+\begin_layout Subsection
+Nascimento do reino vegetal
+\end_layout
+
+\begin_layout Standard
+Aparecem os vírus e, com eles, surge o campo primacial da existência, formado
+ por nucleoproteínas e globulinas, oferecendo clima adequado aos princípios
+ inteligentes ou mônadas fundamentais, que se destacam da substância viva,
+ por centros microscópicos de força positiva, estimulando a divisão cariocinétic
+a.
+\end_layout
+
+\begin_layout Standard
+Evidenciam-se, desde então, as bactérias rudimentares, cujas espécies se
+ perderam nos alicerces profundos da evolução, lavrando os minerais na construçã
+o do solo, dividindo-se por raças e grupos numerosos, plasmando, pela reprodução
+ assexuada, as células primevas, que se responsabilizariam pelas eclosões
+ do reino vegetal em seu início.
+\end_layout
+
+\begin_layout Standard
+Milênios e milênios chegam e passam...
+\end_layout
+
+\begin_layout Subsection
+Formação das algas
+\end_layout
+
+\begin_layout Standard
+Sustentado pelos recursos da vida que na bactéria e na célula se constituem
+ do líquido protoplásmico, o princípio inteligente nutre-se agora na clorofila,
+ que revela um átomo de magnésio em cada molécula, precedendo a constituição
+ do sangue de que se alimentará no reino animal.
+\end_layout
+
+\begin_layout Standard
+O tempo age sem pressa, em vagarosa movimentação no berço da Humanidade,
+ e aparecem as algas nadadoras, quase invisíveis, com as suas caudas flexuosas,
+ circulando no corpo das águas, vestidas em membranas celulósicas, e mantendo-se
+ à custa de resíduos minerais, dotadas de extrema motilidade e sensibilidade,
+ como formas monocelulares em que a mônada já evoluída se ergue a estágio
+ superior.
+\end_layout
+
+\begin_layout Standard
+Todavia, são plantas ainda e que até hoje persistem na Terra, como filtros
+ de evolução primária dos princípios inteligentes em constante expansão,
+ mas plantas superevolvidas nos domínios da sensação e do instinto embrionário,
+ guardando o magnésio da clorofila como atestado da espécie.
+\end_layout
+
+\begin_layout Standard
+Sucedendo-as, por ordem, emergem as algas verdes de feição pluricelular,
+ com novo núcleo a salientar-se, inaugurando a reprodução sexuada e estabelecend
+o vigorosos embates nos quais a morte comparece, na esfera de luta, provocando
+ metamorfoses contínuas, que perdurarão, no decurso das eras, em dinamismo
+ profundo, mantendo a edificação das formas do porvir.
+\end_layout
+
+\begin_layout Subsection
+Dos artrópodos aos dromatérios e anfitérios
+\end_layout
+
+\begin_layout Standard
+Mais tarde, assinalamos o ingresso da mônada, a que nos referimos, nos domínios
+ dos artrópodos, de exosqueleto quitinoso, cujo sangue diferenciado acusa
+ um átomo de cobre em sua estrutura molecular, para, em seguida, surpreendê-la,
+ guindada à condição de crisálida da consciência, no reino dos animais superiore
+s, em cujo sangue – condensação das forças que alimentam o veículo da inteligênc
+ia no império da alma – detém a hemoglobina por pigmento básico, demonstrando
+ o parentesco inalienável das individuações do Espírito, nas mutações da
+ forma que atende ao progresso incessante da Criação Divina.
+\end_layout
+
+\begin_layout Standard
+Das cristalizações atômicas e dos minerais, dos vírus e do protoplasma,
+ das bactérias e das amebas, das algas e dos vegetais do período pré-câmbrico
+ aos fetos e às licopodiáceas, aos trilobites e cistídeos aos cefalópodes,
+ foraminíferos e radiolários dos terrenos silurianos, o princípio espiritual
+ atingiu espongiários e celenterados da era paleozóica, esboçando a estrutura
+ esquelética.
+\end_layout
+
+\begin_layout Standard
+Avançando pelos equinodermos e crustáceos, entre os quais ensaiou, durante
+ milênios, o sistema vascular e o sistema nervoso, caminhou na direção dos
+ ganóides e teleósteos, arquegossauros e labirintodontes para culminar nos
+ grandes lacertinos e nas aves estranhas, descendentes dos pterossáurios,
+ no jurássico superior, chegando à época supracretácea para entrar na classe
+ dos primeiros mamíferos, procedentes dos répteis teromorfos.
+\end_layout
+
+\begin_layout Standard
+Viajando sempre, adquire entre os dromatérios e anfitérios os rudimentos
+ das reações psicológicas superiores, incorporando as conquistas do instinto
+ e da inteligência.
+\end_layout
+
+\begin_layout Subsection
+Faixas inaugurais da razão
+\end_layout
+
+\begin_layout Standard
+Estagiando nos marsupiais e cretáceos do eoceno médio, nos rinocerotídeos,
+ cervídeos, antilopídeos, eqüídeos, canídeos, proboscídeos e antropóides
+ inferiores do mioceno e exteriorizando-se nos mamíferos mais nobres do
+ plioceno, incorpora aquisições de importância entre os megatérios e mamutes,
+ precursores da fauna atual da Terra, e, alcançando os pitecantropóides
+ da era quaternária, que antecederam as embrionárias civilizações paleolíticas,
+ a mônada vertida do Plano Espiritual sobre o Plano Físico
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+As expressões “Plano Físico” e “Plano Extrafísico”, largamente usadas nestas
+ páginas, foram utilizadas por nós, à falta de termos mais precisos que
+ designem as esferas de evolução para os Espíritos encarnados e desencarnados,
+ pertencentes ao “habitat” planetário.
+ (Nota do Autor espiritual)
+\end_layout
+
+\end_inset
+
+ atravessou os mais rudes crivos da adaptação e seleção, assimilando os
+ valores múltiplos da organização, da reprodução, da memória, do instinto,
+ da sensibilidade, da percepção e da preservação própria, penetrando, assim,
+ pelas vias da inteligência mais completa e laboriosamente adquirida, nas
+ faixas inaugurais da razão.
+\end_layout
+
+\begin_layout Subsection
+Elos desconhecidos da evolução
+\end_layout
+
+\begin_layout Standard
+Compreendendo-se, porém, que o princípio divino aportou na Terra, emanando
+ da Esfera Espiritual, trazendo em seu mecanismo o arquétipo a que se destina,
+ qual a bolota de carvalho encerrando em si a árvore veneranda que será
+ de futuro, não podemos circunscrever-lhe a experiência ao plano físico
+ simplesmente considerado, porquanto, através do nascimento e morte da forma,
+ sofre constantes modificações nos dois planos em que se manifesta, razão
+ pela qual variados elos da evolução fogem à pesquisa dos naturalistas,
+ por representarem estágios da consciência fragmentária fora do campo carnal
+ propriamente dito, nas regiões extrafísicas, em que essa mesma consciência
+ incompleta prossegue elaborando o seu veículo sutil, então classificado
+ como protoforma humana, correspondente ao grau evolutivo em que se encontra.
+\end_layout
+
+\begin_layout Subsection
+Evolução no tempo
+\end_layout
+
+\begin_layout Standard
+É assim que dos organismos monocelulares aos organismos complexos, em que
+ a inteligência disciplina as células, colocando-as a seu serviço, o ser
+ viaja no rumo da elevada destinação que lhe foi traçada do Plano Superior,
+ tecendo com os fios da experiência a túnica da própria exteriorização,
+ segundo o molde mental que traz consigo, dentro das leis de ação, reação
+ e renovação em que mecaniza as próprias aquisições, desde o estímulo nervoso
+ à defensiva imunológica, construindo o centro coronário, no próprio cérebro,
+ através da reflexão automática de sensações e impressões em milhões e milhões
+ de anos, pelo qual, com o auxílio das Potências Sublimes que lhe orientam
+ a marcha, configura os demais centros energéticos do mundo íntimo, fixando-os
+ na tessitura da própria alma.
+\end_layout
+
+\begin_layout Standard
+Contudo, para alcançar a idade da razão, com o título de homem, dotado de
+ raciocínio e discernimento, o ser, automatizado em seus impulsos, na romagem
+ para o reino angélico, despendeu para chegar aos primórdios da época quaternári
+a, em que a civilização elementar do sílex denuncia algum primor de técnica,
+ nada menos de um bilhão e meio de anos.
+ Isso é perfeitamente verificável na desintegração natural de certos elementos
+ radioativos na massa geológica do Globo.
+ E entendendo-se que a civilização aludida floresceu há mais ou menos duzentos
+ mil anos, preparando o homem, com a bênção do Cristo, para a responsabilidade,
+ somos induzidos a reconhecer o caráter recente dos conhecimentos psicológicos,
+ destinados a automatizar na constituição fisiopsicossomática do espírito
+ humano as aquisições morais que lhe habilitarão a consciência terrestre
+ a mais amplo degrau de ascensão à Consciência Cósmica
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+As presentes estimativas e apontamentos do Plano Espiritual, apesar das
+ compreensíveis divergências humanas, coincidem exatamente com observações
+ e ilações de vários estudiosos encarnados.
+ (Nota do Autor espiritual)
+\end_layout
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\align right
+
+\series bold
+\emph on
+Uberaba, 22/1/58
+\end_layout
+
+\begin_layout Section
+Automatismo e corpo espiritual
+\end_layout
+
+\begin_layout Subsection
+Automatismo fisiológico
+\end_layout
+
+\begin_layout Standard
+Compreensível salientar que o princípio inteligente, no decurso dos evos,
+ plasmou em seu próprio veículo de exteriorização as conquistas que lhe
+ alicerçariam o crescimento para maiores afirmações nos horizontes evolutivos.
+\end_layout
+
+\begin_layout Standard
+Dominando as células vivas, de natureza física e espiritual, como que empalmando
+-as a seu próprio serviço, de modo a senhorear possibilidades mais amplas
+ de expansão e progresso, sofre no plano terrestre e no plano extraterrestre
+ as profundas experiências que lhe facultarão, no bojo do tempo, o automatismo
+ fisiológico, pelo qual, sem qualquer obstáculo, executa todos os atos primários
+ de manutenção, preservação e renovação da própria vida.
+\end_layout
+
+\begin_layout Subsection
+Atividades reflexas do inconsciente
+\end_layout
+
+\begin_layout Standard
+Sabemos que, em nos propondo aprender a ler e escrever, antes de tudo nos
+ consagramos à empresa difícil de assimilação do alfabeto e da escrita,
+ consumindo energia cerebral e coordenando o movimento dos olhos, dos lábios
+ e das mãos, em múltiplas fases de atenção e trabalho, de maneira a superar
+ nossas próprias inibições, para, depois, conseguirmos ler e escrever, mecanicam
+ente, sem qualquer esforço, a não ser aquele que se refere à absorção, comunicaç
+ão ou materialização do pensamento lido ou escrito, porquanto a leitura
+ e a grafia ter-se-ão tornado automáticas na esfera de nossa atividade mental.
+\end_layout
+
+\begin_layout Standard
+Nessa base de incessante repetição dos atos indispensáveis ao seu próprio
+ desenvolvimento, vestindo-se de matéria densa no plano físico e desnudando-se
+ dela no fenômeno da morte, para revestir-se de matéria sutil no plano extrafísi
+co e renascer de novo na Crosta da Terra, em inumeráveis estações de aprendizado
+, é que o princípio espiritual incorporou todos os cabedais da inteligência
+ que lhe brilhariam no cérebro do futuro, pelas chamadas atividades reflexas
+ do inconsciente.
+\end_layout
+
+\begin_layout Subsection
+Teoria de Descartes
+\end_layout
+
+\begin_layout Standard
+Atento a isso e espantado diante do gigantesco patrimônio da mente humana
+ é que Descartes, no século 17, indagando de si mesmo sobre a complexidade
+ dos nervos, formulou a “teoria dos espíritos animais” que estariam encerrados
+ no cérebro, perpassando nas redes nervosas para atender aos movimentos
+ da respiração, dos humores e da defesa orgânica, sem participação consciente
+ da vontade, chegando o filósofo a asseverar que esses “espíritos se conjugavam
+ necessariamente refletidos”, aplicando semelhante regra notadamente aos
+ animais que ele classificava por máquinas desprovidas de pensamento.
+\end_layout
+
+\begin_layout Standard
+Descartes não logrou apreender toda a amplitude dos caminhos que se descerram
+ à evolução na esteira dos séculos, mas abordou a verdade do ato reflexo
+ que obedece ao influxo nervoso, no automatismo em que a alma evolui para
+ mais altos planos de consciência, através do nascimento, morte, experiência
+ e renascimento na vida física e extrafísica, em avanço inevitável para
+ a vida superior.
+\end_layout
+
+\begin_layout Subsection
+Automatismo e herança
+\end_layout
+
+\begin_layout Standard
+Assim como na coletividade humana o indivíduo trabalha para a comunidade
+ a que pertence, entregando-lhe o produto das próprias aquisições, e a sociedade
+ opera em favor do indivíduo que a compõe, protegendo-lhe a existência,
+ no impositivo do aperfeiçoamento constante, nos reinos menores o ser inferior
+ serve à espécie a que se ajusta, confiando-lhe, maquinalmente, o fruto
+ das próprias conquistas, e a espécie labora em benefício dele, amparando-o
+ com todos os valores por ela assimilados, a fim de que a ascensão da vida
+ não sofra qualquer solução de continuidade.
+\end_layout
+
+\begin_layout Standard
+Se, no círculo humano, a inteligência é seguida pela razão e a razão pela
+ responsabilidade, nas linhas da civilização, sob os signos da cultura,
+ observamos que, na retaguarda do transformismo, o reflexo precede o instinto,
+ tanto quanto o instinto precede a atividade refletida, que é base da inteligênc
+ia nos depósitos do conhecimento adquirido por recapitulação e transmissão
+ incessantes, nos milhares de milênios em que o princípio espiritual atravessa
+ lentamente os círculos elementares da Natureza, qual vaso vivo, de forma
+ em forma, até configurar-se no indivíduo humano, em trânsito para a maturação
+ sublimada no campo angélico.
+\end_layout
+
+\begin_layout Standard
+Desse modo, em qualquer estudo acerca do corpo espiritual, não podemos esquecer
+ a função preponderante do automatismo e da herança na formação da individualida
+de responsável, para compreendermos a inexeqüibilidade de qualquer separação
+ entre a Fisiologia e a Psicologia, porquanto ao longo da atração no mineral,
+ da sensação no vegetal e do instinto no animal, vemos a crisálida de consciênci
+a construindo as suas faculdades de organização, sensibilidade e inteligência,
+ transformando, gradativamente, toda a atividade nervosa em vida psíquica.
+\end_layout
+
+\begin_layout Subsection
+Evolução e princípios cosmocinéticos
+\end_layout
+
+\begin_layout Standard
+Os dias da Criação, assinaladas nos livros de Moisés, equivalem a épocas
+ imensas no tempo e no espaço, porque o corpo espiritual que modela o corpo
+ físico e o corpo físico que representa o corpo espiritual constituem a
+ obra de séculos numerosos, pacientemente elaborada em duas esferas diferentes
+ da vida, a se retomarem no berço e no túmulo com a orientação dos Instrutores
+ Divinos que supervisionam a evolução terrestre.
+\end_layout
+
+\begin_layout Standard
+Com semelhante enunciado não diligenciamos, de modo algum, explicar a gênese
+ do Espírito, porque isso, por enquanto, implicaria arrogante e pretensiosa
+ definição do próprio Deus.
+\end_layout
+
+\begin_layout Standard
+Propomo-nos simplesmente salientar que a lei da evolução prevalece para
+ todos os seres do Universo, tanto quanto os princípios cosmocinéticos,
+ que determinam o equilíbrio dos astros, são, na origem, os mesmos que regulam
+ a vida orgânica, na estrutura e movimento dos átomos.
+\end_layout
+
+\begin_layout Standard
+O veículo do Espírito, além do sepulcro, no plano extrafísico ou quando
+ reconstituído no berço, é a soma de experiências infinitamente repetidas,
+ avançando vagarosamente da obscuridade para a luz.
+ Nele, situamos a individualidade espiritual, que se vale das
+\emph on
+ vidas
+\emph default
+ 
+\emph on
+menores
+\emph default
+ para afirmar-se –, 
+\emph on
+das vidas menores
+\emph default
+ que lhe prestam serviço, dela recolhendo preciosa cooperação para crescerem
+ a seu turno, conforme os inelutáveis objetivos do progresso.
+\end_layout
+
+\begin_layout Subsection
+Gênese dos órgãos psicossomáticos
+\end_layout
+
+\begin_layout Standard
+Todos os órgãos do corpo espiritual e, conseqüentemente, do corpo físico
+ foram, portanto, construídos com lentidão, atendendo-se à necessidade do
+ campo mental em seu condicionamento e exteriorização no meio terrestre.
+\end_layout
+
+\begin_layout Standard
+É assim que o tato nasceu no princípio inteligente, na sua passagem pelas
+ células nucleares em seus impulsos amebóides; que a visão principiou pela
+ sensibilidade do plasma nos flagelados monocelulares expostos ao clarão
+ solar; que o olfato começou nos animais aquáticos de expressão mais simples,
+ por excitações do ambiente em que evolviam; que o gosto surgiu nas plantas,
+ muitas delas armadas de pêlos viscosos destilando sucos digestivos, e que
+ as primeiras sensações do sexo apareceram com algas marinhas providas não
+ só de células masculinas e femininas que nadam, atraídas uma para as outras,
+ mas também de um esboço de epiderme sensível, que podemos definir como
+ região secundária de simpatias genésicas.
+\end_layout
+
+\begin_layout Subsection
+Trabalho da inteligência
+\end_layout
+
+\begin_layout Standard
+Examinando, pois, o fenômeno da reflexão sistemática, gerando o automatismo
+ que assinala a inteligência de todas as ações espontâneas do corpo espiritual,
+ reconhecemos sem dificuldade que a marcha do princípio inteligente para
+ o reino humano e que a viagem da consciência humana para o reino angélico
+ simbolizam a expansão multimilenar da criatura de Deus que, por força da
+ Lei Divina, deve merecer, com o trabalho de si mesma, a auréola da imortalidade
+ em pleno Céu.
+\end_layout
+
+\begin_layout Standard
+\align right
+
+\series bold
+\emph on
+Pedro Leopoldo, 26/1/58
+\end_layout
+
+\begin_layout Section
+Células e corpo espiritual
+\end_layout
+
+\begin_layout Subsection
+Princípios inteligentes rudimentares
+\end_layout
+
+\begin_layout Standard
+Com o transcurso dos evos, surpreendemos as células como princípios inteligentes
+ de feição rudimentar, a serviço do princípio inteligente em estágio mais
+ nobre nos animais superiores e nas criaturas humanas, renovando-se continuament
+e, no corpo físico e no corpo espiritual, em modulações vibratórias diversas,
+ conforme a situação da inteligência que as senhoreia, depois do berço ou
+ depois do túmulo.
+\end_layout
+
+\begin_layout Subsection
+Formas das células
+\end_layout
+
+\begin_layout Standard
+Animálculos infinitesimais, que se revelam domesticados e ordeiros na colméia
+ orgânica, assumem formas diferentes, segundo a posição dos indivíduos e
+ a natureza dos tecidos em que se agrupam, obedecendo ao pensamento simples
+ ou complexo que lhes comanda a existência.
+\end_layout
+
+\begin_layout Standard
+São cenositos ou microrganismos que podem viver livremente, como autositos,
+ ou como parasitos; sincícios ou massa de células que se fundem para a execução
+ de atividade particular, como, por exemplo, na musculatura cardíaca ou
+ na camada epitelial que compõe a parte externa da placenta, com ação histolític
+a sobre a estrutura da organização materna; células anastomosadas, como
+ as que se coordenam na formação dos tecidos conjuntivos; células em grupos
+ coloniais, com movimentos perfeitamente coordenados, quais as que se mostram
+ nos volvocídeos; células com matriz intersticial, que elaboram substâncias
+ imprescindíveis à conservação da vida na província corpórea, e as células
+ que podem diversificar-se, constituindo-se elementos livres, como na preparação
+ dos glóbulos da corrente sangüínea.
+\end_layout
+
+\begin_layout Standard
+Articulam-se em múltiplas formas, adaptando-se às funções que lhes competem,
+ no veículo de manifestação da criatura que temporariamente as segrega,
+ à maneira de peças eletromagnéticas inteligentes, em máquina eletromagnética
+ superinteligente, atendendo com precisão matemática aos apelos da mente,
+ assemelhando-se, de certo modo, no organismo, aos milhões de átomos que
+ constituem harmonicamente as cordas de um piano, acionadas pelos martelos
+ minúsculos dos nervos, ao impacto das teclas que podemos simbolizar nos
+ fulcros energéticos do córtice encefálico, movimentado e controlado pelo
+ Espírito, através do centro coronário que sustenta a conjunção da vida
+ mental com a forma organizada em que ela própria se expressa.
+\end_layout
+
+\begin_layout Subsection
+Motores elétricos microscópicos
+\end_layout
+
+\begin_layout Standard
+Dispostas na construção da forma em processo idêntico ao da superposição
+ dos tijolos numa obra de alvenaria, as células são compelidas à disciplina,
+ perante a idéia orientadora que as associa e governa, quanto os tijolos
+ vulgares são constrangidos à submissão ante as linhas traçadas pelo arquiteto
+ que lhes aproveita o concurso na concretização de projeto específico.
+\end_layout
+
+\begin_layout Standard
+É assim que são funcionárias da reprodução no centro genésico, trabalhadores
+ da digestão e absorção no centro gástrico, operários da respiração e fonação
+ no centro laríngeo, da circulação no centro cardíaco, servidoras e guardiãs
+ fixas ou migratórias do tráfego e distribuição, reserva e defesa no centro
+ esplênico, auxiliares da inteligência e elementos de ligação no centro
+ cerebral e administradoras e artistas no centro coronário, amolgando-se
+ às ordens mentais recebidas e traduzindo na região de trabalho que lhes
+ é própria a individualidade que as refreia e influencia, com justas limitações
+ no tempo e no espaço.
+\end_layout
+
+\begin_layout Standard
+Temo-las, desse modo – repetimos –, por microscópicos motores elétricos,
+ com vida própria, subordinando-se às determinações do ser que as aglutina
+ e que lhes imprime a fixação ou a mobilidade indispensáveis às funções
+ que devam exercer no mar interior do mundo orgânico, formado pelos líquidos
+ extracelulares, a se definirem no líquido lacunar que as irriga e que circula
+ vagarosamente; na linfa que verte dos tecidos, endereçada ao sangue; e
+ no plasma sangüíneo que se movimenta, rápido, além de outros líquidos interstic
+iais, característicos do meio interno.
+\end_layout
+
+\begin_layout Subsection
+O todo indivisível do organismo
+\end_layout
+
+\begin_layout Standard
+Lógico entender, dessa forma, que, diante do governo mental, a reunião das
+ células compõe tecidos, assim como a associação dos tecidos esculpe os
+ órgãos, partes constituintes do organismo que passa a funcionar, como um
+ todo indivisível em sua integridade, cingido pelo sistema nervoso e controlado
+ pelos hormônios ou substâncias produzidas em determinado órgão e transportadas
+ a outros arraiais da atividade somática, que lhes excitam as propriedades
+ funcionais para certos fins, hormônios esses nascidos de impulsão mecânica
+ da mente sobre o império celular, conforme diferentes estados emotivos
+ da consciência, enfeixando cargas de elementos químicos em nível ideal,
+ quando o equilíbrio íntimo lhe preside as manifestações, e consubstanciando
+ recursos de manutenção e preservação da vida normal, perfeitamente isoláveis
+ pela ciência comum, como já acontece com a adrenalina das suprarenais,
+ com a insulina do pâncreas, a testosterona dos testículos e outras secreções
+ glandulares do cosmo orgânico.
+\end_layout
+
+\begin_layout Subsection
+Automatismo celular
+\end_layout
+
+\begin_layout Standard
+É da doutrina celular corrente no mundo que as células tomam aspectos diferentes
+ conforme a natureza das organizações a que servem, competindo-nos desenvolver
+ mais amplamente o asserto, para asseverar que a inteligência, influenciando
+ o citoplasma, que é, no fundo, o elemento intersticial de vinculação das
+ forças fisiopsicossomáticas, obriga as células ao trabalho de que necessita
+ para expressar-se, trabalho este que, à custa de repetições quase infinitas,
+ se torna perfeitamente automático para as unidades celulares que se renovam,
+ de maneira incessante, na execução das tarefas que a vida lhes assinala.
+\end_layout
+
+\begin_layout Subsection
+Efeitos do automatismo
+\end_layout
+
+\begin_layout Standard
+Perfeitamente compreensíveis, nessa base, os estudos científicos que reconhecem
+ os agrupamentos colaboracionistas das células especializadas, através da
+ cultura artificial dos tecidos orgânicos, em que um fragmento qualquer
+ desses mesmos tecidos, seja da epiderme ou do cérebro, permanece vivo,
+ por muito tempo, quando mergulhado em soro que, cuidadosamente imunizado
+ e mantido na temperatura correspondente à do corpo físico, acusa uma vida
+ intensa.
+ Decorridas algumas horas, os produtos de excreta intoxicam o soro, impedindo
+ o desenvolvimento celular; mas, se o líquido for renovado, continuam as
+ células a crescer no mesmo ritmo de movimento e expansão que lhes marca
+ a atividade no edifício corpóreo.
+\end_layout
+
+\begin_layout Standard
+Todavia, fora do governo mental que as dirigia, não se revelam iguais às
+ suas irmãs em função orgânica.
+\end_layout
+
+\begin_layout Standard
+As células nervosas, por exemplo, com as suas fibrilas especiais, não produzem
+ células com fibrilas análogas, e as que atendem nos músculos aos serviços
+ da contração se desdiferenciam, regredindo ao tipo conjuntivo.
+\end_layout
+
+\begin_layout Standard
+Todas as que se ausentam do conjunto estrutural do tecido inclinam-se para
+ a apresentação morfológica da ameba, segundo observações cientificamente
+ provadas.
+\end_layout
+
+\begin_layout Standard
+Isso ocorre porque as células, quando ajustadas ao ambiente orgânico, demonstram
+ o comportamento natural do operário mobilizado em serviço, sob as ordens
+ da Inteligência, comunicando-se umas com as outras sob o influxo espiritual
+ que lhes mantém a coesão, e procedem no soro quais amebas em liberdade
+ para satisfazer aos próprios impulsos.
+\end_layout
+
+\begin_layout Subsection
+Fenômenos explicáveis
+\end_layout
+
+\begin_layout Standard
+Dentro do mesmo princípio de submissão das células ao estímulo nervoso,
+ é que a experiência de transplante dos tecidos de embriões entre si, com
+ alguns dias de formação, pode oferecer resultados surpreendentes, de vez
+ que as células orientadas em determinado sentido, quando enxertadas sobre
+ outros tecidos “in vivo”, conseguem gerar órgãos-extras, em regime de monstruos
+idade, obedecendo a determinações especializadas resultantes das ordens
+ magnéticas de origem que saturavam essas mesmas células.
+\end_layout
+
+\begin_layout Standard
+E é ainda aí, pelo mesmo teor de semelhante saturação, que vamos entender
+ as demonstrações do faquirismo e outras realizadas em sessões experimentais
+ do Espiritismo, nas quais a mente superconcentrada pode arremessar fluídos
+ de impulsão sobre vidas inferiores, como seja a das plantas, imprimindo-lhes
+ desenvolvimento anormal, e explicar os fenômenos da materialização mediúnica.
+ Neste caso, sob condições excepcionais e com o auxílio de Inteligências
+ desencarnadas, o organismo do médium deixa escapar o ectoplasma ou o plasma
+ exteriorizado, no qual as células, em tonalidade vibratória diferente,
+ elastecem-se e se renovam, de conformidade com os moldes mentais que lhes
+ são apresentados, produzindo os mais significativos fenômenos em obediência
+ ao comando da Inteligência, por intermédio dos quais a Esfera Espiritual
+ sugere ao Plano Físico a imortalidade da alma, a caminho da Vida Superior.
+\end_layout
+
+\begin_layout Standard
+\align right
+
+\series bold
+\emph on
+Uberaba, 29/1/58
+\end_layout
+
+\begin_layout Section
+Evolução e sexo
+\end_layout
+
+\begin_layout Subsection
+Aparecimento do sexo
+\end_layout
+
+\begin_layout Standard
+Enoneladas longas faixas de tempo, em que bactérias e células são experimentadas
+ em reprodução agâmica, eis que determinado grupo apresenta no imo da própria
+ constituição qualidades magnéticas positivas e negativas que lhe são desfechada
+s pelos Orientadores Espirituais encarregados do progresso devido ao Planeta.
+\end_layout
+
+\begin_layout Standard
+Pressente-se a evolução animal em vésperas de nascer...
+\end_layout
+
+\begin_layout Subsection
+Bactéria diferenciada
+\end_layout
+
+\begin_layout Standard
+De todas as espécies de bactérias já formadas, uma se destaca nos imensos
+ depósitos de água doce sobre o leito pétreo do algonquiano.
+\end_layout
+
+\begin_layout Standard
+É diferenciada de quantas se estiram sobre a Crosta Terrestre.
+\end_layout
+
+\begin_layout Standard
+Não tem a característica absolutamente amebóide.
+\end_layout
+
+\begin_layout Standard
+Mostra configuração elipsoidal, como se fora microscópico bastonete ou girino,
+ a que não falta leve radícula à feição de cauda.
+\end_layout
+
+\begin_layout Standard
+É o 
+\emph on
+leptothrix
+\emph default
+, que, em miríades de individuações, permanece por milhares de séculos nas
+ rochas antigas, nutrindo-se simplesmente de ferro.
+\end_layout
+
+\begin_layout Standard
+Quando se desvencilha da minúscula carapaça ferrosa em que se esconde, é
+ instintivamente obrigado a nadar, até que outra carapaça semelhante o envolva.
+\end_layout
+
+\begin_layout Standard
+Os Instrutores Espirituais valem-se da medida para impulsioná-lo à transformação.
+\end_layout
+
+\begin_layout Standard
+Perdendo os diminutos envoltórios metálicos e constrangidas a edificar abrigos
+ idênticos que lhes atendam à necessidade de proteção, essas bactérias,
+ que exprimem figura importante de junção no trabalho evolutivo da Natureza,
+ são compelidas ao movimento, em que não apenas se atraem umas às outras,
+ nos prelúdios iniciais da reprodução sexuada, mas em que conhecem, por
+ acidente, a morte em massa, da qual ressurgem nos mesmos tratos de vida
+ em que se encontram, sob a criteriosa atenção dos Condutores da Terra,
+ para renascerem, após longo tempo de novas experimentações, na forma das
+ algas verdes, inaugurando a comunhão sexual sobre o mundo.
+\end_layout
+
+\begin_layout Subsection
+As algas verdes
+\end_layout
+
+\begin_layout Standard
+Os biologistas dos últimos tempos costumam perguntar sem resposta se as
+ algas verdes, proprietárias de estrutura particular, descendem das primitivas
+ cianofíceas, de tessitura mais simples, nas quais a ficocianina, associada
+ à clorofila, é o pigmento azulado de sua composição fundamental.
+ O hiato existente, de que dá conta Hugo De Vries, ao desenvolver o mutacionismo
+, foi preenchido pelas atividades dos Servidores da Organogênese Terrestre,
+ que submeteram a família do 
+\emph on
+leptothrix
+\emph default
+ a profundas alterações nos campos do espírito, transmutando-lhe os indivíduos
+ mais completos, que reapareceram metamorfoseados nas algas referidas, a
+ invadirem luxuriantemente as águas, instalando novo ciclo de progresso
+ e renovação...
+\end_layout
+
+\begin_layout Subsection
+Concentrações fluídico-magnéticas
+\end_layout
+
+\begin_layout Standard
+Ao toque dos Operários Divinos, a matéria elementar fora no princípio transubsta
+nciada em massa astronômica de eletrões e protões, que teceram o largo berço
+ da vida humana em plena Vida Cósmica.
+ E ainda sob a inteligência deles, com a supervisão do Cristo de Deus, semelhant
+es recursos baseiam a formação dos átomos em elementos, combinam-se os elementos
+ em conjuntos químicos, abrem os conjuntos químicos lugar aos colóides,
+ mesclam-se os colóides em misturas substanciais, oferecendo ao princípio
+ inteligente, oriundo da amplidão celeste, o ninho propício ao desenvolvimento.
+\end_layout
+
+\begin_layout Standard
+Eras imensas transcorreram; e esse princípio inteligente, destinado a crescer
+ para a glória da vida, em dois planos distintos de experiência, quando
+ se mostra ativado em constituição mais complexa, recebe desses mesmos Arquiteto
+s da Sabedoria Divina os dons da reprodução mais complexa nos cromossomos,
+ ou concentrações fluídico-magnéticas especiais, a se retratarem, através
+ do tempo, pela reflexão constante, no campo celular, concentrações essas
+ que, por falta de terminologia adequada no dicionário humano, baratearemos,
+ quanto possível, comparando-as aos moldes fabricados para o serviço de
+ fundição na oficina tipográfica.
+\end_layout
+
+\begin_layout Standard
+Os cromossomos, estruturados em grânulos infinitesimais de natureza fisiopsicoss
+omática, partilham do corpo físico pelo núcleo da célula em que se mantêm
+ e do corpo espiritual pelo citoplasma em que se implantam.
+\end_layout
+
+\begin_layout Standard
+E como acontece aos moldes tipográficos, que são formados de linhas para
+ que se lhes expresse o sentido, também eles são constituídos pelos elementos
+ chamados genes, o que lhes dá, tanto quanto ocorre ao alfabeto humano,
+ a característica de imortalidade nas células que se renovam transmitindo
+ às sucessoras as suas particulares disposições, nas mesmas circunstâncias
+ em que, num texto tipográfico, as letras e os moldes podem viver, indefinidamen
+te, no material destrutível e renovável, por intermédio do qual se conservam
+ e se exprimem na memória das gerações.
+\end_layout
+
+\begin_layout Standard
+Com o tempo, diferenciam-se os cromossomos nas províncias da evolução, segundo
+ as espécies, como variam as criações do pensamento impresso, de acordo
+ com os moldes tipográficos nas esferas da cultura.
+\end_layout
+
+\begin_layout Standard
+Os elementos germinativos são minuciosamente analisados e testados nas plantas,
+ até que sofram transformações essenciais na química das algas verdes, de
+ cuja compleição caminham no rumo de mais amplos desdobramentos.
+\end_layout
+
+\begin_layout Subsection
+Filtros de transformismo
+\end_layout
+
+\begin_layout Standard
+O princípio inteligente é experimentado de modos múltiplos no laboratório
+ da Natureza, constituindo-se-lhe, pouco a pouco, a organização físico-espiritua
+l e traçando-se-lhe entre a Terra e o Céu a destinação finalista.
+\end_layout
+
+\begin_layout Standard
+Com o amparo dos Trabalhadores Divinos, fixa em si mesmo os selos vivos
+ da reprodutividade, que se definem e aperfeiçoam no regaço dos milênios,
+ deixando na retaguarda, como filtros de transformismo, não somente os reinos
+ mineral e vegetal, institutos de recepção e expansão da onda criadora da
+ vida, em seu fluxo incessante, como também certas classes de organismos
+ outros que passariam a coexistir com os elementos em ascensão, qual acontece
+ ainda hoje, quando observamos ao lado da inteligência humana, relativamente
+ aprimorada, plantas e vermes que já existiam no pré-câmbrico inferior.
+\end_layout
+
+\begin_layout Standard
+Os tecidos germinais sofrem, por milhares de anos, provas continuadas para
+ que se lhes possa aferir o valor e se lhes apure o adestramento.
+\end_layout
+
+\begin_layout Standard
+Formas monstruosas aparecem e desaparecem, desde os anelídeos aos animais
+ de grande porte, por séculos e séculos, até que as espécies conseguissem
+ acomodação nos próprios tipos.
+\end_layout
+
+\begin_layout Standard
+Entre as que chegam à luz e as que se fundem nas sombras, traçam-se parentescos
+ profundos.
+\end_layout
+
+\begin_layout Standard
+Os cromossomos permanecem imorredouros, através dos centros genésicos de
+ todos os seres, encarnados e desencarnados, plasmando alicerces preciosos
+ aos estudos filogenéticos do futuro.
+\end_layout
+
+\begin_layout Subsection
+Descendência e seleção
+\end_layout
+
+\begin_layout Standard
+É justo lembrar, no entanto, que os trabalhos gradativos da descendência
+ e da seleção, que encontrariam em Lamarck e Darwin, expositores dos mais
+ valiosos, operavam-se em dois planos.
+\end_layout
+
+\begin_layout Standard
+As crisálidas de consciência dos reinos inferiores, mergulhadas em campo
+ vibratório diferente pelo fenômeno da morte, justapunham-se às células
+ renascentes que continuavam a servi-las, colhendo elementos de transmutação
+ para a volta à esfera física, pela reencarnação compulsória, sob a orientação
+ das Inteligências Sublimes que nos sustentam a romagem, circunstância que
+ nos compele a considerar que o transformismo das espécies, como também
+ a constituição de espécies novas, em se ajustando a funções fisiológicas,
+ expansão e herança, baseiam-se no mecanismo e na química do núcleo e do
+ citoplasma, em que as energias fisiopsicossomáticas se reúnem.
+\end_layout
+
+\begin_layout Subsection
+Genealogia do Espírito
+\end_layout
+
+\begin_layout Standard
+Os naturalistas situados no chão do mundo, desde os sacerdotes egípcios,
+ que estudavam a origem da vida planetária em conchas fósseis, até os mais
+ eminentes biólogos modernos, atreitos à unilateralidade de observação,
+ compreensivelmente não conseguirão suprir as lacunas existentes no quadro
+ da evolução, não obstante Cuvier, com a Anatomia Comparada, tenha traçado
+ forma básica à sistemática da Paleontologia.
+\end_layout
+
+\begin_layout Standard
+Em verdade, porém, para não cairmos nas recapitulações incessantes, em torno
+ de apreciações e conclusões que a ciência do mundo tem repetido à saciedade,
+ acrescentaremos simplesmente que as leis da reprodução animal, orientadas
+ pelos Instrutores Divinos, desde o casulo ferruginoso do 
+\emph on
+leptothrix
+\emph default
+, através da retração e expansão da energia nas ocorrências do nascimento
+ e morte da forma, recapitulam ainda hoje, na organização de qualquer veículo
+ humano, na fase embriogênica, a evolução filogenética de todo o reino animal,
+ demonstrando que além da ciência que estuda a gênese das formas, há também
+ uma genealogia do Espírito.
+\end_layout
+
+\begin_layout Standard
+Com a Supervisão Celeste, o princípio inteligente gastou, desde os vírus
+ e as bactérias das primeiras horas do protoplasma na Terra, mais ou menos
+ quinze milhões de séculos, a fim de que pudesse, como ser pensante, embora
+ em fase embrionária da razão, lançar as suas primeiras emissões de pensamento
+ contínuo para os Espaços Cósmicos.
+\end_layout
+
+\begin_layout Standard
+\align right
+
+\series bold
+\emph on
+Pedro Leopoldo, 2/2/58
+\end_layout
+
+\begin_layout Section
+Evolução e hereditariedade
+\end_layout
+
+\begin_layout Section
+Evolução e metabolismo
+\end_layout
+
+\begin_layout Section
+Evolução e cérebro
+\end_layout
+
+\begin_layout Section
+Palavra e responsabilidade
+\end_layout
+
+\begin_layout Section
+Existência da alma
+\end_layout
+
+\begin_layout Section
+Alma e desencarnação
+\end_layout
+
+\begin_layout Section
+Alma e fluídos
+\end_layout
+
+\begin_layout Section
+Simbiose espiritual
+\end_layout
+
+\begin_layout Section
+Vampirismo espiritual
+\end_layout
+
+\begin_layout Section
+Mecanismos da mente
+\end_layout
+
+\begin_layout Section
+Mediunidade e corpo espiritual
+\end_layout
+
+\begin_layout Section
+Sexo e corpo espiritual
+\end_layout
+
+\begin_layout Section
+Alma e reencarnação
+\end_layout
+
+\begin_layout Section
+Corpo espiritual e religiões
+\end_layout
+
+\begin_layout Chapter
+Segunda Parte
+\end_layout
+
+\begin_layout Section
+Alimentação dos desencarnados
+\end_layout
+
+\begin_layout Section
+Linguagem dos desencarnados
+\end_layout
+
+\begin_layout Section
+Corpo espiritual e volitação
+\end_layout
+
+\begin_layout Section
+Linhas morfológicas dos desencarnados
+\end_layout
+
+\begin_layout Section
+Apresentação dos desencarnados
+\end_layout
+
+\begin_layout Section
+Justiça na Espiritualidade
+\end_layout
+
+\begin_layout Section
+Vida social dos desencarnados
+\end_layout
+
+\begin_layout Section
+Matrimônio e divórcio
+\end_layout
+
+\begin_layout Section
+Separação entre cônjuges espirituais
+\end_layout
+
+\begin_layout Section
+Disciplina afetiva
+\end_layout
+
+\begin_layout Section
+Conduta afetiva
+\end_layout
+
+\begin_layout Section
+Diferenciação dos sexos
+\end_layout
+
+\begin_layout Section
+Gestação frustrada
+\end_layout
+
+\begin_layout Section
+Aborto criminoso
+\end_layout
+
+\begin_layout Section
+Passe magnético
+\end_layout
+
+\begin_layout Section
+Determinação de sexo
+\end_layout
+
+\begin_layout Section
+Desencarnação
+\end_layout
+
+\begin_layout Section
+Evolução e destino
+\end_layout
+
+\begin_layout Section
+Predisposições mórbidas
+\end_layout
+
+\begin_layout Section
+Invasão microbiana
+\end_layout
+
+\end_body
+\end_document

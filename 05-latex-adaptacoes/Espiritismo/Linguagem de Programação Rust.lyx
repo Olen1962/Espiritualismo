@@ -1,0 +1,7870 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties false
+\origin unavailable
+\textclass scrbook
+\begin_preamble
+\usepackage{graphicx}
+\usepackage{listings}
+\usepackage{tcolorbox}
+
+\usepackage{parskip}
+\usepackage{enumitem} % Pacote para personalizar listas
+\usepackage{listings}
+\usepackage{fancyvrb}
+\usepackage{xcolor}
+
+\setlength{\parskip}{1em} % Define o espaçamento entre parágrafos como zero
+\usepackage{indentfirst} % Adiciona indentação ao primeiro parágrafo de cada secção
+\setlength{\parindent}{2em} % Define a indentação dos parágrafos para 2em
+
+
+\newcommand{\vb}[1]{%
+  \vspace{1em}% Adiciona espaço antes
+  \noindent
+  \textcolor{black}{\colorbox{gray!40}{\texttt{#1}}}%
+  \vspace{1em}% Adiciona espaço depois
+}
+
+\newcommand{\cod}[1]{%
+  \vspace{1em}% Adiciona espaço antes
+  \noindent
+  \textcolor{black}{\colorbox{gray!40}{\texttt{#1}}}% Formatação com fundo cinza e texto em monoespaçado
+  \vspace{1em}% Adiciona espaço depois
+}
+
+\newtcolorbox{bb}{colback=gray!40, colframe=gray!50, sharp corners=rounded, boxrule=0.5mm, before=\vspace{1em}, after=\vspace{1em}}
+\end_preamble
+\use_default_options true
+\begin_modules
+soul
+\end_modules
+\maintain_unincluded_children no
+\language portuguese
+\language_package babel
+\inputencoding auto-legacy
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype true
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command makeindex
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered true
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder true
+\pdf_colorlinks true
+\pdf_backref section
+\pdf_pdfusetitle true
+\papersize a4
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification false
+\use_refstyle 1
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\boxbgcolor #b4dbdd
+\branch Notação
+\selected 1
+\filename_suffix 0
+\color #b4dbdd #4b2422
+\end_branch
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\spellchecker_ignore portuguese Rust
+\secnumdepth 2
+\tocdepth 2
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style french
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 2
+\paperpagestyle default
+\tablestyle default
+\listings_params "basicstyle={\ttfamily\bfseries\small},backgroundcolor={\color{gray!20}},frame=single,keywordstyle={\color{blue}},commentstyle={\color{green!50!black}},stringstyle={\color{red}},numbers=left,numberstyle={\tiny\color{gray}},breaklines=true,captionpos=b"
+\bullet 1 0 10 -1
+\bullet 2 0 25 -1
+\bullet 3 0 24 -1
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content true
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\author 2090583667 "olen"
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+Tradução de Manual Rust de Inglês para Português EUROPEU
+\end_layout
+
+\begin_layout Standard
+Deves manter inglesismos nas palavras chaves reconhecidas internacionalmente e comandos ou nomes dados à pogramação,
+ sob a forma negrtito-italico (Ex"bugs" ,
+ "lifetime" e outras).
+ Que as expressões e nomes brasileiros sejam banidos como por exeplo "arquivo",
+ "fato",
+ "usuário",
+ "gerenciar",
+ "em um",
+ etc,
+ devem ser substituídos por "ficheiro",
+ "facto",
+ "utilizador",
+ "gerir","num" etc..
+ Que uses as regras gramaticais de Portugal e que os gerúndios sejam substituídos por artigo definido + verbo infinitivo.
+ O tratamento deve ser impessoal.
+ Podemos começar?
+\end_layout
+
+\begin_layout Standard
+
+\end_layout
+
+\begin_layout Title
+A Linguagem de Programação Rust
+\end_layout
+
+\begin_layout Author
+
+\shape italic
+Por;
+ Steve Klabnik e Carol Nichols,
+\end_layout
+
+\begin_layout Author
+
+\shape italic
+com contribuições da Comunidade Rust
+\end_layout
+
+\begin_layout Standard
+Esta versão do texto assume que se está a utilizar o 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ 1.79.0 (lançado a 13 de junho de 2024) ou posterior.
+ Consulte a secção “Instalação 
+\begin_inset CommandInset ref
+LatexCommand nameref
+reference "sec:Instalação"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+” do Capítulo 1 para instalar ou atualizar o 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+.
+\end_layout
+
+\begin_layout Standard
+O formato HTML está disponível online em 
+\begin_inset CommandInset href
+LatexCommand href
+target "https://doc.rust-lang.org/stable/book/"
+type "other"
+literal "true"
+
+\end_inset
+
+e 
+\shape italic
+offline
+\shape default
+ com as instalações do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ feitas com 
+\family typewriter
+\series bold
+\color blue
+Rustup
+\family default
+\series default
+\color inherit
+ execute 
+\family typewriter
+\series bold
+\color blue
+Rustup
+\family default
+\series default
+\color inherit
+ 
+\family typewriter
+\series bold
+\color blue
+doc --book
+\family default
+\series default
+\color inherit
+ para abrir.
+\end_layout
+
+\begin_layout Standard
+Várias 
+\begin_inset CommandInset href
+LatexCommand href
+name "traduções"
+target "https://doc.rust-lang.org/stable/book/appendix-06-translation.html"
+literal "false"
+
+\end_inset
+
+ da comunidade também estão disponíveis.
+ 
+\end_layout
+
+\begin_layout Standard
+Este texto está disponível em formato 
+\begin_inset CommandInset href
+LatexCommand href
+name "brochura e ebook pela NoStart Press"
+target "https://nostarch.com/rust-programming-language-2nd-edition"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+hspace{-2em}
+\end_layout
+
+\end_inset
+
+
+\begin_inset Box Shaded
+position "t"
+hor_pos "c"
+has_inner_box 1
+inner_pos "t"
+use_parbox 0
+use_makebox 0
+width "100col%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "foreground"
+backgroundcolor "none"
+status collapsed
+
+\begin_layout Plain Layout
+
+\series bold
+»» Quer uma experiência de aprendizagem mais interativa?
+ Experimente uma versão diferente do 
+\shape italic
+Rust
+\shape default
+ Book,
+ que inclui:
+ questionários,
+ destaques,
+ visualizações e muito mais:
+
+\series default
+ 
+\begin_inset CommandInset href
+LatexCommand href
+target "https://rust-book.cs.brown.edu"
+
+\end_inset
+
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset toc
+LatexCommand tableofcontents
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Chapter*
+Prefácio
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+addcontentsline{toc}{chapter}{Prefácio}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Nem sempre foi tão claro,
+ mas a linguagem de programação 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ é fundamentalmente sobre empoderamento:
+ não importa que tipo de código se esteja a escrever agora,
+ o 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ capacita a alcançar mais longe,
+ a programar com confiança numa variedade mais ampla de domínios do que anteriormente.
+\end_layout
+
+\begin_layout Standard
+Tome-se,
+ por exemplo,
+ o trabalho ao nível de “sistemas” que lida com detalhes de baixo nível da gestão de memória,
+ representação de dados e concorrência.
+ Tradicionalmente,
+ este domínio da programação é visto como arcaico,
+ acessível apenas a um seleto grupo que dedicou os anos necessários a aprender a evitar os seus infames armadilhas.
+ E mesmo aqueles que o praticam fazem-no com cautela,
+ para que o seu código não fique exposto a explorações,
+ falhas ou corrupção.
+\end_layout
+
+\begin_layout Standard
+O 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ quebra estas barreiras ao eliminar as velhas armadilhas e fornecer um conjunto amigável e polido de ferramentas para ajudar ao longo do caminho.
+ Programadores que precisam de “descer” a um controle de baixo nível podem fazê-lo com 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+,
+ sem assumir o risco habitual de falhas ou buracos de segurança,
+ e sem ter de aprender os pormenores de uma cadeia de ferramentas caprichosa.
+ Melhor ainda,
+ a linguagem é projetada para guiá-lo naturalmente em direção a um código fiável que é eficiente em termos de velocidade e uso de memória.
+\end_layout
+
+\begin_layout Standard
+Programadores que já trabalham com código de baixo nível podem usar o 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ para elevar as suas ambições.
+ Por exemplo,
+ introduzir paralelismo em 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ é uma operação relativamente de baixo risco:
+ o compilador irá capturar os erros clássicos por si.
+ E pode abordar otimizações mais agressivas no seu código com a confiança de que não irá acidentalmente introduzir falhas ou vulnerabilidades.
+\end_layout
+
+\begin_layout Standard
+Mas o 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ não se limita à programação de sistemas de baixo nível.
+ É expressivo e ergonómico o suficiente para tornar aplicações de CLI
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+
+\shape italic
+Command Line Interface
+\shape default
+ ou Interface de Linha de Comandos
+\end_layout
+
+\end_inset
+
+,
+ servidores web e muitos outros tipos de código bastante agradáveis de escrever —
+ encontrará exemplos simples de ambos mais adiante no livro.
+ Trabalhar com 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ permite construir habilidades que se transferem de um domínio para outro;
+ pode aprender 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ escrevendo uma aplicação web e,
+ em seguida,
+ aplicar essas mesmas habilidades para aplicar no seu Raspberry Pi.
+\end_layout
+
+\begin_layout Standard
+Este livro abraça plenamente o potencial do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ para capacitar os seus utilizadores.
+ É um texto amigável e acessível destinado a ajudar a elevar não apenas o conhecimento sobre 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+,
+ mas também a abrangência e confiança como programador em geral.
+ Portanto,
+ mergulhe,
+ prepare-se para aprender —
+ e bem-vindo à comunidade 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+!
+\end_layout
+
+\begin_layout Standard
+\align right
+
+\shape italic
+Nicholas Matsakis 
+\shape default
+e
+\shape italic
+ Aaron Turon
+\end_layout
+
+\begin_layout Addchap
+Introdução
+\end_layout
+
+\begin_layout Standard
+\begin_inset Box Shaded
+position "t"
+hor_pos "c"
+has_inner_box 1
+inner_pos "t"
+use_parbox 1
+use_makebox 0
+width "100text%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "foreground"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+Nota:
+ Esta edição do livro é a mesma que 
+\begin_inset CommandInset href
+LatexCommand href
+name "The Rust Programming Language"
+target "https://nostarch.com/rust-programming-language-2nd-edition"
+literal "false"
+
+\end_inset
+
+,
+ disponível em formato impresso e 
+\series bold
+\shape italic
+ebook
+\series default
+\shape default
+ pela 
+\begin_inset CommandInset href
+LatexCommand href
+name "No Starch Press"
+target "https://nostarch.com/"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Bem-vindo à
+\series bold
+\shape italic
+ Linguagem de Programação Rust
+\series default
+\shape default
+,
+ um livro introdutório sobre 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+.
+ A linguagem de programação 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ ajuda a escrever software mais rápido e mais fiável.
+ Ergonomia de alto nível e controle de baixo nível estão frequentemente em desacordo no design de linguagens de programação;
+ o 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ desafia esse conflito.
+ Ao equilibrar uma poderosa capacidade técnica e uma excelente experiência de desenvolvimento,
+ o 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ oferece a opção de controlar detalhes de baixo nível (como o uso de memória) sem todo o incómodo tradicionalmente associado a tal controle.
+\end_layout
+
+\begin_layout Section
+A Quem se destina o 
+\series bold
+\shape italic
+Rust
+\end_layout
+
+\begin_layout Standard
+O 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ é ideal para muitas pessoas,
+ por uma variedade de razões.
+ Vejamos alguns dos grupos mais importantes.
+\end_layout
+
+\begin_layout Subsection*
+Equipas de Programadores
+\end_layout
+
+\begin_layout Standard
+O 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ está a revelar-se uma ferramenta produtiva para colaboração entre grandes equipas de programadores com diferentes níveis de conhecimento em programação de sistemas.
+ O código de baixo nível é suscetível a vários bugs subtis,
+ que na maioria das outras linguagens só podem ser detetados através de testes extensivos e de uma revisão minuciosa do código por programadores experientes.
+ No 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+,
+ o compilador assume o papel de guardião ao recusar compilar código com estes bugs difíceis de detetar,
+ incluindo bugs de concorrência.
+ Ao trabalhar em conjunto com o compilador,
+ a equipa pode concentrar-se na lógica do programa,
+ em vez de perder tempo a caçar bugs.
+\end_layout
+
+\begin_layout Standard
+Além disso,
+ o 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ traz ferramentas de desenvolvimento contemporâneas para o mundo da programação de sistemas:
+\end_layout
+
+\begin_layout Itemize
+
+\family typewriter
+\series bold
+\color blue
+cargo
+\family default
+\series default
+\color inherit
+,
+ o gestor de dependências e ferramenta de construção incluído,
+ torna o processo de adicionar,
+ compilar e gerir dependências fácil e consistente em todo o ecossistema 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+;
+\change_inserted 2090583667 1730749619
+
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+\change_inserted 2090583667 1730749619
+
+
+\backslash
+vspace{-
+\change_unchanged
+1
+\change_inserted 2090583667 1730749619
+em}
+\end_layout
+
+\end_inset
+
+
+\change_unchanged
+
+\end_layout
+
+\begin_layout Itemize
+
+\family typewriter
+\series bold
+\color blue
+Rustfmt
+\family default
+\series default
+\color inherit
+,
+ a ferramenta de formatação,
+ assegura um estilo de código consistente entre programadores;
+\change_inserted 2090583667 1730749621
+
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+\change_inserted 2090583667 1730749621
+
+
+\backslash
+vspace{-
+\change_unchanged
+1
+\change_inserted 2090583667 1730749621
+em}
+\end_layout
+
+\end_inset
+
+
+\change_unchanged
+
+\end_layout
+
+\begin_layout Itemize
+
+\family typewriter
+\series bold
+\color blue
+Rust-analyzer
+\family default
+\series default
+\color inherit
+,
+ que potencia a integração com Ambientes de Desenvolvimento Integrado (IDE),
+ permitindo a conclusão de código e mensagens de erro em linha.
+\end_layout
+
+\begin_layout Standard
+Ao utilizar estas e outras ferramentas no ecossistema 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+,
+ os programadores podem ser produtivos enquanto escrevem código a nível de sistemas.
+\end_layout
+
+\begin_layout Subsection*
+Estudantes
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ é para estudantes e para aqueles que estão interessados em aprender conceitos de sistemas.
+ Com 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+,
+ muitas pessoas aprenderam sobre tópicos como o desenvolvimento de sistemas operativos.
+ A comunidade é muito acolhedora e está feliz em responder às questões dos estudantes.
+ Através de iniciativas como este livro,
+ as equipas de 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ querem tornar os conceitos de sistemas mais acessíveis a um maior número de pessoas,
+ especialmente para os novos programadores.
+\end_layout
+
+\begin_layout Subsection*
+Empresas
+\end_layout
+
+\begin_layout Standard
+Centenas de empresas,
+ grandes e pequenas,
+ utilizam 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ em produção para várias tarefas,
+ incluindo ferramentas de linha de comandos,
+ serviços web,
+ ferramentas de DevOps
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+
+\series bold
+Ferramentas de DevOps
+\series default
+:
+ Conjunto de ferramentas utilizadas para apoiar práticas de Development Operations (DevOps),
+ que integra e automatiza os processos entre equipas de desenvolvimento e operações de TI,
+ promovendo uma colaboração contínua ao longo do ciclo de vida de desenvolvimento de software.
+ Estas ferramentas incluem gestão de configuração,
+ automação de testes,
+ monitorização,
+ entrega contínua,
+ e orquestração,
+ visando melhorar a eficiência,
+ qualidade e velocidade na entrega de software.
+\end_layout
+
+\end_inset
+
+,
+ dispositivos embutidos,
+ análise e transcodificação de áudio e vídeo,
+ criptomoedas,
+ bioinformática,
+ motores de pesquisa,
+ aplicações de
+\series bold
+\shape italic
+ Internet of Things
+\series default
+\shape default
+ (Internet das Coisas),
+ aprendizagem automática,
+ e até mesmo partes importantes do navegador Firefox.
+\end_layout
+
+\begin_layout Subsection*
+Programadores de Código Aberto
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ é para pessoas que querem contribuir para a linguagem de programação 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+,
+ para a comunidade,
+ para as ferramentas de desenvolvimento e para as bibliotecas.
+ Adoraríamos que contribuísse para a linguagem 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+.
+\end_layout
+
+\begin_layout Subsection*
+Pessoas que Valorizam Velocidade e Estabilidade
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ é para aqueles que desejam Velocidade e Estabilidade numa linguagem.
+ Por velocidade,
+ referimo-nos tanto à rapidez de execução do código 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ como à velocidade com que 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ permite que escrevas programas.
+ As verificações do compilador 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ garantem estabilidade mesmo com a adição de funcionalidades e refatoração
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+
+\series bold
+Refatoração
+\series default
+:
+ Processo de modificar a estrutura interna de um código sem alterar o seu comportamento externo.
+ O objetivo é melhorar a legibilidade,
+ eficiência ou facilidade de manutenção do código,
+ facilitando futuras modificações e reduzindo a possibilidade de erros.
+\end_layout
+
+\end_inset
+
+.
+ Isto contrasta com o código legado frágil em outras linguagens que não possuem essas verificações,
+ e que os programadores muitas vezes receiam modificar.
+ Com o objetivo de alcançar abstrações de custo zero —
+ funcionalidades de alto nível que se compilam em código de baixo nível com a mesma eficiência que o código manual —
+ 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ procura que o código seguro seja também um código rápido.
+\end_layout
+
+\begin_layout Standard
+A linguagem 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ espera apoiar muitos outros utilizadores;
+ os aqui mencionados são apenas alguns dos principais interessados.
+ No geral,
+ a maior ambição de 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ é eliminar os compromissos que os programadores aceitaram durante décadas,
+ fornecendo segurança e produtividade,
+ velocidade e ergonomia.
+ Experimente o 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ e veja se as suas opções funcionam para si.
+\end_layout
+
+\begin_layout Section
+Para quem é este livro
+\end_layout
+
+\begin_layout Standard
+Este livro parte do princípio de que já se está familiarizado com outra linguagem de programação,
+ mas não assume qual.
+ O conteúdo foi elaborado para ser amplamente acessível a pessoas de diversas experiências em programação.
+ Não se dedica muito tempo a discutir o que é programação ou como abordá-la.
+ Quem for completamente novo na programação terá mais benefícios ao ler um livro que forneça uma introdução específica à programação.
+\end_layout
+
+\begin_layout Section
+Como usar este livro
+\end_layout
+
+\begin_layout Standard
+De um modo geral,
+ este livro assume que a leitura é feita em sequência,
+ do início ao fim.
+ Os capítulos posteriores baseiam-se nos conceitos apresentados nos capítulos anteriores,
+ e os capítulos anteriores podem não aprofundar detalhes sobre um determinado tópico,
+ mas revisitarão o assunto num capítulo posterior.
+\end_layout
+
+\begin_layout Standard
+Existem dois tipos de capítulos neste livro:
+ capítulos de conceitos e capítulos de projeto.
+ Nos capítulos de conceitos,
+ aprende-se sobre aspetos do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+.
+ Nos capítulos de projeto,
+ será desenvolvido,
+ em conjunto,
+ pequenos programas,
+ aplicando o que foi aprendido até então.
+ Os capítulos 2,
+ 12 e 20 são capítulos de projeto;
+ os restantes são capítulos de conceitos.
+\end_layout
+
+\begin_layout Itemize
+Capítulo 1 - Explica como instalar o 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ ,
+ escrever um programa “
+\family typewriter
+\series bold
+\color blue
+Olá,
+ mundo!
+\family default
+\series default
+\color inherit
+” e como usar 
+\family typewriter
+\series bold
+\color blue
+Cargo
+\family default
+\series default
+\color inherit
+,
+ o gestor de pacotes e ferramenta de construção do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ .
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-0.5em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Capítulo 2 - É uma introdução prática à escrita de um programa em 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ ,
+ onde se construirá um jogo de adivinhar números.
+ Aqui,
+ cobrem-se os conceitos a um nível elevado,
+ e os capítulos posteriores fornecerão detalhes adicionais.
+ Se for desejável começar a programar de imediato,
+ este é capítulo ideal.
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-0.5em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Capítulo 3 - Aborda características do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ que são semelhantes às de outras linguagens de programação.
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-0.5em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Capítulo 4 - Aprender-se-á sobre o sistema de propriedade do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ .
+ Se se é um aprendiz particularmente meticuloso que prefere aprender cada detalhe antes de passar para o seguinte,
+ pode-se saltar o Capítulo 2 e ir direto para o Capítulo 3,
+ voltando ao Capítulo 2 quando se quiser trabalhar num projeto e aplicar os detalhes que foram aprendidos.
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-0.5em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Capítulo 5 - Discute 
+\family typewriter
+\series bold
+\color blue
+structs
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Estruturas de dados que permitem agrupar dados relacionados sob um único nome.
+ Em Rust,
+ as structs são semelhantes a "objetos" e podem conter múltiplos tipos de dados em campos diferentes.
+ São utilizadas para organizar e representar dados complexos de forma modular e clara.
+\end_layout
+
+\end_inset
+
+
+\family default
+\series default
+\color inherit
+ e 
+\family typewriter
+\series bold
+\color blue
+methods
+\family default
+\series default
+\color inherit
+
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Funções associadas a uma struct,
+ definidas para operar sobre os seus dados.
+ Em Rust,
+ os methods são definidos com a palavra-chave impl e permitem manipular o estado da struct ou realizar operações específicas.
+ Métodos com o primeiro parâmetro &self permitem acesso a instâncias da struct em contexto seguro e organizado.
+\end_layout
+
+\end_inset
+
+.
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-0.5em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Capítulo 6 - Abrange 
+\family typewriter
+\series bold
+\color blue
+enums
+\family default
+\series default
+\color inherit
+
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Enums (enumerações) em Rust são tipos de dados que permitem definir um conjunto de variantes.
+ Cada variante pode ser uma constante simples ou ter dados associados.
+ Os enums oferecem uma forma poderosa de modelar estados ou tipos de valores que podem variar,
+ permitindo lógica de controle de fluxo utilizando o padrão match.
+\end_layout
+
+\begin_layout Plain Layout
+Exemplo:
+\end_layout
+
+\begin_layout Plain Layout
+
+\family typewriter
+\series bold
+\color blue
+enum Cores {
+\end_layout
+
+\begin_layout Plain Layout
+
+\family typewriter
+\series bold
+\color blue
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+hspace{2em}
+\end_layout
+
+\end_inset
+
+Vermelho,
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-.5em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\family typewriter
+\series bold
+\color blue
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+hspace{2em}
+\end_layout
+
+\end_inset
+
+Azul,
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-.5em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\family typewriter
+\series bold
+\color blue
+}
+\end_layout
+
+\end_inset
+
+,
+ expressões 
+\family typewriter
+\series bold
+\color blue
+match
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+É uma construção que permite comparar um valor contra um conjunto de padrões e executar um bloco de código correspondente ao padrão que corresponde.
+ É semelhante ao que se encontra em matemática,
+ onde se têm diferentes condições a serem avaliadas.
+ O match é muito poderoso e versátil,
+ pois permite não apenas testar a igualdade,
+ mas também desestruturar valores,
+ como no caso de enums.
+\end_layout
+
+\end_inset
+
+
+\family default
+\series default
+\color inherit
+ e o construtor de fluxo de controle 
+\family typewriter
+\series bold
+\color blue
+if let
+\family default
+\series default
+\color inherit
+
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+.
+ Pode-se usar 
+\family typewriter
+\series bold
+\color blue
+structs
+\family default
+\series default
+\color inherit
+ e enums para criar tipos personalizados em 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ .
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-0.5em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Capítulo 7 - Irá conhecer o sistema de módulos do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ e as regras de privacidade para organizar o código e a Interface de Programação de Aplicações (API) pública.
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-0.5em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Capítulo 8 - Discute algumas coleções de estruturas de dados comuns que a biblioteca padrão fornece,
+ como vetores
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Estruturas de dados que armazenam uma coleção de elementos do mesmo tipo.
+ Os elementos são acessíveis através de índices numéricos,
+ permitindo operações eficientes de leitura e escrita.
+\end_layout
+
+\end_inset
+
+,
+ strings
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Sequências de caracteres que representam texto.
+ Em programação,
+ as strings são tratadas como um tipo de dado especial,
+ permitindo manipulações como concatenação,
+ divisão e busca de sub cadeias.
+\end_layout
+
+\end_inset
+
+ e mapas hash
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Estruturas de dados que associam chaves a valores.
+ Utilizam uma função de hash para calcular um índice onde os valores são armazenados,
+ permitindo acesso rápido aos dados com base na chave fornecida.
+\end_layout
+
+\end_inset
+
+.
+ 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-0.5em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Capítulo 9 - Explora a filosofia e as técnicas de tratamento de erros do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ .
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-0.5em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Capítulo 10 - Aprofunda-se em generics
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Uma funcionalidade que permite definir funções,
+ estruturas e 
+\family typewriter
+\series bold
+\color blue
+enums
+\family default
+\series default
+\color inherit
+ que podem operar sobre diferentes tipos de dados sem especificar um tipo concreto.
+ Os generics aumentam a reutilização de código e a flexibilidade,
+ permitindo que um único componente funcione com múltiplos tipos.
+\end_layout
+
+\end_inset
+
+,
+ traits
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Definem um conjunto de comportamentos que um tipo deve implementar.
+ As traits permitem que diferentes tipos compartilhem funcionalidades através da implementação de métodos específicos,
+ facilitando a polimorfismo e a abstração em Rust.
+\end_layout
+
+\end_inset
+
+ e lifetimes
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Anotações que descrevem a duração da validade de referências dentro de um programa.
+ As lifetimes asseguram que as referências não se tornem inválidas durante a sua utilização,
+ evitando erros de memória e garantindo a segurança das operações em tempo de compilação.
+\end_layout
+
+\end_inset
+
+,
+ que dão poder para definir código que se aplica a múltiplos tipos.
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-0.5em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Capítulo 11 - É inteiramente dedicado a testes,
+ que,
+ mesmo com as garantias de segurança do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ ,
+ são necessários para assegurar que a lógica do programa esteja correta.
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-0.5em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Capítulo 12 - Construímos a nossa própria implementação de um subconjunto da funcionalidade da ferramenta de linha de comando 
+\series bold
+\shape italic
+grep
+\series default
+\shape default
+,
+ que pesquisa texto dentro de ficheiros.
+ Para isso,
+ usaremos muitos dos conceitos discutidos nos capítulos anteriores.
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-0.5em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Capítulo 13 - Explora closures e iteradores:
+ características do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ que vêm de linguagens de programação funcional.
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-0.5em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Capítulo 14 - Examinaremos o 
+\series bold
+\shape italic
+Cargo
+\series default
+\shape default
+ em mais profundidade e falaremos sobre as melhores práticas para compartilhar bibliotecas com outros.
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-0.5em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Capítulo 15 - Discute ponteiros inteligentes que a biblioteca padrão fornece e as traits que possibilitam a sua funcionalidade.
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-0.5em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Capítulo 16 - Percorreremos diferentes modelos de programação concorrente e falaremos sobre como o 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ ajuda a programar em múltiplas 
+\series bold
+\shape italic
+threads
+\series default
+\shape default
+ sem medo.
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-0.5em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Capítulo 17 Observa como os idiomatismos do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ se comparam aos princípios de programação orientada a objetos que possam ser familiares.
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-0.5em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Capítulo 18 - É uma referência sobre padrões e correspondência de padrões,
+ que são formas poderosas de expressar ideias em programas 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+.
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-0.5em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Capítulo 19 - Contém uma variedade de tópicos avançados de interesse,
+ incluindo 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ inseguro,
+ macros e mais sobre lifetimes,
+ traits,
+ tipos,
+ funções e closures.
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-0.5em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Capítulo 20 - Completaremos um projeto em que implementaremos um servidor web multithreaded de baixo nível!
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+hspace{2em}
+\end_layout
+
+\end_inset
+
+Por fim,
+ alguns apêndices contêm informações úteis sobre a linguagem numa perspetiva de referência
+\end_layout
+
+\begin_layout Itemize
+Apêndice A:
+ cobre as palavras-chave do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+.
+ 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Apêndice B:
+ cobre os operadores e símbolos do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+.
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Apêndice C:
+ cobre os traits deriváveis fornecidos pela biblioteca padrão.
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Apêndice D:
+ cobre algumas ferramentas de desenvolvimento úteis.
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Apêndice E:
+ explica as edições do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+.
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Apêndice F:
+ contém traduções do livro.
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Apêndice G:
+ cobre como o 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ é feito e o que é o 
+\backslash
+textbf{nightly 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+}.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+hspace{2em}
+\end_layout
+
+\end_inset
+
+
+\series default
+Não existe uma maneira errada de ler este livro:
+ se desejar saltar para frente,
+ siga em frente!
+ Pode ser necessário voltar a capítulos anteriores se surgir alguma confusão.
+ Mas faça o que funcionar melhor para si.
+\end_layout
+
+\begin_layout Standard
+Uma parte importante do processo de aprendizagem do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ é aprender a interpretar as mensagens de erro que o compilador exibe:
+ estas guiarão para um código funcional.
+ Assim,
+ forneceremos muitos exemplos que não compilam,
+ juntamente com a mensagem de erro que o compilador mostrará em cada situação.
+ Saiba que,
+ se inserir e executar um exemplo aleatório,
+ ele pode não compilar!
+ Certifique-se de ler o texto ao redor para verificar se o exemplo que está a tentar executar está destinado a gerar um erro.
+ O Ferris também ajudará a distinguir o código que não deve funcionar.
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="2">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Ferris
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Significado
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename does_not_compile.svg
+	lyxscale 5
+	scale 3
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Este código não é compilado!
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename panics.svg
+	lyxscale 5
+	scale 3
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Este código entra em pânico!
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename not_desired_behavior.svg
+	lyxscale 5
+	scale 3
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\family roman
+\series medium
+\shape up
+\size normal
+\emph off
+\nospellcheck off
+\bar no
+\strikeout off
+\xout off
+\uuline off
+\uwave off
+\noun off
+\color none
+Este código não produz o comportamento desejado.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Na maioria das situações,
+ será apresentada a versão correta de qualquer código que não compilar.
+\end_layout
+
+\begin_layout Section
+Código-fonte
+\end_layout
+
+\begin_layout Standard
+Os ficheiros de código-fonte a partir dos quais este livro é gerado podem ser encontrados no 
+\begin_inset CommandInset href
+LatexCommand href
+name "GitHub"
+target "https://github.com/rust-lang/book/tree/main/src"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Chapter
+Vamos começar
+\end_layout
+
+\begin_layout Standard
+Comecemos a sua viagem em 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+!
+ Há muito a aprender,
+ mas qualquer jornada começa sempre pelo primeiro passo.
+ Neste capítulo,
+ aprenderemos:
+\end_layout
+
+\begin_layout Itemize
+A instalar o 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ em Linux,
+ macOS e Windows;
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Os primeiros passos na programação com "
+\series bold
+Olá Mundo!
+\series default
+";
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Sobre 
+\family typewriter
+\series bold
+\color blue
+Cargo
+\family default
+\series default
+\color inherit
+:
+ o gestor de pacotes e compilador do 
+\shape italic
+Rust
+\end_layout
+
+\begin_layout Section
+Instalação
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:Instalação"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Para instalar,
+ necessitamos de transferir o 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ através do comando 
+\family typewriter
+\series bold
+\color blue
+rustup
+\family default
+\series default
+\color inherit
+ uma ferramenta de linha de comando para gerir versões do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ e ferramentas associadas.
+ É necessário ter uma ligação à Internet ativa.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Box Shaded
+position "t"
+hor_pos "c"
+has_inner_box 1
+inner_pos "t"
+use_parbox 1
+use_makebox 0
+width "100text%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "foreground"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+Nota:
+ Se preferir não utilizar o 
+\family typewriter
+\series bold
+\color blue
+rustup
+\family default
+\series default
+\color inherit
+ por algum motivo,
+ consulte a página 
+\shape italic
+Outros Métodos de Instalação Rust
+\shape default
+ para mais opções.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Os passos a seguir instalam a versão estável mais recente do compilador 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+.
+ As garantias de estabilidade do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ asseguram que todos os exemplos do livro que irão compilar continuarão a funcionar com versões futuras do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+.
+ A saída pode diferir ligeiramente entre as versões,
+ pois o 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ frequentemente melhora as mensagens de erro e os avisos.
+ Noutras palavras,
+ qualquer versão estável mais recente do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ que instalar ao utilizar estes passos deverá funcionar como esperado neste manual.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Box Shaded
+position "t"
+hor_pos "c"
+has_inner_box 1
+inner_pos "t"
+use_parbox 1
+use_makebox 0
+width "100text%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "foreground"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+
+\series bold
+Notação da Linha de Comando
+\end_layout
+
+\begin_layout Plain Layout
+Neste capítulo e ao longo do livro,
+ serão apresentados alguns comandos utilizados no terminal.
+ As linhas que deve introduzir no terminal começam todas com 
+\series bold
+$
+\series default
+.
+ Não é necessário digitar o carácter 
+\family typewriter
+\series bold
+\color blue
+$
+\family default
+\series default
+\color inherit
+;
+ este representa o 
+\series bold
+\shape italic
+prompt
+\series default
+\shape default
+ da linha de comando,
+ indicado o início de cada comando.
+ Linhas que não começam com 
+\family typewriter
+\series bold
+\color blue
+$
+\family default
+\series default
+\color inherit
+ mostram normalmente a saída do comando anterior.
+ Além disso,
+ exemplos específicos do 
+\series bold
+\emph on
+PowerShell
+\series default
+\emph default
+ utilizarão 
+\family typewriter
+\series bold
+\color blue
+>
+\family default
+\series default
+\color inherit
+ em vez de 
+\family typewriter
+\series bold
+\color blue
+$
+\family default
+\series default
+\color inherit
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Instalação do Rustup em Linux ou macOS
+\end_layout
+
+\begin_layout Standard
+Se estiver a usar Linux ou macOS,
+ abra o terminal e insira o seguinte comando:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+$ curl --proto '=https' --tlsv1.2 https://sh.rustup.rs -sSf | sh
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Este comando faz o download de um 
+\series bold
+\shape italic
+script
+\series default
+\shape default
+ e inicia a instalação da ferramenta
+\family typewriter
+\series bold
+\color blue
+ Rustup
+\family default
+\series default
+\color inherit
+,
+ que instala a versão estável mais recente do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+.
+ Poderá ser solicitado que introduza a sua 
+\shape italic
+password
+\shape default
+.
+ Se a instalação for bem-sucedida,
+ aparecerá a seguinte mensagem:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+Rust está instalado agora.
+ Ótimo!
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Será também necessário um 
+\series bold
+\shape italic
+linker
+\series default
+\shape default
+,
+ que é um programa que o 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ utiliza para juntar as suas saídas compiladas num único ficheiro.
+ É provável que já tenha um.
+ Se encontrar erros de 
+\series bold
+\shape italic
+linker
+\series default
+\shape default
+,
+ deve instalar um compilador C,
+ que normalmente inclui um 
+\series bold
+\shape italic
+linker
+\series default
+\shape default
+.
+ Um compilador C é também útil porque alguns pacotes comuns do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ dependem de código C e precisarão de um compilador C.
+\end_layout
+
+\begin_layout Standard
+No macOS,
+ pode obter um compilador C executando:
+\end_layout
+
+\begin_layout Standard
+
+\family typewriter
+\series bold
+\color blue
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+$ xcode-select --install
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Os utilizadores de Linux devem geralmente instalar o GCC ou Clang,
+ de acordo com a documentação da sua distribuição.
+ Por exemplo,
+ se utilizar Ubuntu,
+ pode instalar o pacote 
+\series bold
+\shape italic
+build-essential 
+\end_layout
+
+\begin_layout Subsection
+Instalação do Rustup no Windows
+\end_layout
+
+\begin_layout Standard
+No Windows,
+ aceda a 
+\begin_inset CommandInset href
+LatexCommand href
+target "https://www.rust-lang.org/tools/install"
+
+\end_inset
+
+ e siga as instruções para instalar o 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+.
+ Em algum momento da instalação,
+ será solicitado que instale o 
+\series bold
+\shape italic
+Visual Studio
+\series default
+\shape default
+ (code para algumas versões Linux).
+ Este fornece um 
+\series bold
+\shape italic
+linker
+\series default
+\shape default
+ e as bibliotecas nativas necessárias para compilar programas.
+ Se precisar de mais ajuda com este passo,
+ consulte 
+\begin_inset CommandInset href
+LatexCommand href
+target "https://rust-lang.github.io/rustup/installation/windows-msvc.html"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+O resto deste livro utiliza comandos que funcionam tanto no 
+\series bold
+\shape italic
+cmd.exe
+\series default
+\shape default
+ como no 
+\series bold
+\shape italic
+PowerShell
+\series default
+\shape default
+.
+ Se houver diferenças específicas,
+ explicaremos qual usar.
+\end_layout
+
+\begin_layout Subsection
+Resolução de Problemas
+\begin_inset CommandInset label
+LatexCommand label
+name "subsec:Resolução-de-Problemas"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Para verificar se tem o 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ instalado corretamente,
+ abra um terminal e insira esta linha:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+$ rustc --version
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Deverá ver o número da versão,
+ o 
+\series bold
+\shape italic
+hash
+\series default
+\shape default
+ do 
+\series bold
+\shape italic
+commit
+\series default
+\shape default
+ e a data do 
+\series bold
+\shape italic
+commit
+\series default
+\shape default
+ para a versão estável mais recente que foi lançada,
+ no seguinte formato:
+\end_layout
+
+\begin_layout Standard
+
+\family typewriter
+\series bold
+\color blue
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+rustc x.y.z (abcabcabc yyyy-mm-dd)
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Se visualizar esta informação,
+ instalou o 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ com sucesso!
+ Se não visualizar esta informação,
+ verifique se o 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ está na variável de sistema 
+\family typewriter
+\series bold
+\color blue
+%PATH%
+\family default
+\series default
+\color inherit
+ da seguinte forma:
+\end_layout
+
+\begin_layout Standard
+No CMD do Windows,
+ utilize:
+\end_layout
+
+\begin_layout Standard
+
+\family typewriter
+\series bold
+\color blue
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+> echo %PATH%
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+No PowerShell,
+ utilize:
+\end_layout
+
+\begin_layout Standard
+
+\family typewriter
+\series bold
+\color blue
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+> echo $env:Path
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+No Linux e macOS,
+ utilize:
+\end_layout
+
+\begin_layout Standard
+
+\family typewriter
+\series bold
+\color blue
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+$ echo $PATH
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Se tudo estiver correto e o 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ ainda não funcionar,
+ existem vários lugares onde pode obter ajuda.
+ Descubra como entrar em contacto com outros Rustaceanos (Como nos apelidamos) 
+\begin_inset CommandInset href
+LatexCommand href
+name "na página da comunidade"
+target "https://www.rust-lang.org/community"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Subsection
+Atualizar e Desinstalar
+\end_layout
+
+\begin_layout Standard
+Uma vez que o 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ esteja instalado através do
+\family typewriter
+\series bold
+\color blue
+ Rustup
+\family default
+\series default
+\color inherit
+,
+ atualizar para uma nova versão lançada é fácil.
+ No terminal,
+ execute o seguinte 
+\series bold
+\shape italic
+script
+\series default
+\shape default
+ de atualização:
+\end_layout
+
+\begin_layout Standard
+
+\family typewriter
+\series bold
+\color blue
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+$ rustup update
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Para desinstalar o 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ e o
+\family typewriter
+\series bold
+\color blue
+ Rustup
+\family default
+\series default
+\color inherit
+,
+ execute o seguinte script de desinstalação no terminal:
+\end_layout
+
+\begin_layout Standard
+
+\family typewriter
+\series bold
+\color blue
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+$ rustup self uninstall
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Documentação Local
+\end_layout
+
+\begin_layout Standard
+A instalação do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ inclui também uma cópia local da documentação para que possa lê-la 
+\shape italic
+offline
+\shape default
+.
+ Execute 
+\family typewriter
+\series bold
+\color blue
+rustup doc,
+ 
+\family default
+\series default
+\color inherit
+no terminal,
+ para abrir a documentação local no seu browser.
+\end_layout
+
+\begin_layout Standard
+Sempre que um tipo ou função for fornecido pela biblioteca padrão e não tiver a certeza do que faz ou como utilizá-lo,
+ use a documentação da interface de programação de aplicações (API) para descobrir!
+\end_layout
+
+\begin_layout Section
+
+\series bold
+Olá Mundo
+\series default
+!
+\end_layout
+
+\begin_layout Standard
+Agora que o 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ está instalado,
+ é hora de escrever o primeiro programa em 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+.
+ É tradição,
+ ao aprender uma nova linguagem,
+ escrever um pequeno programa que imprime o texto 
+\series bold
+Olá Mundo!
+
+\series default
+ no ecrã.
+ Aqui faremos o mesmo!
+\end_layout
+
+\begin_layout Standard
+\begin_inset Box Shaded
+position "t"
+hor_pos "c"
+has_inner_box 1
+inner_pos "t"
+use_parbox 1
+use_makebox 0
+width "92text%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "foreground"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+
+\series bold
+Nota
+\series default
+:
+ Este livro assume uma familiaridade básica com a linha de comando.
+ O 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ não impõe exigências específicas quanto à edição,
+ ferramentas ou onde o código reside,
+ por isso,
+ se for preferível utilizar um ambiente de desenvolvimento integrado (IDE) em vez da linha de comando,
+ pode usar o IDE de preferência.
+ Muitos IDEs atualmente têm algum nível de suporte ao 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+;
+ consulte a documentação do IDE para mais detalhes.
+ A equipa do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ tem estado a focar-se em permitir um excelente suporte a IDE através do 
+\family typewriter
+\series bold
+\color blue
+Rust-analyzer
+\family default
+\series default
+\color inherit
+ .
+ Consulte o Apêndice D para mais detalhes.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Criar um diretório de Projetos
+\end_layout
+
+\begin_layout Standard
+Começa-se por criar um diretório para armazenar o código em 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+.
+ O 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ não se importa onde o código reside,
+ mas para os exercícios e projetos deste livro,
+ sugere-se criar um diretório de projetos no diretório pessoal e manter todos os ficheiros lá.
+\end_layout
+
+\begin_layout Standard
+Abra um terminal e insira os seguintes comandos para criar um diretório de projetos e um diretório para o projeto “
+\series bold
+Olá Mundo!
+\series default
+” dentro do diretório de projetos.
+\end_layout
+
+\begin_layout Standard
+Para Linux,
+ macOS e PowerShell no Windows,
+ insira o seguinte:
+\end_layout
+
+\begin_layout Standard
+
+\color blue
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+$ mkdir ~/projects
+\end_layout
+
+\begin_layout Plain Layout
+
+$ cd ~/projects
+\end_layout
+
+\begin_layout Plain Layout
+
+$ mkdir hello_world
+\end_layout
+
+\begin_layout Plain Layout
+
+$ cd hello_world
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Para o CMD do Windows,
+ insira:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+> mkdir "%USERPROFILE%
+\backslash
+projects"
+\end_layout
+
+\begin_layout Plain Layout
+
+> cd /d "%USERPROFILE%
+\backslash
+projects"
+\end_layout
+
+\begin_layout Plain Layout
+
+> mkdir hello_world
+\end_layout
+
+\begin_layout Plain Layout
+
+> cd hello_world
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Escrever e Executar um Programa em 
+\series bold
+\shape italic
+Rust
+\end_layout
+
+\begin_layout Standard
+Em seguida,
+ crie um novo ficheiro e nomeie-o
+\series bold
+ main.rs
+\family typewriter
+\color blue
+.
+
+\family default
+\series default
+\color inherit
+ Os ficheiros 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ terminam sempre com a extensão 
+\series bold
+.rs
+\series default
+.
+ Se usar mais de uma palavra no nome do ficheiro,
+ a convenção é utilizar um sublinhado para separá-las.
+ Por exemplo,
+ use
+\series bold
+ hello_world.rs
+\series default
+ em vez de
+\series bold
+ helloworld.rs
+\series default
+.
+\end_layout
+
+\begin_layout Standard
+Agora,
+ abra o ficheiro
+\series bold
+ main.rs
+\series default
+ que foi criado e insira o código da Listagem 1-1.
+\end_layout
+
+\begin_layout Standard
+Ficheiro:
+ 
+\series bold
+main.rs
+\begin_inset CommandInset label
+LatexCommand label
+name "Ficheiro: main.rs"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+fn main() {
+\end_layout
+
+\begin_layout Plain Layout
+
+    println!("Olá Mundo!");
+\end_layout
+
+\begin_layout Plain Layout
+\align left
+
+}
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Um programa que imprime 
+\begin_inset Quotes eld
+\end_inset
+
+Olá Mundo!
+\begin_inset Quotes erd
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Guarde o ficheiro e volte à janela do terminal no diretório 
+\series bold
+\shape italic
+~/projects/hello_world
+\series default
+\shape default
+.
+ No Linux ou macOS,
+ insira os seguintes comandos para compilar e executar o ficheiro:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+$ rustc main.rs
+\end_layout
+
+\begin_layout Plain Layout
+
+$ ./main
+\end_layout
+
+\begin_layout Plain Layout
+
+Olá Mundo!
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+No Windows,
+ insira o comando 
+\series bold
+\shape italic
+.
+\backslash
+main.exe
+\series default
+ 
+\shape default
+em vez de 
+\series bold
+\shape italic
+./main
+\series default
+\shape default
+:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+> rustc main.rs
+\end_layout
+
+\begin_layout Plain Layout
+
+> .
+\backslash
+main.exe
+\end_layout
+
+\begin_layout Plain Layout
+
+Olá Mundo!
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Independentemente do sistema operativo,
+ a 
+\series bold
+\shape italic
+string
+\series default
+\shape default
+ Olá Mundo!
+ deve ser impressa no terminal.
+ Se não se visualizar esta saída,
+ consulte a parte de “
+\begin_inset CommandInset ref
+LatexCommand nameref
+reference "subsec:Resolução-de-Problemas"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+” na secção de Instalação para obter formas de obter ajuda.
+\end_layout
+
+\begin_layout Standard
+Se 
+\series bold
+\shape italic
+Olá Mundo!
+
+\series default
+\shape default
+ foi impresso,
+ parabéns!
+ Foi oficialmente escrito um programa em 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+.
+ Isso torna-o programador 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ —
+ bem-vindo!
+\end_layout
+
+\begin_layout Subsection
+Anatomia de um Programa em 
+\series bold
+\shape italic
+Rust
+\end_layout
+
+\begin_layout Standard
+Vamos rever este programa “Olá,
+ mundo!” em detalhe.
+ Aqui está a primeira parte do quebra-cabeça:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+fn main() {
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Estas linhas definem uma função chamada 
+\family typewriter
+\series bold
+\color blue
+main
+\family default
+\series default
+\color inherit
+.
+ A função 
+\family typewriter
+\series bold
+\color blue
+main
+\family default
+\series default
+\color inherit
+ é especial:
+ é sempre o primeiro código que é executado em cada programa executável no 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+.
+ Aqui,
+ a primeira linha declara uma função chamada 
+\family typewriter
+\series bold
+\color blue
+main
+\family default
+\series default
+\color inherit
+ que não tem parâmetros e não retorna nada.
+ Se houvesse parâmetros,
+ estes ficariam dentro dos parênteses ().
+\end_layout
+
+\begin_layout Standard
+O corpo da função está envolto em {}.
+ O 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ requer chavetas em volta de todos os corpos de funções.
+ É boa prática usar a chaveta de abertura na mesma linha que a declaração da função,
+ adicionando um espaço entre elas.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Box Shaded
+position "t"
+hor_pos "c"
+has_inner_box 1
+inner_pos "t"
+use_parbox 0
+use_makebox 0
+width "100col%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "default"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+Nota:
+ Se se quiser manter um estilo padrão em todos os projetos 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+,
+ pode usar uma ferramenta de formatação automática chamada 
+\family typewriter
+\series bold
+\color blue
+rustfmt
+\family default
+\series default
+\color inherit
+ para formatar o código num estilo particular (mais sobre 
+\family typewriter
+\series bold
+\color blue
+rustfmt
+\family default
+\series default
+\color inherit
+ no Apêndice D).
+ A equipa do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ incluiu esta ferramenta na distribuição padrão do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+,
+ tal como o 
+\family typewriter
+\series bold
+\color blue
+rustc
+\family default
+\series default
+\color inherit
+,
+ por isso já devem estar instaladas no seu computador!
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O corpo da função 
+\family typewriter
+\series bold
+\color blue
+main
+\family default
+\series default
+\color inherit
+ contém o seguinte código:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+println!("Olá Mundo!");
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Esta linha realiza todo o trabalho neste pequeno programa:
+ imprime texto no ecrã.
+ Existem quatro detalhes importantes a notar aqui.
+\end_layout
+
+\begin_layout Standard
+Primeiro,
+ o estilo de 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ é indentar com
+\series bold
+ quatro espaços
+\series default
+,
+ e não com uma tabulação.
+\end_layout
+
+\begin_layout Standard
+Segundo,
+ o 
+\family typewriter
+\series bold
+\color blue
+println!
+
+\family default
+\series default
+\color inherit
+ chama uma macro (!) do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+.
+ Se tivesse chamado uma função em vez disso,
+ seria escrito como 
+\family typewriter
+\series bold
+\color blue
+println
+\family default
+\series default
+\color inherit
+ (sem o 
+\family typewriter
+\series bold
+\color blue
+!
+\family default
+\series default
+\color inherit
+).
+ Discutiremos as macros do 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ em mais detalhe no Capítulo 19.
+ Por agora,
+ apenas precisa saber que usar um 
+\family typewriter
+\series bold
+\color blue
+!
+
+\family default
+\series default
+\color inherit
+ significa que está a chamar uma macro em vez de uma função normal e que as macros não seguem sempre as mesmas regras que as funções.
+\end_layout
+
+\begin_layout Standard
+Terceiro,
+ vê a string 
+\series bold
+
+\begin_inset Quotes eld
+\end_inset
+
+Olá Mundo!
+\begin_inset Quotes erd
+\end_inset
+
+
+\series default
+.
+ Passamos esta string como argumento para 
+\family typewriter
+\series bold
+\color blue
+println!
+\family default
+\series default
+\color inherit
+,
+ e a string é impressa no ecrã.
+\end_layout
+
+\begin_layout Standard
+Quarto,
+ ao terminamos a linha com um ponto e vírgula (
+\family typewriter
+\series bold
+\color blue
+;
+\family default
+\series default
+\color inherit
+),
+ indica que esta expressão terminou e a próxima está pronta para começar.
+ A maioria das linhas de código 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ termina com um ponto e vírgula.
+\end_layout
+
+\begin_layout Subsection
+Compilar e Executar São Passos Separados
+\end_layout
+
+\begin_layout Standard
+Acabou de executar um programa recém-criado,
+ então vamos examinar cada passo do processo.
+\end_layout
+
+\begin_layout Standard
+Antes de executar um programa 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+,
+ é necessário compilá-lo usando o compilador 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+,
+ introduzindo o comando 
+\series bold
+\shape italic
+rust
+\shape default
+c
+\series default
+ e passando o nome do seu ficheiro fonte,
+ assim:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+$ rustc main.rs
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Se tiver um histórico em C ou C++,
+ notará que isto é semelhante ao 
+\family typewriter
+\series bold
+\color blue
+gcc
+\family default
+\series default
+\color inherit
+ ou 
+\family typewriter
+\series bold
+\color blue
+clang
+\family default
+\series default
+\color inherit
+.
+ Após uma compilação bem-sucedida,
+ o 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ gera um executável binário.
+\end_layout
+
+\begin_layout Standard
+No Linux,
+ macOS e PowerShell no Windows,
+ pode ver o executável introduzindo o comando 
+\family typewriter
+\series bold
+\color blue
+ls
+\family default
+\series default
+\color inherit
+ no terminal:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+$ ls
+\end_layout
+
+\begin_layout Plain Layout
+
+main main.rs
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+No Linux e macOS,
+ verá dois ficheiros.
+ Com o PowerShell no Windows,
+ verá os mesmos três ficheiros que se usasse CMD.
+ Com o CMD no Windows,
+ introduziria o seguinte:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+> dir /B %= the /B option says to only show the file names =%
+\end_layout
+
+\begin_layout Plain Layout
+
+main.exe
+\end_layout
+
+\begin_layout Plain Layout
+
+main.pdb
+\end_layout
+
+\begin_layout Plain Layout
+
+main.rs
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Isto mostra o ficheiro de código fonte com a extensão 
+\series bold
+\shape italic
+.rs
+\series default
+\shape default
+,
+ o ficheiro executável (main.exe no Windows,
+ exceto 
+\series bold
+\shape italic
+main
+\series default
+\shape default
+ das outras plataformas) e,
+ ao utilizar o Windows,
+ um ficheiro que contém informações de depuração com a extensão 
+\series bold
+.pdb
+\series default
+.
+ A partir daqui,
+ deve-se executar o ficheiro 
+\series bold
+\shape italic
+main
+\series default
+\shape default
+ ou 
+\series bold
+\shape italic
+main.exe
+\series default
+\shape default
+,
+ da seguinte forma:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+$ ./main # or .
+\backslash
+main.exe on Windows
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Se o 
+\series bold
+\shape italic
+main.rs 
+\series default
+\shape default
+for o seu programa “
+\series bold
+Olá,
+ mundo!
+\series default
+”,
+ esta linha imprime 
+\family typewriter
+\series bold
+\color blue
+Olá,
+ mundo!
+
+\family default
+\series default
+\color inherit
+ no terminal.
+\end_layout
+
+\begin_layout Standard
+Se estiver mais familiarizado com uma linguagem dinâmica,
+ como Ruby,
+ Python ou JavaScript,
+ pode não estar habituado a compilar e executar um programa como passos separados.
+ O 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ é uma linguagem compilada em tempo de antecipa,
+ o que significa que pode compilar um programa e fornecer o executável a outra pessoa,
+ e essa pessoa pode executá-lo mesmo sem ter o 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ instalado.
+ Se der a alguém um ficheiro 
+\series bold
+.rb
+\series default
+,
+ 
+\series bold
+.py
+\series default
+ ou 
+\series bold
+.js
+\series default
+,
+ essa pessoa precisa ter uma implementação de Ruby,
+ Python ou JavaScript instalada (respetivamente).
+ Mas,
+ nessas linguagens,
+ só +e necessário um comando para compilar e executar o seu programa.
+ Tudo é uma questão de compensações no design da linguagem.
+\end_layout
+
+\begin_layout Standard
+Compilar apenas com 
+\family typewriter
+\series bold
+\color blue
+rustc
+\family default
+\series default
+\color inherit
+ é suficiente para programas simples,
+ mas à medida que o seu projeto cresce,
+ desejará gerir todas as opções e facilitar a partilha do seu código.
+ A seguir,
+ vamos apresentá-lo à ferramenta Cargo,
+ que o ajudará a escrever programas 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ de mundo real.
+\end_layout
+
+\begin_layout Section
+Olá,
+ Cargo!
+\end_layout
+
+\begin_layout Standard
+O Cargo é o sistema de construção e gestor de pacotes do Rust.
+ A maioria dos Rustaceanos utiliza esta ferramenta para gerir os projetos em Rust,
+ pois o Cargo automatiza muitas tarefas,
+ como compilar o código,
+ descarregar e compilar as bibliotecas das quais o código depende (denominadas 
+\series bold
+dependências
+\series default
+).
+\end_layout
+
+\begin_layout Standard
+Programas simples em Rust,
+ como o que foi escrito até agora,
+ não têm dependências.
+ Se o projeto “
+\series bold
+Olá,
+ mundo!
+\series default
+” tivesse sido construído com o Cargo,
+ este utilizaria apenas a funcionalidade do Cargo para compilar o código.
+ Com programas em Rust mais complexos,
+ surgem dependências adicionais,
+ e iniciar um projeto com o Cargo facilita o processo de adicioná-las.
+\end_layout
+
+\begin_layout Standard
+Dado que a maioria dos projetos em Rust utiliza o Cargo,
+ o restante deste livro assume que o Cargo está a ser utilizado.
+ O Cargo é instalado automaticamente com o Rust ao usar os instaladores oficiais mencionados na secção “
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "sec:Instalação"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+”.
+ Caso o Rust tenha sido instalado por outros meios,
+ verifique se o Cargo está disponível introduzindo o seguinte comando no terminal:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+$ cargo --version
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Explicação:
+ Este comando verifica a versão do Cargo que está instalada.
+ Se o Cargo estiver corretamente instalado,
+ deverá aparecer um número de versão.
+ Caso contrário,
+ poderá ver um erro como “
+\family typewriter
+\series bold
+\color blue
+command not found
+\family default
+\series default
+\color inherit
+”.
+ Consulte a documentação do método de instalação para determinar como instalar o Cargo separadamente.
+\end_layout
+
+\begin_layout Subsection
+Criar um Projeto com Cargo
+\end_layout
+
+\begin_layout Standard
+Será utilizado o Cargo para iniciar um novo projeto e observar as diferenças em relação ao projeto “
+\series bold
+Olá,
+ mundo!
+\series default
+” original.
+ No diretório de projetos (ou noutro local onde o código será guardado),
+ execute o seguinte comando em qualquer sistema operativo:
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+$ cargo new hello_cargo
+\end_layout
+
+\begin_layout Plain Layout
+
+$ cd hello_cargo
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Explicação Adicional:
+ O primeiro comando cria um novo diretório chamado 
+\series bold
+\shape italic
+hello_cargo
+\series default
+\shape default
+ e estrutura os ficheiros do projeto nesse diretório.
+ O segundo comando muda para o diretório 
+\series bold
+\shape italic
+hello_cargo
+\series default
+\shape default
+ para facilitar a navegação no projeto.
+\end_layout
+
+\begin_layout Standard
+Aceda ao diretório 
+\series bold
+\shape italic
+hello_cargo
+\series default
+\shape default
+ e liste os ficheiros.
+ O Cargo terá gerado dois ficheiros e um diretório:
+ o ficheiro 
+\series bold
+\shape italic
+Cargo.tom
+\series default
+\shape default
+l e o diretório 
+\series bold
+\shape italic
+src
+\series default
+\shape default
+ com um ficheiro 
+\series bold
+\shape italic
+main.rs
+\series default
+\shape default
+ no seu interior.
+\end_layout
+
+\begin_layout Standard
+O Cargo também inicializou um novo repositório Git juntamente com um ficheiro 
+\series bold
+\shape italic
+.gitignore
+\series default
+\shape default
+.
+ Os ficheiros Git não serão gerados se o comando 
+\series bold
+\shape italic
+cargo new
+\series default
+\shape default
+ for executado dentro de um repositório Git já existente;
+ este comportamento pode ser substituído utilizando 
+\series bold
+\shape italic
+cargo new --vcs=git
+\series default
+\shape default
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Box Shaded
+position "t"
+hor_pos "c"
+has_inner_box 1
+inner_pos "t"
+use_parbox 0
+use_makebox 0
+width "100col%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "default"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+Nota:
+ O Git é um sistema de controlo de versão amplamente utilizado.
+ O comando 
+\family typewriter
+\series bold
+\color blue
+cargo new
+\family default
+\series default
+\color inherit
+ pode ser configurado para utilizar um sistema de controlo de versão diferente,
+ ou até nenhum,
+ através da flag --vcs.
+ Para ver as opções disponíveis,
+ execute 
+\series bold
+\shape italic
+cargo new --help
+\series default
+\shape default
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Abra o Cargo.toml num editor de texto.
+ Deverá parecer-se com o código na Listagem 2.
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+[package]
+\end_layout
+
+\begin_layout Plain Layout
+
+name = "hello_cargo"
+\end_layout
+
+\begin_layout Plain Layout
+
+version = "0.1.0"
+\end_layout
+
+\begin_layout Plain Layout
+
+edition = "2021"
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+# Veja mais chaves e as suas definições em https://doc.rust-lang.org/cargo/reference/manifest.html
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+[dependencies]
+\end_layout
+
+\begin_layout Plain Layout
+
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Conteúdo de 
+\series bold
+\color blue
+Cargo.toml
+\series default
+\color inherit
+ gerado pelo 
+\series bold
+\color blue
+cargo new
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Este ficheiro está no formato 
+\series bold
+\shape italic
+TOML
+\series default
+\shape default
+ (
+\series bold
+\shape italic
+Tom’s Obvious,
+ Minimal Language
+\series default
+\shape default
+),
+ que é o formato de configuração do Cargo.
+\end_layout
+
+\begin_layout Standard
+A primeira linha,
+ 
+\series bold
+[
+\family typewriter
+\color blue
+package
+\family default
+\color inherit
+]
+\series default
+,
+ é um cabeçalho de secção que indica que as instruções seguintes configuram um pacote.
+ À medida que se adiciona mais informação a este ficheiro,
+ adicionar-se-ão outras secções.
+\end_layout
+
+\begin_layout Standard
+As três linhas seguintes definem a informação de configuração que o Cargo precisa para compilar o seu programa:
+ o nome,
+ a versão e a edição do Rust a utilizar.
+ Iremos falar sobre a chave 
+\series bold
+\shape italic
+edition
+\series default
+\shape default
+ no Apêndice E.
+\end_layout
+
+\begin_layout Standard
+A última linha,
+ [
+\family typewriter
+\series bold
+\color blue
+dependencies
+\family default
+\series default
+\color inherit
+],
+ é o início de uma secção onde pode listar quaisquer dependências do projeto.
+ Em Rust,
+ os pacotes de código são referidos como 
+\series bold
+\shape italic
+crates
+\series default
+\shape default
+.
+ Não iremos precisar de outras 
+\series bold
+\shape italic
+crates
+\series default
+\shape default
+ para este projeto,
+ mas iremos precisar na primeira projeto no Capítulo 2,
+ por isso utilizaremos esta secção de dependências então.
+\end_layout
+
+\begin_layout Standard
+Agora abra 
+\series bold
+\shape italic
+src/main.rs
+\series default
+\shape default
+ e observe:
+\end_layout
+
+\begin_layout Standard
+Ficheiro:
+ 
+\series bold
+src/main.rs
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+fn main() {
+\end_layout
+
+\begin_layout Plain Layout
+
+    println!("Olá Mundo!");
+\end_layout
+
+\begin_layout Plain Layout
+
+}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Cargo gerou o programa “
+\series bold
+Olá,
+ mundo!
+\series default
+”,
+ tal como o que escrevemos na  Listagem 1!
+ Até agora,
+ as diferenças entre o nosso projeto e o projeto gerado pelo Cargo são que o Cargo colocou o código no diretório 
+\series bold
+\shape italic
+src
+\series default
+\shape default
+ e temos um ficheiro de configuração 
+\series bold
+\shape italic
+Cargo.toml
+\series default
+\shape default
+ no diretório superior.
+\end_layout
+
+\begin_layout Standard
+O Cargo espera que os seus ficheiros fonte estejam dentro do diretório 
+\series bold
+\shape italic
+src
+\series default
+\shape default
+.
+ O diretório de topo do projeto é apenas para ficheiros README,
+ informações de licença,
+ ficheiros de configuração e tudo o mais que não esteja relacionado com o seu código.
+ Utilizar o Cargo ajuda a organizar os seus projetos.
+ Há um lugar para tudo,
+ e tudo está no seu lugar.
+\end_layout
+
+\begin_layout Standard
+Se iniciou um projeto que não utiliza o Cargo,
+ como fizemos com o projeto “Olá,
+ mundo!”,
+ pode convertê-lo num projeto que utilize o Cargo.
+ Mova o código do projeto para o diretório 
+\series bold
+\shape italic
+src
+\series default
+\shape default
+ e crie um ficheiro 
+\series bold
+\shape italic
+Cargo.toml
+\series default
+\shape default
+ apropriado.
+\end_layout
+
+\begin_layout Subsection
+Compilar e Executar um Projeto com Cargo
+\end_layout
+
+\begin_layout Standard
+Agora será analisado o que é diferente ao compilar e executar o programa “
+\series bold
+Olá,
+ mundo!
+\series default
+” com o Cargo.
+ No diretório 
+\series bold
+\shape italic
+hello_cargo
+\series default
+\shape default
+,
+ deve-se compilar o projeto com o seguinte comando:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+$ cargo build
+\end_layout
+
+\begin_layout Plain Layout
+
+   Compiling hello_cargo v0.1.0 (file:///projects/hello_cargo)
+\end_layout
+
+\begin_layout Plain Layout
+
+    Finished dev [unoptimized + debuginfo] target(s) in 2.85 secs
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Este comando cria um ficheiro executável 
+\series bold
+\shape italic
+hello_cargo
+\series default
+\shape default
+ em 
+\series bold
+\shape italic
+target/debug
+\series default
+\shape default
+(ou 
+\series bold
+\shape italic
+hello_cargo.exe
+\series default
+\shape default
+ 
+\series bold
+\shape italic
+em target
+\backslash
+debug 
+\series default
+\shape default
+no Windows) em vez de no diretório atual.
+ Como a compilação padrão é uma compilação de depuração,
+ o Cargo coloca o binário no diretório 
+\series bold
+\shape italic
+debug
+\series default
+\shape default
+.
+ Para executar o executável,
+ utilize o seguinte comando:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+$ ./target/debug/hello_cargo # ou .
+\backslash
+target
+\backslash
+debug
+\backslash
+hello_cargo.exe no Windows
+\end_layout
+
+\begin_layout Plain Layout
+
+Olá,
+ mundo!
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Se tudo correr como esperado,
+ "
+\series bold
+Olá,
+ mundo!
+\series default
+" será impresso no terminal.
+ Executar 
+\series bold
+\shape italic
+cargo build
+\series default
+\shape default
+ pela primeira vez também faz com que o Cargo crie um novo ficheiro no diretório principal:
+ 
+\series bold
+\shape italic
+Cargo.lock
+\series default
+\shape default
+.
+ Este ficheiro mantém registo das versões exatas das dependências no projeto.
+ Como este projeto não possui dependências,
+ o ficheiro apresenta poucas entradas.
+ Não é necessário alterar este ficheiro manualmente,
+ pois o Cargo gere o seu conteúdo.
+\end_layout
+
+\begin_layout Standard
+A compilação foi feita com 
+\family typewriter
+\series bold
+\color blue
+cargo build
+\family default
+\series default
+\color inherit
+ e a execução com 
+\family typewriter
+\series bold
+\color blue
+./target/debug/hello_cargo
+\family default
+\series default
+\color inherit
+,
+ mas também se pode utilizar 
+\series bold
+\shape italic
+cargo run
+\series default
+\shape default
+ para compilar o código e executar o ficheiro resultante numa única linha de comando:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+$ cargo run
+\end_layout
+
+\begin_layout Plain Layout
+
+    Finished dev [unoptimized + debuginfo] target(s) in 0.0 secs
+\end_layout
+
+\begin_layout Plain Layout
+
+     Running `target/debug/hello_cargo`
+\end_layout
+
+\begin_layout Plain Layout
+
+Olá,
+ mundo!
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Usar 
+\family typewriter
+\series bold
+\color blue
+cargo run
+\family default
+\series default
+\color inherit
+ é mais conveniente do que ter de lembrar de executar 
+\family typewriter
+\series bold
+\color blue
+cargo build
+\family default
+\series default
+\color inherit
+ e depois usar todo o caminho para o binário,
+ por isso a maioria dos programadores utiliza 
+\family typewriter
+\series bold
+\color blue
+cargo run
+\family default
+\series default
+\color inherit
+.
+\end_layout
+
+\begin_layout Standard
+Note-se que desta vez não foi apresentada uma saída a indicar que o Cargo estava a compilar 
+\series bold
+\shape italic
+hello_cargo
+\series default
+\shape default
+.
+ O Cargo detetou que os ficheiros não foram modificados,
+ pelo que apenas executou o binário sem recompilar.
+ Caso o código fonte tivesse sido alterado,
+ o Cargo recompilaria o projeto antes de o executar,
+ e a saída seria a seguinte:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+$ cargo run
+\end_layout
+
+\begin_layout Plain Layout
+
+    Compiling hello_cargo v0.1.0 (file:///projects/hello_cargo)
+\end_layout
+
+\begin_layout Plain Layout
+
+     Finished dev [unoptimized + debuginfo] target(s) in 0.33 secs
+\end_layout
+
+\begin_layout Plain Layout
+
+      Running `target/debug/hello_cargo`
+\end_layout
+
+\begin_layout Plain Layout
+
+Olá,
+ mundo!
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O Cargo também disponibiliza um comando chamado 
+\family typewriter
+\series bold
+\color blue
+cargo check
+\family default
+\series default
+\color inherit
+.
+ Este comando verifica rapidamente o código para garantir que compila,
+ mas não gera um executável:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+$ cargo check
+\end_layout
+
+\begin_layout Plain Layout
+
+    Checking hello_cargo v0.1.0 (file:///projects/hello_cargo)
+\end_layout
+
+\begin_layout Plain Layout
+
+     Finished dev [unoptimized + debuginfo] target(s) in 0.05 secs
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Nem sempre é necessário um executável.
+ 
+\family typewriter
+\series bold
+\color blue
+cargo check
+\family default
+\series default
+\color inherit
+ é muito mais rápido do que 
+\family typewriter
+\series bold
+\color blue
+cargo build
+\family default
+\series default
+\color inherit
+ porque omite o passo de produzir o executável.
+ Se estiver a verificar continuamente o seu trabalho enquanto escreve o código,
+ o 
+\family typewriter
+\series bold
+\color blue
+cargo check
+\family default
+\series default
+\color inherit
+ acelerará o processo de o informar se o projeto ainda compila!
+ Assim,
+ muitos Rustaceanos executam 
+\family typewriter
+\series bold
+\color blue
+cargo check
+\family default
+\series default
+\color inherit
+ periodicamente enquanto escrevem o programa para garantir que compila.
+ Depois,
+ executam 
+\family typewriter
+\series bold
+\color blue
+cargo build
+\family default
+\series default
+\color inherit
+ quando estão prontos para usar o executável.
+\end_layout
+
+\begin_layout Standard
+Vamos recapitular o que aprendemos até agora sobre o Cargo:
+\end_layout
+
+\begin_layout Itemize
+Cria-se um projeto com 
+\family typewriter
+\series bold
+\color blue
+cargo new nome_do_projeto
+\family default
+\series default
+\color inherit
+.
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Compila-se um projeto com 
+\family typewriter
+\series bold
+\color blue
+cargo build
+\family default
+\series default
+\color inherit
+.
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Compila-se e executa-se um projeto num só passo com 
+\family typewriter
+\series bold
+\color blue
+cargo run
+\family default
+\series default
+\color inherit
+.
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Compila-se um projeto sem produzir o executável,
+ para verificar erros,
+ com 
+\family typewriter
+\series bold
+\color blue
+cargo check
+\family default
+\series default
+\color inherit
+.
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Em vez de guardar o resultado da compilação no mesmo diretório do código,
+ o Cargo armazena-o no diretório 
+\series bold
+\shape italic
+target/debug
+\series default
+\shape default
+.
+\end_layout
+
+\begin_layout Standard
+Uma vantagem adicional de usar o Cargo é que os comandos são os mesmos,
+ independentemente do sistema operativo em que está a trabalhar.
+ Portanto,
+ a partir deste ponto,
+ não iremos mais fornecer instruções específicas para Linux e macOS em comparação com o Windows.
+\end_layout
+
+\begin_layout Subsection
+Compilar para Distribuição
+\end_layout
+
+\begin_layout Standard
+Quando o projeto estiver finalizado,
+ deve-se utilizar 
+\family typewriter
+\series bold
+\color blue
+cargo build --release
+\family default
+\series default
+\color inherit
+ para compilar com otimizações.
+ Este comando cria um executável em 
+\series bold
+\shape italic
+target/release
+\series default
+\shape default
+ em vez de 
+\series bold
+\shape italic
+target/debug
+\series default
+\shape default
+.
+ As otimizações tornam o código em Rust mais rápido,
+ mas aumentam o tempo de compilação.
+ Por esta razão,
+ existem dois perfis diferentes:
+ um para desenvolvimento,
+ que permite compilar de forma rápida e frequente,
+ e outro para construir o programa final,
+ destinado ao utilizador,
+ que não será recompilado repetidamente e que deverá executar-se o mais rapidamente possível.
+ Ao realizar testes de desempenho do tempo de execução do código,
+ assegura-se de executar 
+\series bold
+\shape italic
+cargo build --release
+\series default
+\shape default
+ e de testar com o executável em 
+\series bold
+\shape italic
+target/release
+\series default
+\shape default
+.
+ A linha de comandos é a seguinte:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+$ cargo build --release
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Cargo como Convenção
+\end_layout
+
+\begin_layout Standard
+Em projetos simples,
+ o Cargo não oferece muito mais valor em comparação com o uso direto do 
+\family typewriter
+\series bold
+\color blue
+rustc
+\family default
+\series default
+\color inherit
+,
+ mas torna-se indispensável à medida que os programas tornam-se mais complexos.
+ Quando os programas crescem para múltiplos ficheiros ou precisam de uma dependência,
+ é muito mais fácil deixar o Cargo coordenar a construção.
+\end_layout
+
+\begin_layout Standard
+Embora o projeto 
+\series bold
+\shape italic
+hello_cargo
+\series default
+\shape default
+ seja simples,
+ já utiliza grande parte das ferramentas reais que serão usadas ao longo do percurso em Rust.
+ Para trabalhar em projetos existentes,
+ podem ser utilizados os seguintes comandos para descarregar o código com Git,
+ mudar para o diretório desse projeto e compilá-lo:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+$ git clone example.org/someproject
+\end_layout
+
+\begin_layout Plain Layout
+
+$ cd someproject
+\end_layout
+
+\begin_layout Plain Layout
+
+$ cargo build
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Para mais informações sobre o Cargo,
+ consulte a 
+\begin_inset CommandInset href
+LatexCommand href
+name " sua documentação"
+target "https://doc.rust-lang.org/cargo/"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Section
+Resumo
+\end_layout
+
+\begin_layout Standard
+A introdução ao Rust já está bem encaminhada!
+ Neste capítulo,
+ foram abordados os seguintes tópicos:
+\end_layout
+
+\begin_layout Itemize
+Instalar a versão estável mais recente do Rust usando o 
+\family typewriter
+\series bold
+\color blue
+rustup
+\family default
+\series default
+\color inherit
+;
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Atualizar para uma nova versão do Rust;
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Aceder à documentação localmente instalada;
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Escrever e executar um programa “
+\series bold
+Olá Mundo!
+\series default
+” diretamente o 
+\family typewriter
+\series bold
+\color blue
+rustc
+\family default
+\series default
+\color inherit
+;
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Criar e executar um novo projeto utilizando as convenções do Cargo.
+\end_layout
+
+\begin_layout Standard
+Este é um excelente momento para construir um programa mais substancial e praticar a leitura e escrita de código em Rust.
+ No Capítulo 2,
+ será desenvolvido um programa de jogo de adivinhação.
+ Quem preferir explorar primeiro os conceitos comuns de programação em Rust poderá avançar para o Capítulo 3 e depois regressar ao Capítulo 2.
+\end_layout
+
+\begin_layout Chapter
+Programar um Jogo de Adivinhas
+\end_layout
+
+\begin_layout Standard
+Comece a explorar Rust através de um projeto prático!
+ Este capítulo introduz alguns conceitos comuns de Rust,
+ mostrando como utilizá-los num programa real.
+ Será possível aprender sobre 
+\series bold
+\shape italic
+let
+\series default
+\shape default
+,
+ 
+\series bold
+\shape italic
+match
+\series default
+\shape default
+,
+ métodos,
+ funções associadas,
+ bibliotecas externas e mais!
+ Nos capítulos seguintes,
+ estas ideias serão exploradas em mais detalhe.
+ Neste capítulo,
+ apenas se praticam os fundamentos.
+\end_layout
+
+\begin_layout Standard
+Será implementado um problema clássico de programação para principiantes:
+ um jogo de adivinhas.
+ O funcionamento é o seguinte:
+ o programa irá gerar um número inteiro aleatório entre 1 e 100.
+ Em seguida,
+ solicitará ao jogador que insira um palpite.
+ Após a introdução do palpite,
+ o programa indicará se o palpite é demasiado baixo ou demasiado alto.
+ Se o palpite estiver correto,
+ o jogo imprimirá uma mensagem de congratulações e encerrará.
+\end_layout
+
+\begin_layout Addsec
+Configuração de um Novo Projeto
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+$ cargo new jogo_adivinhas
+\end_layout
+
+\begin_layout Plain Layout
+
+$ cd jogo_adivinhas
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O primeiro comando,
+
+\family typewriter
+\series bold
+\color blue
+ cargo new
+\family default
+\series default
+\color inherit
+,
+ recebe o nome do projeto 
+\series bold
+\shape italic
+jogo_adivinhas
+\series default
+\shape default
+ como primeiro argumento.
+ O segundo comando muda para a diretoria do novo projeto.
+\end_layout
+
+\begin_layout Standard
+Observe o ficheiro gerado 
+\series bold
+\shape italic
+Cargo.toml
+\series default
+\shape default
+:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+[package]
+\end_layout
+
+\begin_layout Plain Layout
+
+name = "jogo_adivinhas"
+\end_layout
+
+\begin_layout Plain Layout
+
+version = "0.1.0"
+\end_layout
+
+\begin_layout Plain Layout
+
+edition = "2021"
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+# Consulte mais chaves e as suas definições em https://doc.rust-lang.org/cargo/reference/manifest.html
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+[dependencies]
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Como visto no Capítulo 1,
+ 
+\family typewriter
+\series bold
+\color blue
+cargo new
+\family default
+\series default
+\color inherit
+ gera um programa "Olá_mundo!" automaticamente.
+ Verifique o ficheiro 
+\series bold
+\shape italic
+src/main.rs
+\series default
+\shape default
+:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+fn main() {
+\end_layout
+
+\begin_layout Plain Layout
+
+    println!("Hello,
+ world!");
+\end_layout
+
+\begin_layout Plain Layout
+
+}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Agora,
+ compile este programa "Olá_mundo!" e execute-o no mesmo passo,
+ usando o comando 
+\family typewriter
+\series bold
+\color blue
+cargo run
+\family default
+\series default
+\color inherit
+:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+$ cargo run
+\end_layout
+
+\begin_layout Plain Layout
+
+   Compiling jogo_adivinhas v0.1.0 (file:///projects/jogo_adivinhas)
+\end_layout
+
+\begin_layout Plain Layout
+
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.50s
+\end_layout
+
+\begin_layout Plain Layout
+
+     Running `target/debug/jogo_adivinhas`
+\end_layout
+
+\begin_layout Plain Layout
+
+Hello,
+ world!
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O comando 
+\family typewriter
+\series bold
+\color blue
+cargo run
+\family default
+\series default
+\color inherit
+ é útil quando é necessário iterar rapidamente sobre um projeto,
+ como será feito neste jogo,
+ testando cada iteração de forma rápida antes de prosseguir para a próxima.
+\end_layout
+
+\begin_layout Standard
+Reabra o ficheiro 
+\series bold
+\shape italic
+src/main.rs
+\series default
+\shape default
+.
+ Todo o código será escrito neste ficheiro.
+\end_layout
+
+\begin_layout Addsec
+Processar um Palpite
+\end_layout
+
+\begin_layout Standard
+A primeira parte do programa de adivinhas irá pedir a introdução de dados por parte do utilizador,
+ processar esses dados e verificar se estão na forma esperada.
+ Para começar,
+ será permitido ao jogador inserir um palpite.
+ Insira o código do Listado 2-1 em 
+\series bold
+\shape italic
+src/main.rs
+\series default
+\shape default
+.
+\end_layout
+
+\begin_layout Standard
+Nome do ficheiro:
+ 
+\series bold
+\shape italic
+src/main.rs
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+use std::io;
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+fn main() {
+\end_layout
+
+\begin_layout Plain Layout
+
+    println!("Adivinha o número!");
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+    println!("Por favor,
+ insira o seu palpite.");
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+    let mut palpite = String::new();
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+    io::stdin()
+\end_layout
+
+\begin_layout Plain Layout
+
+        .read_line(&mut palpite)
+\end_layout
+
+\begin_layout Plain Layout
+
+        .expect("Falha ao ler a linha");
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+    println!("O seu palpite foi:
+ {}",
+ palpite);
+\end_layout
+
+\begin_layout Plain Layout
+
+}
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Código que obtém um palpite do utilizador e imprime-o
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Este código contém muita informação,
+ por isso,
+ vamos analisá-lo linha a linha.
+ Para obter dados do utilizador e,
+ em seguida,
+ imprimir o resultado como saída,
+ é necessário importar a biblioteca de 
+\series bold
+\shape italic
+entrada/saída
+\series default
+\shape default
+ (
+\family typewriter
+\series bold
+\color blue
+io
+\family default
+\series default
+\color inherit
+) para o âmbito.
+ A biblioteca 
+\family typewriter
+\series bold
+\color blue
+io
+\family default
+\series default
+\color inherit
+ faz parte da biblioteca padrão,
+ conhecida como 
+\family typewriter
+\series bold
+\color blue
+std
+\family default
+\series default
+\color inherit
+:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+use std::io;
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Por predefinição,
+ 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ tem um conjunto de itens definidos na biblioteca padrão que são importados para o âmbito de cada programa.
+ Este conjunto é chamado 
+\series bold
+\shape italic
+prelúdio
+\series default
+\shape default
+,
+ e pode ser visto na 
+\begin_inset CommandInset href
+LatexCommand href
+name "documentação da biblioteca padrão"
+target "https://doc.rust-lang.org/std/prelude/index.html"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Se um tipo que se pretende usar não estiver no 
+\series bold
+\shape italic
+prelúdio
+\series default
+\shape default
+,
+ deve ser importado explicitamente para o âmbito com uma instrução 
+\family typewriter
+\series bold
+\color blue
+use
+\family default
+\series default
+\color inherit
+.
+ A utilização da biblioteca 
+\family typewriter
+\series bold
+\color blue
+std::io
+\family default
+\series default
+\color inherit
+ fornece várias funcionalidades úteis,
+ incluindo a capacidade de aceitar a introdução de dados pelo utilizador.
+\end_layout
+
+\begin_layout Standard
+Como foi visto no Capítulo 1,
+ a função 
+\family typewriter
+\series bold
+\color blue
+main
+\family default
+\series default
+\color inherit
+ é o ponto de entrada no programa:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+fn main() {
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A sintaxe 
+\family typewriter
+\series bold
+\color blue
+fn
+\family default
+\series default
+\color inherit
+ declara uma nova função;
+ os parênteses,
+ 
+\family typewriter
+\series bold
+\color blue
+()
+\family default
+\series default
+\color inherit
+,
+ indicam que não há parâmetros;
+ e a chaveta 
+\family typewriter
+\series bold
+\color blue
+{
+\family default
+\series default
+\color inherit
+ inicia o corpo da função.
+\end_layout
+
+\begin_layout Standard
+Como também foi aprendido no Capítulo 1,
+ 
+\family typewriter
+\series bold
+\color blue
+println!
+
+\family default
+\series default
+\color inherit
+ é uma macro que imprime uma string no ecrã:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+println!("Adivinha o número!");
+\end_layout
+
+\begin_layout Plain Layout
+
+println!("Por favor,
+ insira o seu palpite.");
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Este código imprime uma mensagem que indica qual é o jogo e solicita a introdução de um palpite pelo utilizador.
+\end_layout
+
+\begin_layout Section*
+Guardar Valores com Variáveis
+\end_layout
+
+\begin_layout Standard
+De seguida,
+ será criada uma variável para armazenar a entrada do utilizador,
+ da seguinte forma:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+let mut palpite = String::new();
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Agora o programa começa a ficar interessante!
+ Há muito a acontecer nesta pequena linha.
+ Utiliza-se a instrução 
+\family typewriter
+\series bold
+\color blue
+let
+\family default
+\series default
+\color inherit
+ para criar a variável.
+ Eis outro exemplo:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+let macas = 5;
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Esta linha cria uma nova variável chamada macas e associa-a ao valor 5.
+ Em Rust,
+ as variáveis são imutáveis por predefinição,
+ o que significa que,
+ uma vez atribuído um valor à variável,
+ este não mudará.
+ Este conceito será abordado em detalhe na secção 
+\series bold
+\shape italic
+Variáveis e Mutabilidade
+\series default
+\shape default
+ no Capítulo 3.
+ Para tornar uma variável mutável,
+ adiciona-se 
+\family typewriter
+\series bold
+\color blue
+mut
+\family default
+\series default
+\color inherit
+ antes do nome da variável:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+let macas = 5;
+ // imutável
+\end_layout
+
+\begin_layout Plain Layout
+
+let mut bananas = 5;
+ // mutável
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Nota:
+ A sintaxe
+\family typewriter
+\series bold
+\color blue
+ //
+\family default
+\series default
+\color inherit
+ inicia um comentário que se prolonga até ao final da linha.
+ Rust ignora tudo o que está nos comentários.
+ Os comentários serão discutidos em mais detalhe no Capítulo 3.
+\end_layout
+
+\begin_layout Standard
+Voltando ao programa do jogo de adivinhas,
+ agora sabe-se que 
+\family typewriter
+\series bold
+\color blue
+let mut palpite
+\family default
+\series default
+\color inherit
+ introduz uma variável mutável chamada palpite.
+ O sinal de igual 
+\family typewriter
+\series bold
+\color blue
+(=)
+\family default
+\series default
+\color inherit
+ indica ao Rust que se pretende associar algo à variável neste momento.
+ À direita do sinal de igual está o valor ao qual palpite está associado,
+ que é o resultado da chamada a 
+\family typewriter
+\series bold
+\color blue
+String::new
+\family default
+\series default
+\color inherit
+,
+ uma função que devolve uma nova 
+\series bold
+\shape italic
+instância
+\series default
+\shape default
+ de uma 
+\series bold
+\shape italic
+String
+\series default
+\shape default
+.
+ 
+\series bold
+\shape italic
+String
+\series default
+\shape default
+ é um tipo de cadeia de texto fornecido pela biblioteca padrão,
+ que é expansível e codificado em UTF-8.
+\end_layout
+
+\begin_layout Standard
+A sintaxe 
+\series bold
+\shape italic
+::
+ 
+\series default
+\shape default
+na linha 
+\family typewriter
+\series bold
+\color blue
+::new
+\family default
+\series default
+\color inherit
+ indica que 
+\series bold
+\shape italic
+new
+\series default
+\shape default
+ é uma função associada ao tipo 
+\series bold
+\shape italic
+String
+\series default
+\shape default
+.
+ Uma função associada é uma função implementada num tipo,
+ neste caso,
+ 
+\series bold
+\shape italic
+String
+\series default
+\shape default
+.
+ Esta função 
+\series bold
+\shape italic
+new
+\series default
+\shape default
+ cria uma nova 
+\series bold
+\shape italic
+string
+\series default
+\shape default
+ vazia.
+ Muitas vezes encontra-se uma função 
+\series bold
+\shape italic
+new
+\series default
+\shape default
+ em vários tipos,
+ porque é um nome comum para uma função que cria um novo valor de algum tipo.
+\end_layout
+
+\begin_layout Standard
+No seu todo,
+ a linha 
+\family typewriter
+\series bold
+\color blue
+let mut palpite = String::new()
+\family default
+\series default
+\color inherit
+;
+ criou uma variável mutável que está,
+ neste momento,
+ associada a uma nova instância vazia de uma 
+\series bold
+\shape italic
+String
+\series default
+\shape default
+.
+ Ufa!
+\end_layout
+
+\begin_layout Section*
+Receber Input do Utilizador
+\end_layout
+
+\begin_layout Standard
+Recorde-se que a funcionalidade de 
+\series bold
+\shape italic
+input/output
+\series default
+\shape default
+ da biblioteca padrão foi incluída com 
+\family typewriter
+\series bold
+\color blue
+use std::io;
+
+\family default
+\series default
+\color inherit
+ na primeira linha do programa.
+ Agora será chamada a função 
+\series bold
+\shape italic
+stdin
+\series default
+\shape default
+ do módulo 
+\series bold
+\shape italic
+io
+\series default
+\shape default
+,
+ o que permitirá lidar com a entrada do utilizador:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+io::stdin()
+\end_layout
+
+\begin_layout Plain Layout
+
+.read_line(&mut palpite)
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Caso a biblioteca
+\family typewriter
+\series bold
+\color blue
+ io
+\family default
+\series default
+\color inherit
+ não tivesse sido importada com use
+\family typewriter
+\series bold
+\color blue
+ std::io
+\family default
+\series default
+\color inherit
+;
+ no início do programa,
+ ainda assim seria possível usar a função ao escrevee a chamada desta forma:
+ 
+\family typewriter
+\series bold
+\color blue
+std::io::stdin
+\family default
+\series default
+\color inherit
+.
+ A função 
+\family typewriter
+\series bold
+\color blue
+stdin
+\family default
+\series default
+\color inherit
+ devolve uma instância de 
+\family typewriter
+\series bold
+\color blue
+std::io::Stdin
+\family default
+\series default
+\color inherit
+,
+ que é um tipo que representa um 
+\series bold
+\shape italic
+handle
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Referência ou identificador utilizado por programas para aceder de forma controlada a recursos do Sistema Operativo,
+ como ficheiros,
+ dispositivos de entrada e saída,
+ ou processos.
+ Essencialmente,
+ um 
+\series bold
+\shape italic
+handle
+\series default
+\shape default
+ é uma ponte que permite ao programa interagir com estes recursos sem precisar de conhecer os detalhes específicos da sua implementação,
+ o que torna o código mais modular e adaptável a diferentes ambientes.
+\end_layout
+
+\begin_layout Plain Layout
+No contexto de 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ (e de muitas outras linguagens),
+ um handle para a 
+\series bold
+\shape italic
+entrada padrão
+\series default
+\shape default
+,
+ como 
+\family typewriter
+\series bold
+\color blue
+std::io::Stdin
+\family default
+\series default
+\color inherit
+,
+ abstrai a origem dos dados de entrada do programa.
+ Essa abstração permite que o programa receba dados do utilizador de forma genérica,
+ independentemente do dispositivo em uso —
+ no caso do computador,
+ será normalmente o teclado;
+ num 
+\shape italic
+smartphone
+\shape default
+ ou 
+\shape italic
+tablet
+\shape default
+,
+ pode ser o toque no ecrã,
+ entrada de voz ou outro método configurado pelo sistema operativo.
+\end_layout
+
+\begin_layout Plain Layout
+Esta flexibilidade é essencial,
+ pois o sistema operativo é quem define e gere o que constitui a entrada padrão,
+ saída padrão e outros recursos semelhantes,
+ e o programa,
+ através do 
+\series bold
+\shape italic
+handle
+\series default
+\shape default
+,
+ interage com essa definição.
+ Em suma:
+\end_layout
+
+\begin_layout Itemize
+Acesso Controlado**:
+ O handle oferece uma forma segura e estruturada de aceder ao recurso,
+ protegendo o sistema e simplificando o código.
+\family typewriter
+\series bold
+\color blue
+
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{--1em}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+Independência de Hardware**:
+ Permite que o programa lide com recursos sem saber os detalhes do hardware subjacente,
+ tornando-o mais flexível.
+\end_layout
+
+\begin_layout Itemize
+Agnosticismo de Interface**:
+ Com a entrada padrão,
+ o 
+\series bold
+\shape italic
+handle
+\series default
+\shape default
+ adapta-se ao método de input definido pelo sistema operativo,
+ seja ele teclado,
+ ecrã tátil,
+ voz ou outro.
+\end_layout
+
+\begin_layout Plain Layout
+Em conjunto,
+ estas características fazem do 
+\series bold
+\shape italic
+handle
+\series default
+\shape default
+ uma ferramenta poderosa para interagir com o sistema operativo e os dispositivos,
+ mantendo o programa agnóstico relativamente aos detalhes específicos do ambiente onde está a correr.
+\end_layout
+
+\end_inset
+
+
+\series default
+\shape default
+ para a entrada padrão do terminal.
+\end_layout
+
+\begin_layout Standard
+De seguida,
+ a linha 
+\family typewriter
+\series bold
+\color blue
+.read_line(&mut palpite)
+\family default
+\series default
+\color inherit
+ chama o método 
+\family typewriter
+\series bold
+\color blue
+read_line
+\family default
+\series default
+\color inherit
+ no 
+\series bold
+\shape italic
+handle
+\series default
+\shape default
+ de entrada padrão para obter a entrada do utilizador.
+ O argumento 
+\family typewriter
+\series bold
+\color blue
+&mut palpite
+\family default
+\series default
+\color inherit
+ é passado para o método 
+\family typewriter
+\series bold
+\color blue
+read_line
+\family default
+\series default
+\color inherit
+ para indicar onde a entrada do utilizador deve ser armazenada.
+ A função 
+\family typewriter
+\series bold
+\color blue
+read_line
+\family default
+\series default
+\color inherit
+ tem como função completa receber o que o utilizador escreve na entrada padrão e acrescentá-lo a uma 
+\series bold
+\shape italic
+string
+\series default
+\shape default
+ (sem substituir o conteúdo existente),
+ pelo que essa string é passada como 
+\series bold
+\shape italic
+argumento
+\series default
+\shape default
+.
+ O 
+\series bold
+\shape italic
+argumento
+\series default
+\shape default
+ precisa de ser mutável para que o método possa modificar o conteúdo da string.
+\end_layout
+
+\begin_layout Standard
+O 
+\family typewriter
+\series bold
+\color blue
+& 
+\family default
+\series default
+\color inherit
+indica que este argumento é uma referência,
+ o que permite que várias partes do código acedam a um único conjunto de dados sem necessidade de copiar esses dados várias vezes para a memória.
+ As referências são uma característica complexa,
+ e uma das grandes vantagens de 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ é a forma segura e fácil de as utilizar.
+ Não é necessário saber muitos detalhes para concluir este programa.
+ Por agora,
+ basta saber que,
+ tal como as variáveis,
+ as referências são imutáveis por predefinição.
+ Por isso,
+ é necessário escrever 
+\family typewriter
+\series bold
+\color blue
+&mut palpite
+\family default
+\series default
+\color inherit
+ em vez de 
+\family typewriter
+\series bold
+\color blue
+&palpite
+\family default
+\series default
+\color inherit
+ para torná-la mutável.
+ (O Capítulo 4 explicará as referências de forma mais detalhada.)
+\end_layout
+
+\begin_layout Section*
+A Lidar com Falhas Potenciais com Result
+\end_layout
+
+\begin_layout Standard
+Ainda estamos a trabalhar nesta linha de código.
+ Agora discutimos uma terceira linha de texto,
+ mas note-se que continua a ser parte de uma única linha lógica de código.
+ A próxima parte é este método:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+.expect("Failed to read line");
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Poderíamos ter escrito este código da seguinte forma:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+io::stdin().read_line(&mut guess).expect("Failed to read line");
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+No entanto,
+ uma linha longa é difícil de ler,
+ por isso é melhor dividi-la.
+ Muitas vezes,
+ é sensato introduzir uma nova linha e outros espaços em branco para ajudar a quebrar linhas longas quando se chama um método com a sintaxe 
+\family typewriter
+\series bold
+\color blue
+.method_name()
+\family default
+\series default
+\color inherit
+.
+ Agora,
+ vamos discutir o que faz esta linha.
+\end_layout
+
+\begin_layout Standard
+Como mencionado anteriormente,
+ 
+\family typewriter
+\series bold
+\color blue
+read_line
+\family default
+\series default
+\color inherit
+ coloca tudo o que o utilizador introduz na 
+\series bold
+\shape italic
+string
+\series default
+\shape default
+ que lhe passamos,
+ mas também retorna um valor de tipo 
+\series bold
+\shape italic
+Result
+\series default
+\shape default
+.
+ 
+\family typewriter
+\series bold
+\color blue
+Result
+\family default
+\series default
+\color inherit
+ é uma 
+\series bold
+\shape italic
+enumeração
+\series default
+\shape default
+,
+ frequentemente chamada de 
+\series bold
+\shape italic
+enum
+\series default
+\shape default
+,
+ que é um tipo que pode estar num de vários estados possíveis.
+ Chamamos a cada estado possível uma variante.
+\end_layout
+
+\begin_layout Standard
+O Capítulo 6 abordará as 
+\series bold
+\shape italic
+enums
+\series default
+\shape default
+ em mais detalhe.
+ O objetivo dos tipos 
+\family typewriter
+\series bold
+\color blue
+Result
+\family default
+\series default
+\color inherit
+ é codificar informações sobre o tratamento de erros.
+\end_layout
+
+\begin_layout Standard
+As variantes de 
+\series bold
+\shape italic
+Result
+\series default
+\shape default
+ são 
+\family typewriter
+\series bold
+\color blue
+Ok
+\family default
+\series default
+\color inherit
+ e 
+\family typewriter
+\series bold
+\color blue
+Err
+\family default
+\series default
+\color inherit
+.
+ A variante 
+\family typewriter
+\series bold
+\color blue
+Ok
+\family default
+\series default
+\color inherit
+ indica que a operação foi bem-sucedida,
+ e dentro de 
+\family typewriter
+\series bold
+\color blue
+Ok
+\family default
+\series default
+\color inherit
+ está o valor gerado com sucesso.
+ A variante 
+\family typewriter
+\series bold
+\color blue
+Err
+\family default
+\series default
+\color inherit
+ significa que a operação falhou,
+ e 
+\family typewriter
+\series bold
+\color blue
+Err
+\family default
+\series default
+\color inherit
+ contém informações sobre como ou porquê a operação falhou.
+\end_layout
+
+\begin_layout Standard
+Os valores do tipo 
+\family typewriter
+\series bold
+\color blue
+Result
+\family default
+\series default
+\color inherit
+,
+ tal como os valores de qualquer tipo,
+ têm métodos definidos sobre eles.
+ Uma instância de 
+\family typewriter
+\series bold
+\color blue
+Result
+\family default
+\series default
+\color inherit
+ tem um método designado 
+\family typewriter
+\series bold
+\color blue
+expect
+\family default
+\series default
+\color inherit
+,
+ que pode ser invocado.
+ Se esta instância de 
+\family typewriter
+\series bold
+\color blue
+Result
+\family default
+\series default
+\color inherit
+ for um valor 
+\family typewriter
+\series bold
+\color blue
+Err
+\family default
+\series default
+\color inherit
+,
+ o método 
+\family typewriter
+\series bold
+\color blue
+expect
+\family default
+\series default
+\color inherit
+ fará com que o programa falhe e exiba a mensagem fornecida como argumento desse 
+\family typewriter
+\series bold
+\color blue
+expect
+\family default
+\series default
+\color inherit
+.
+ Se o método 
+\family typewriter
+\series bold
+\color blue
+read_line
+\family default
+\series default
+\color inherit
+ devolver 
+\family typewriter
+\series bold
+\color blue
+Err
+\family default
+\series default
+\color inherit
+,
+ provavelmente será o resultado de um erro proveniente do sistema operativo subjacente.
+ Se esta instância de 
+\family typewriter
+\series bold
+\color blue
+Result
+\family default
+\series default
+\color inherit
+ for 
+\family typewriter
+\series bold
+\color blue
+Ok
+\family default
+\series default
+\color inherit
+,
+ o 
+\family typewriter
+\series bold
+\color blue
+expect
+\family default
+\series default
+\color inherit
+ tomará o valor contido em 
+\family typewriter
+\series bold
+\color blue
+Ok
+\family default
+\series default
+\color inherit
+ e devolverá esse valor para utilização.
+ Neste caso,
+ o valor é o número de bytes na entrada do utilizador.
+\end_layout
+
+\begin_layout Standard
+Se não invocar 
+\family typewriter
+\series bold
+\color blue
+expect
+\family default
+\series default
+\color inherit
+,
+ o programa irá compilar,
+ mas surgirá um aviso:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+ $ cargo build
+\end_layout
+
+\begin_layout Plain Layout
+
+   Compiling guessing_game v0.1.0 (file:///projects/guessing_game)
+\end_layout
+
+\begin_layout Plain Layout
+
+warning:
+ unused `Result` that must be used
+\end_layout
+
+\begin_layout Plain Layout
+
+  --> src/main.rs:10:5
+\end_layout
+
+\begin_layout Plain Layout
+
+   |
+\end_layout
+
+\begin_layout Plain Layout
+
+10 |     io::stdin().read_line(&mut guess);
+\end_layout
+
+\begin_layout Plain Layout
+
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+\end_layout
+
+\begin_layout Plain Layout
+
+   |
+\end_layout
+
+\begin_layout Plain Layout
+
+   = note:
+ this `Result` may be an `Err` variant,
+ which should be handled
+\end_layout
+
+\begin_layout Plain Layout
+
+   = note:
+ `#[warn(unused_must_use)]` on by default
+\end_layout
+
+\begin_layout Plain Layout
+
+help:
+ use `let _ = ...` to ignore the resulting value
+\end_layout
+
+\begin_layout Plain Layout
+
+   |
+\end_layout
+
+\begin_layout Plain Layout
+
+10 |     let _ = io::stdin().read_line(&mut guess);
+\end_layout
+
+\begin_layout Plain Layout
+
+   |     +++++++
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+warning:
+ `guessing_game` (bin "guessing_game") generated 1 warning
+\end_layout
+
+\begin_layout Plain Layout
+
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.59s
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O Rust avisa que o valor de 
+\family typewriter
+\series bold
+\color blue
+Result
+\family default
+\series default
+\color inherit
+ devolvido por 
+\family typewriter
+\series bold
+\color blue
+read_line
+\family default
+\series default
+\color inherit
+ não foi utilizado,
+ o que indica que o programa não tratou uma possível falha.
+\end_layout
+
+\begin_layout Standard
+A forma correta de suprimir o aviso é escrever código de tratamento de erros,
+ mas no nosso caso queremos apenas fazer o programa falhar quando ocorrer um problema,
+ então podemos usar 
+\family typewriter
+\series bold
+\color blue
+expect
+\family default
+\series default
+\color inherit
+.
+ Mais sobre ,como recuperar de erros,
+ no Capítulo 9.
+\end_layout
+
+\begin_layout Section*
+Imprimir Valores com os Marcadores de Lugar do 
+\family typewriter
+\color blue
+println!
+\end_layout
+
+\begin_layout Standard
+Para além da chave de fecho,
+ há apenas uma linha a discutir no código até agora:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+println!("Adivinhaste:
+ {}",
+ guess);
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Esta linha imprime a string que agora contém a entrada do utilizador.
+ O par de chavetas
+\family typewriter
+\series bold
+\color blue
+ {} 
+\family default
+\series default
+\color inherit
+é um marcador de lugar:
+ pode-se pensar nas chavetas como pequenas pinças que seguram um valor no seu lugar.
+ Quando se imprime o valor de uma variável,
+ o nome da variável pode ser colocado dentro das chavetas.
+ Quando se imprime o resultado da avaliação de uma expressão,
+ coloca-se chavetas vazias na 
+\series bold
+\shape italic
+string
+\series default
+\shape default
+ de formato e depois segue-se a 
+\series bold
+\shape italic
+string
+\series default
+\shape default
+ de formato com uma lista de expressões separadas por vírgulas,
+ para serem impressas em cada marcador de lugar,
+ na mesma ordem.
+ Imprimir uma variável e o resultado de uma expressão numa única chamada ao 
+\family typewriter
+\series bold
+\color blue
+println!
+
+\family default
+\series default
+\color inherit
+ ficaria assim:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+let x = 5;
+\end_layout
+
+\begin_layout Plain Layout
+
+let y = 10;
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+println!("x = {x} e y + 2 = {}",
+ y + 2);
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Este código imprimirá:
+ 
+\family typewriter
+\series bold
+\color blue
+x = 5 e y + 2 = 12.
+\end_layout
+
+\begin_layout Section*
+Teste da Primeira Parte
+\end_layout
+
+\begin_layout Standard
+Vamos testar a primeira parte do jogo de adivinhação.
+ Execute-o com 
+\family typewriter
+\series bold
+\color blue
+cargo run
+\family default
+\series default
+\color inherit
+:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+$ cargo run
+\end_layout
+
+\begin_layout Plain Layout
+
+   Compiling guessing_game v0.1.0 (file:///projects/guessing_game)
+\end_layout
+
+\begin_layout Plain Layout
+
+    Finished dev [unoptimized + debuginfo] target(s) in 6.44s
+\end_layout
+
+\begin_layout Plain Layout
+
+     Running `target/debug/guessing_game`
+\end_layout
+
+\begin_layout Plain Layout
+
+Guess the number!
+\end_layout
+
+\begin_layout Plain Layout
+
+Please input your guess.
+\end_layout
+
+\begin_layout Plain Layout
+
+6
+\end_layout
+
+\begin_layout Plain Layout
+
+You guessed:
+ 6
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Neste ponto,
+ a primeira parte do jogo está concluída:
+ estamos a obter a entrada do teclado e a imprimi-la.
+\end_layout
+
+\begin_layout Section*
+Gerar um Número Secreto
+\end_layout
+
+\begin_layout Standard
+A seguir,
+ precisamos de gerar um número secreto que o utilizador tentará adivinhar.
+ O número secreto deve ser diferente a cada vez,
+ para que o jogo seja divertido.
+ Vamos usar um número aleatório entre 1 e 100,
+ para que o jogo não seja demasiado difícil.
+ O Rust ainda não inclui funcionalidade para números aleatórios na sua biblioteca padrão.
+ No entanto,
+ a equipa do Rust disponibiliza 
+\series bold
+\shape italic
+crate 
+\family typewriter
+\shape default
+\color blue
+rand
+\family default
+\series default
+\color inherit
+,
+ com essa funcionalidade.
+\end_layout
+
+\begin_layout Subsection*
+
+\series bold
+Usar uma Crate para Obter Mais Funcionalidades
+\end_layout
+
+\begin_layout Standard
+Usar uma 
+\series bold
+\shape italic
+Crate
+\series default
+\shape default
+ para Obter Mais Funcionalidades
+\end_layout
+
+\begin_layout Standard
+Recorda que uma 
+\series bold
+\shape italic
+crate
+\series default
+\shape default
+ é uma coleção de ficheiros de código fonte em Rust.
+ O projeto que estamos a construir é uma 
+\series bold
+\shape italic
+binary
+\series default
+\shape default
+ 
+\series bold
+\shape italic
+crate
+\series default
+\shape default
+,
+ ou seja,
+ um executável.
+ A 
+\series bold
+\shape italic
+crate
+\series default
+\shape default
+ 
+\family typewriter
+\series bold
+\color blue
+rand
+\family default
+\series default
+\color inherit
+ é uma
+\series bold
+\shape italic
+ library crate
+\series default
+\shape default
+,
+ que contém código destinado a ser usado noutros programas e que não pode ser executado isoladamente.
+\end_layout
+
+\begin_layout Standard
+A coordenação de 
+\series bold
+\shape italic
+crate
+\series default
+\shape default
+  externas é onde o Cargo realmente brilha.
+ Antes de podermos escrever código que usa 
+\family typewriter
+\series bold
+\color blue
+rand
+\family default
+\series default
+\color inherit
+,
+ precisamos de modificar o ficheiro 
+\series bold
+\shape italic
+Cargo.toml
+\series default
+\shape default
+ para incluir a 
+\series bold
+\shape italic
+crate
+\series default
+\shape default
+ 
+\family typewriter
+\series bold
+\color blue
+rand
+\family default
+\series default
+\color inherit
+ como dependência.
+ No ficheiro adiciona-se a seguinte linha no final,
+ debaixo da secção 
+\family typewriter
+\series bold
+\color blue
+[dependencies]
+\family default
+\series default
+\color inherit
+ que o Cargo criou.
+ Tem de confirmar que 
+\family typewriter
+\series bold
+\color blue
+rand
+\family default
+\series default
+\color inherit
+ é especificado exatamente como aqui,
+ com esta versão,
+ ou os exemplos de código neste tutorial podem não funcionar:
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Ficheiro:
+
+\series default
+ Cargo.toml
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+[dependencies]
+\end_layout
+
+\begin_layout Plain Layout
+
+rand = "0.8.5"
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+No ficheiro 
+\series bold
+\shape italic
+Cargo.toml
+\series default
+\shape default
+,
+ tudo o que vem depois de um cabeçalho pertence a essa secção até que outra secção se inicie.
+ Em 
+\family typewriter
+\series bold
+\color blue
+[dependencies]
+\family default
+\series default
+\color inherit
+ é definido as 
+\series bold
+\shape italic
+crate
+\series default
+\shape default
+ externas que o projeto necessita depende e as versões dessas 
+\series bold
+\shape italic
+crate
+\series default
+\shape default
+.
+ Neste caso,
+ especificamos a 
+\series bold
+\shape italic
+crate
+\series default
+\shape default
+ 
+\family typewriter
+\series bold
+\color blue
+rand
+\family default
+\series default
+\color inherit
+ com o indicador de versão semântica 
+\family typewriter
+\series bold
+\color blue
+0.8.5
+\family default
+\series default
+\color inherit
+.
+ O Cargo entende 
+\series bold
+\shape italic
+
+\begin_inset CommandInset href
+LatexCommand href
+name "Semantic Versioning"
+target "https://semver.org/"
+literal "false"
+
+\end_inset
+
+
+\series default
+\shape default
+ (
+\series bold
+\shape italic
+SemVer
+\series default
+\shape default
+),
+ um padrão para escrever números de versão.
+ O especificador 
+\family typewriter
+\series bold
+\color blue
+0.8.5
+\family default
+\series default
+\color inherit
+ é,
+ na realidade,
+ uma forma abreviada de 
+\family typewriter
+\series bold
+\color blue
+^0.8.5
+\family default
+\series default
+\color inherit
+,
+ que significa qualquer versão que seja,
+ pelo menos,
+ 
+\family typewriter
+\series bold
+\color blue
+0.8.5
+\family default
+\series default
+\color inherit
+ mas abaixo de 
+\family typewriter
+\series bold
+\color blue
+0
+\color inherit
+.9.0
+\family default
+\series default
+.
+\end_layout
+
+\begin_layout Standard
+O Cargo considera que estas versões têm APIs públicas compatíveis com a versão 
+\family typewriter
+\series bold
+\color blue
+0.8.5
+\family default
+\series default
+\color inherit
+,
+ e esta especificação garante que se obterá a versão mais recente que ainda possa ser compilada com o código deste capítulo.
+ Qualquer versão 
+\family typewriter
+\series bold
+\color blue
+0.9.0
+\family default
+\series default
+\color inherit
+ ou superior não é garantida para ter a mesma API que os exemplos seguintes usam.
+\end_layout
+
+\begin_layout Standard
+Agora,
+ sem modificar o código,
+ vamos compilar o projeto,
+ conforme mostrado na 
+\series bold
+\shape italic
+Listagem 2-2
+\series default
+\shape default
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+$ cargo build
+\end_layout
+
+\begin_layout Plain Layout
+
+Updating crates.io index
+\end_layout
+
+\begin_layout Plain Layout
+
+Downloaded rand v0.8.5
+\end_layout
+
+\begin_layout Plain Layout
+
+Downloaded libc v0.2.127
+\end_layout
+
+\begin_layout Plain Layout
+
+Downloaded getrandom v0.2.7
+\end_layout
+
+\begin_layout Plain Layout
+
+Downloaded cfg-if v1.0.0
+\end_layout
+
+\begin_layout Plain Layout
+
+Downloaded ppv-lite86 v0.2.16
+\end_layout
+
+\begin_layout Plain Layout
+
+Downloaded rand_chacha v0.3.1
+\end_layout
+
+\begin_layout Plain Layout
+
+Downloaded rand_core v0.6.3
+\end_layout
+
+\begin_layout Plain Layout
+
+Compiling libc v0.2.127
+\end_layout
+
+\begin_layout Plain Layout
+
+Compiling getrandom v0.2.7
+\end_layout
+
+\begin_layout Plain Layout
+
+Compiling cfg-if v1.0.0
+\end_layout
+
+\begin_layout Plain Layout
+
+Compiling ppv-lite86 v0.2.16
+\end_layout
+
+\begin_layout Plain Layout
+
+Compiling rand_core v0.6.3
+\end_layout
+
+\begin_layout Plain Layout
+
+Compiling rand_chacha v0.3.1
+\end_layout
+
+\begin_layout Plain Layout
+
+Compiling rand v0.8.5
+\end_layout
+
+\begin_layout Plain Layout
+
+Compiling guessing_game v0.1.0 (arquivo:///projetos/guessing_game)
+\end_layout
+
+\begin_layout Plain Layout
+
+Finished dev [não otimizado + info de depuração] target(s) em 2.53s
+\end_layout
+
+\begin_layout Plain Layout
+
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Saída após executar 
+\series bold
+\color blue
+cargo build
+\series default
+\color inherit
+ depois de adicionar a 
+\series bold
+\shape italic
+crate
+\series default
+\shape default
+ 
+\family typewriter
+\series bold
+\color blue
+rand
+\family default
+\series default
+\color inherit
+ como dependência.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Podem ser exibidos números de versão diferentes (mas todos serão compatíveis com o código,
+ graças ao 
+\series bold
+\shape italic
+SemVer
+\series default
+\shape default
+!) e linhas variadas (dependendo do sistema operativo),
+ que poderão estar numa ordem distinta.
+\end_layout
+
+\begin_layout Standard
+Ao incluir uma dependência externa,
+ o Cargo obtém as versões mais recentes de tudo o que essa dependência necessita a partir do registo,
+ que é uma cópia de dados do 
+\series bold
+\shape italic
+Crates.io
+\series default
+\shape default
+.
+ O 
+\series bold
+\shape italic
+Crates.io
+\series default
+\shape default
+ é onde a comunidade 
+\series bold
+\shape italic
+Rust
+\series default
+\shape default
+ publica projetos de código aberto para uso de terceiros.
+\end_layout
+
+\begin_layout Standard
+Após atualizar o registo,
+ o Cargo verifica a secção 
+\family typewriter
+\series bold
+\color blue
+[dependencies]
+\family default
+\series default
+\color inherit
+ e descarrega os 
+\series bold
+\shape italic
+crates
+\series default
+\shape default
+ listados que ainda não tenham sido obtidos.
+ Neste caso,
+ embora apenas o 
+\family typewriter
+\series bold
+\color blue
+rand
+\family default
+\series default
+\color inherit
+ tenha sido listado como dependência,
+ o Cargo também obteve outros 
+\series bold
+\shape italic
+crates
+\series default
+\shape default
+ dos quais o 
+\family typewriter
+\series bold
+\color blue
+rand
+\family default
+\series default
+\color inherit
+ depende para funcionar.
+ Após o download,
+ o Rust compila os 
+\series bold
+\shape italic
+crates
+\series default
+\shape default
+ e,
+ em seguida,
+ compila o projeto com as dependências disponíveis.
+\end_layout
+
+\begin_layout Standard
+Executando o comando 
+\family typewriter
+\series bold
+\color blue
+cargo build
+\family default
+\series default
+\color inherit
+ novamente sem efetuar alterações,
+ não será exibido nenhum output além da linha 
+\series bold
+\shape italic
+Finished
+\series default
+\shape default
+.
+ O Cargo reconhece que já descarregou e compilou as dependências e que não houve alterações no ficheiro 
+\family typewriter
+\series bold
+\color blue
+Cargo.toml
+\family default
+\series default
+\color inherit
+.
+ Assim,
+ sem alterações no código,
+ o Cargo não recompila nada.
+ Sem tarefas pendentes,
+ simplesmente encerra.
+\end_layout
+
+\begin_layout Standard
+Ao abrir o ficheiro 
+\family typewriter
+\series bold
+\color blue
+src/main.rs
+\family default
+\series default
+\color inherit
+,
+ efetuar uma pequena alteração,
+ gravar e compilar de novo,
+ surgirão apenas duas linhas de output:
+\end_layout
+
+\begin_layout Standard
+\begin_inset listings
+inline false
+status open
+
+\begin_layout Plain Layout
+
+$ cargo build
+\end_layout
+
+\begin_layout Plain Layout
+
+   Compiling guessing_game v0.1.0 (file:///projects/guessing_game)
+\end_layout
+
+\begin_layout Plain Layout
+
+    Finished dev [unoptimized + debuginfo] target(s) in 2.53 secs
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O Cargo apenas atualiza a compilação com a alteração no ficheiro 
+\family typewriter
+\series bold
+\color blue
+src/main.rs
+\family default
+\series default
+\color inherit
+,
+ conforme indicam essas linhas.
+ Como as dependências não sofreram alterações,
+ o Cargo sabe que pode reutilizar o que já foi descarregado e compilado anteriormente.
+\end_layout
+
+\begin_layout Subsection*
+Garantir Compilações Reprodutíveis com o Ficheiro 
+\family typewriter
+\color blue
+Cargo.lock
+\end_layout
+
+\begin_layout Standard
+O Cargo possui um mecanismo que assegura que a mesma versão do programa pode ser recompilada,
+ por si ou por terceiros,
+ em qualquer momento:
+ ele usará apenas as versões de dependências especificadas,
+ até ser indicado o contrário.
+ Por exemplo,
+ caso surja a versão 0.8.6 do crate rand na próxima semana,
+ com uma correção importante mas que,
+ por outro lado,
+ introduz um erro que pode quebrar o código,
+ o Cargo previne o uso imediato desta nova versão.
+ Para gerir isto,
+ o Rust cria o ficheiro Cargo.lock na primeira execução do comando cargo build,
+ e este será adicionado ao diretório do projecto guessing_game.
+\end_layout
+
+\begin_layout Standard
+Na primeira compilação,
+ o Cargo determina todas as versões de dependências que cumprem os critérios definidos e regista-as no ficheiro Cargo.lock.
+ Em compilações futuras,
+ o Cargo identifica a presença do Cargo.lock e usa as versões listadas em vez de calcular as versões adequadas de novo,
+ assegurando uma compilação reprodutível de forma automática.
+ Deste modo,
+ o projecto manter-se-á na versão 0.8.5 até que seja feita uma atualização explícita,
+ graças ao ficheiro Cargo.lock.
+ Como o Cargo.lock é essencial para compilações reprodutíveis,
+ é comum incluí-lo no controlo de versões juntamente com o restante código do projecto.
+\end_layout
+
+\end_body
+\end_document

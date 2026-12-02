@@ -1,0 +1,42 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporários e logs
+*.tmp
+*.log
+*.bak
+*~
+
+# Editores / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# LaTeX auxiliares (se começar a converter obras)
+*.aux
+*.bbl
+*.blg
+*.brf
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Pasta temporária de receção de PDFs (não versionar)
+Livros/
+
+# Ficheiros pessoais / não espiritualistas (não versionar)
+99-diversos/Outros/
+
+# Ficheiros muito grandes (não enviados para GitHub — manter apenas localmente)
+00-fontes-primarias/Teosofia/Teosofia/H.P.Blavatsky-AChaveDaTeosofia.pdf
+00-fontes-primarias/Espiritismo/As Dores da Alma.pdf
+00-fontes-primarias/Espiritismo/Protestantismo e Espiritismo- Cairbar Shutel.pdf
+
+# Ficheiros muito grandes (opcional — ative Git LFS se necessário)
+# *.pdf

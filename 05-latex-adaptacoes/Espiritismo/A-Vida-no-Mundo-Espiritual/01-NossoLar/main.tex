@@ -1,0 +1,26 @@
+\documentclass[12pt,a4paper,twoside,openright]{memoir}
+
+% Língua e codificação
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[portuguese]{babel}
+
+% Microtipografia
+\usepackage{microtype}
+
+% Links
+\usepackage{hyperref}
+
+% Estilo externo (agora compatível com memoir)
+\input{styles}
+
+\begin{document}
+	
+	\frontmatter
+	\tableofcontents
+
+	\mainmatter
+	
+	\include{01_Nosso_Lar}
+	
+\end{document}

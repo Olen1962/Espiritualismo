@@ -1,0 +1,3525 @@
+# Índice central de obras — Espiritualismo
+# Fonte de verdade versionada. Cada obra tem um 'id' estável que nunca muda,
+# mesmo que o ficheiro seja renomeado. Referenciar obras por 'id' nos artigos.
+
+obras:
+- id: parnaso-de-alem-tumulo
+  titulo: Parnaso de Além-Túmulo
+  numero_cronologico: 1
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1932'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Casimiro-Cunha/1932-00-00_Francisco-Candido-Xavier_parnasodealemtumulo.pdf
+- id: cartas-de-uma-morta
+  titulo: Cartas de uma Morta
+  numero_cronologico: 2
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Maria João de Deus
+  ano: '1935'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Maria-João-de-Deus/1935-00-00_Francisco-Candido-Xavier_cartasdeumamorta.pdf
+- id: palavras-do-infinito
+  titulo: Palavras do Infinito
+  numero_cronologico: 3
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1936'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1936-00-00_Francisco-Candido-Xavier_palavrasdoinfinito.doc
+- id: cronicas-de-alem-tumulo
+  titulo: Crônicas de Além-Túmulo
+  numero_cronologico: 4
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Humberto de Campos
+  ano: '1937'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Humberto-de-Campos/1937-00-00_Francisco-Candido-Xavier_cronicasdealemtumulo.pdf
+- id: emmanuel
+  titulo: Emmanuel
+  numero_cronologico: 5
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1938'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1938-00-00_Francisco-Candido-Xavier_emmanuel.pdf
+- id: brasil-coracao-do-mundo-patria-do-evangelho
+  titulo: Brasil, Coração do Mundo, Pátria do Evangelho
+  numero_cronologico: 6
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Humberto de Campos
+  ano: '1938'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Bezerra-de-Menezes/1938-00-00_Francisco-Candido-Xavier_brasilcoracaodomundopatriadoevangelho.pdf
+- id: lira-imortal
+  titulo: Lira Imortal
+  numero_cronologico: 7
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1939'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1939-00-00_Francisco-Candido-Xavier_liraimortal.doc
+- id: a-caminho-da-luz
+  titulo: A Caminho da Luz
+  numero_cronologico: 8
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1939'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1939-00-00_Francisco-Candido-Xavier_acaminhodaluz.pdf
+- id: novas-mensagens
+  titulo: Novas Mensagens
+  numero_cronologico: 9
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Humberto de Campos
+  ano: '1940'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Humberto-de-Campos/1940-00-00_Francisco-Candido-Xavier_novasmensagens.pdf
+- id: ha-dois-mil-anos
+  titulo: Há Dois Mil Anos
+  numero_cronologico: 10
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1940'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1940-00-00_Francisco-Candido-Xavier_hadoismilanos.pdf
+- id: cinquenta-anos-depois
+  titulo: Cinquenta Anos Depois
+  numero_cronologico: 11
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1940'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1940-00-00_Francisco-Candido-Xavier_cinquentaanosdepois.pdf
+- id: cartas-do-evangelho
+  titulo: Cartas do Evangelho
+  numero_cronologico: 12
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Casimiro Cunha
+  ano: '1941'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Casimiro-Cunha/1941-00-00_Francisco-Candido-Xavier_cartasdoevangelho.pdf
+- id: o-consolador
+  titulo: O Consolador
+  numero_cronologico: 13
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1941'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1941-00-00_Francisco-Candido-Xavier_oconsolador.pdf
+- id: boa-nova
+  titulo: Boa Nova
+  numero_cronologico: 14
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Humberto de Campos
+  ano: '1941'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Humberto-de-Campos/1941-00-00_Francisco-Candido-Xavier_boanova.pdf
+- id: paulo-e-estevao
+  titulo: Paulo e Estêvão
+  numero_cronologico: 15
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1942'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1942-00-00_Francisco-Candido-Xavier_pauloeestevao.pdf
+- id: renuncia
+  titulo: Renúncia
+  numero_cronologico: 16
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1943'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1943-00-00_Francisco-Candido-Xavier_renuncia.doc
+- id: reportagens-de-alem-tumulo
+  titulo: Reportagens de Além-Túmulo
+  numero_cronologico: 17
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Humberto de Campos
+  ano: '1943'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1943-00-00_Francisco-Candido-Xavier_reportagensdealemtumulo.pdf
+- id: cartilha-da-natureza
+  titulo: Cartilha da Natureza
+  numero_cronologico: 18
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Casimiro Cunha
+  ano: '1944'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Casimiro-Cunha/1944-00-00_Francisco-Candido-Xavier_cartilhadanatureza.pdf
+- id: nosso-lar
+  titulo: Nosso Lar
+  numero_cronologico: 19
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: André Luiz
+  ano: '1944'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/André-Luiz/1944-00-00_Francisco-Candido-Xavier_nossolar.pdf
+- id: os-mensageiros
+  titulo: Os Mensageiros
+  numero_cronologico: 20
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: André Luiz
+  ano: '1944'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/André-Luiz/1944-00-00_Francisco-Candido-Xavier_osmensageiros.pdf
+- id: missionarios-da-luz
+  titulo: Missionários da Luz
+  numero_cronologico: 21
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: André Luiz
+  ano: '1945'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/André-Luiz/1945-00-00_Francisco-Candido-Xavier_missionariosdaluz.pdf
+- id: coletanea-do-alem
+  titulo: Coletânea do Além
+  numero_cronologico: 22
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1945'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1945-00-00_Francisco-Candido-Xavier_coletaneadoalem.pdf
+- id: lazaro-redivivo
+  titulo: Lázaro Redivivo
+  numero_cronologico: 23
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Irmão X
+  ano: '1945'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Irmão-X/1945-00-00_Francisco-Candido-Xavier_lazaroredivivo.pdf
+- id: obreiros-da-vida-eterna
+  titulo: Obreiros da Vida Eterna
+  numero_cronologico: 24
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: André Luiz
+  ano: '1946'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/André-Luiz/1946-00-00_Francisco-Candido-Xavier_obreirosdavidaeterna.pdf
+- id: o-caminho-oculto
+  titulo: O Caminho Oculto
+  numero_cronologico: 25
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Veneranda
+  ano: '1947'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Veneranda/1947-00-00_Francisco-Candido-Xavier_ocaminhooculto.pdf
+- id: os-filhos-do-grande-rei
+  titulo: Os Filhos do Grande Rei
+  numero_cronologico: 26
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Veneranda
+  ano: '1947'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Veneranda/1947-00-00_Francisco-Candido-Xavier_osfilhosdogranderei.pdf
+- id: mensagem-do-pequeno-morto
+  titulo: Mensagem do Pequeno Morto
+  numero_cronologico: 27
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Neio Lúcio
+  ano: '1947'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Neio-Lucio/1947-00-00_Francisco-Candido-Xavier_mensagemdopequenomorto.doc
+- id: historia-de-maricota
+  titulo: História de Maricota
+  numero_cronologico: 28
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Casimiro Cunha
+  ano: '1947'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Casimiro-Cunha/1947-00-00_Francisco-Candido-Xavier_historiademaricota.doc
+- id: jardim-da-infancia
+  titulo: Jardim da Infância
+  numero_cronologico: 29
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: João de Deus
+  ano: '1947'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1947-00-00_Francisco-Candido-Xavier_jardimdainfancia.doc
+- id: volta-bocage
+  titulo: Volta Bocage
+  numero_cronologico: 30
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Manuel M. B. Bocage
+  ano: '1947'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Manuel-M.-B.-Bocage/1947-00-00_Francisco-Candido-Xavier_voltabocage.doc
+- id: pontos-e-contos
+  titulo: Pontos e Contos
+  numero_cronologico: 41
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Irmão X
+  ano: '1951'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Irmão-X/1951-00-00_Francisco-Candido-Xavier_pontosecontos.pdf
+- id: falando-a-terra
+  titulo: Falando à Terra
+  numero_cronologico: 42
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1951'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1951-00-00_Francisco-Candido-Xavier_falandoaterra.pdf
+- id: paginas-do-coracao
+  titulo: Páginas do Coração
+  numero_cronologico: 43
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Irmã Candoca
+  ano: '1951'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Irmã-Candoca/1951-00-00_Francisco-Candido-Xavier_paginasdocoracao.pdf
+- id: vinha-de-luz
+  titulo: Vinha de Luz
+  numero_cronologico: 44
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1952'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1952-00-00_Francisco-Candido-Xavier_vinhadeluz.doc
+- id: perolas-do-alem
+  titulo: Pérolas do Além
+  numero_cronologico: 45
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1952'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Bezerra-de-Menezes/1952-00-00_Francisco-Candido-Xavier_perolasdoalem.doc
+- id: roteiro
+  titulo: Roteiro
+  numero_cronologico: 46
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1952'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1952-00-00_Francisco-Candido-Xavier_roteiro.pdf
+- id: pai-nosso
+  titulo: Pai Nosso
+  numero_cronologico: 47
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Meimei
+  ano: '1952'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Meimei/1952-00-00_Francisco-Candido-Xavier_painosso.pdf
+- id: cartas-do-coracao
+  titulo: Cartas do Coração
+  numero_cronologico: 48
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1952'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1952-00-00_Francisco-Candido-Xavier_cartasdocoracao.pdf
+- id: gotas-de-luz
+  titulo: Gotas de Luz
+  numero_cronologico: 49
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Casimiro Cunha
+  ano: '1953'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Casimiro-Cunha/1953-00-00_Francisco-Candido-Xavier_gotasdeluz.doc
+- id: ave-cristo
+  titulo: Ave, Cristo!
+  numero_cronologico: 50
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1953'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1953-00-00_Francisco-Candido-Xavier_avecristo.pdf
+- id: entre-a-terra-e-o-ceu
+  titulo: Entre a Terra e o Céu
+  numero_cronologico: 51
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: André Luiz
+  ano: '1954'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/André-Luiz/1954-00-00_Francisco-Candido-Xavier_entreaterraeoceu.pdf
+- id: palavras-de-emmanuel
+  titulo: Palavras de Emmanuel
+  numero_cronologico: 52
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1954'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1954-00-00_Francisco-Candido-Xavier_palavrasdeemmanuel.doc
+- id: nos-dominios-da-mediunidade
+  titulo: Nos Domínios da Mediunidade
+  numero_cronologico: 53
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: André Luiz
+  ano: '1955'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/André-Luiz/1955-00-00_Francisco-Candido-Xavier_nosdominiosdamediunidade.pdf
+- id: instrucoes-psicofonicas
+  titulo: Instruções Psicofônicas
+  numero_cronologico: 54
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1956'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Meimei/1956-00-00_Francisco-Candido-Xavier_instrucoespsicofonicas.pdf
+- id: fonte-viva
+  titulo: Fonte Viva
+  numero_cronologico: 55
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1956'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1956-00-00_Francisco-Candido-Xavier_fonteviva.doc
+- id: acao-e-reacao
+  titulo: Ação e Reação
+  numero_cronologico: 56
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: André Luiz
+  ano: '1957'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/André-Luiz/1957-00-00_Francisco-Candido-Xavier_acaoereacao.pdf
+- id: vozes-do-grande-alem
+  titulo: Vozes do Grande Além
+  numero_cronologico: 57
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1957'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1957-00-00_Francisco-Candido-Xavier_vozesdograndealem.doc
+- id: contos-e-apologos
+  titulo: Contos e Apólogos
+  numero_cronologico: 58
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Irmão X
+  ano: '1958'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Irmão-X/1958-00-00_Francisco-Candido-Xavier_contoseapologos.pdf
+- id: pensamento-e-vida
+  titulo: Pensamento e Vida
+  numero_cronologico: 59
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1958'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1958-00-00_Francisco-Candido-Xavier_pensamentoevida.pdf
+- id: evolucao-em-dois-mundos
+  titulo: Evolução em Dois Mundos
+  numero_cronologico: 60
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: André Luiz
+  ano: '1959'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/André-Luiz/1959-00-00_Francisco-Candido-Xavier_evolucaoemdoismundos.pdf
+- id: religiao-dos-espiritos
+  titulo: Religião dos Espíritos
+  numero_cronologico: 63
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1960'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1960-00-00_Francisco-Candido-Xavier_religiaodosespiritos.doc
+- id: relicario-de-luz
+  titulo: Relicário de Luz
+  numero_cronologico: 71
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1962'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1962-00-00_Francisco-Candido-Xavier_relicariodeluz.doc
+- id: timbolao
+  titulo: Timbolão
+  numero_cronologico: 72
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Casimiro Cunha
+  ano: '1962'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Casimiro-Cunha/1962-00-00_Francisco-Candido-Xavier_timbolao.doc
+- id: timbolao-1
+  titulo: Timbolão
+  numero_cronologico: 72
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Casimiro Cunha
+  ano: '1962'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Casimiro-Cunha/1962-00-00_Francisco-Candido-Xavier_timbolao.odt
+- id: antologia-dos-imortais
+  titulo: Antologia dos Imortais
+  numero_cronologico: 73
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1963'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1963-00-00_Francisco-Candido-Xavier_antologiadosimortais.pdf
+- id: ideal-espirita
+  titulo: Ideal Espírita
+  numero_cronologico: 74
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1963'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1963-00-00_Francisco-Candido-Xavier_idealespirita.pdf
+- id: leis-de-amor
+  titulo: Leis de Amor
+  numero_cronologico: 75
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1963'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1963-00-00_Francisco-Candido-Xavier_leisdeamor.pdf
+- id: opiniao-espirita
+  titulo: Opinião Espírita
+  numero_cronologico: 76
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel / André Luiz
+  ano: '1963'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1963-00-00_Francisco-Candido-Xavier_opiniaoespirita.pdf
+- id: sexo-e-destino
+  titulo: Sexo e Destino
+  numero_cronologico: 77
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: André Luiz
+  ano: '1963'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/André-Luiz/1963-00-00_Francisco-Candido-Xavier_sexoedestino.pdf
+- id: desobsessao
+  titulo: Desobsessão
+  numero_cronologico: 78
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: André Luiz
+  ano: '1964'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/André-Luiz/1964-00-00_Francisco-Candido-Xavier_desobsessao.pdf
+- id: contos-desta-e-doutra-vida
+  titulo: Contos Desta e Doutra Vida
+  numero_cronologico: 79
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Irmão X
+  ano: '1964'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Irmão-X/1964-00-00_Francisco-Candido-Xavier_contosdestaedoutravida.pdf
+- id: livro-da-esperanca
+  titulo: Livro da Esperança
+  numero_cronologico: 80
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1964'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1964-00-00_Francisco-Candido-Xavier_livrodaesperanca.pdf
+- id: dicionario-da-alma
+  titulo: Dicionário da Alma
+  numero_cronologico: 81
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1964'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1964-00-00_Francisco-Candido-Xavier_dicionariodaalma.doc
+- id: trovadores-do-alem
+  titulo: Trovadores do Além
+  numero_cronologico: 82
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1965'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1965-00-00_Francisco-Candido-Xavier_trovadoresdoalem.doc
+- id: palavras-de-vida-eterna
+  titulo: Palavras de Vida Eterna
+  numero_cronologico: 83
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1965'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1965-00-00_Francisco-Candido-Xavier_palavrasdevidaeterna.pdf
+- id: estude-e-viva
+  titulo: Estude e Viva
+  numero_cronologico: 84
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel / André Luiz
+  ano: '1965'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1965-00-00_Francisco-Candido-Xavier_estudeeviva.pdf
+- id: o-espirito-de-cornelio-pires
+  titulo: O Espírito de Cornélio Pires
+  numero_cronologico: 85
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Cornélio Pires
+  ano: '1965'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1965-00-00_Francisco-Candido-Xavier_oespiritodecorneliopires.doc
+- id: entre-irmaos-de-outras-terras
+  titulo: Entre Irmãos de Outras Terras
+  numero_cronologico: 86
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1966'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1966-00-00_Francisco-Candido-Xavier_entreirmaosdeoutrasterras.pdf
+- id: cartas-e-cronicas
+  titulo: Cartas e Crônicas
+  numero_cronologico: 87
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Irmão X
+  ano: '1966'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Irmão-X/1966-00-00_Francisco-Candido-Xavier_cartasecronicas.pdf
+- id: antologia-mediunica-do-natal
+  titulo: Antologia Mediúnica do Natal
+  numero_cronologico: 88
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1967'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1967-00-00_Francisco-Candido-Xavier_antologiamediunicadonatal.pdf
+- id: caminho-espirita
+  titulo: Caminho Espírita
+  numero_cronologico: 89
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1967'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1967-00-00_Francisco-Candido-Xavier_caminhoespirita.pdf
+- id: encontro-marcado
+  titulo: Encontro Marcado
+  numero_cronologico: 90
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1967'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1967-00-00_Francisco-Candido-Xavier_encontromarcado.pdf
+- id: no-portal-da-luz
+  titulo: No Portal da Luz
+  numero_cronologico: 91
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1967'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1967-00-00_Francisco-Candido-Xavier_noportaldaluz.pdf
+- id: trovas-do-outro-mundo
+  titulo: Trovas do Outro Mundo
+  numero_cronologico: 92
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1968'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1968-00-00_Francisco-Candido-Xavier_trovasdooutromundo.doc
+- id: e-a-vida-continua
+  titulo: E a Vida Continua...
+  numero_cronologico: 93
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: André Luiz
+  ano: '1968'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/André-Luiz/1968-00-00_Francisco-Candido-Xavier_eavidacontinua.pdf
+- id: luz-no-lar
+  titulo: Luz no Lar
+  numero_cronologico: 94
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1968'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1968-00-00_Francisco-Candido-Xavier_luznolar.pdf
+- id: a-luz-da-oracao
+  titulo: À Luz da Oração
+  numero_cronologico: 95
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1969'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1969-00-00_Francisco-Candido-Xavier_aluzdaoracao.pdf
+- id: orvalho-de-luz
+  titulo: Orvalho de Luz
+  numero_cronologico: 96
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1969'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1969-00-00_Francisco-Candido-Xavier_orvalhodeluz.doc
+- id: passos-da-vida
+  titulo: Passos da Vida
+  numero_cronologico: 97
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1969'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1969-00-00_Francisco-Candido-Xavier_passosdavida.doc
+- id: estante-da-vida
+  titulo: Estante da Vida
+  numero_cronologico: 98
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Irmão X
+  ano: '1969'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Irmão-X/1969-00-00_Francisco-Candido-Xavier_estantedavida.pdf
+- id: alma-e-coracao
+  titulo: Alma e Coração
+  numero_cronologico: 99
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1969'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1969-00-00_Francisco-Candido-Xavier_almaecoracao.pdf
+- id: poetas-redivivos
+  titulo: Poetas Redivivos
+  numero_cronologico: 100
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1969'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1969-00-00_Francisco-Candido-Xavier_poetasredivivos.pdf
+- id: ideias-e-ilustracoes
+  titulo: Idéias e Ilustrações
+  numero_cronologico: 101
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1970'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1970-00-00_Francisco-Candido-Xavier_ideiaseilustracoes.pdf
+- id: paz-e-renovacao
+  titulo: Paz e Renovação
+  numero_cronologico: 102
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1970'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1970-00-00_Francisco-Candido-Xavier_pazerenovacao.pdf
+- id: vida-e-sexo
+  titulo: Vida e Sexo
+  numero_cronologico: 103
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1970'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1970-00-00_Francisco-Candido-Xavier_vidaesexo.pdf
+- id: correio-fraterno
+  titulo: Correio Fraterno
+  numero_cronologico: 105
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1970'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1970-00-00_Francisco-Candido-Xavier_correiofraterno.pdf
+- id: trovas-do-mais-alem
+  titulo: Trovas do Mais Além
+  numero_cronologico: 106
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1971'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1971-00-00_Francisco-Candido-Xavier_trovasdomaisalem.pdf
+- id: mae
+  titulo: Mãe
+  numero_cronologico: 108
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1971'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1971-00-00_Francisco-Candido-Xavier_mae.pdf
+- id: antologia-da-espiritualidade
+  titulo: Antologia da Espiritualidade
+  numero_cronologico: 109
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Maria Dolores
+  ano: '1971'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Maria-Dolores/1971-00-00_Francisco-Candido-Xavier_antologiadaespiritualidade.pdf
+- id: rumo-certo
+  titulo: Rumo Certo
+  numero_cronologico: 110
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1971'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1971-00-00_Francisco-Candido-Xavier_rumocerto.pdf
+- id: chico-xavier-dos-hippies-aos-problemas-do-mundo
+  titulo: Chico Xavier – Dos Hippies aos Problemas do Mundo
+  numero_cronologico: 115
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1972'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1972-00-00_Francisco-Candido-Xavier_chicoxavierdoshippiesaosproblemasdomundo.pdf
+- id: chico-xavier-pede-licenca
+  titulo: Chico Xavier Pede Licença
+  numero_cronologico: 119
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1972'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1972-00-00_Francisco-Candido-Xavier_chicoxavierpedelicenca.pdf
+- id: escrinio-de-luz
+  titulo: Escrínio de Luz
+  numero_cronologico: 122
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1973'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1973-00-00_Francisco-Candido-Xavier_escriniodeluz.pdf
+- id: segue-me
+  titulo: Segue-me
+  numero_cronologico: 123
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1973'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1973-00-00_Francisco-Candido-Xavier_segueme.pdf
+- id: encontro-de-paz
+  titulo: Encontro de Paz
+  numero_cronologico: 124
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1973'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1973-00-00_Francisco-Candido-Xavier_encontrodepaz.pdf
+- id: rosas-com-amor
+  titulo: Rosas com Amor
+  numero_cronologico: 126
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1973'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1973-00-00_Francisco-Candido-Xavier_rosascomamor.pdf
+- id: bezerra-chico-e-voce
+  titulo: Bezerra, Chico e Você
+  numero_cronologico: 127
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Bezerra de Menezes
+  ano: '1973'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Bezerra-de-Menezes/1973-00-00_Francisco-Candido-Xavier_bezerrachicoevoce.pdf
+- id: astronautas-do-alem
+  titulo: Astronautas do Além
+  numero_cronologico: 128
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1973'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1973-00-00_Francisco-Candido-Xavier_astronautasdoalem.doc
+- id: astronautas-do-alem-1
+  titulo: Astronautas do Além
+  numero_cronologico: 128
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1973'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1973-00-00_Francisco-Candido-Xavier_astronautasdoalem.doc
+- id: entre-duas-vidas
+  titulo: Entre Duas Vidas
+  numero_cronologico: 129
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1973'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1973-00-00_Francisco-Candido-Xavier_entreduasvidas.pdf
+- id: retratos-da-vida
+  titulo: Retratos da Vida
+  numero_cronologico: 130
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Cornélio Pires
+  ano: '1973'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Cornélio-Pires/1973-00-00_Francisco-Candido-Xavier_retratosdavida.pdf
+- id: calendario-espirita
+  titulo: Calendário Espírita
+  numero_cronologico: 132
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1974'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1974-00-00_Francisco-Candido-Xavier_calendarioespirita.pdf
+- id: instrumentos-do-tempo
+  titulo: Instrumentos do Tempo
+  numero_cronologico: 133
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1974'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1974-00-00_Francisco-Candido-Xavier_instrumentosdotempo.doc
+- id: jovens-no-alem
+  titulo: Jovens no Além
+  numero_cronologico: 135
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1974'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Jair-Presente/1974-00-00_Francisco-Candido-Xavier_jovensnoalem.doc
+- id: a-terra-e-o-semeador
+  titulo: A Terra e o Semeador
+  numero_cronologico: 137
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1975'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1975-00-00_Francisco-Candido-Xavier_aterraeosemeador.pdf
+- id: caminhos-de-volta
+  titulo: Caminhos de Volta
+  numero_cronologico: 139
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1975'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1975-00-00_Francisco-Candido-Xavier_caminhosdevolta.pdf
+- id: o-esperanto-como-revelacao
+  titulo: O Esperanto como Revelação
+  numero_cronologico: 140
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Francisco V. P. Lorenz
+  ano: '1975'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Valdomiro/1975-00-00_Francisco-Candido-Xavier_oesperantocomorevelacao.pdf
+- id: busca-e-acharas
+  titulo: Busca e Acharás
+  numero_cronologico: 141
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel / André Luiz
+  ano: '1975'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1975-00-00_Francisco-Candido-Xavier_buscaeacharas.pdf
+- id: recanto-de-paz
+  titulo: Recanto de Paz
+  numero_cronologico: 143
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1976'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1976-00-00_Francisco-Candido-Xavier_recantodepaz.doc
+- id: deus-sempre
+  titulo: Deus Sempre
+  numero_cronologico: 144
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1976'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1976-00-00_Francisco-Candido-Xavier_deussempre.pdf
+- id: tintino-o-espetaculo-continua
+  titulo: Tintino... O Espetáculo Continua
+  numero_cronologico: 146
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Francisca Clotilde
+  ano: '1976'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Meimei/1976-00-00_Francisco-Candido-Xavier_tintinooespetaculocontinua.doc
+- id: auta-de-souza
+  titulo: Auta de Souza
+  numero_cronologico: 147
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Auta de Souza
+  ano: '1976'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Auta-de-Souza/1976-00-00_Francisco-Candido-Xavier_autadesouza.pdf
+- id: amizade
+  titulo: Amizade
+  numero_cronologico: 150
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Meimei
+  ano: '1976'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Meimei/1976-00-00_Francisco-Candido-Xavier_amizade.pdf
+- id: maria-dolores
+  titulo: Maria Dolores
+  numero_cronologico: 152
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Maria Dolores
+  ano: '1977'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Maria-Dolores/1977-00-00_Francisco-Candido-Xavier_mariadolores.doc
+- id: maria-dolores-1
+  titulo: Maria Dolores
+  numero_cronologico: 152
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Maria Dolores
+  ano: '1977'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Maria-Dolores/1977-00-00_Francisco-Candido-Xavier_mariadolores.odt
+- id: amor-e-luz
+  titulo: Amor e Luz
+  numero_cronologico: 154
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1977'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1977-00-00_Francisco-Candido-Xavier_amoreluz.pdf
+- id: coisas-deste-mundo
+  titulo: Coisas Deste Mundo
+  numero_cronologico: 155
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Cornélio Pires
+  ano: '1977'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Cornélio-Pires/1977-00-00_Francisco-Candido-Xavier_coisasdestemundo.pdf
+- id: chico-xavier-em-goiania
+  titulo: Chico Xavier em Goiânia
+  numero_cronologico: 156
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1977'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1977-00-00_Francisco-Candido-Xavier_chicoxavieremgoiania.pdf
+- id: luz-bendita
+  titulo: Luz Bendita
+  numero_cronologico: 157
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel / Espíritos Diversos
+  ano: '1977'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1977-00-00_Francisco-Candido-Xavier_luzbendita.doc
+- id: recados-do-alem
+  titulo: Recados do Além
+  numero_cronologico: 159
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1978'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1978-00-00_Francisco-Candido-Xavier_recadosdoalem.pdf
+- id: enxugando-lagrimas
+  titulo: Enxugando Lágrimas
+  numero_cronologico: 160
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1978'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1978-00-00_Francisco-Candido-Xavier_enxugandolagrimas.pdf
+- id: falou-e-disse
+  titulo: Falou e Disse
+  numero_cronologico: 164
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Augusto Cezar Netto
+  ano: '1978'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Augusto-Cezar-Netto/1978-00-00_Francisco-Candido-Xavier_falouedisse.doc
+- id: inspiracao
+  titulo: Inspiração
+  numero_cronologico: 166
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1978'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1978-00-00_Francisco-Candido-Xavier_inspiracao.doc
+- id: tempo-de-luz
+  titulo: Tempo de Luz
+  numero_cronologico: 167
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1979'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1979-00-00_Francisco-Candido-Xavier_tempodeluz.doc
+- id: encontros-no-tempo
+  titulo: Encontros no Tempo
+  numero_cronologico: 168
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1979'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1979-00-00_Francisco-Candido-Xavier_encontrosnotempo.odt
+- id: marcas-do-caminho
+  titulo: Marcas do Caminho
+  numero_cronologico: 169
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1979'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1979-00-00_Francisco-Candido-Xavier_marcasdocaminho.doc
+- id: amigo
+  titulo: Amigo
+  numero_cronologico: 171
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1979'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1979-00-00_Francisco-Candido-Xavier_amigo.doc
+- id: claramente-vivos
+  titulo: Claramente Vivos
+  numero_cronologico: 173
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1979'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1979-00-00_Francisco-Candido-Xavier_claramentevivos.pdf
+- id: antologia-da-crianca
+  titulo: Antologia da Criança
+  numero_cronologico: 174
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1979'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1979-00-00_Francisco-Candido-Xavier_antologiadacrianca.pdf
+- id: ceifa-de-luz
+  titulo: Ceifa de Luz
+  numero_cronologico: 175
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1979'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1979-00-00_Francisco-Candido-Xavier_ceifadeluz.pdf
+- id: sinais-de-rumo
+  titulo: Sinais de Rumo
+  numero_cronologico: 176
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1979'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1979-00-00_Francisco-Candido-Xavier_sinaisderumo.doc
+- id: vida-em-vida
+  titulo: Vida em Vida
+  numero_cronologico: 177
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1980'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1980-00-00_Francisco-Candido-Xavier_vidaemvida.doc
+- id: gaveta-de-esperanca
+  titulo: Gaveta de Esperança
+  numero_cronologico: 178
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Laurinho
+  ano: '1980'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1980-00-00_Francisco-Candido-Xavier_gavetadeesperanca.doc
+- id: algo-mais
+  titulo: Algo Mais
+  numero_cronologico: 179
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1980'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1980-00-00_Francisco-Candido-Xavier_algomais.doc
+- id: livro-de-respostas
+  titulo: Livro de Respostas
+  numero_cronologico: 180
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1980'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1980-00-00_Francisco-Candido-Xavier_livroderespostas.pdf
+- id: urgencia
+  titulo: Urgência
+  numero_cronologico: 181
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1980'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1980-00-00_Francisco-Candido-Xavier_urgencia.odt
+- id: irma-vera-cruz
+  titulo: Irmã Vera Cruz
+  numero_cronologico: 182
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Vera Cruz
+  ano: '1980'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1980-00-00_Francisco-Candido-Xavier_irmaveracruz.pdf
+- id: a-vida-conta
+  titulo: A Vida Conta
+  numero_cronologico: 183
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Maria Dolores
+  ano: '1980'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Maria-Dolores/1980-00-00_Francisco-Candido-Xavier_avidaconta.pdf
+- id: momentos-de-paz
+  titulo: Momentos de Paz
+  numero_cronologico: 184
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1980'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1980-00-00_Francisco-Candido-Xavier_momentosdepaz.doc
+- id: pronto-socorro
+  titulo: Pronto Socorro
+  numero_cronologico: 185
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1980'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1980-00-00_Francisco-Candido-Xavier_prontosocorro.pdf
+- id: irmao
+  titulo: Irmão
+  numero_cronologico: 187
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1980'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1980-00-00_Francisco-Candido-Xavier_irmao.doc
+- id: noticias-do-alem
+  titulo: Notícias do Além
+  numero_cronologico: 188
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1980'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Auta-de-Souza/1980-00-00_Francisco-Candido-Xavier_noticiasdoalem.doc
+- id: feliz-regresso
+  titulo: Feliz Regresso
+  numero_cronologico: 190
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1980'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1980-00-00_Francisco-Candido-Xavier_felizregresso.doc
+- id: caminhos
+  titulo: Caminhos
+  numero_cronologico: 191
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1981'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1981-00-00_Francisco-Candido-Xavier_caminhos.pdf
+- id: aulas-da-vida
+  titulo: Aulas da Vida
+  numero_cronologico: 192
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1981'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1981-00-00_Francisco-Candido-Xavier_aulasdavida.pdf
+- id: eles-voltaram
+  titulo: Eles Voltaram
+  numero_cronologico: 195
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1981'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1981-00-00_Francisco-Candido-Xavier_elesvoltaram.doc
+- id: rumos-da-vida
+  titulo: Rumos da Vida
+  numero_cronologico: 196
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1981'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1981-00-00_Francisco-Candido-Xavier_rumosdavida.pdf
+- id: intervalos
+  titulo: Intervalos
+  numero_cronologico: 198
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1981'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1981-00-00_Francisco-Candido-Xavier_intervalos.pdf
+- id: atencao
+  titulo: Atenção
+  numero_cronologico: 199
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1981'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1981-00-00_Francisco-Candido-Xavier_atencao.pdf
+- id: linha-duzentos
+  titulo: Linha Duzentos
+  numero_cronologico: 200
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1981'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1981-00-00_Francisco-Candido-Xavier_linhaduzentos.doc
+- id: seara-de-fe
+  titulo: Seara de Fé
+  numero_cronologico: 203
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1981'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1981-00-00_Francisco-Candido-Xavier_searadefe.doc
+- id: sentinelas-da-alma
+  titulo: Sentinelas da Alma
+  numero_cronologico: 209
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Meimei
+  ano: '1982'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Meimei/1982-00-00_Francisco-Candido-Xavier_sentinelasdaalma.doc
+- id: praca-da-amizade
+  titulo: Praça da Amizade
+  numero_cronologico: 212
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1982'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1982-00-00_Francisco-Candido-Xavier_pracadaamizade.pdf
+- id: gabriel
+  titulo: Gabriel
+  numero_cronologico: 213
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Gabriel
+  ano: '1982'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Gabriel/1982-00-00_Francisco-Candido-Xavier_gabriel.doc
+- id: lealdade
+  titulo: Lealdade
+  numero_cronologico: 215
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Maurício G. Henrique
+  ano: '1982'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Maurício-G.-Henrique/1982-00-00_Francisco-Candido-Xavier_lealdade.doc
+- id: enderecos-da-paz
+  titulo: Endereços da Paz
+  numero_cronologico: 217
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: André Luiz
+  ano: '1982'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1982-00-00_Francisco-Candido-Xavier_enderecosdapaz.doc
+- id: material-de-construcao
+  titulo: Material de Construção
+  numero_cronologico: 218
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1982'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1982-00-00_Francisco-Candido-Xavier_materialdeconstrucao.odt
+- id: material-de-construcao-1
+  titulo: Material de Construção
+  numero_cronologico: 218
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1982'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1982-00-00_Francisco-Candido-Xavier_materialdeconstrucao.doc
+- id: estamos-no-alem
+  titulo: Estamos no Além
+  numero_cronologico: 220
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1982'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1982-00-00_Francisco-Candido-Xavier_estamosnoalem.doc
+- id: ninguem-morre
+  titulo: Ninguém Morre
+  numero_cronologico: 222
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1983'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1983-00-00_Francisco-Candido-Xavier_ninguemmorre.doc
+- id: paciencia
+  titulo: Paciência
+  numero_cronologico: 223
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1983'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1983-00-00_Francisco-Candido-Xavier_paciencia.doc
+- id: diario-de-bencaos
+  titulo: Diário de Bênçãos
+  numero_cronologico: 224
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Cristiane
+  ano: '1983'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1983-00-00_Francisco-Candido-Xavier_diariodebencaos.doc
+- id: antenas-de-luz
+  titulo: Antenas de Luz
+  numero_cronologico: 225
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Laurinho
+  ano: '1983'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Laurinho/1983-00-00_Francisco-Candido-Xavier_antenasdeluz.pdf
+- id: recados-da-vida
+  titulo: Recados da Vida
+  numero_cronologico: 226
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1983'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1983-00-00_Francisco-Candido-Xavier_recadosdavida.odt
+- id: mensagens-que-confortam
+  titulo: Mensagens que Confortam
+  numero_cronologico: 227
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Ricardo Tadeu
+  ano: '1983'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Ricardo-Tadeu/1983-00-00_Francisco-Candido-Xavier_mensagensqueconfortam.doc
+- id: caminhos-do-amor
+  titulo: Caminhos do Amor
+  numero_cronologico: 229
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Maria Dolores
+  ano: '1983'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Maria-Dolores/1983-00-00_Francisco-Candido-Xavier_caminhosdoamor.doc
+- id: correio-do-alem
+  titulo: Correio do Além
+  numero_cronologico: 230
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1983'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1983-00-00_Francisco-Candido-Xavier_correiodoalem.pdf
+- id: paz
+  titulo: Paz
+  numero_cronologico: 233
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1983'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1983-00-00_Francisco-Candido-Xavier_paz.pdf
+- id: entender-conversando
+  titulo: Entender Conversando
+  numero_cronologico: 234
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1983'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1983-00-00_Francisco-Candido-Xavier_entenderconversando.pdf
+- id: tempo-e-amor
+  titulo: Tempo e Amor
+  numero_cronologico: 235
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1983'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1983-00-00_Francisco-Candido-Xavier_tempoeamor.doc
+- id: humorismo-no-alem
+  titulo: Humorismo no Além
+  numero_cronologico: 237
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1983'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1983-00-00_Francisco-Candido-Xavier_humorismonoalem.doc
+- id: tocando-o-barco
+  titulo: Tocando o Barco
+  numero_cronologico: 238
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1983'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1983-00-00_Francisco-Candido-Xavier_tocandoobarco.pdf
+- id: convivencia
+  titulo: Convivência
+  numero_cronologico: 239
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1983'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1983-00-00_Francisco-Candido-Xavier_convivencia.pdf
+- id: sorrir-e-pensar
+  titulo: Sorrir e Pensar
+  numero_cronologico: 240
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1983'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1983-00-00_Francisco-Candido-Xavier_sorrirepensar.doc
+- id: alma-e-vida
+  titulo: Alma e Vida
+  numero_cronologico: 242
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Maria Dolores
+  ano: '1984'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Maria-Dolores/1984-00-00_Francisco-Candido-Xavier_almaevida.pdf
+- id: retornaram-contando
+  titulo: Retornaram Contando
+  numero_cronologico: 243
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1984'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1984-00-00_Francisco-Candido-Xavier_retornaramcontando.doc
+- id: agora-e-o-tempo
+  titulo: Agora é o Tempo
+  numero_cronologico: 245
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1984'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1984-00-00_Francisco-Candido-Xavier_agoraeotempo.pdf
+- id: horas-de-luz
+  titulo: Horas de Luz
+  numero_cronologico: 246
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1984'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1984-00-00_Francisco-Candido-Xavier_horasdeluz.doc
+- id: hoje
+  titulo: Hoje
+  numero_cronologico: 247
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1984'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1984-00-00_Francisco-Candido-Xavier_hoje.pdf
+- id: fe
+  titulo: Fé
+  numero_cronologico: 248
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1984'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/André-Luiz/1984-00-00_Francisco-Candido-Xavier_fe.doc
+- id: bastao-de-arrimo
+  titulo: Bastão de Arrimo
+  numero_cronologico: 249
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espírito William
+  ano: '1984'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1984-00-00_Francisco-Candido-Xavier_bastaodearrimo.doc
+- id: viajor
+  titulo: Viajor
+  numero_cronologico: 251
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1984'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1984-00-00_Francisco-Candido-Xavier_viajor.pdf
+- id: esperanca-e-vida
+  titulo: Esperança e Vida
+  numero_cronologico: 253
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1984'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1984-00-00_Francisco-Candido-Xavier_esperancaevida.doc
+- id: educandario-de-luz
+  titulo: Educandário de Luz
+  numero_cronologico: 256
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1984'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1984-00-00_Francisco-Candido-Xavier_educandariodeluz.doc
+- id: tao-facil
+  titulo: Tão Fácil
+  numero_cronologico: 257
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1984'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Meimei/1984-00-00_Francisco-Candido-Xavier_taofacil.doc
+- id: amor-e-saudade
+  titulo: Amor e Saudade
+  numero_cronologico: 258
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1984'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1984-00-00_Francisco-Candido-Xavier_amoresaudade.pdf
+- id: caravana-de-amor
+  titulo: Caravana de Amor
+  numero_cronologico: 259
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1984'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1984-00-00_Francisco-Candido-Xavier_caravanadeamor.pdf
+- id: joia
+  titulo: Jóia
+  numero_cronologico: 260
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1985'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1985-00-00_Francisco-Candido-Xavier_joia.pdf
+- id: juntos-venceremos
+  titulo: Juntos Venceremos
+  numero_cronologico: 264
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1985'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1985-00-00_Francisco-Candido-Xavier_juntosvenceremos.doc
+- id: juntos-venceremos-1
+  titulo: Juntos Venceremos
+  numero_cronologico: 264
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1985'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1985-00-00_Francisco-Candido-Xavier_juntosvenceremos.odt
+- id: nos
+  titulo: Nós
+  numero_cronologico: 265
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1985'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1985-00-00_Francisco-Candido-Xavier_nos.pdf
+- id: dinheiro
+  titulo: Dinheiro
+  numero_cronologico: 267
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1985'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1985-00-00_Francisco-Candido-Xavier_dinheiro.pdf
+- id: mediunidade-e-sintonia
+  titulo: Mediunidade e Sintonia
+  numero_cronologico: 268
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1985'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1985-00-00_Francisco-Candido-Xavier_mediunidadeesintonia.pdf
+- id: crer-e-agir
+  titulo: Crer e Agir
+  numero_cronologico: 271
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel / Irmão José
+  ano: '1985'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1985-00-00_Francisco-Candido-Xavier_crereagir.pdf
+- id: abrigo
+  titulo: Abrigo
+  numero_cronologico: 272
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1985'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1985-00-00_Francisco-Candido-Xavier_abrigo.pdf
+- id: o-essencial
+  titulo: O Essencial
+  numero_cronologico: 273
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1985'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1985-00-00_Francisco-Candido-Xavier_oessencial.pdf
+- id: apelos-cristaos
+  titulo: Apelos Cristãos
+  numero_cronologico: 274
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Bezerra de Menezes
+  ano: '1985'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Bezerra-de-Menezes/1985-00-00_Francisco-Candido-Xavier_apeloscristaos.pdf
+- id: ponto-de-encontro
+  titulo: Ponto de Encontro
+  numero_cronologico: 276
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Jair Presente
+  ano: '1986'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Jair-Presente/1986-00-00_Francisco-Candido-Xavier_pontodeencontro.doc
+- id: apostilas-da-vida
+  titulo: Apostilas da Vida
+  numero_cronologico: 277
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: André Luiz
+  ano: '1986'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/André-Luiz/1986-00-00_Francisco-Candido-Xavier_apostilasdavida.pdf
+- id: canais-da-vida
+  titulo: Canais da Vida
+  numero_cronologico: 278
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1986'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1986-00-00_Francisco-Candido-Xavier_canaisdavida.pdf
+- id: vozes-da-outra-margem
+  titulo: Vozes da Outra Margem
+  numero_cronologico: 281
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1986'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1986-00-00_Francisco-Candido-Xavier_vozesdaoutramargem.doc
+- id: estradas-e-destinos
+  titulo: Estradas e Destinos
+  numero_cronologico: 282
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1986'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1986-00-00_Francisco-Candido-Xavier_estradasedestinos.doc
+- id: estradas-e-destinos-1
+  titulo: Estradas e Destinos
+  numero_cronologico: 282
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1986'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1986-00-00_Francisco-Candido-Xavier_estradasedestinos.odt
+- id: visao-nova
+  titulo: Visão Nova
+  numero_cronologico: 283
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1986'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1986-00-00_Francisco-Candido-Xavier_visaonova.doc
+- id: resgate-e-amor
+  titulo: Resgate e Amor
+  numero_cronologico: 284
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Tiaminho
+  ano: '1986'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Tiaminho/1986-00-00_Francisco-Candido-Xavier_resgateeamor.doc
+- id: vitoria
+  titulo: Vitória
+  numero_cronologico: 285
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1986'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1986-00-00_Francisco-Candido-Xavier_vitoria.doc
+- id: sementes-de-luz
+  titulo: Sementes de Luz
+  numero_cronologico: 286
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1986'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1986-00-00_Francisco-Candido-Xavier_sementesdeluz.pdf
+- id: tende-bom-animo
+  titulo: Tende Bom Ânimo
+  numero_cronologico: 288
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1987'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Irmã-Candoca/1987-00-00_Francisco-Candido-Xavier_tendebomanimo.pdf
+- id: doutrina-e-vida
+  titulo: Doutrina e Vida
+  numero_cronologico: 289
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1987'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1987-00-00_Francisco-Candido-Xavier_doutrinaevida.pdf
+- id: esperanca-e-alegria
+  titulo: Esperança e Alegria
+  numero_cronologico: 290
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1987'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1987-00-00_Francisco-Candido-Xavier_esperancaealegria.odt
+- id: esperanca-e-alegria-1
+  titulo: Esperança e Alegria
+  numero_cronologico: 290
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1987'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1987-00-00_Francisco-Candido-Xavier_esperancaealegria.doc
+- id: fonte-de-paz
+  titulo: Fonte de Paz
+  numero_cronologico: 291
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1987'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1987-00-00_Francisco-Candido-Xavier_fontedepaz.doc
+- id: acao-e-caminho
+  titulo: Ação e Caminho
+  numero_cronologico: 294
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel / André Luiz
+  ano: '1987'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/André-Luiz/1987-00-00_Francisco-Candido-Xavier_acaoecaminho.pdf
+- id: palavras-de-coragem
+  titulo: Palavras de Coragem
+  numero_cronologico: 295
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1987'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1987-00-00_Francisco-Candido-Xavier_palavrasdecoragem.pdf
+- id: temas-da-vida
+  titulo: Temas da Vida
+  numero_cronologico: 296
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1987'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1987-00-00_Francisco-Candido-Xavier_temasdavida.pdf
+- id: brilhe-vossa-luz
+  titulo: Brilhe Vossa Luz
+  numero_cronologico: 297
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1987'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1987-00-00_Francisco-Candido-Xavier_brilhevossaluz.pdf
+- id: escultores-de-almas
+  titulo: Escultores de Almas
+  numero_cronologico: 298
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1987'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1987-00-00_Francisco-Candido-Xavier_escultoresdealmas.doc
+- id: comandos-do-amor
+  titulo: Comandos do Amor
+  numero_cronologico: 304
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1988'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1988-00-00_Francisco-Candido-Xavier_comandosdoamor.pdf
+- id: roseiral-de-luz
+  titulo: Roseiral de Luz
+  numero_cronologico: 305
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1988'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1988-00-00_Francisco-Candido-Xavier_roseiraldeluz.pdf
+- id: relatos-da-vida
+  titulo: Relatos da Vida
+  numero_cronologico: 306
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Irmão X
+  ano: '1988'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Irmão-X/1988-00-00_Francisco-Candido-Xavier_relatosdavida.doc
+- id: alvorada-do-reino
+  titulo: Alvorada do Reino
+  numero_cronologico: 307
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1988'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1988-00-00_Francisco-Candido-Xavier_alvoradadoreino.pdf
+- id: paginas-de-fe
+  titulo: Páginas de Fé
+  numero_cronologico: 308
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1988'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1988-00-00_Francisco-Candido-Xavier_paginasdefe.doc
+- id: gratidao-e-paz
+  titulo: Gratidão e Paz
+  numero_cronologico: 309
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1988'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1988-00-00_Francisco-Candido-Xavier_gratidaoepaz.doc
+- id: coracoes-renovados
+  titulo: Corações Renovados
+  numero_cronologico: 311
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1988'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1988-00-00_Francisco-Candido-Xavier_coracoesrenovados.doc
+- id: construcao-do-amor
+  titulo: Construção do Amor
+  numero_cronologico: 312
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1988'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1988-00-00_Francisco-Candido-Xavier_construcaodoamor.pdf
+- id: irmaos-unidos
+  titulo: Irmãos Unidos
+  numero_cronologico: 313
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1988'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1988-00-00_Francisco-Candido-Xavier_irmaosunidos.doc
+- id: escola-no-alem
+  titulo: Escola no Além
+  numero_cronologico: 314
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Cláudia P. Galasse
+  ano: '1988'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Cláudia-P.-Galasse/1988-00-00_Francisco-Candido-Xavier_escolanoalem.doc
+- id: indulgencia
+  titulo: Indulgência
+  numero_cronologico: 315
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1989'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1989-00-00_Francisco-Candido-Xavier_indulgencia.doc
+- id: fotos-da-vida
+  titulo: Fotos da Vida
+  numero_cronologico: 316
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Augusto Cezar Netto
+  ano: '1989'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Augusto-Cezar-Netto/1989-00-00_Francisco-Candido-Xavier_fotosdavida.doc
+- id: confia-e-serve
+  titulo: Confia e Serve
+  numero_cronologico: 317
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1989'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1989-00-00_Francisco-Candido-Xavier_confiaeserve.doc
+- id: aceitacao-e-vida
+  titulo: Aceitação e Vida
+  numero_cronologico: 318
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Margarida Soares
+  ano: '1989'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Margarida-Soares/1989-00-00_Francisco-Candido-Xavier_aceitacaoevida.doc
+- id: aceitacao-e-vida-1
+  titulo: Aceitação e Vida
+  numero_cronologico: 318
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Margarida Soares
+  ano: '1989'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Margarida-Soares/1989-00-00_Francisco-Candido-Xavier_aceitaçaoevida.odt
+- id: doutrina-e-aplicacao
+  titulo: Doutrina e Aplicação
+  numero_cronologico: 319
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1989'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1989-00-00_Francisco-Candido-Xavier_doutrinaeaplicacao.doc
+- id: servidores-no-alem
+  titulo: Servidores no Além
+  numero_cronologico: 320
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1989'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1989-00-00_Francisco-Candido-Xavier_servidoresnoalem.doc
+- id: refugio
+  titulo: Refúgio
+  numero_cronologico: 321
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1989'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1989-00-00_Francisco-Candido-Xavier_refugio.pdf
+- id: historias-e-anotacoes
+  titulo: Histórias e Anotações
+  numero_cronologico: 322
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Irmão X
+  ano: '1989'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Irmão-X/1989-00-00_Francisco-Candido-Xavier_historiaseanotacoes.doc
+- id: rapidinho
+  titulo: Rapidinho
+  numero_cronologico: 325
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Jair Presente
+  ano: '1989'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Jair-Presente/1989-00-00_Francisco-Candido-Xavier_rapidinho.odt
+- id: porto-de-alegria
+  titulo: Porto de Alegria
+  numero_cronologico: 326
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1990'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1990-00-00_Francisco-Candido-Xavier_portodealegria.doc
+- id: sentinelas-da-luz
+  titulo: Sentinelas da Luz
+  numero_cronologico: 327
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1990'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1990-00-00_Francisco-Candido-Xavier_sentinelasdaluz.pdf
+- id: perante-jesus
+  titulo: Perante Jesus
+  numero_cronologico: 328
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1990'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1990-00-00_Francisco-Candido-Xavier_perantejesus.doc
+- id: petalas-da-primavera
+  titulo: Pétalas da Primavera
+  numero_cronologico: 329
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1990'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1990-00-00_Francisco-Candido-Xavier_petalasdaprimavera.pdf
+- id: trilha-de-luz
+  titulo: Trilha de Luz
+  numero_cronologico: 332
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1990'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1990-00-00_Francisco-Candido-Xavier_trilhadeluz.pdf
+- id: alma-e-luz
+  titulo: Alma e Luz
+  numero_cronologico: 333
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1990'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1990-00-00_Francisco-Candido-Xavier_almaeluz.pdf
+- id: excursao-de-paz
+  titulo: Excursão de Paz
+  numero_cronologico: 334
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1990'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1990-00-00_Francisco-Candido-Xavier_excursaodepaz.pdf
+- id: moradias-de-luz
+  titulo: Moradias de Luz
+  numero_cronologico: 337
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1990'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1990-00-00_Francisco-Candido-Xavier_moradiasdeluz.pdf
+- id: ante-o-futuro
+  titulo: Ante o Futuro
+  numero_cronologico: 338
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1990'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1990-00-00_Francisco-Candido-Xavier_anteofuturo.pdf
+- id: continuidade
+  titulo: Continuidade
+  numero_cronologico: 339
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1990'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1990-00-00_Francisco-Candido-Xavier_continuidade.pdf
+- id: dadivas-de-amor
+  titulo: Dádivas de Amor
+  numero_cronologico: 340
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Maria Dolores
+  ano: '1990'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1990-00-00_Francisco-Candido-Xavier_dadivasdeamor.pdf
+- id: a-verdade-responde
+  titulo: A Verdade Responde
+  numero_cronologico: 341
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel / André Luiz
+  ano: '1990'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1990-00-00_Francisco-Candido-Xavier_averdaderesponde.pdf
+- id: fulgor-no-entardecer
+  titulo: Fulgor no Entardecer
+  numero_cronologico: 342
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1991'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1991-00-00_Francisco-Candido-Xavier_fulgornoentardecer.pdf
+- id: acao-vida-e-luz
+  titulo: Ação, Vida e Luz
+  numero_cronologico: 343
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1991'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1991-00-00_Francisco-Candido-Xavier_acaovidaeluz.pdf
+- id: novo-mundo
+  titulo: Novo Mundo
+  numero_cronologico: 346
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1991'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1991-00-00_Francisco-Candido-Xavier_novomundo.pdf
+- id: luz-no-caminho
+  titulo: Luz no Caminho
+  numero_cronologico: 347
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1991'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1991-00-00_Francisco-Candido-Xavier_luznocaminho.pdf
+- id: perolas-de-luz
+  titulo: Pérolas de Luz
+  numero_cronologico: 348
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1992'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1992-00-00_Francisco-Candido-Xavier_perolasdeluz.doc
+- id: centelhas
+  titulo: Centelhas
+  numero_cronologico: 350
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1992'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1992-00-00_Francisco-Candido-Xavier_centelhas.pdf
+- id: estamos-vivos
+  titulo: Estamos Vivos
+  numero_cronologico: 351
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1992'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1992-00-00_Francisco-Candido-Xavier_estamosvivos.pdf
+- id: tesouro-de-alegria
+  titulo: Tesouro de Alegria
+  numero_cronologico: 352
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1993'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1993-00-00_Francisco-Candido-Xavier_tesourodealegria.pdf
+- id: semente
+  titulo: Semente
+  numero_cronologico: 353
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1993'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1993-00-00_Francisco-Candido-Xavier_semente.doc
+- id: mentores-e-seareiros
+  titulo: Mentores e Seareiros
+  numero_cronologico: 354
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1993'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1993-00-00_Francisco-Candido-Xavier_mentoreseseareiros.doc
+- id: o-ligeirinho
+  titulo: O Ligeirinho
+  numero_cronologico: 356
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1993'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1993-00-00_Francisco-Candido-Xavier_oligeirinho.odt
+- id: bencaos-de-amor
+  titulo: Bênçãos de Amor
+  numero_cronologico: 357
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1993'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1993-00-00_Francisco-Candido-Xavier_bencaosdeamor.doc
+- id: tempo-e-nos
+  titulo: Tempo e Nós
+  numero_cronologico: 358
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel / André Luiz
+  ano: '1993'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/André-Luiz/1993-00-00_Francisco-Candido-Xavier_tempoenos.pdf
+- id: compaixao
+  titulo: Compaixão
+  numero_cronologico: 359
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1993'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1993-00-00_Francisco-Candido-Xavier_compaixao.odt
+- id: compaixao-1
+  titulo: Compaixão
+  numero_cronologico: 359
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1993'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1993-00-00_Francisco-Candido-Xavier_compaixao.doc
+- id: gotas-de-paz
+  titulo: Gotas de Paz
+  numero_cronologico: 360
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1993'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1993-00-00_Francisco-Candido-Xavier_gotasdepaz.pdf
+- id: migalha
+  titulo: Migalha
+  numero_cronologico: 361
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1993'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/André-Luiz/1993-00-00_Francisco-Candido-Xavier_migalha.pdf
+- id: a-volta
+  titulo: A Volta
+  numero_cronologico: 362
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1993'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1993-00-00_Francisco-Candido-Xavier_avolta.pdf
+- id: as-palavras-cantam
+  titulo: As Palavras Cantam
+  numero_cronologico: 363
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Carlos Augusto
+  ano: '1993'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Carlos-Augusto/1993-00-00_Francisco-Candido-Xavier_aspalavrascantam.doc
+- id: esperanca-e-luz
+  titulo: Esperança e Luz
+  numero_cronologico: 364
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1993'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1993-00-00_Francisco-Candido-Xavier_esperancaeluz.doc
+- id: preito-de-amor
+  titulo: Preito de Amor
+  numero_cronologico: 365
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1993'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1993-00-00_Francisco-Candido-Xavier_preitodeamor.doc
+- id: abencoa-sempre
+  titulo: Abençoa Sempre
+  numero_cronologico: 366
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1993'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1993-00-00_Francisco-Candido-Xavier_abencoasempre.odt
+- id: viveremos-sempre
+  titulo: Viveremos Sempre
+  numero_cronologico: 368
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1994'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1994-00-00_Francisco-Candido-Xavier_viveremossempre.pdf
+- id: viveremos-sempre-1
+  titulo: Viveremos Sempre
+  numero_cronologico: 368
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1994'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1994-00-00_Francisco-Candido-Xavier_viveremossempre.doc
+- id: dadivas-espirituais
+  titulo: Dádivas Espirituais
+  numero_cronologico: 369
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1994'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1994-00-00_Francisco-Candido-Xavier_dadivasespirituais.pdf
+- id: uniao-em-jesus
+  titulo: União em Jesus
+  numero_cronologico: 370
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1994'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1994-00-00_Francisco-Candido-Xavier_uniaoemjesus.pdf
+- id: momento
+  titulo: Momento
+  numero_cronologico: 371
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1994'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1994-00-00_Francisco-Candido-Xavier_momento.doc
+- id: renascimento-espiritual
+  titulo: Renascimento Espiritual
+  numero_cronologico: 375
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1995'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1995-00-00_Francisco-Candido-Xavier_renascimentoespiritual.doc
+- id: antologia-da-caridade
+  titulo: Antologia da Caridade
+  numero_cronologico: 376
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1995'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1995-00-00_Francisco-Candido-Xavier_antologiadacaridade.doc
+- id: notas-do-mais-alem
+  titulo: Notas do Mais Além
+  numero_cronologico: 377
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1995'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1995-00-00_Francisco-Candido-Xavier_notasdomaisalem.doc
+- id: palavras-de-chico-xavier
+  titulo: Palavras de Chico Xavier
+  numero_cronologico: 380
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1995'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1995-00-00_Francisco-Candido-Xavier_palavrasdechicoxavier.pdf
+- id: anotacoes-da-mediunidade
+  titulo: Anotações da Mediunidade
+  numero_cronologico: 381
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1995'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1995-00-00_Francisco-Candido-Xavier_anotacoesdamediunidade.doc
+- id: plantao-de-respostas-pinga-fogo-ii
+  titulo: Plantão de Respostas – Pinga Fogo II
+  numero_cronologico: 382
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1995'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1995-00-00_Francisco-Candido-Xavier_plantaoderespostaspingafogoii.pdf
+- id: elenco-de-familiares
+  titulo: Elenco de Familiares
+  numero_cronologico: 383
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1995'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1995-00-00_Francisco-Candido-Xavier_elencodefamiliares.doc
+- id: antologia-da-amizade
+  titulo: Antologia da Amizade
+  numero_cronologico: 385
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1995'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1995-00-00_Francisco-Candido-Xavier_antologiadaamizade.pdf
+- id: sinteses-doutrinarias
+  titulo: Sínteses Doutrinárias
+  numero_cronologico: 386
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1995'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1995-00-00_Francisco-Candido-Xavier_sintesesdoutrinarias.doc
+- id: antologia-da-esperanca
+  titulo: Antologia da Esperança
+  numero_cronologico: 387
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1995'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1995-00-00_Francisco-Candido-Xavier_antologiadaesperanca.doc
+- id: doutrina-escola
+  titulo: Doutrina – Escola
+  numero_cronologico: 388
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1996'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1996-00-00_Francisco-Candido-Xavier_doutrinaescola.pdf
+- id: saudacao-do-natal
+  titulo: Saudação do Natal
+  numero_cronologico: 389
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1996'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1996-00-00_Francisco-Candido-Xavier_saudacaodonatal.doc
+- id: paz-e-amor
+  titulo: Paz e Amor
+  numero_cronologico: 390
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Cornélio Pires
+  ano: '1996'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Cornélio-Pires/1996-00-00_Francisco-Candido-Xavier_pazeamor.doc
+- id: alma-do-povo
+  titulo: Alma do Povo
+  numero_cronologico: 391
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Cornélio Pires
+  ano: '1996'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Cornélio-Pires/1996-00-00_Francisco-Candido-Xavier_almadopovo.pdf
+- id: paz-e-libertacao
+  titulo: Paz e Libertação
+  numero_cronologico: 392
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1996'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1996-00-00_Francisco-Candido-Xavier_pazelibertacao.doc
+- id: oferta-de-amigo
+  titulo: Oferta de Amigo
+  numero_cronologico: 394
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Cornélio Pires
+  ano: '1996'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Cornélio-Pires/1996-00-00_Francisco-Candido-Xavier_ofertadeamigo.pdf
+- id: degraus-da-vida
+  titulo: Degraus da Vida
+  numero_cronologico: 395
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Cornélio Pires
+  ano: '1996'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Cornélio-Pires/1996-00-00_Francisco-Candido-Xavier_degrausdavida.doc
+- id: antologia-do-caminho
+  titulo: Antologia do Caminho
+  numero_cronologico: 396
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1997'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1997-00-00_Francisco-Candido-Xavier_antologiadocaminho.doc
+- id: toques-da-vida
+  titulo: Toques da Vida
+  numero_cronologico: 397
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Cornélio Pires
+  ano: '1997'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1997-00-00_Francisco-Candido-Xavier_toquesdavida.doc
+- id: trovas-do-coracao
+  titulo: Trovas do Coração
+  numero_cronologico: 398
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Cornélio Pires
+  ano: '1997'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1997-00-00_Francisco-Candido-Xavier_trovasdocoracao.doc
+- id: senda-para-deus
+  titulo: Senda para Deus
+  numero_cronologico: 399
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1997'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1997-00-00_Francisco-Candido-Xavier_sendaparadeus.pdf
+- id: pedacos-da-vida
+  titulo: Pedaços da Vida
+  numero_cronologico: 401
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Cornélio Pires
+  ano: '1997'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1997-00-00_Francisco-Candido-Xavier_pedacosdavida.doc
+- id: caminhos-da-fe
+  titulo: Caminhos da Fé
+  numero_cronologico: 402
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Cornélio Pires
+  ano: '1997'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Cornélio-Pires/1997-00-00_Francisco-Candido-Xavier_caminhosdafe.pdf
+- id: caminhos-da-vida
+  titulo: Caminhos da Vida
+  numero_cronologico: 403
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Cornélio Pires
+  ano: '1997'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Cornélio-Pires/1997-00-00_Francisco-Candido-Xavier_caminhosdavida.pdf
+- id: petalas-da-vida
+  titulo: Pétalas da Vida
+  numero_cronologico: 404
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Cornélio Pires
+  ano: '1997'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1997-00-00_Francisco-Candido-Xavier_petalasdavida.doc
+- id: caminho-iluminado
+  titulo: Caminho Iluminado
+  numero_cronologico: 405
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Emmanuel
+  ano: '1998'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1998-00-00_Francisco-Candido-Xavier_caminhoiluminado.pdf
+- id: agenda-de-luz
+  titulo: Agenda de Luz
+  numero_cronologico: 406
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1998'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1998-00-00_Francisco-Candido-Xavier_agendadeluz.pdf
+- id: escada-de-luz
+  titulo: Escada de Luz
+  numero_cronologico: 407
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1999'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1999-00-00_Francisco-Candido-Xavier_escadadeluz.pdf
+- id: canteiro-de-ideias
+  titulo: Canteiro de Idéias
+  numero_cronologico: 408
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1999'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1999-00-00_Francisco-Candido-Xavier_canteirodeideias.doc
+- id: canteiro-de-ideias-1
+  titulo: Canteiro de Idéias
+  numero_cronologico: 408
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1999'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1999-00-00_Francisco-Candido-Xavier_canteirodeideias.odt
+- id: trovas-da-vida
+  titulo: Trovas da Vida
+  numero_cronologico: 409
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Cornélio Pires
+  ano: '1999'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/1999-00-00_Francisco-Candido-Xavier_trovasdavida.pdf
+- id: cidade-no-alem
+  titulo: Cidade no Além
+  numero_cronologico: 410
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: André Luiz – Lucius
+  ano: '1999'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/André-Luiz/1999-00-00_Francisco-Candido-Xavier_cidadenoalem.pdf
+- id: perdao-e-vida
+  titulo: Perdão e Vida
+  numero_cronologico: 411
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: Espíritos Diversos
+  ano: '1999'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/1999-00-00_Francisco-Candido-Xavier_perdaoevida.doc
+- id: oamorjamaisteesquece
+  titulo: Oamorjamaisteesquece
+  numero_cronologico: null
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: null
+  ano: '1974'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/André-Luiz/1974-00-00_Francisco-Candido-Xavier_oamorjamaisteesquece.odt
+- id: guerreiros-daluz-vol-i
+  titulo: Guerreiros Daluz Vol I
+  numero_cronologico: null
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: null
+  ano: null
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/André-Luiz/0000-00-00_Francisco-Candido-Xavier_guerreiros-daluz-vol-i.pdf
+- id: guerreiros-daluz-vol-ii
+  titulo: Guerreiros Daluz Vol Ii
+  numero_cronologico: null
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: null
+  ano: null
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/André-Luiz/0000-00-00_Francisco-Candido-Xavier_guerreiros-daluz-vol-ii.pdf
+- id: amorsemdeus
+  titulo: Amorsemdeus
+  numero_cronologico: null
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: null
+  ano: null
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/0000-00-00_Francisco-Candido-Xavier_amorsemdeus.pdf
+- id: notaveisreportagenscomchicoxavier
+  titulo: Notaveisreportagenscomchicoxavier
+  numero_cronologico: null
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: null
+  ano: '2002'
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/2002-00-00_Francisco-Candido-Xavier_notaveisreportagenscomchicoxavier.pdf
+- id: respostasdeemmanuel
+  titulo: Respostasdeemmanuel
+  numero_cronologico: null
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: null
+  ano: null
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/0000-00-00_Francisco-Candido-Xavier_respostasdeemmanuel.odt
+- id: chiconomontecarmelo
+  titulo: Chiconomontecarmelo
+  numero_cronologico: null
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: null
+  ano: null
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/0000-00-00_Francisco-Candido-Xavier_chiconomontecarmelo.pdf
+- id: chicoxavierinedito
+  titulo: Chicoxavierinedito
+  numero_cronologico: null
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: null
+  ano: null
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Emmanuel/0000-00-00_Francisco-Candido-Xavier_chicoxavierinedito.pdf
+- id: desconhecido
+  titulo: Desconhecido
+  numero_cronologico: null
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: null
+  ano: null
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Cornélio-Pires/0000-00-00_Francisco-Candido-Xavier_desconhecido.pdf
+- id: olivrodosespiritos
+  titulo: Olivrodosespiritos
+  numero_cronologico: null
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: null
+  ano: null
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/0000-00-00_Francisco-Candido-Xavier_olivrodosespiritos.odt
+- id: livrodosespiritos
+  titulo: Livrodosespiritos
+  numero_cronologico: null
+  autor_material: Francisco Cândido Xavier
+  entidade_espiritual: null
+  ano: null
+  idioma_original: pt
+  corrente: Espiritismo
+  estado: fonte-disponivel
+  ficheiros:
+    fonte: OBRAS/Francisco-Candido-Xavier/Espíritos-Diversos/0000-00-00_Francisco-Candido-Xavier_livrodosespiritos.odt

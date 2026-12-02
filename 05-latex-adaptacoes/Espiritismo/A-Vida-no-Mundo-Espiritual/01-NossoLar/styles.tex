@@ -1,0 +1,67 @@
+% =========================
+% ESPAÇAMENTO E LEITURA
+% =========================
+
+\setlength{\parindent}{3em}
+\setlength{\parskip}{4pt}
+\OnehalfSpacing
+
+% =========================
+% CAPÍTULOS (CARTAS)
+% =========================
+
+% Estilo mais clássico e “editorial”
+\chapterstyle{veelo}
+
+% =========================
+% CABEÇALHOS E RODAPÉS
+% =========================
+
+\makepagestyle{cartasEspiritas}
+
+\makeoddhead{cartasEspiritas}
+{\itshape \leftmark}{}{\bfseries Nosso Lar}
+
+\makeevenhead{cartasEspiritas}
+{\bfseries Nosso Lar}{}{\itshape \leftmark}
+
+\makeoddfoot{cartasEspiritas}{}{\thepage}{}
+\makeevenfoot{cartasEspiritas}{}{\thepage}{}
+
+\makeheadrule{cartasEspiritas}{\textwidth}{0.4pt}
+\makefootrule{cartasEspiritas}{\textwidth}{0.4pt}{\footruleskip}
+
+\pagestyle{cartasEspiritas}
+
+% =========================
+% FORMATO DE CARTA
+% =========================
+
+% Espaço antes e depois de cada capítulo (sensação de separação epistolar)
+\setlength{\beforechapskip}{3em}
+\setlength{\afterchapskip}{2em}
+
+% Aparência do título da carta
+\renewcommand{\chaptitlefont}{\normalfont\Large\bfseries}
+\renewcommand{\chapnumfont}{\normalfont\Large\bfseries}
+
+% =========================
+% INÍCIO DE CARTA (marca visual discreta)
+% =========================
+
+\newcommand{\CartaInicio}{%
+	\vspace{1em}
+	\hrule
+	\vspace{1em}
+}
+
+% =========================
+% ÍNDICE
+% =========================
+
+\addto\captionsportuguese{%
+	\renewcommand{\contentsname}{Índice}%
+}
+
+\setsecnumdepth{subsection}
+\settocdepth{subsection}

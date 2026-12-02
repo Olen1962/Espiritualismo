@@ -1,0 +1,28 @@
+% Tipo de documento
+\documentclass[12pt,a4paper]{book}
+\usepackage[left=3.5cm,right=2cm,top=3.5cm,  headheight=15pt,bottom=3cm]{geometry}
+
+% Codificação
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[portuguese]{babel}
+
+% pacotes para Pdfs
+\usepackage{hyperref}       % Referências
+\usepackage{pdfpages}       % Incluir Pdfs    
+\usepackage[toc]{multitoc}
+\renewcommand*{\multicolumntoc}{2}
+\setlength{\columnseprule}{1pt}
+% Identação do primeiro paragrafo
+\usepackage{indentfirst}    
+\setlength{\parskip}{6pt}
+\include{styles}
+
+\begin{document}
+
+%\includepdf{img/capa.pdf}
+\tableofcontents
+
+\pagestyle{empty} \Large
+\include{livro}
+\end{document}

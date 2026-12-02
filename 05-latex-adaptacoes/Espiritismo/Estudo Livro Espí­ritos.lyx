@@ -1,0 +1,628 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass scrbook
+\begin_preamble
+\usepackage{indentfirst}
+
+\renewcommand{\theHsection}{\thepart.section.\thesection}
+
+\usepackage[Lenny]{fncychap} %      Sonny     Conny     Lenny     Glenn     Renje     Bjarne     Bjornstrup
+\usepackage{microtype}
+\usepackage{chngcntr}
+
+\addto\captionsportuges{
+    \renewcommand{\partname}{Livro}
+    \renewcommand{\thepart}{\arabic{part}}
+    \renewcommand{\section}[1]{\chapter{##1}}
+}
+\usepackage{geometry}
+
+% Configuração das margens \geometry{ left=3cm,  right=2cm, top=3cm, bottom=3cm, includefoot, bindingoffset=5mm, asymmetric }
+\geometry{ left=3cm,  right=2cm, top=3cm, bottom=3cm, bindingoffset=5mm, asymmetric }
+\end_preamble
+\use_default_options true
+\maintain_unincluded_children no
+\language portuguese
+\language_package babel
+\inputencoding utf8
+\fontencoding auto
+\font_roman "beraserif" "default"
+\font_sans "berasans" "default"
+\font_typewriter "beramono" "default"
+\font_math "auto" "auto"
+\font_default_family rmdefault
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype true
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command makeindex
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing onehalf
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered true
+\pdf_bookmarksopen true
+\pdf_bookmarksopenlevel 2
+\pdf_breaklinks false
+\pdf_pdfborder true
+\pdf_colorlinks false
+\pdf_backref page
+\pdf_pdfusetitle true
+\papersize a4
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 1
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 3cm
+\topmargin 3cm
+\rightmargin 2cm
+\bottommargin 2cm
+\headsep 2cm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 1
+\papercolumns 1
+\papersides 2
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+Só está em Paz quem um dia pode estar em guerra.
+ Assim,
+ onde guerra não é possível não existe paz,
+ pois estes dois termos são reservados para o mundo dual ou seja.
+\end_layout
+
+\begin_layout Standard
+Hierarquia - ERRO de Pai Joaquim de Aruanda.
+ Refere Nossa Senhora como sua Superiora e desmente que o disse,
+ porém coloca uma hierarquia onde é possível haver colocar todos em igualdade,
+ numa linha horizontal,
+ onde todos são iguais,
+ ainda que alguns estejam mais perto do Centro que é onde está Deus.
+ Deus estará assim no centro dessa linha e um ponto acima da mesma,
+ porque é ÚNICO.
+\end_layout
+
+\begin_layout Standard
+Intelectualidade humana é formada por verdades relativas,
+ conquanto o espírito tem a intelectualidade formada por verdades absolutas.
+\end_layout
+
+\begin_layout Standard
+Moralidade humana e mortalidade espiritual são distintas porque os interesses de uma moralidade são completamente diferentes da outra mortalidade.
+ Isto é significativo pois perante o estudo do Livro dos Espíritos este distinção deve ser permanente.
+ Por exemplo.
+ no item 
+\begin_inset Quotes xld
+\end_inset
+
+Escolhas das provas
+\begin_inset Quotes xrd
+\end_inset
+
+ tem uma pergunta que diz 
+\begin_inset Quotes xld
+\end_inset
+
+se o espírito pode escolher as suas provas,
+ não seria lógico que escolhesse a riqueza?
+\begin_inset Quotes xrd
+\end_inset
+
+ e a resposta é incrivelmente surpreendente,
+ 
+\begin_inset Quotes xld
+\end_inset
+
+Para vocês humanos sim,
+ mas para o espírito não,
+ porque fora da materialidade o espírito pensa diferente do humano.
+\begin_inset Quotes xrd
+\end_inset
+
+.
+ por esta resposta concluímos que tudo o que é humanamente valorizado não tem qualquer significado para o espírito.
+\end_layout
+
+\begin_layout Standard
+Vejamos um exemplo muito objetivo e que deve atender à verdade que TUDO e a TUDO deve obedecer.
+ Para a humanidade o estupro é imoral,
+ o ato de um homem estuprar uma mulher ou vice-versa é uma imoralidade.
+ Para o espírito isso não passa de um ato carmático,
+ porque o espírito não tem sexo,
+ o espírito não faz sexo e o espírito não tem corpo.
+ O estupro,
+ para o espírito é a reação de uma ação antecedente,
+ ou seja é efeito de uma causa anterior.
+ Não há,
+ nesse ato,
+ qualquer imoralidade.
+ Assim como se aceita que quem tire um braço a alguém,
+ tenha como consequência nascer sem uma mão,
+ também se deve aceitar que o estupro é colocado dentro da mesma lei,
+ ou seja o estupro é um ato tal como o é perder uma mão,
+ ou seja é uma teatralização que vai servir de provação ao espírito.
+ Assim,
+ para o espírito,
+ esse ato é perfeito para a sua evolução,
+ pois,
+ é ele que se voluntaria para passar pelo estupro.
+ Assim ,
+ mais do que imoral,
+ esse ato e o instrumento perfeito para o espírito porque é o que lhe permite passar a provação.
+ Então não podemos considerar qualquer aspeto humano que seja aplicado ao espírito.
+\end_layout
+
+\begin_layout Standard
+Kardec pergunta ao Espírito da Verdade 
+\begin_inset Quotes xld
+\end_inset
+
+o que é o espírito
+\begin_inset Quotes xrd
+\end_inset
+
+ e a resposta é 
+\begin_inset Quotes xld
+\end_inset
+
+O Espírito é o principio inteligente
+\begin_inset Quotes xrd
+\end_inset
+
+ então Kardec questiona algo sobre a inteligência e o Espírito da Verdade responde 
+\begin_inset Quotes xld
+\end_inset
+
+apesar de ter dito que 
+\begin_inset Quotes xld
+\end_inset
+
+O Espírito é o principio inteligente
+\begin_inset Quotes xrd
+\end_inset
+
+ o Espírito não é a inteligência,
+ mas possui a propriedade da inteligência,
+ pois o Espírito é uma centelha e logo a seguir Kardec pergunta 
+\begin_inset Quotes xld
+\end_inset
+
+Então o Espírito é alguma coisa?
+\begin_inset Quotes xrd
+\end_inset
+
+ a resposta obtida foi:
+ 
+\begin_inset Quotes xld
+\end_inset
+
+Para vocês,
+ seres humanos,
+ ele não é nada.
+\begin_inset Quotes xrd
+\end_inset
+
+ se,
+ de acordo com o Espírito da Verdade o espírito nada é para os seres humanos,
+ como pode haver a pretensão de saber o que o espírito pensa,
+ como vive,
+ como age ou o que ele faz?
+\end_layout
+
+\begin_layout Standard
+Deve-se concluir que o ser humano só considera ser alguma coisa o que pode interpretar pelos sentidos,
+ adicionando que o próprio raciocínio rege-se pelas perceções que capta e,
+ assim,
+ tudo o que for interpretado pelo raciocínio não é o espírito,
+ mas uma visão humana sobre o espírito.
+ Aliás devemos considerar este aspeto sobre qualquer coisa com relação ao mundo espiritual.
+\end_layout
+
+\begin_layout Standard
+Isto leva a uma reflexão mais profunda que nos pode colocar algum constrangimento se pensarmos que,
+ um Espírito,
+ na posse da sua Consciência Espiritual,
+ ou seja com o conhecimento das coisas do universo,
+ encarna no mundo material,
+ passa pelo véu do esquecimento,
+ ou seja não se lembra do que já sabe,
+ para aprender o que está la fora,
+ ou seja aprender as coisas do espírito.
+ Afinal,
+ tudo quanto poderia aqui aprender sobre o espírito,
+ será que o espírito já não sabe e apenas está encoberto pelo véu do esquecimento?
+ Então,
+ se o ser humano não tem condição de entender Deus
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Resposta do Espírito da Verdade a Kardec 
+\begin_inset Quotes xld
+\end_inset
+
+
+\series bold
+Deus existe
+\series default
+;
+ não podem duvidar disso e é o que interessa.
+ Acreditem no que lhe digo e 
+\series bold
+não tentem ir mais além
+\series default
+.
+ Não se percam num labirinto de onde não conseguiriam sair.
+ Isso não vos tornaria melhores,
+ mas apenas um pouco mais orgulhosos,
+ pois que acreditariam saber alguma coisa quando na realidade nada saberiam.
+ Deixem de lado todos esses sistemas;
+ vocês têm bastantes coisas que vos tocam mais de perto,
+ a começar por vocês mesmos.
+ Estudem as próprias imperfeições,
+ a fim de se libertarem delas,
+ o que será mais útil do que pretender penetrar no que é impenetrável.”
+\end_layout
+
+\end_inset
+
+,
+ segundo o Espírito da Verdade,
+ se o espírito não é nada para o ser humano e mesmo ao que ele chama de 
+\emph on
+energia
+\emph default
+ é-lhe ensinado que nada mais é do que fluido cósmico universal que compõe,
+ inclusive,
+ a energia que denominamos como tal,
+ então não há nada a ser sabido com relação ao 
+\begin_inset Quotes xld
+\end_inset
+
+outro
+\begin_inset Quotes xrd
+\end_inset
+
+ mundo.
+ Na questão sobre Deus é dito algo extremamente importante,
+ o problema é que o ser humano quer saber o que não tem condição de saber e com isso não faz o que deve fazer.
+\end_layout
+
+\begin_layout Standard
+Perante isto devemos ponderar sobre qual o objetivo da reencarnação,
+ ou seja,
+ qual a razão da vinda do espírito à condição carnal.
+ Veja a reposta em rodapé.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+LE Pergunta 32.
+ Qual o objetivo da encarnação dos Espíritos?
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Quotes xld
+\end_inset
+
+Deus lhes impõe a encarnação com o fim de fazê-los chegar à perfeição.
+ Para uns,
+ é expiação;
+ para outros,
+ missão.
+ Mas,
+ para alcançarem essa perfeição,
+ têm que sofrer todas as vicissitudes da existência corporal:
+ nisso é que está a expiação.
+\end_layout
+
+\begin_layout Plain Layout
+Visa ainda outro fim a encarnação:
+ o de pôr o Espírito em condições de cumprir a sua parte na obra da criação .
+ Para executá-la é que,
+ em cada mundo,
+ o Espírito toma um instrumento,
+ de harmonia com a matéria essencial desse mundo,
+ a fim de aí cumprir,
+ daquele ponto de vista,
+ as ordens de Deus.
+ É assim que,
+ concorrendo para a obra geral,
+ ele próprio se adianta.
+\begin_inset Quotes xrd
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ Concluímos que o espírito reencarna apenas com dois objetivos a saber:
+ Expiação e Missão.
+\end_layout
+
+\begin_layout Standard
+Como se verifica,
+ nenhum desses objetivos refere o aprendizado.
+ Assim devemos questionar o que é Expiação e o que é Missão.
+ Segundo a resposta dada,
+ verificamos que Expiação é a vivência de todas as vicissitudes da existência corpórea.
+ Então temos de saber o que são Vicissitudes.
+ Para muitos traduções as vicissitudes são atribulação,
+ ou experiências,
+ mas esses significados dão uma ideia errada da vicissitude,
+ porque o significado de Vicissitude é Alternância de valores,
+ Vicissitude é o facto de hoje ter uma coisas e amanhã não ter,
+ de hoje ter alegria feliz e amanhã ter sofrimento,
+ de hoje ter um desgosto e amanhã ter um gosto.
+ Esta alternância de valores entre o opostos é que se designa por Vicissitudes.
+ Então a expiação do Espírito é a alternância dos valores que lhe surgem no dia a dia.
+ O Espírito nasce para 
+\emph on
+um dia ter
+\emph default
+ e 
+\emph on
+outro dia não ter
+\emph default
+,
+ e,
+ 
+\emph on
+quando tiver
+\emph default
+,
+ não vibrar no prazer de ter ganho,
+ assim como,
+ 
+\emph on
+quando não tiver
+\emph default
+,
+ não vibrar no sofrimento de ter perdido,
+ ou seja temos se ser equânime às coisas e manter o mesmo estado de ânimo perante as vicissitudes ou contrariedades.
+ A conquista desta experiência dará ao Espírito a condição de não mais necessitar de volver ao corpo físico.
+ Como colocar em prática essa equanimidade?
+ Sendo um exemplo vivo dos ensinamentos do Cristo.
+ Ser um farol de Bondade,
+ Indulgência e Perdão.
+ Deve aprender que o desejo é licito,
+ mas não se deve prende à ansiedade de alcançar esse desejo.
+ Deve aprender que as coisas acontecem,
+ mas não devem interferir com o seu estado de alma,
+ pois só acontece aquilo que o espírito necessita para a sua evolução.
+ Se conseguir,
+ Louvado seja Deus.
+ Se não conseguir,
+ Louvado seja Deus.
+ Esta postura perante o Criador dará alicerces para enfrentar quais quer vicissitudes,
+ pois submetemos a nossa vontade a Deus e não temos necessidade de mais nada.
+\end_layout
+
+\begin_layout Standard
+Falámos da Expiação,
+ falemos agora da Missão,
+ o segundo objetivo da reencarnação.
+\end_layout
+
+\begin_layout Standard
+O Espírito é colocado em condições de executar as ordens de Deus,
+ quando se reveste de matéria ( corpo físico) e,
+ a partir desse ponto de vista,
+ a condição de humano,
+ realiza as determinações de Deus,
+ mas,
+ de tal forma,
+ que não só contribui para a obra geral como ele próprio se adianta.
+ Como é que se torna possível essa contribuição?
+\end_layout
+
+\begin_layout Standard
+A ação é feita sobre a própria matéria ou,
+ no caso sobre os espíritos que se revestem de matéria.
+ Significa iisto que um ser humano ao interagir com outro ser humano,
+ constituirá,
+ para esse outro,
+ o executor da provações desse outro.
+ A ação que uma pessoa exerce sobre a outra,
+ seja de que modo for,
+ compreende a Missão do primeiro e a Vicissitude do segundo.
+ Exemplifiquemos para uma melhor compreensão.
+ Uma pessoa 
+\begin_inset Quotes xld
+\end_inset
+
+A
+\begin_inset Quotes xrd
+\end_inset
+
+ age sobre a pessoa 
+\begin_inset Quotes xld
+\end_inset
+
+B
+\begin_inset Quotes xrd
+\end_inset
+
+.
+ A pessoa 
+\begin_inset Quotes xld
+\end_inset
+
+A
+\begin_inset Quotes xrd
+\end_inset
+
+ cumpre uma Missão e a pessoa 
+\begin_inset Quotes xld
+\end_inset
+
+B
+\begin_inset Quotes xrd
+\end_inset
+
+ recebe uma provação.
+ Assim quando 
+\begin_inset Quotes xld
+\end_inset
+
+A 
+\begin_inset Quotes xld
+\end_inset
+
+age sobre 
+\begin_inset Quotes xld
+\end_inset
+
+B
+\begin_inset Quotes xrd
+\end_inset
+
+,
+ é Deus que atua em 
+\begin_inset Quotes xld
+\end_inset
+
+A
+\begin_inset Quotes xrd
+\end_inset
+
+ para que este execute a sua parte na obra geral,
+ que é expor 
+\begin_inset Quotes xld
+\end_inset
+
+B
+\begin_inset Quotes xrd
+\end_inset
+
+ às provações que necessita.
+ É assim que Todos,
+ ao interagirmos com Todos,
+ somos missionários e obtemos Expiações,
+ de tal modo que tudo se encadeia para uma harmonia geral.
+ Poderemos considerar que tudo é representação teatral dos desígnios divinos,
+ pois Deus,
+ aplicando a Sua justiça,
+ dá a cada um o necessário e justo.
+\end_layout
+
+\begin_layout Standard
+Ponderações sobre 
+\emph on
+Justiça
+\emph default
+.
+\end_layout
+
+\begin_layout Standard
+Para que haja justiça é necessário haver algo que a aplique.
+ Poderemos afirmar que um homem justo é aquele que aplica perfeitamente a justiça.
+ Posto isto poderemos ser,
+ agora mais abrangentes.
+ Se justo é aquele que aplica perfeitamente a justiça,
+ então,
+ quando somos submetidos a provações e expiações,
+ temos,
+ inexoravelmente,
+ Deus a aplicar perfeitamente a justiça em cada um de nós,
+ porém,
+ usa os nossos pares para tal,
+ conforme referimos no parágrafo anterior.
+ Isso tem,
+ necessariamente de levar,
+ em linha de conta,
+ todas as reencarnações que já vivemos e,
+ serão,
+ seguramente,
+ muitas,
+ onde,
+ em algumas deles,
+ teremos,
+ forçosamente,
+ de ter cometido atos que contrariam o que Deus determinou.
+ que é a vivência de vicissitudes sem murmurar e teremos tido excessos nos gozos ou nas deceções e são essas condutas que nos remetem para as atuais expiações.
+\end_layout
+
+\begin_layout Standard
+Não é necessário que quem mata outrem com um tiro tenha de experimentar morrer do mesmo modo,
+ pois isso,
+ só por sí,
+ não determina a reação daquela ação,
+ porque o arrependimento,
+ as conduto pós-ação que tenha tido e outros fatores poderão influenciar a reação:
+ Mas a única coisa certa é que haverá uma reação àquela ação e será aplicada por Deus na justa e perfeita medida para aquele que dela necessitar.
+\end_layout
+
+\begin_layout Standard
+Ao considerar assim,
+ veremos todos os atos humanamente hediondos como simples provações e e reações de anteriores atitudes.
+ Convém considerar,
+ ao contrário do que muitos espíritas acham é que não é a emoção da ação que é transcrita para o perispírito,
+ mas sim o sentimento aquando da ação,
+ atendendo aos valores já identificados.
+\end_layout
+
+\begin_layout Standard
+Ver questão 459
+\end_layout
+
+\end_body
+\end_document

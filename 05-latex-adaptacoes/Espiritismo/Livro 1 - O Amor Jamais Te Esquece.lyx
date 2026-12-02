@@ -1,0 +1,1391 @@
+#LyX 2.3 created this file. For more info see http://www.lyx.org/
+\lyxformat 544
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass memoir
+\use_default_options true
+\maintain_unincluded_children false
+\language english
+\language_package default
+\inputencoding auto
+\fontencoding global
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 1
+\use_minted 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tracking_changes false
+\output_changes false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+\begin_inset Quotes eld
+\end_inset
+
+CARTA DE PÚBLIO LENTULUS AO IMPERADOR TIBÉRIO CÉSAR.
+\end_layout
+
+\begin_layout Standard
+Eis aqui, enfim, a resposta que com tanta ansiedade esperáveis.
+ Ultimamente apareceu na Judéia um homem de estranho poder, cujo verdadeiro
+ nome é Jesus Cristo, mas a quem o povo chama "O Grande Profeta" e seus
+ discípulos, "O Filho de Deus".
+ Diariamente contam-se dele grandes prodígios: ressuscita mortos, cura todas
+ as enfermidades e traz assombrada toda Jerusalém com a sua extraordinária
+ doutrina.
+\end_layout
+
+\begin_layout Standard
+É um homem alto e de majestosa aparência; sua face, ao mesmo tempo severa
+ e doce, inspira respeito e amor a quem a vê.
+ Seu cabelo é da cor do vinho e desce ondulado sobre os ombros; é dividido
+ ao meio, ao estilo nazareno; sua fronte, pura e altiva, sua cútis pálida
+ e límpida; a boca e o nariz são perfeitos; a barba é abundante e da mesma
+ cor dos cabelos; as mãos, finas e compridas; os braços, de uma graça encantador
+a; os olhos azuis, plácidos e brilhantes.
+\end_layout
+
+\begin_layout Standard
+É grave, comedido e sóbrio em seus discursos.
+ Repreendendo e condenando, é terrível; instruindo e exortando, sua palavra
+ é doce e acariciadora.
+ Ninguém o viu rir, mas muitos o têm visto chorar.
+ Caminha com os pés descalços e a cabeça descoberta.
+ Vendo-o à distância, há quem o despreze, mas em sua presença não há quem
+ não estremeça com profundo respeito.
+\end_layout
+
+\begin_layout Standard
+Quantos se acercam dele, dizem haver recebido enormes benefícios, mas há
+ quem o acuse de ser um perigo para Vossa Majestade, porque afirma publicamente
+ que os reis e os escravos são todos iguais perante Deus."
+\end_layout
+
+\begin_layout Standard
+Fonte: Manuscrito arquivado na Biblioteca da Ordem dos Lazaristas em Roma.
+\end_layout
+
+\begin_layout Chapter
+Voltando a Roma
+\end_layout
+
+\begin_layout Standard
+Os ruídos das tábuas que reclamavam da longa viagem gradualmentete iam diminuind
+o à medida que a grande embarcação chegava ao porto de Óstia, na costa italiana,
+ grande porta de entrada em direção à Roma Imperial.
+\end_layout
+
+\begin_layout Standard
+A nau que chegava, levada até o destino final pelos remadores robustos e
+ escravizados, era o símbolo da própria Roma, altiva, grande, imponente
+ e dominadora dos povos que conquistava, graças à capacidade de organização
+ de seus exércitos regulares e seus meios de comunicação muito desenvolvidos
+ para a época.
+\end_layout
+
+\begin_layout Standard
+O vasto tecido que era usado como velame para colher os ventos favoráveis
+ e que trazia a marca da águia imperial já havia sido enrolado para se evitarem
+ surpresas durante a atracação da embarcação, cheia de bens e valores importante
+s para os romanos da capital, sempre ávida por novidades e prazeres.
+\end_layout
+
+\begin_layout Standard
+O seu conteúdo precioso era composto de ânforas do mais capitoso vinho das
+ províncias romanas do oriente, tecidos finos, cereais exóticos, frutas
+ secas, utensílios e jóias, bem como dinheiro recolhido dos povos tributários
+ que, sob o domínio imperial, tinham o dever desagradável de entregar parte
+ de seus parcos recursos para a manutenção dos privilégios da metrópole.
+\end_layout
+
+\begin_layout Standard
+Além disso, um contingente de homens, mulheres, prisioneiros e viajantes
+ se amontoava nos espaços disponíveis da embarcação vasta, todos ansiosos
+ pelo momento de recolocarem os pés na terra firme, única ocasião em que
+ se poderiam sentir em segurança novamente.
+\end_layout
+
+\begin_layout Standard
+Lentamente, levada pela força do braço escravo que se desgastava nos remos
+ pesados sob o argumento convincente do chicote, a pesada embarcação se
+ ia aproximando do local onde também descansaria da incerta e perigosa travessia
+ do Mediterrâneo.
+\end_layout
+
+\begin_layout Standard
+O comandante ordenava, aos gritos, as manobras necessárias para a perfeita
+ chegada, evitando-se assim os riscos de danos ao patrimônio do Império
+ sob a sua guarda e responsabilidade, tanto quanto para demonstrar a sua
+ perícia na condução da nau imponente.
+\end_layout
+
+\begin_layout Standard
+Os homens sob seu comando se esforçavam para conduzir serenamente o grande
+ corpo de madeira até o ponto de atracação, onde era esperada por uma outra
+ multidão de ajudantes, negociantes, soldados e curiosos, sempre em busca
+ de riquezas e oportunidades para conquistarem as migalhas do grande banquete
+ representado pelos bens que ali se encastelavam.
+\end_layout
+
+\begin_layout Standard
+Eram pessoas que se ofereciam para descarregar a mercadoria como forma de
+ ganharem alguma coisa pelo esforço empregado, eram outras espreitando algum
+ carregamento esquecido no solo por algum vigilante distraído e do qual
+ subtrairiam alguma coisa para, depois, venderem e embolsarem o dinheiro,
+ nos golpes com que o homem, desde longa data, imagina que estará melhorando
+ seu destino.
+\end_layout
+
+\begin_layout Standard
+Por isso tudo, a chegada de tal embarcação representava esperança para quem
+ voltava à terra firme, tanto quanto significava expectativa para os que,
+ no solo, se apinhavam à sua volta para conseguirem algo para si mesmos.
+\end_layout
+
+\begin_layout Standard
+Ao longe, Roma esperava.
+\end_layout
+
+\begin_layout Standard
+Um magote de soldados subiu a bordo tão logo a embarcação finalmente entregou-se
+ às amarras e apresentou-se ao comandante para que este conhecesse a escolta
+ que haveria de levar ao tesouro imperial os bens oriundos da coleta junto
+ aos povos do oriente, dirigido por Lucilio Barbatus.
+\end_layout
+
+\begin_layout Standard
+No gesto característico dos militares que se saudavam em nome do imperador,
+ dirigiu-se ele ao capitão da embarcação:
+\end_layout
+
+\begin_layout Standard
+– Ave César.
+ Em nome de Tibério e da nossa deusa Fortuna te saúdo o regresso, nobre
+ Cláudio, e aqui me apresento como o representante da comitiva militar com
+ o dever de escoltar até a capital o representante do imperador no recolhimento
+ do tributo das províncias orientais, a fim de que os bens que pertencem
+ a Roma não se percam pelo caminho nas mãos dos salteadores, sempre prontos
+ a algum golpe contra o patrimônio alheio.
+\end_layout
+
+\begin_layout Standard
+Observando a expressão formal do soldado, já seu conhecido de algum tempo,
+ Cláudio sorriu e disse:
+\end_layout
+
+\begin_layout Standard
+– Vida longa a César e a você, Lucilio, pois que é um grande prazer escutar
+ vozes diferentes dos gritos destes escravos, do barulho do chicote, do
+ tambor, das amarras, do vento, durante todos estes meses.
+\end_layout
+
+\begin_layout Standard
+O ruído do porto é como música para mim, agradável e cheia de cânticos de
+ alegria.
+ E a sua presença, assim, sempre dura e formal, logo irá converter-se em
+ um sorriso de satisfação quando puder comparar o tamanho de nosso carregamento
+ com o de outras embarcações que aqui aportam orgulhosas de trazerem algumas
+ coisinhas da redondeza.
+\end_layout
+
+\begin_layout Standard
+– Venha comigo e verá como vai perder a pose de importante para dar lugar
+ ao gesto de admiração e espanto.
+\end_layout
+
+\begin_layout Standard
+E dizendo isso, Cláudio tomou o braço de Lucilio, que se deixou conduzir
+ serenamente para o interior da embarcação, no rumo de seus porões malcheirosos,
+ mas abarrotados de mercadorias, enquanto passava pelos corredores internos
+ onde se colocavam os assentos dos remadores e as correntes que os prendiam.
+\end_layout
+
+\begin_layout Standard
+O alvoroço da chegada transferia-se também para aquela região do navio,
+ já que os subalternos do comandante tomavam as providências para o desembarque
+ das pessoas, começando pelas mais importantes, ao mesmo tempo em que necessitav
+am administrar a subida e descida de carregadores das mercadorias.
+\end_layout
+
+\begin_layout Standard
+Todavia, acostumados a tais operações, Cláudio não se preocupara com o seu
+ desenrolar e, levando Lucilio até o porão principal, carregando uma tocha
+ acesa, deslumbrou o soldado com a quantidade de gêneros de todos os tipos,
+ cujos odores se misturavam naquela atmosfera, impregnando o ar com tentadoras
+ lembranças de terras distantes.
+\end_layout
+
+\begin_layout Standard
+– Pelos deuses, Cláudio, nunca vi uma coisa dessas na minha vida de soldado
+ neste porto! – exclamou admirado Lucilio.
+\end_layout
+
+\begin_layout Standard
+– Eu sabia disso, soldado, tanto que já o advertira antes.
+ Se a competência do capitão for medida por peso de carga transportada,
+ posso pleitear o posto de almirante do imperador, não acha?
+\end_layout
+
+\begin_layout Standard
+– E eu servirei de testemunho vivo, para embasar o seu pedido – respondeu
+ Lucilio, sorrindo francamente.
+\end_layout
+
+\begin_layout Standard
+Voltaram para a superfície da embarcação, onde a mistura de passageiros,
+ cargas, trabalhadores, oficiais náuticos, curiosos, tornava quase divertida
+ a operação bem vigiada por soldados e donos de mercadorias que aguardavam
+ a sua encomenda.
+\end_layout
+
+\begin_layout Standard
+Todavia, buscando afastar-se do bulício em que se transformara aquele lugar,
+ Lucilio trouxe Cláudio para um desvão mais afastado do tombadilho do navio
+ para perguntar-lhe sobre um assunto de Estado muito importante:
+\end_layout
+
+\begin_layout Standard
+– E o homem, também veio com você? Estou sabendo que, por ordens do Imperador,
+ um muito importante personagem do governo das províncias caiu em desgraça
+ e teve seu nome incluído entre aqueles que deveriam comparecer pessoalmente
+ diante de César para prestar-lhe contas antes de ser punido.
+ Foi você o responsável por sua condução?
+\end_layout
+
+\begin_layout Standard
+Observando a curiosidade de Lucilio e o conhecimento parcial dos fatos,
+ Cláudio sorriu de maneira misteriosa e respondeu:
+\end_layout
+
+\begin_layout Standard
+– Bem, Lucilio, trata-se de um assunto muito delicado.
+ As coisas para o lado do oriente estão em polvorosa e me parece que não
+ é correto julgarmos nossos patrícios.
+ Todavia, cumprindo ordens que lhe foram entregues pessoalmente pelo responsável
+ pela guarnição em Jerusalém, em Jope pude receber a bordo o nobre governador
+ que, obediente, se deixou conduzir até aqui por esta embarcação oficial,
+ apesar da precariedade de suas instalações.
+ Sim, o governador é passageiro nesta nau.
+ No entanto, estou esperando a chegada da comitiva oficial que será enviada
+ de Roma para levá-lo até seu destino, que desconheço.
+\end_layout
+
+\begin_layout Standard
+Por isso, pretendo deixar que todo o tumulto deste momento ceda lugar à
+ tranqüilidade para que me dirija até seus aposentos internos e solicite
+ a sua saída, poupando-o da curiosidade popular.
+\end_layout
+
+\begin_layout Standard
+– Sim, é melhor dessa maneira – respondeu Lucilio concordando.
+\end_layout
+
+\begin_layout Standard
+Era o ano 35 da era cristã.
+\end_layout
+
+\begin_layout Standard
+E se o mesmo barco da águia romana trazia aninhado um de seus mais importantes
+ servidores, homem de Estado, ex-governante de uma província distante, trazia
+ no seu bojo também criaturas que se apresentavam como servidoras de um
+ Deus generoso e justo, capaz de amar a todos e por todos ser amado sem
+ medo ou condição.
+\end_layout
+
+\begin_layout Standard
+Descendo no meio da confusão, um modesto viajante, oriundo do oriente, chegava
+ às portas da grande cidade imperial, trazendo em seu coração o desejo de
+ dar testemunho da verdade e de sua fé naquele doce rabi da Galiléia, cuja
+ pregação ele mesmo houvera presenciado e que lhe mudara a vida para sempre.
+\end_layout
+
+\begin_layout Standard
+Conquanto vitalizado pelo trabalho no bem, encontrava-se no inverno físico,
+ mas, apesar disso, era uma criança na alma, aquela criança na qual os homens
+ deveriam tornar-se para que pudessem entrar no reino dos céus, conforme
+ Jesus ensinava.
+\end_layout
+
+\begin_layout Standard
+Com esse passo, iniciava a concretização daquele que seria o último sonho
+ de sua vida e o mais árduo e desafiador feito de seu espírito.
+\end_layout
+
+\begin_layout Standard
+Cumprir seu compromisso com Jesus e, se possível, inaugurar na cidade imperial,
+ na cidade do materialismo pagão, no núcleo mais dourado do poder mundano
+ o primeiro culto cristão.
+\end_layout
+
+\begin_layout Standard
+Ali chegava também, naquele mesmo dia, entre ansioso e confiante, o velhinho
+ amorável que descortinaria, no anonimato e no sacrifício de si mesmo, os
+ primeiros raios da alvorada do Amor no coração endurecido da civilização
+ arrogante, pronta a engolir os que se colocassem em seu caminho, pronta
+ a fazer escravos, a invadir terras alheias, a roubar-lhes os bens e os
+ filhos para a guerra.
+\end_layout
+
+\begin_layout Standard
+À sua espera estava Roma, altiva e prepotente, começando a ser conquistada
+ por um singelo sapateiro a serviço do bem.
+\end_layout
+
+\begin_layout Standard
+Naquele mesmo dia estavam juntos, na mesma embarcação, chegando a Óstia,
+ o governador Pôncio Pilatos, que seria encaminhado ao julgamento de seus
+ atos, ao mesmo tempo em que pisava o solo da Itália, o humilde Zacarias.
+\end_layout
+
+\begin_layout Chapter
+Imperador Tibério
+\end_layout
+
+\begin_layout Standard
+O imperador Tibério fora conduzido ao trono de Roma no ano 14 da era Cristã,
+ tendo governado, nos primeiros 10 anos, com razoável tirocínio, envolvido
+ pelas questões de um Estado cada vez mais amplo e complexo.
+\end_layout
+
+\begin_layout Standard
+Por esse motivo, ocupar o trono de Rômulo e Remo era carregar um peso descomunal
+ sobre os ombros humanos, notadamente na época em que os costumes estavam
+ tão pouco modificados pela compreensão das leis morais que dirigem os homens
+ para a elevação de seus espíritos.
+\end_layout
+
+\begin_layout Standard
+Acostumados a pensar apenas em si próprios e nas vantagens do poder e do
+ mando, as seduções que eram criadas no imaginário das criaturas acerca
+ dos privilégios de que desfrutavam os imperadores faziam com que estes
+ fossem pessoas invejadas, cortejadas pela lisonja mentirosa, aduladas por
+ falsos amigos, cercados pelos que, ao mesmo tempo em que faziam reverência
+ com o corpo, carregavam o punhal oculto na manga de suas túnicas vistosas,
+ prontos para dar o golpe traidor tão logo surgisse a oportunidade favorável.
+\end_layout
+
+\begin_layout Standard
+A indústria do assassinato por interesse ou conveniência era quase que uma
+ instituição governamental, ainda que contra ela todas as autoridades, tanto
+ do governo imperial quanto do Senado romano, se levantassem em combate.
+\end_layout
+
+\begin_layout Standard
+Isso, no entanto, não impedia que os próprios governantes, em qualquer nível
+ de importância, tivessem no copo de veneno ou na emboscada covarde, importantes
+ aliados na solução de conflitos de interesses.
+\end_layout
+
+\begin_layout Standard
+Não nos esqueçamos de que ainda não fazia um século que o próprio imperador
+ Júlio César houvera sido friamente assassinado em pleno prédio do Senado
+ Romano pelos integrantes dessa instituição política com um sem número de
+ punhaladas, na presença de quase todos os senadores, que assistiram, impávidos
+ e omissos, à execução do grande condutor das reformas na Roma que nascia,
+ vigorosa.
+\end_layout
+
+\begin_layout Standard
+Por esse motivo, a condução dos negócios de Estado, já naquela época, significav
+a ter que dirigir um navio imenso e pesado por um oceano de incertezas e
+ maldades, cheio de aliados de ocasião e traidores, escasso de amigos verdadeiro
+s e confiáveis, o que obrigava o administrador mais cuidadoso a temer pela
+ própria vida nas coisas mais simples que o rodeavam.
+\end_layout
+
+\begin_layout Standard
+Estar na condição de Imperador Romano representava, portanto, um desafio,
+ não só à capacidade do homem intelectual, mas sobretudo à sua astúcia,
+ ao seu cabedal de coragem e ao seu poder de sobreviver um dia depois do
+ outro.
+\end_layout
+
+\begin_layout Standard
+E com Tibério, tal situação se foi agravando, levando sua personalidade
+ delicada à condição neurotizante de estar vigiando a tudo e a todos para
+ que se defendesse de qualquer ato de traição.
+\end_layout
+
+\begin_layout Standard
+Tanto que, no período em que sua idade já cobrava o preço pelo desgaste
+ da administração de tão vasto território, notadamente depois do ano 31
+ d.C, foi ele envolvido pelo crescente temor da infidelidade, o que levava
+ o Senado a usar, como recurso de defesa, um instrumento legal existente
+ na estrutura legislativa de Roma e que consistia em permitir-se a qualquer
+ pessoa acusar alguém de conspirador e levá-lo a julgamento perante o próprio
+ Senado imperial que, com poderes específicos de tribunal, tinha poder absoluto
+ sobre a vida do acusado e, como forma de recompensar o acusador de tão
+ importante denúncia, entregava-lhe parte do patrimônio do denunciado como
+ prêmio pelos serviços prestados.
+\end_layout
+
+\begin_layout Standard
+Era o princípio contido na conhecida “Lex Maiestatis”, que fora criada no
+ período da Roma Republicana e que tinha por conteúdo combater “tudo o que
+ pudesse diminuir a majestade do povo romano”.
+\end_layout
+
+\begin_layout Standard
+Todavia, com o suceder dos anos, tal sentido político de defesa da majestade
+ do povo romano migrou para a pessoa do seu governante e, na fase do Império,
+ passou a ser aplicada não só à rebelião ou conspiração, mas a tudo o que
+ pudesse ser considerado desrespeito ao imperador, ainda que, em muitos
+ casos, fossem apenas comentários difamatórios dirigidos contra os senadores,
+ que eram tidos como outra extensão do povo romano e, por isso, aptos a
+ se considerarem protegidos pela “Lex Maiestatis”.
+\end_layout
+
+\begin_layout Standard
+Tanto o Imperador como o mais singelo cidadão romano poderia levar à corte
+ senatorial a acusação contra algum outro que, por palavras, gestos, intenções,
+ tivesse ferido a honra ou se manifestado contra as idéias do soberano ou
+ do Senado e ser acusado de conspiração.
+\end_layout
+
+\begin_layout Standard
+Com isso, pretendia-se desestimular os movimentos de traição, tão comuns
+ nos períodos antigos quanto nos dias atuais, ainda que, agora, nos grupos
+ nacionais mais civilizados, já não seja tão comum o recurso do assassinato
+ direto como elemento de transformação política, apesar de sabermos que,
+ aqui ou ali, ocasionalmente, morrem um ou outro governante de um tipo de
+ morte que se poderia chamar de “não natural”.
+\end_layout
+
+\begin_layout Standard
+Tal recurso, no entanto, produziu um efeito contrário, ao longo dos anos
+ sucessivos, propiciando um aumento considerável de denúncias infundadas,
+ baseadas apenas no interesse monetário do acusador que pretendia herdar
+ parte dos bens do denunciado, ou mesmo no seu desejo de vingar-se do acusado
+ por ser-lhe adversário político ou competidor em interesses negociais.
+\end_layout
+
+\begin_layout Standard
+Passou a ser uma arma de ataque solerte e vil, muitas vezes usada por pessoas
+ perigosas porque poderosas e influentes, contra os seus adversários, em
+ geral indefesos e incapazes de exercer qualquer tipo de reação eficaz diante
+ de um Senado conduzido, nos bastidores, pela influência do próprio acusador.
+\end_layout
+
+\begin_layout Standard
+Se no período inicial de sua administração Tibério buscou coibir o uso generaliz
+ado de tal invocativo legal, com o passar dos anos, como já se disse, principalm
+ente quando seu próprio colaborador mais próximo, o ministro Sejano fora
+ acusado e, ao final, terminara estrangulado como traidor, o próprio imperador
+ se viu assombrado pelos efeitos da onda sucessiva de denúncias, surgindo
+ conspiradores e traidores por todos os lados, numa avalanche de acusações
+ torpes e desumanas.
+\end_layout
+
+\begin_layout Standard
+Tal situação produzira no governante maior uma alteração significativa de
+ seu comportamento, já por si mesmo mais retraído, levando-o a um estado
+ de afastamento e isolamento tanto psíquico quanto físico, única forma que
+ encontrou para livrar-se do covil no qual Roma havia se transformado.
+\end_layout
+
+\begin_layout Standard
+Assim, no período final de seu império, Tibério, abatido, amedrontado e
+ doente, fragilidades que o empurraram para um comportamento marcado pelo
+ medo e pela superstição, retirou-se de Roma para uma ilha no Mar Tirreno
+ na qual edificou um majestoso palácio e de onde governou até a sua morte.
+\end_layout
+
+\begin_layout Standard
+Na ilha de Capri, local sede dos últimos dez anos de seu governo, o imperador
+ se fez cercar de amigos íntimos, homens de letras e astrólogos, e o isolamento
+ a que se fizera votado permitiu a construção de inúmeras lendas sobre licencios
+idades e orgias, fruto do imaginário de pessoas inescrupulosas que, não
+ podendo lá se encontrar junto do Imperador, mais não fizeram do que levantar,
+ contra ele e os seus favorecidos, acusações e leviandades próprias dos
+ sentimentos e tendências que tais acusadores carregavam no íntimo de suas
+ almas.
+\end_layout
+
+\begin_layout Standard
+Mais uma vez, entendemos Jesus quando adverte que a boca fala daquilo que
+ está cheio o coração, que a árvore boa não dá mau fruto e que a árvore
+ má não produz fruto bom.
+\end_layout
+
+\begin_layout Standard
+Nesse cenário, a administração de Tibério não poderia terminar sob a aclamação
+ popular, de tal sorte que, nos anos finais de seu governo, não possuía
+ popularidade junto às massas, ao mesmo tempo em que recebia não velada
+ hostilidade por parte do Senado radicado em Roma, que via no imperador
+ um homem fragilizado para o exercício da direção dos negócios do Estado
+ e para a satisfação dos interesses de poder dos próprios senadores.
+\end_layout
+
+\begin_layout Standard
+Todavia, encastelado em Capri e cercado de pessoas de sua mais absoluta
+ confiança, não tinham os senadores ou outros interessados como exercer
+ a influência direta nem conseguir com facilidade exterminar-lhe a vida
+ através de algum golpe oculto e dissimulado.
+\end_layout
+
+\begin_layout Standard
+Em face de tais circunstâncias, as relações do imperador com o resto do
+ mundo romano ocorriam no isolamento da referida ilha, para onde se haviam
+ dirigido todos os elementos de informação e de administração da organização
+ governamental.
+ Dali, o maior mandatário romano administrava os interesses do Estado, cada
+ vez mais ampliado pelas conquistas e incorporações de outras nações como
+ outros Estados fiéis e pagadores de tributos.
+\end_layout
+
+\begin_layout Standard
+Eventualmente, em raras ocasiões, Tibério deixava a sua proteção na ilha
+ de Capri e comparecia a Roma para o exercício de algumas funções para as
+ quais era indispensável a sua presença.
+\end_layout
+
+\begin_layout Standard
+Nessas ocasiões, se fazia acompanhar de todo o séquito que o envolvia, evitando
+ contato mais direto e imediato com outros personagens da administração
+ que pudessem pôr em risco sua integridade física, sempre ávidos por conseguirem
+ colocar as mãos no trono do Império.
+\end_layout
+
+\begin_layout Standard
+Desde o décimo ano de seu governo, o estado emocional e as facilidades do
+ conforto, somadas à ação invisível de inúmeras entidades perseguidoras,
+ que buscavam atacar o mais poderoso romano da época, infundiam nele, que
+ carregava o pesado fardo do Império, os prejuízos normais das alterações
+ emocionais e orgânicas.
+\end_layout
+
+\begin_layout Standard
+\align center
+* * *
+\end_layout
+
+\begin_layout Standard
+Sempre que se está em situação de tão grave responsabilidade, mais indispensável
+ se torna o recurso à oração, como escudo protetor contra todos os tipos
+ de agressão.
+\end_layout
+
+\begin_layout Standard
+No entanto, não havia entre os romanos de então, a noção mais aprofundada
+ da necessidade de uma ligação direta com as forças superiores, pois o panteão
+ do paganismo reservava o culto aos diversos deuses nos seus respectivos
+ templos através dos diversos sacerdotes e das oferendas e sacrifícios pagos
+ segundo as exigências e tabelas apropriadas para cada desejo ou necessidade.
+\end_layout
+
+\begin_layout Standard
+Mesmo o culto dos chamados deuses lares e penates, a realizar-se no interior
+ dos lares romanos segundo a tradição ancestral do culto aos antepassados,
+ redundava numa cerimônia ritualística, despida de sentido mais profundo
+ a propiciar elevação do espírito dos que dela participavam.
+\end_layout
+
+\begin_layout Standard
+Eram uma mescla de crença aprendida como dever perante os ancestrais e burocraci
+a formal, sem maior profundidade de sentimento.
+\end_layout
+
+\begin_layout Standard
+Todavia, as crenças individuais, no coração de cada criatura, variavam segundo
+ a sua capacidade espiritual de sentir mais ou menos a ligação com o mundo
+ invisível e, valendo-se de tais condutas exteriores, havia sempre aqueles
+ que se mantinham em posição íntima mais elevada e os que, acostumados a
+ fórmulas exteriores, limitavam-se a realizá-las crendo que seriam suficientes
+ como prova de devoção.
+\end_layout
+
+\begin_layout Standard
+\align center
+* * *
+\end_layout
+
+\begin_layout Standard
+Tibério não era diferente de todos os outros romanos, notadamente nas suas
+ atribuições de majestade entre os cidadãos, pouco lhe restando em questão
+ de tempo ou de disposição para dedicar-se a processos de elevação espiritual,
+ que poderiam protegê-lo das perturbações igualmente avantajadas quando
+ falamos de personagem tão importante no governo da época.
+\end_layout
+
+\begin_layout Standard
+Por isso, o Imperador estava sempre às voltas com dores e enfermidades que
+ o incomodavam e para as quais esperava alguma solução entre os sábios ou
+ místicos que o cercavam, sempre incapazes de resolver os seus conflitos
+ físicos com as tisanas e fórmulas esdrú- xulas, que empregavam, mais para
+ impressionar do que para serem eficazes.
+\end_layout
+
+\begin_layout Standard
+Entretanto, ainda que se tornando crônicas, tais enfermidades não tiravam
+ do Imperador o desejo de se ver livre dos incômodos físicos que o perturbavam,
+ o que produziu nele o interesse por todo e qualquer recurso existente cuja
+ notícia lhe chegasse aos ouvidos.
+\end_layout
+
+\begin_layout Standard
+E as notícias se avolumavam acerca do taumaturgo milagroso que realizava
+ maravilhas na longínqua Palestina, província sob seu comando imperial.
+\end_layout
+
+\begin_layout Standard
+Começaram a chegar pela boca dos funcionários mais simples, que falavam
+ dos milagres aos seus superiores como assunto novo e interessante até que,
+ na vasta rede de conversas tão próprias dos bastidores do poder, atingiam
+ os tímpanos do Imperador.
+\end_layout
+
+\begin_layout Standard
+A princípio não pareciam ser coisa digna de ser levada em conta, eis que
+ existiam inúmeros relatos de profetas e homens de fé poderosa que vinham
+ daquelas paragens místicas do oriente.
+\end_layout
+
+\begin_layout Standard
+No entanto, com o passar dos meses, bastava chegar uma nova galera oriunda
+ da Palestina, que uma grande enxurrada de notícias, muitas delas avolumadas
+ pela capacidade criativa de quem contava o feito, ganhava os ouvidos dos
+ cidadãos romanos, a maioria dos quais se portava com indisfarçado cinismo
+ sobre a veracidade dos relatos.
+\end_layout
+
+\begin_layout Standard
+Mas não eram só notícias que chegavam.
+ Junto com os boatos, as galeras traziam passageiros, alguns romanos, outros
+ estrangeiros, que haviam presenciado fatos, conversado com pessoas, escutado
+ as palavras daquele profeta diferente dos anteriores, o que tornava o boato
+ em uma questão mais digna de fé e levantava, no coração de muitos, a esperança
+ de conseguirem avistar-se com esse homem e obter a melhora que anos e anos
+ de tratamentos rudimentares não haviam conseguido produzir.
+\end_layout
+
+\begin_layout Standard
+A dor, como conselheira diária, faz parecer banquete a mais pequenina migalha
+ de esperança.
+\end_layout
+
+\begin_layout Standard
+Por isso, Tibério se achava profundamente interessado na possibilidade de
+ conseguir a melhora necessária para seus males físicos, através do concurso
+ de tal homem.
+\end_layout
+
+\begin_layout Standard
+Todavia, era o Imperador de todos os Romanos.
+ Não lhe cabia, na posição social que ostentava e no orgulho de poderoso
+ mandatário, a postura de sair ao encontro de um reles estrangeiro, sem
+ que estivesse devidamente informado sobre sua personalidade, sobre a verdade
+ de seus poderes sobrenaturais.
+\end_layout
+
+\begin_layout Standard
+Assim, uma vez constatados com certeza e discrição, providenciar- se-ia
+ um meio de trazê-lo à sede do poder imperial a fim de que, no anonimato
+ de seus aposentos, sem comprometer a sua autoridade com crenças alheias,
+ de uma província pobre e desprezível, o imperador se lhe submetesse ao
+ tratamento.
+\end_layout
+
+\begin_layout Standard
+Era a visão do homem mundano, acreditando-se poderoso o suficiente para
+ ter tudo sob o seu comando e dirigido pela sua vontade imperial.
+\end_layout
+
+\begin_layout Standard
+Poderia solicitar informes de Pôncio Pilatos, o procurador da Judéia, que,
+ com certeza, estaria ao corrente de todos estes fatos.
+\end_layout
+
+\begin_layout Standard
+No entanto, Pilatos não privava da absoluta estima de Tibério.
+ Pelas injunções políticas e influências de interesses de patrícios importantes
+ que precisavam ser atendidos para a manutenção das diversas redes de apoio
+ e de aliados que mantinham o imperador no poder, Tibério aceitou enviar
+ para a Palestina um homem cujo perfil não lhe agradava.
+ Por este motivo, não desejava confidenciar-lhe assunto tão pessoal, que
+ chegava às raias da intimidade, a fim de não estabelecer com ele um contato
+ que fosse além das formalidades das funções de Estado e do governo das
+ províncias.
+\end_layout
+
+\begin_layout Standard
+Não! Pilatos não lhe serviria.
+\end_layout
+
+\begin_layout Standard
+Eis, no entanto, que alvissareira visita lhe chega em uma tarde ao palácio
+ a fim de apresentar-lhe uma solicitação especial.
+\end_layout
+
+\begin_layout Standard
+Anunciado aos seus ouvidos, o Imperador autorizou a entrada em seus aposentos,
+ de um senador amigo, em quem confiava pelos laços antigos de ambas as famílias
+ tradicionais que os uniam.
+ Tratava- se do senador Flamínio Severus.
+ Era o ano 31 da era cristã, décimo sétimo do governo de Tibério que, apesar
+ de já ter-se transferido para a referida ilha de Capri, viera a Roma, depois
+ da queda e assassinato de Sejano.
+\end_layout
+
+\begin_layout Chapter
+O Pedido de Flamínio
+\end_layout
+
+\begin_layout Standard
+Apresentadas as saudações impostas pelo protocolo da época, encontramos
+ o representante do Senado imperial perante Tibério, mantendo a postura
+ de respeito e consideração para com o mais alto governante.
+\end_layout
+
+\begin_layout Standard
+– Ora, Flamínio, que os velhos tempos falem mais alto do que as tolices
+ de nossos compromissos políticos de hoje – falou o imperador, procurando
+ criar o ambiente mais leve, ainda que na suntuosa sala de audiências, cuja
+ atmosfera, por si só, era capaz de intimidar a qualquer.
+\end_layout
+
+\begin_layout Standard
+– Agradeço, venerável Tibério, a liberdade de exprimir as idéias de acordo
+ com a nossa velha tradição patrícia, livre dos entraves das expressões
+ cerimoniosas.
+\end_layout
+
+\begin_layout Standard
+– Como está Calpúrnia? – perguntou Tibério, desejando dar ainda mais intimidade
+ ao colóquio ao direcioná-lo para o aspecto da intimidade do senador.
+\end_layout
+
+\begin_layout Standard
+– Ela e os pequenos estão bem de saúde, graças à proteção dos Deuses e aos
+ favores de Fortuna que nos concedeu, igualmente, a vossa proteção.
+\end_layout
+
+\begin_layout Standard
+– Fico deveras satisfeito em saber da tua felicidade e poder ter este contato
+ pessoal contigo depois de tanto tempo em que tenho de me manter mergulhado
+ nas questões de governo, complexas e maçantes como tu mesmo sabes serem
+ tais coisas.
+ Este momento de leveza em que me reencontro com nossas boas lembranças
+ é um refrigério raro e muito me satisfaz.
+ Agradeço-te por esta possibilidade.
+\end_layout
+
+\begin_layout Standard
+– Desejaria, majestade, que o fardo que deveis carregar pudesse não vos
+ massacrar a fim de que todos nós envelhecêssemos sob os auspícios da vossa
+ liderança.
+\end_layout
+
+\begin_layout Standard
+– A realidade, contudo, Flamínio, é a que temos diante dos olhos e não a
+ que nossos olhos desejam ver – disse Tibério soturnamente.
+ Se, ao menos, não tivesse de lutar contra os fantasmas que me circundam,
+ sejam os da ameaça de traição constante, espreitando por detrás das suntuosas
+ colunas, sejam os da que se oculta na comida que me endereçam, já por isso
+ seria mais leve a carga.
+ No entanto, tais coisas não são assim e, por mais que pensemos que ser
+ imperador romano é mandar sobre o mundo conhecido, percebemos que nosso
+ poder pode esbarrar numa pequena taça de vinho envenenado ou que, se me
+ incumbe o dever de dirigir vinte e oito legiões de soldados no maior exército
+ regular de que se tem notícia, não consigo controlar a cozinheira do palácio
+ e ter certeza de que na comida que me destina não se encontra a minha sentença
+ de morte.
+\end_layout
+
+\begin_layout Standard
+A expressão do velho monarca dava bem a noção das constantes aflições a
+ que era submetido, à medida que se vai perdendo a ingenuidade no exercício
+ do poder.
+\end_layout
+
+\begin_layout Standard
+Mas, percebendo que o clima da conversa estava derivando para um lado obscuro
+ da vida, o próprio Tibério incumbiu-se de alterá-lo, agregando:
+\end_layout
+
+\begin_layout Standard
+– Ora, meu amigo, não desejo receber de ti as alegrias desta visita e retribuir-
+te com as misérias de um abutre velho.
+ Vamos ao que interessa para que o nosso ambiente seja de alegria por esta
+ hora.
+\end_layout
+
+\begin_layout Standard
+Sorrindo de maneira jovial, o senador, convidado pelo governante, sentou-se
+ em um pequeno assento próximo ao local onde Tibério estava, para que pudessem
+ ter a conversa mais íntima como era do gosto do imperador, com pessoas
+ de sua confiança.
+\end_layout
+
+\begin_layout Standard
+Assim colocado nas cercanias do ouvido imperial, Flamínio tocou o assunto
+ que o levava até ali:
+\end_layout
+
+\begin_layout Standard
+– Desculpo-me, inicialmente, por buscar-vos trazendo questões importantes
+ de cunho dos interesses do Estado.
+ Ter sido recebido aqui desta forma me deixa envergonhado diante de vossa
+ generosidade para com a minha indiferença, indigna de nossos laços mais
+ sagrados.
+ Todavia, o excesso dos compromissos do trono me impediam de incomodar-vos
+ com questões pessoais ou intimidades que poderiam ser consideradas como
+ uma tentativa indigna de aproximação daquele que é o mais importante dos
+ romanos.
+\end_layout
+
+\begin_layout Standard
+– Não penses assim, Flamínio.
+ Ainda que compreenda os teus escrúpulos e reconheça estarem pautados pela
+ sabedoria de homem amadurecido como tu, desejo que saibas poder encontrar
+ em mim o mesmo Tibério dos jogos da juventude e das aspirações poéticas.
+ Meu corpo envelheceu, mas minha confiança em ti segue a mesma dos tempos
+ que passamos juntos, em contato direto, ainda que, depois, nossos caminhos
+ tivessem tomado rumo diverso.
+\end_layout
+
+\begin_layout Standard
+– Mais um demonstrativo de vossa grandeza, César dos Césares, clemente na
+ superioridade de vossos conceitos.
+ No entanto, ouso dar seguimento ao assunto para que minha consciência não
+ me acuse de ocupar o tempo tão exíguo do mais alto dirigente da Terra.
+\end_layout
+
+\begin_layout Standard
+– Pois então, prossegue, meu amigo.
+\end_layout
+
+\begin_layout Standard
+Assumindo posição mais próxima de Tibério, Flamínio seguiu falando:
+\end_layout
+
+\begin_layout Standard
+– Venho até vossa presença com um problema que somente a vossa sabedoria
+ poderá equacionar.
+ Trata-se de um outro patrício nosso, igualmente conhecido pelos dotes de
+ honradez e integridade que têm sido colocados ao serviço de Roma desde
+ muitas gerações, tanto no Senado quanto nos Tribunais.
+\end_layout
+
+\begin_layout Standard
+Tibério ouvia atento e se via enaltecido por estar sendo considerado como
+ o oráculo solucionador de problemas intrincados.
+\end_layout
+
+\begin_layout Standard
+– Refiro-me ao também senador Públio Lentulus Cornélius, meu amigo pessoal
+ de longa data e que está passando por problemas muito graves no seio de
+ sua família.
+\end_layout
+
+\begin_layout Standard
+Ouvindo-lhe o nome, Tibério meneou a cabeça como que concordando com as
+ referências elogiosas que Flamínio fazia a Públio.
+\end_layout
+
+\begin_layout Standard
+– O jovem senador é casado com mulher de peregrina beleza e integridade
+ moral à altura das mais dignas matronas de nossas antigas tradições.
+\end_layout
+
+\begin_layout Standard
+O casal possui uma filhinha, de nome Flávia, que veio ao mundo como a esperança
+ de dois corações enamorados e devotados ao mais nobre sentimento de amor
+ verdadeiro.
+ Tanto que o senador é um dos que têm lutado intensamente contra as depravações
+ de nossos costumes, guardando as tradições mais elevadas e veneráveis.
+\end_layout
+
+\begin_layout Standard
+Interessando-se firmemente pelo assunto, Tibério dava mostras de desejar
+ saber mais, o que estimulava Flamínio a seguir na mesma linha.
+\end_layout
+
+\begin_layout Standard
+– Ocorre, majestade, que de uns tempos a esta parte, a pequena começou a
+ definhar seguidamente, sem qualquer motivo que se apresente como plausível
+ ou que os cuidados de nossos médicos pudessem coibir e reparar.
+ Levada pelos pais a todos os facultativos conhecidos, nada se lhe pôde
+ fazer, a não ser abater ainda mais o seu corpinho com disciplinas cada
+ vez mais esdrúxulas e incabíveis.
+\end_layout
+
+\begin_layout Standard
+E o que é mais grave, principalmente para uma família tão conceituada e
+ importante em nosso meio, é que tendo levado a pequenina até Tibur, onde
+ conceituados médicos se radicam, ali obteve o diagnóstico fatal que lhes
+ abateu o ânimo e as esperanças...
+\end_layout
+
+\begin_layout Standard
+E sabendo que a notícia seria também muito grave, Flamínio interrompeu o
+ desfecho da história para que Tibério pudesse assimilar os passos do relato.
+\end_layout
+
+\begin_layout Standard
+Vendo o silêncio de Flamínio, a curiosidade de Tibério impôs ao senador
+ o dever de terminar o relato como numa ordem.
+\end_layout
+
+\begin_layout Standard
+– Vamos, Flamínio, esclarece rápido o que os especialistas disseram de tão
+ grave!
+\end_layout
+
+\begin_layout Standard
+– Sim, majestade, disseram que a pequena é leprosa...
+\end_layout
+
+\begin_layout Standard
+O silêncio estendeu-se no ambiente por alguns instantes.
+\end_layout
+
+\begin_layout Standard
+Ser leproso, naquele período, era algo terrível e desesperador, não apenas
+ para o próprio doente, mas, principalmente, para a sua família que, em
+ geral, era considerada igualmente desfavorecida pelos deuses.
+\end_layout
+
+\begin_layout Standard
+Possuir algum membro do clã que apresentasse tal moléstia significava uma
+ sentença de banimento social para todos os seus membros, inclusive, considerado
+s portadores de miasmas internos que produziam tais desajustes, na pouca
+ compreensão a respeito das enfermidades e suas maneiras de contágio, próprias
+ da ignorância daquela e de todas as épocas.
+\end_layout
+
+\begin_layout Standard
+Realmente, possuir a doença era triste para a criatura, notadamente uma
+ criança.
+ Mas ser-lhe pai e mãe, irmão ou parente igualmente era uma nódoa amarga
+ que não se poderia esconder ou ignorar.
+\end_layout
+
+\begin_layout Standard
+A crueldade social assim o impedia.
+ Daí porque tais pessoas eram banidas da própria família para lugares longínquos
+, a fim de que ninguém soubesse a que grupo pertenciam.
+ Eram viagens de emergência, afastamentos bruscos, sem explicações, todos
+ eles visando alijar-se do meio coletivo, não apenas o doente que se ia
+ desfazendo em vida, mas também o risco de os demais perderem tudo o que
+ haviam ajuntado, tanto em termos de negócios materiais quanto em questão
+ de consideração e respeito sociais.
+\end_layout
+
+\begin_layout Standard
+Tibério sabia de todos estes problemas e Flamínio tinha em mente conseguir
+ a adesão do imperador aos seus projetos para o amigo que passava por tal
+ transe difícil.
+\end_layout
+
+\begin_layout Standard
+– Isso é um problema muito grande, Flamínio – disse o imperador.
+ Se se tratasse de um dos moradores do Esquilino ou do Velabro, tais questões
+ não seriam tão catastróficas, ainda que não se possa desprezar a condição
+ humana dos miseráveis.
+ Todavia, numa família patrícia da mais alta estirpe em nossa tradição,
+ essa ocorrência é algo de graves proporções.
+ Será que não pode haver equívoco dos médicos de Tibur?
+\end_layout
+
+\begin_layout Standard
+Entendendo os escrúpulos de Tibério, Flamínio respondeu:
+\end_layout
+
+\begin_layout Standard
+– Acreditamos que não, pois recentemente, eu mesmo pude constatar o avanço
+ da enfermidade na pele da criança, quando as manchas violáceas cantam os
+ cânticos da tragédia entrevista pela experiência dos facultativos.
+\end_layout
+
+\begin_layout Standard
+– Mas isso pode produzir uma fissura profunda na estrutura do equilíbrio
+ político do próprio Senado, eis que o senador Públio será igualmente atingido
+ pela tragédia de sua filha e, fatalmente, perderá o conceito elevado de
+ que é detentor.
+\end_layout
+
+\begin_layout Standard
+– Por isso, Majestade, é que aqui me encontro solicitando-vos o auxílio
+ decisivo para encontrarmos uma solução que impeça o perecimento da pequenina
+ e, ao mesmo tempo, a desmoralização do senador e de sua família, como é
+ típico de nossos costumes.
+ Até o presente momento, mais ninguém conhece o diagnóstico médico a não
+ ser eu, vossa majestade e os pais dela, naturalmente.
+\end_layout
+
+\begin_layout Standard
+Encostando-se na cadeira imperial como fazia sempre que era chamado a refletir
+ sobre os assuntos mais graves, Tibério buscou pensar por alguns minutos
+ usando o raciocínio acostumado a prever e equacionar, buscando ver à distância.
+\end_layout
+
+\begin_layout Standard
+– Precisamos propiciar ao nobre senador que se afaste de nosso centro urbano
+ por algum tempo – retomou a palavra o imperador depois de algum tempo de
+ reflexão.
+\end_layout
+
+\begin_layout Standard
+– Também havia imaginado ser esta uma medida importante para a manutenção
+ dos valores morais longamente acumulados por sua família.
+ O problema, Divino César, é que o senador espera, para daqui a alguns meses,
+ o advento de um novo integrante de sua família, eis que a esposa amada
+ se encontra grávida, o que dificulta a partida imediata, já que se trata
+ de deslocamento incompatível com as necessidades de descanso e de cuidado,
+ tão ao gosto de nossos médicos, que recomendam o repouso em homenagem ao
+ futuro súdito que virá ao mundo.
+\end_layout
+
+\begin_layout Standard
+Tibério passou a mão pelo rosto como que imaginando uma solução adequada
+ a tal situação e acrescentou:
+\end_layout
+
+\begin_layout Standard
+– Bem, neste caso, acredito que a pequena deverá ser mantida afastada do
+ convívio público, recolhida no seio da família até que, com o nascimento
+ do filho se possa dar-lhes o destino apreciável para o caso.
+\end_layout
+
+\begin_layout Standard
+– Sábias palavras, majestade.
+ Acredito que somente, com esse alvitre e a permissão do Trono de Roma,
+ o senador poderá se ver autorizado a deixar suas funções e dirigir-se para
+ outro local sem levantar suspeitas – acrescentou Flamínio, como que a induzir
+ o imperador a pensar segundo seus próprios planos, já anteriormente alinhavados.
+\end_layout
+
+\begin_layout Standard
+– Isso mesmo, Flamínio.
+ Públio não pode ser afastado de suas funções sem um motivo relevante, pois
+ do contrário, isso poderá ser interpretado como demérito ou como o indício
+ de algum problema mais grave, a confirmar qualquer boato que estiver no
+ ar sobre o estado de saúde da filha.
+ Assim, creio que já posso cogitar contigo de alguma tarefa em meu nome
+ pessoal com a dupla vantagem de poder contar com homem de confiança a meu
+ serviço e, ao mesmo tempo, propiciar- lhe a oportunidade de afastamento
+ seguro no rumo do tratamento da filha querida.
+\end_layout
+
+\begin_layout Standard
+– Eu sabia, meu senhor, que não seria capaz eu mesmo de pensar em melhor
+ solução, até porque também há notícias de que em outros lugares do Império
+ existem climas mais amenos e apropriados para o tratamento eficaz de tal
+ doença nefasta.
+\end_layout
+
+\begin_layout Standard
+E voltando o assunto para a questão da enfermidade de Flávia, Tibério teve
+ o pensamento trazido à questão de suas próprias dores, o conjunto de enfermidad
+es que ele próprio carregava e que não era capaz de solucionar, apesar de
+ todo potencial que detinha, cercado dos melhores médicos e especialistas.
+\end_layout
+
+\begin_layout Standard
+Ao mesmo tempo, lembrara-se das notícias acerca do homem estranho cujas
+ curas estavam se espalhando a partir da Palestina, em forma de notícias
+ misturadas a relatos exaltados e fantasiosos por todos os lados do Império.
+\end_layout
+
+\begin_layout Standard
+Seria uma ameaça à estabilidade de Roma? Tal homem seria poderoso o suficiente
+ para iniciar uma revolução contra os interesses imperiais? E, na mente
+ do imperador, a principal indagação era a de que – seria verdade a capacidade
+ de curar de que era detentor?
+\end_layout
+
+\begin_layout Standard
+Imediatamente sintonizado com tais questões, Tibério voltou-se para Flamínio
+ e considerou com autoridade:
+\end_layout
+
+\begin_layout Standard
+– A bondade dos deuses está sendo muito grande para comigo neste dia.
+ Ao te trazerem a mim, Flamínio, não apenas me alegraram a alma, mas igualmente
+ trouxeram a solução de um problema que me estava incomodando e que, agora,
+ unindo a nossa necessidade à necessidade das circunstâncias, poderemos
+ propiciar que tanto o senador e sua família se beneficiem, quanto os interesses
+ de Roma sejam protegidos.
+\end_layout
+
+\begin_layout Standard
+Sem entender muito as referências subjetivas do imperador, Flamínio seguia
+ atento e interessado.
+\end_layout
+
+\begin_layout Standard
+– Sim, senador amigo, tenho necessidade de um homem de confiança junto ao
+ governo da província da Judéia, na longínqua Palestina, na qual está o
+ procurador Pilatos, em quem não deposito confiança suficiente para acreditar
+ nas suas resoluções e necessidades, de acordo com os relatos que me envia.
+ Crês que o senador Públio estaria disposto, em face de tais circunstâncias
+ delicadas, a dirigir-se para lá com a família?
+\end_layout
+
+\begin_layout Standard
+Sem acreditar no que ouvia, Flamínio sorriu largamente com satisfação e
+ afirmou, sem medir as palavras:
+\end_layout
+
+\begin_layout Standard
+– Pois era justamente para aquela região que se esperava poder deslocar
+ com sua família, em face das qualidades atmosféricas e da natureza lá existente
+, majestade.
+\end_layout
+
+\begin_layout Standard
+Feliz com a concordância satisfeita do senador, Tibério acrescentou:
+\end_layout
+
+\begin_layout Standard
+– Além disso, desejo que o senador Públio Lentulus, como legado de César
+ e do Senado, possa fazer algumas diligências que necessito, a fim de me
+ auxiliar em um caso pessoal que, no momento oportuno lhe relatarei, de
+ maneira a permitir que sua presença na Palestina nos beneficie mutuamente.
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Quotes eld
+\end_inset
+
+Por isso, Flamínio, incumbo-te de providenciar os detalhes da dispensa de
+ Públio dos serviços administrativos do Senado e a sua designação como legado
+ do poder imperial nas províncias orientais, com plenos poderes para, em
+ meu nome, agir como melhor lhe aprouver, exercendo as funções de fiscal
+ do Império na observação dos atos dos procuradores investidos da confiança
+ de Roma, mantendo-se, deste modo, o pagamento de seu salário como servidor
+ direto do Imperador.
+ Além disso, providencia os documentos necessários à notificação de todas
+ as autoridades lá designadas a fim de que o esperem e se inteirem de que
+ os olhos de Tibério estarão olhando através dos olhos de seu enviado para
+ todos os delitos e desmandos que possam existir por lá.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Quotes eld
+\end_inset
+
+Quanto ao pedido de cunho pessoal, quando se aproximar a partida do senador
+ ao destino acertado, entender-me-ei pessoalmente com ele, não por desconfiar
+ de ti, mas porque, até lá, as coisas podem ter-se modificado e não precisarmos
+ mais de tais cuidados.
+\end_layout
+
+\begin_layout Standard
+Abaixando a cabeça em sinal de reverente respeito, Flamínio agradeceu ao
+ imperador a deferência daquele encontro e, depois de mais alguns minutos
+ de conversa fraterna, ambos se despediram, deixando as soluções para o
+ caso de Flávia e Públio assentadas e sob a responsabilidade do próprio
+ Flamínio.
+\end_layout
+
+\begin_layout Chapter
+A missão secreta de Públio
+\end_layout
+
+\begin_layout Chapter
+Zacarias e Jesus
+\end_layout
+
+\begin_layout Chapter
+Josué e Zacarias 
+\end_layout
+
+\begin_layout Chapter
+A personalidade de Pilatos 
+\end_layout
+
+\begin_layout Chapter
+O passado voltando ao Presente 
+\end_layout
+
+\begin_layout Chapter
+O assédio de Pilatos 
+\end_layout
+
+\begin_layout Chapter
+Os Cúmplices 
+\end_layout
+
+\begin_layout Chapter
+Jesus e os setenta 
+\end_layout
+
+\begin_layout Chapter
+Começa a jornada apostólica 
+\end_layout
+
+\begin_layout Chapter
+Em Nazaré 
+\end_layout
+
+\begin_layout Chapter
+A resposta à Oração 
+\end_layout
+
+\begin_layout Chapter
+A Primeira Pregação 
+\end_layout
+
+\begin_layout Chapter
+Jesus e Públio 
+\end_layout
+
+\begin_layout Chapter
+A Segunda Pregação
+\end_layout
+
+\begin_layout Chapter
+Multiplicam-se as bênçãos 
+\end_layout
+
+\begin_layout Chapter
+O Amor despertando o Amor 
+\end_layout
+
+\begin_layout Chapter
+Sementes do Amor que se espalham 
+\end_layout
+
+\begin_layout Chapter
+Proteção antes da Perseguição 
+\end_layout
+
+\begin_layout Chapter
+Reparação e Testemunho 
+\end_layout
+
+\begin_layout Chapter
+Apresentando Jesus a Pilatos 
+\end_layout
+
+\begin_layout Chapter
+Jesus e Lívia 
+\end_layout
+
+\begin_layout Chapter
+Jesus ouvindo e falando aos setenta 
+\end_layout
+
+\begin_layout Chapter
+O Pedido de Jesus 
+\end_layout
+
+\begin_layout Chapter
+A Páscoa e a 
+\end_layout
+
+\begin_layout Chapter
+O Julgamento e a Aparição 
+\end_layout
+
+\begin_layout Chapter
+Tragédias que se ampliam
+\end_layout
+
+\begin_layout Chapter
+Tibério contra Pilatos 
+\end_layout
+
+\begin_layout Chapter
+Pilatos e Zacarias 
+\end_layout
+
+\begin_layout Chapter
+Pedro e Zacarias 
+\end_layout
+
+\begin_layout Chapter
+Cumprindo o Prometido 
+\end_layout
+
+\begin_layout Chapter
+Zacarias se desdobra 
+\end_layout
+
+\begin_layout Chapter
+A Vergonha de Pilatos 
+\end_layout
+
+\begin_layout Chapter
+Quem com ferro fere
+\end_layout
+
+\begin_layout Chapter
+Perseguição que se estende 
+\end_layout
+
+\begin_layout Chapter
+Os Planos de Fúlvia 
+\end_layout
+
+\begin_layout Chapter
+O fim de Zacarias 
+\end_layout
+
+\begin_layout Chapter
+O Amor Jamais Te Esquece
+\end_layout
+
+\end_body
+\end_document

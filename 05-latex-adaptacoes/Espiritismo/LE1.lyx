@@ -1,0 +1,991 @@
+#LyX 2.3 created this file. For more info see http://www.lyx.org/
+\lyxformat 544
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass scrbook
+\begin_preamble
+\usepackage{lmodern}
+\settypeblocksize{23cm}{14cm}{*}
+\setlrmargins{*}{3cm}{*}
+\setulmargins{*}{3cm}{*}
+\checkandfixthelayout
+
+\setpnumwidth{2em}
+\setrmarg{3em}
+
+\usepackage{tocloft}
+\renewcommand{\cftchapterleader}{\cftdotfill{\cftchapterdotsep}}
+\renewcommand{\cftsectionleader}{\cftdotfill{\cftsectiondotsep}}
+\renewcommand{\cftsubsectionleader}{\cftdotfill{\cftsubsectiondotsep}}
+\renewcommand{\contentsname}{Índice}
+\setcounter{tocdepth}{2}
+\renewcommand{\cftpartleader}{\cftdotfill{\cftpartdotsep}}
+\renewcommand{\cftchapterfont}{\normalfont\bfseries}
+\renewcommand{\cftchapterpagefont}{\normalfont\bfseries}
+\renewcommand{\cftchapterdotsep}{\cftdotsep}
+
+\usepackage[Sonny]{fncychap}
+\ChNameVar{\centering\Large\rmfamily}
+\ChNumVar{\Huge}
+\ChTitleVar{\centering\Huge\rmfamily\bfseries}
+\ChRuleWidth{2pt}
+\ChRuleWidth{1.5pt}
+
+\usepackage{titlesec}
+\titleformat{\section}
+  {\raggedright\Large\bfseries}{}{0em}{}
+\titlespacing*{\section}{0pt}{3.5ex plus 1ex minus .2ex}{2.3ex plus .2ex}
+
+\usepackage{titletoc}
+\titlecontents{section}[0pt]{\contentsmargin{0pt}}
+  {\thecontentslabel\quad}{}{\hfill\contentspage}
+
+\titlecontents{sectiondotfill}[0pt]{\contentsmargin{0pt}}{}{}{\titlerule*[0.3pc]{.}\contentspage}
+
+\cftsetindents{section}{1.5em}{3.0em}
+
+\newcommand{\PartialToC}[1]{%
+  \vspace{10pt}
+  %{\small\normalfont\scshape\bfseries Sumário do Capítulo #1}
+  \startcontents[chapters]
+  \begin{minipage}{\linewidth}
+    \titlecontents{section}[0pt]{\normalfont\small}{\thecontentslabel}{0pt}{\hfill}
+    \titlecontents*{section}[0pt]{\normalfont\small\center}{\hfill}{\quad}{}
+    \printcontents[chapters]{}{1}{\setcounter{tocdepth}{1}}
+  \end{minipage}
+  \vspace{10pt}
+}
+
+\makeatletter
+\renewcommand{\cftsectionfont}{\normalfont}
+\renewcommand{\cftsectionpagefont}{\normalfont}
+\renewcommand{\cftsectionleader}{\cftdotfill{\cftsectiondotsep}}
+\renewcommand{\cftsectionafterpnum}{\cftparfillskip}
+\makeatother
+\end_preamble
+\options twosides, openright, 16pt
+\use_default_options true
+\begin_modules
+hanging
+shapepar
+tcolorbox
+customHeadersFooters
+initials
+multicol
+\end_modules
+\maintain_unincluded_children false
+\language portuguese
+\language_package babel
+\inputencoding iso8859-15
+\fontencoding global
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format pdf2
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\spacing single
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks false
+\pdf_pdfborder false
+\pdf_colorlinks false
+\pdf_backref page
+\pdf_pdfusetitle true
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices true
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 1
+\use_minted 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\index Deus
+\shortcut cap
+\color #613583
+\end_index
+\leftmargin 2.5cm
+\topmargin 2.5cm
+\rightmargin 2.5cm
+\bottommargin 2.5cm
+\headheight 2.5cm
+\headsep 2.5cm
+\secnumdepth 0
+\tocdepth 2
+\paragraph_separation indent
+\paragraph_indentation 1.27cm
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 2
+\paperpagestyle default
+\tracking_changes false
+\output_changes false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+sloppy
+\end_layout
+
+\end_inset
+
+
+\begin_inset script superscript
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset CommandInset toc
+LatexCommand tableofcontents
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Addchap
+Nota
+\end_layout
+
+\begin_layout Standard
+Este livro é uma reprodução fotomecânica de um exemplar da segunda impressão
+ da segunda edição do "Livro dos Espíritos" de Allan Kardec, de 1860 (COTA
+ R 39908 da Biblioteca Nacional da França - BNF), bem como das partes seguintes
+ introduzidas pelo autor: 
+\end_layout
+
+\begin_layout Standard
+A "Nota" dos "Prolégomenes", inserida na página XLIV a partir da segunda
+ edição e que foi retirada a partir da décima edição de 1863 (R 39912 da
+ BNF); 
+\end_layout
+
+\begin_layout Standard
+A "Errata", encontrada apenas na quinta edição de 1861 (R 39909 da BNF),
+ logo após a última página, que não foi incorporada ao texto do livro nas
+ edições posteriores, com exceção da supressão da expressão "e intuitiva"
+ na resposta à pergunta n° 586, página 228, constatada a partir da décima
+ edição; 
+\end_layout
+
+\begin_layout Standard
+As adições e modificações do texto da décima terceira edição de 1865 (R
+ 39914 da BNF), listadas a seguir: A) página 47: modificação da redação
+ das últimas linhas da observação após a pergunta n° 51; B) página 78: indicação
+ do Livro dos Médiuns na nota após a resposta à pergunta n° 137; C) página
+ 78: indicação do parágrafo II na nota de rodapé; D) página 237: modificação
+ da redação e adições a partir da quarta linha; E) página 228: supressão
+ seguindo a "Errata" mencionada acima; F) página 237: adição no comentário
+ de Allan Kardec a partir do segundo parágrafo (O ponto de partida...); G)
+ página 326: modificação do primeiro subtítulo de "Questões morais diversas"
+ para "As virtudes e os vícios"; e H) página 332: correção na redação da
+ resposta à pergunta n° 911, de "eles" para "elas".
+ 
+\backslash
+begin{center} -o- 
+\backslash
+end{center}
+\end_layout
+
+\begin_layout Standard
+Esta edição conjunta é resultado do trabalho conjunto do Conselho Espírita
+ Internacional, que coordenou, da Federação Espírita Brasileira, que cedeu
+ os originais para análise e reimpressão, da União Espírita Francesa e Francófon
+a (1, rue du Dr.
+ Fournier - 37000 TOURS), responsável pelas pesquisas na Biblioteca Nacional
+ da França, e do Instituto de Difusão Espírita de Araras, no Brasil, que
+ realizou o trabalho de fotocópia, preparação e impressão do livro.
+ 
+\end_layout
+
+\begin_layout Chapter*
+Aviso sobre esta nova edição
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+addcontentsline{toc}{chapter}{Aviso sobre esta nova edição}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Na primeira edição desta obra, anunciamos uma parte adicional.
+ Ela deveria ser composta por todas as perguntas que não puderam ser incluídas
+ na primeira edição ou que as circunstâncias posteriores e novos estudos
+ poderiam suscitar.
+ No entanto, como todas essas questões se referem a alguma das partes já
+ tratadas e são o desenvolvimento delas, sua publicação isolada não apresentaria
+ nenhuma continuidade.
+ Preferimos aguardar a reedição do livro para incorporar tudo juntamente
+ e aproveitamos a oportunidade para proporcionar uma distribuição de assuntos
+ muito mais metodológica, enquanto eliminávamos tudo o que era redundante.
+ Portanto, esta reimpressão pode ser considerada como uma obra nova, embora
+ os princípios não tenham sofrido nenhuma mudança, com exceção de muito
+ poucos casos que são mais complementos e esclarecimentos do que modificações
+ verdadeiras.
+ Esta conformidade nos princípios expressos, apesar da diversidade de fontes
+ de onde extraímos, é um fato importante para o estabelecimento da ciência
+ espírita.
+ Ao contrário, nossa correspondência nos acusa que comunicações totalmente
+ idênticas, se não na forma, pelo menos no conteúdo, foram obtidas em diferentes
+ localidades, e isso mesmo antes da publicação de nosso livro, que as confirmou
+ e lhes deu um corpo regular.
+ A história, por sua vez, prova que a maioria desses princípios foi professada
+ pelos homens mais eminentes de todos os tempos, e vem acrescentar sua sanção.
+ 
+\end_layout
+
+\begin_layout Standard
+O ensinamento relacionado às manifestações propriamente ditas e aos médiuns
+ forma, de certa forma, uma parte distinta da filosofia e pode ser objeto
+ de um estudo específico.
+ Como essa parte recebeu desenvolvimentos muito consideráveis como resultado
+ da experiência adquirida, consideramos que deveríamos fazer um volume separado
+ contendo as respostas dadas a todas as perguntas relacionadas às manifestações
+ e aos médiuns, bem como numerosas observações sobre o espiritismo prático;
+ esta obra formará a continuação ou complemento do LIVRO DOS ESPÍRITOS
+\backslash
+footnote{Em fase de impressão}.
+\end_layout
+
+\begin_layout Chapter*
+INTRODUÇÃO AO ESTUDO DA DOUTRINA ESPÍRITA
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+addcontentsline{toc}{chapter}{Introdução ao estudo da Doutrina Espírita}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section*
+I
+\end_layout
+
+\begin_layout Standard
+Para coisas novas, são necessárias novas palavras, assim exige a clareza
+ da linguagem para evitar a confusão inevitável do sentido múltiplo dos
+ mesmos termos.
+ As palavras 
+\backslash
+
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+textbf{
+\backslash
+textit{espiritual}}
+\end_layout
+
+\end_inset
+
+, 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+textit{
+\backslash
+textbf{espiritualista}}
+\end_layout
+
+\end_inset
+
+ e 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+textit{
+\backslash
+textbf{espiritualismo}}
+\end_layout
+
+\end_inset
+
+ têm um significado bem definido; dar-lhes um novo significado para aplicá-los
+ à doutrina dos Espíritos seria multiplicar as causas já tão numerosas de
+ ambiguidade.
+ De facto, o 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+textbf{
+\backslash
+textit{espiritualismo}}
+\end_layout
+
+\end_inset
+
+ é o oposto do 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+textit{
+\backslash
+textbf{materialismo}}
+\end_layout
+
+\end_inset
+
+; aquele que acredita haver em si algo mais que a matéria é 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+textit{
+\backslash
+textbf{espiritualista}}
+\end_layout
+
+\end_inset
+
+; mas isso não significa que acredite na existência dos Espíritos ou nas
+ suas comunicações com o mundo visível.
+ Em vez das palavra 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+textbf{
+\backslash
+textit{espiritual}}
+\end_layout
+
+\end_inset
+
+, 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+textit{
+\backslash
+textbf{espiritualismo}}
+\end_layout
+
+\end_inset
+
+, usamos para designar essa última crença as palavras 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+textbf{
+\backslash
+textit{espírita}} 
+\end_layout
+
+\end_inset
+
+e 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+textbf{
+\backslash
+textit{espiritismo}}
+\end_layout
+
+\end_inset
+
+, cuja forma lembra a origem e o sentido radical e que, por isso, têm a
+ vantagem de ser perfeitamente inteligíveis, reservando ao termo 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+textbf{
+\backslash
+textit{espiritualismo}}
+\end_layout
+
+\end_inset
+
+ o seu significado próprio.
+ Portanto, diremos que a 
+\backslash
+
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+textbf{
+\backslash
+textit{doutrina espírita}}
+\end_layout
+
+\end_inset
+
+ ou o 
+\backslash
+textit{
+\backslash
+textbf{espiritismo}} tem como princípios as relações do mundo material com
+ os Espíritos ou seres do mundo invisível.
+ Os adeptos do espiritismo serão chamados 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+textbf{
+\backslash
+textit{espíritas}}
+\end_layout
+
+\end_inset
+
+ ou, se preferirem, 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+textbf{
+\backslash
+textit{espiritistas}}
+\end_layout
+
+\end_inset
+
+.
+ Como especialidade, O Livro dos Espíritos contém a doutrina espírita; como
+ generalidade, ele se relaciona com a doutrina espiritualista, da qual apresenta
+ uma das fases.
+ Essa é a razão pela qual ele tem no seu título as palavras 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+textbf{
+\backslash
+textit{Filosofia Espiritualista}}
+\end_layout
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Section*
+II
+\end_layout
+
+\begin_layout Standard
+É importante concordarmos também sobre outra palavra, porque é uma das pedras
+ angulares de toda doutrina moral e é objeto de muitas controvérsias por
+ falta de uma definição clara: é a palavra 
+\backslash
+
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+textit{
+\backslash
+textbf{alma}}
+\end_layout
+
+\end_inset
+
+.
+ A divergência de opiniões sobre a natureza da 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+textbf{
+\backslash
+textit{alma}}
+\end_layout
+
+\end_inset
+
+ decorre da aplicação particular que cada um faz dessa palavra.
+ Numa língua perfeita, onde cada ideia tivesse a sua representação por um
+ termo próprio, evitaria muitas discussões; com uma palavra para cada coisa,
+ todos se entenderiam.
+ 
+\end_layout
+
+\begin_layout Standard
+De acordo com alguns, a 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+textit{
+\backslash
+textbf{alma}}
+\end_layout
+
+\end_inset
+
+ é o princípio da vida material orgânica; ela não tem existência própria
+ e cessa com a vida: é o 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+textbf{
+\backslash
+textit{materialismo puro}}
+\end_layout
+
+\end_inset
+
+.
+ Nesse sentido, e por comparação, é o que se diz de um instrumento partido
+ que já não produz som: que ele não tem alma.
+ De acordo com essa opinião, a alma seria um efeito e não uma causa.
+ 
+\end_layout
+
+\begin_layout Standard
+Outros pensam que a 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+textbf{
+\backslash
+textit{alma}}
+\end_layout
+
+\end_inset
+
+ é o princípio da inteligência, um agente universal do qual cada ser absorve
+ uma porção.
+ De acordo com eles, haveria apenas uma única alma para todo o universo,
+ que distribui centelhas entre os vários seres inteligentes, durante a vida;
+ após a morte, cada centelha retorna à fonte comum onde se funde no todo,
+ assim como os riachos e os rios retornam ao mar de onde saíram.
+ Essa opinião difere da anterior porque, nessa hipótese, há em nós algo
+ mais do que matéria e algo permanece após a morte; mas é quase como se
+ nada permanecesse, já que, não tendo mais individualidade, não teríamos
+ mais consciência de nós próprios.
+ Nessa opinião, a alma universal seria Deus e cada ser seria uma porção
+ da Divindade, é uma variedade do 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+textit{
+\backslash
+textbf{panteísmo}}
+\end_layout
+
+\end_inset
+
+.
+ 
+\end_layout
+
+\begin_layout Standard
+Finalmente, outras pessoas consideram que a alma é um ser moral, distinto
+ e independente da matéria, que mantém sua individualidade após a morte.
+ Esta é, sem dúvida, a definição mais generalizada porque a ideia de um
+ ser que sobrevive ao corpo existe como uma crença instintiva e independente
+ de qualquer ensinamento, em todos os povos, independentemente do grau da
+ sua civilização.
+ Esta doutrina, segundo a qual a alma é a causa e não o efeito, é a dos
+ espiritualistas.
+ 
+\end_layout
+
+\begin_layout Standard
+Sem discutir o mérito dessas opiniões e considerando apenas o aspeto linguístico
+, podemos dizer que essas três aplicações da palavra 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+textit{
+\backslash
+textbf{alma}}
+\end_layout
+
+\end_inset
+
+ constituem três ideias distintas que exigiriam para cada, um termo diferente.
+ Portanto, essa palavra tem uma tripla aceção, e cada qual está certa sob
+ o seu ponto de vista na definição que dá lhe dá; o mal está no idioma por
+ ter apenas uma palavra para três ideias.
+ Para evitar ambiguidades, seria necessário restringir o significado da
+ palavra 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+textit{
+\backslash
+textbf{alma}}
+\end_layout
+
+\end_inset
+
+ a uma dessas três ideias; a escolha é indiferente, o importante é que haja
+ entendimento, pois é questão de convenção.
+ Achamos mais lógico usá-la no seu sentido mais comum; é por isso que chamamos
+ 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+textbf{
+\backslash
+textit{ALMA}}
+\end_layout
+
+\end_inset
+
+ ao ser imaterial e individual que reside em nós e que sobrevive ao corpo.
+ Mesmo que esse ser não exista e não passe de um produto da imaginação,
+ ainda assim seria necessário um termo para designá-la.
+ 
+\end_layout
+
+\begin_layout Chapter
+Capítulo
+\end_layout
+
+\begin_layout Standard
+
+\end_layout
+
+\begin_layout Section
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+textsubscript{Secção 1}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Secção 2
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+subindex{Secção 2}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Secção 3
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+subindex{Secção 3}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Chapter
+Capítulo
+\end_layout
+
+\begin_layout Section
+Secção 1
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+subindex{Secção 1}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Secção 2
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+subindex{Secção 2}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Secção 3
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+subindex{Secção 3}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Secção 4
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+subindex{Secção 4}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Chapter
+Capítulo
+\end_layout
+
+\begin_layout Section
+Secção 1
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+subindex{Secção 1}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Secção 2
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+subindex{Secção 2}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Chapter
+Capítulo
+\end_layout
+
+\begin_layout Standard
+
+\end_layout
+
+\end_body
+\end_document
