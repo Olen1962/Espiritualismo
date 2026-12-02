@@ -1,179 +1,330 @@
 # Catálogo de Obras — Espiritualismo
 
-Catálogo de fontes primárias e materiais reunidos para estudo e adaptação em português europeu (pt-PT). Destinado a consulta por agentes (humanos ou automatizados) que preparem conversões para LaTeX.
+Catálogo gerado automaticamente a partir de `indice-obras.yml` (via `obras.db`). Para alterar dados, edite o YAML e volte a correr `gerar_db.py` e `gerar_catalogo.py`.
 
-## Colunas
-
-| Coluna | Significado |
-|--------|-------------|
-| Título | Título da obra |
-| Autor | Autor ou entidade responsável |
-| Ano | Ano de publicação (ou aproximado) |
-| Idioma original | Idioma da edição fonte |
-| Localização | Caminho da pasta no repositório |
-| Formato | PDF, texto, imagem, áudio, etc. |
-| Estado | `por-converter`, `em-conversao`, `convertido-latex`, `publicado` |
-| Notas | Observações (edição, tradução, direitos, etc.) |
+**Total: 320 obras.**
 
 ## Obras registadas
 
-| Título | Autor | Ano | Idioma original | Localização | Formato | Estado | Notas |
-|--------|-------|-----|-----------------|-------------|---------|--------|-------|
-| O Livro dos Espíritos | Allan Kardec | 1857 | Francês | `OBRAS/<autor>/` | ODT | por-converter | Obra base da Doutrina Espírita (original francês) |
-| O Evangelho segundo o Espiritismo | Allan Kardec | 1864 | Francês | `OBRAS/<autor>/` | PDF | por-converter | Obra base da Doutrina Espírita |
-| Qu'est-ce que le Spiritisme? | Allan Kardec | 1859 | Francês | `OBRAS/<autor>/` | DOCX | por-converter | Versão em português europeu (pt-PT) |
-| O Livro dos Espíritos — 1ª ed. (1857) | Allan Kardec | 1857 | Francês | `OBRAS/<autor>/` | PDF | por-converter | Edição original francesa de 1857 — obra base da Doutrina Espírita |
-| O Livro dos Espíritos — 2ª ed. (1860) | Allan Kardec | 1860 | Francês | `OBRAS/<autor>/` | PDF | por-converter | Edição original francesa de 1860 — obra base da Doutrina Espírita |
-| Nosso Lar | André Luiz (psicografia de Francisco Cândido Xavier) | 1944 | Português | `OBRAS/<autor>/` | PDF | por-converter | Nº I da coleção "A Vida no Mundo Espiritual"; autor espiritual André Luiz, autor material Chico Xavier |
-| Nosso Lar — adaptação pt-PT (LaTeX) | André Luiz / Francisco Cândido Xavier | 1944 | Português | `05-latex-adaptacoes/Espiritismo/` | TEX + PDF | em-conversao | Adaptação em português europeu para compilação LaTeX. Inclui .tex fonte e .pdf compilado. |
-| O Amor Jamais te Esquece | André Luiz (psicografia de Francisco Cândido Xavier) | 1974 | Português | `OBRAS/<autor>/` | ODT | por-converter | Literatura Espírita. Obra de André Luiz, psicografada por Chico Xavier. |
-| O Amor Jamais te Esquece — versão LyX (LaTeX) | André Luiz (psicografia de Francisco Cândido Xavier) | 1974 | Português | `05-latex-adaptacoes/Espiritismo/` | LYX | por-converter | Versão fonte LyX para compilação LaTeX em pt-PT. |
-| A Vida no Mundo Espiritual — Coleção (LyX) | André Luiz / Francisco Cândido Xavier | — | Português | `05-latex-adaptacoes/Espiritismo/` | LYX | por-converter | Ficheiro LyX da coleção "A Vida no Mundo Espiritual" (13 obras) |
-| Além da Morte | — | — | Português | `OBRAS/<autor>/` | ODT | por-converter | Obra espiritualista |
-| Amor e Verdade | Francisco Cândido Xavier | — | Português | `OBRAS/<autor>/` | ODT | por-converter | Literatura Espírita |
-| Abençoa Sempre | Espíritos Diversos | — | Português | `OBRAS/<autor>/` | ODT | por-converter | Literatura Espírita |
-| Coleção André Luiz | André Luiz | — | Português | `OBRAS/<autor>/` | ODT | por-converter | Compilação de obras de André Luiz |
-| Declaração Rafael / Declaração Rafael Venda | — | — | Português | `OBRAS/<autor>/` | ODT | por-converter | Documentos diversos |
-| Diário Álgico | — | — | Português | `OBRAS/<autor>/` | ODT | por-converter | Obra espiritualista |
-| Do Reino das Sombras (Livro 3) | — | — | Português | `OBRAS/<autor>/` | ODT | por-converter | Literatura Espírita |
-| Encontros no Tempo | — | — | Português | `OBRAS/<autor>/` | ODT | por-converter | Obra espiritualista |
-| Nova Era | — | — | Português | `OBRAS/<autor>/` | ODT | por-converter | Obra espiritualista |
-| Parte Postomas | — | — | Português | `OBRAS/<autor>/` | ODT | por-converter | Obra espiritualista |
-| Plenitude | — | — | Português | `OBRAS/<autor>/` | ODT | por-converter | Obra espiritualista |
-| O Ligeirinho | Chico Xavier / Emmanuel | — | Português | `OBRAS/<autor>/` | ODT | por-converter | Literatura Espírita |
-| Antologia da Juventude | Francisco Cândido Xavier | — | Português | `OBRAS/<autor>/` | ODT | por-converter | Literatura Espírita |
-| Antologia da Paz | Francisco Cândido Xavier | — | Português | `OBRAS/<autor>/` | ODT | por-converter | Literatura Espírita |
-| Indicações do Caminho | Francisco Cândido Xavier | — | Português | `OBRAS/<autor>/` | ODT | por-converter | Literatura Espírita |
-| Aspetos da Alma | — | — | Português | `OBRAS/<autor>/` | ODT | por-converter | Obra espiritualista |
-| Aceitação e Vida | — | — | Português | `OBRAS/<autor>/` | ODT | por-converter | Obra espiritualista |
-| Injunção Paulo | — | — | Português | `OBRAS/<autor>/` | ODT | por-converter | Obra espiritualista |
-| No Reino das Sombras (Livro III) | — | — | Português | `OBRAS/<autor>/` | ODT | por-converter | Literatura Espírita |
-| Rapidinho | Francisco Cândido Xavier | — | Português | `OBRAS/<autor>/` | ODT | por-converter | Literatura Espírita |
-| Trevo de Ideias | Francisco Cândido Xavier | — | Português | `OBRAS/<autor>/` | ODT | por-converter | Literatura Espírita |
-| Urgência | Chico Xavier | — | Português | `OBRAS/<autor>/` | ODT | por-converter | Literatura Espírita |
-| VENCERAM | Francisco Cândido Xavier | — | Português | `OBRAS/<autor>/` | ODT | por-converter | Literatura Espírita |
-| Vida no Além | Divaldo Pereira Franco | — | Português | `OBRAS/<autor>/` | ODT | por-converter | Literatura Espírita (Divaldo Pereira Franco) |
-| Qu'est-ce que le Spiritisme? (bilingue) | Allan Kardec | 1859 | Francês | `OBRAS/<autor>/` | ODT | por-converter | Versão bilingue francês/português |
-| Qu'est-ce que le Spiritisme? | Allan Kardec | 1859 | Francês | `OBRAS/<autor>/` | ODT | por-converter | Versão em português europeu (pt-PT) |
-| Qu'esy ce que l'Espiritisme? | Allan Kardec | 1859 | Francês | `OBRAS/<autor>/` | ODT | por-converter | Versão em francês |
-| LE (Le Livre des Esprits) | Allan Kardec | — | Francês | `OBRAS/<autor>/` | ODT | por-converter | Edição francesa de "O Livro dos Espíritos" |
-| LE1_FR | Allan Kardec | — | Francês | `OBRAS/<autor>/` | ODT | por-converter | Edição francesa de "O Livro dos Espíritos" (versão 1) |
-| LE_FR | Allan Kardec | — | Francês | `OBRAS/<autor>/` | ODT | por-converter | Edição francesa de "O Livro dos Espíritos" |
-| LE_PT | Allan Kardec | — | Português | `OBRAS/<autor>/` | ODT | por-converter | Versão em português de "O Livro dos Espíritos" |
-| LE BILINGUE | Allan Kardec | — | Francês/Português | `OBRAS/<autor>/` | ODT | por-converter | Versão bilingue de "O Livro dos Espíritos" |
-| Le Livre des Esprits (PRIMEIRO) | Allan Kardec | — | Francês | `OBRAS/<autor>/` | ODT | por-converter | Primeira versão francesa de "O Livro dos Espíritos" |
-| Le Livre des Esprits | Allan Kardec | — | Francês | `OBRAS/<autor>/` | ODT | por-converter | Edição francesa de "O Livro dos Espíritos" |
-| Guerreiros da Luz — Vol. I | André Luiz (psicografia de Francisco Cândido Xavier) | — | Português | `OBRAS/<autor>/` | PDF | por-converter | Literatura Espírita. Volume I da série Guerreiros da Luz. |
-| Guerreiros da Luz — Vol. II | André Luiz (psicografia de Francisco Cândido Xavier) | — | Português | `OBRAS/<autor>/` | PDF | por-converter | Literatura Espírita. Volume II da série Guerreiros da Luz. |
-| Coleção "A Vida no Mundo Espiritual" — 01 Nosso Lar | André Luiz / Francisco Cândido Xavier | 1944 | Português | `OBRAS/André-Luiz/ (ou 05-latex-adaptacoes/ para .tex)`01-NossoLar/` | TEX | convertido-latex | Volume I da coleção (13 obras). Literatura Espírita. Ficheiros fonte LaTeX (.tex) prontos para compilação. |
-| Coleção "A Vida no Mundo Espiritual" — 02 Os Mensageiros | André Luiz / Francisco Cândido Xavier | 1945 | Português | `OBRAS/André-Luiz/ (ou 05-latex-adaptacoes/ para .tex)`02-OsMensageiros/` | TEX | por-converter | Volume II da coleção |
-| Coleção "A Vida no Mundo Espiritual" — 03 Missionários da Luz | André Luiz / Francisco Cândido Xavier | 1945 | Português | `OBRAS/André-Luiz/ (ou 05-latex-adaptacoes/ para .tex)`03-MissionáriosdaLuz/` | TEX | por-converter | Volume III da coleção |
-| Coleção "A Vida no Mundo Espiritual" — 04 Obreiros da Vida Eterna | André Luiz / Francisco Cândido Xavier | 1946 | Português | `OBRAS/André-Luiz/ (ou 05-latex-adaptacoes/ para .tex)`04-ObreirosdaVidaEterna/` | TEX | por-converter | Volume IV da coleção |
-| Coleção "A Vida no Mundo Espiritual" — 05 No Mundo Maior | André Luiz / Francisco Cândido Xavier | 1947 | Português | `OBRAS/André-Luiz/ (ou 05-latex-adaptacoes/ para .tex)`05-NoMundoMaior/` | TEX | por-converter | Volume V da coleção |
-| Coleção "A Vida no Mundo Espiritual" — 06 Libertação | André Luiz / Francisco Cândido Xavier | 1948 | Português | `OBRAS/André-Luiz/ (ou 05-latex-adaptacoes/ para .tex)`06-Libertação/` | TEX | por-converter | Volume VI da coleção |
-| Coleção "A Vida no Mundo Espiritual" — 07 Entre a Terra e o Céu | André Luiz / Francisco Cândido Xavier | 1953 | Português | `OBRAS/André-Luiz/ (ou 05-latex-adaptacoes/ para .tex)`07-EntreaTerraeoCéu/` | TEX | por-converter | Volume VII da coleção |
-| Coleção "A Vida no Mundo Espiritual" — 08 Nos Domínios da Mediunidade | André Luiz / Francisco Cândido Xavier | 1957 | Português | `OBRAS/André-Luiz/ (ou 05-latex-adaptacoes/ para .tex)`08-NosDomíniosdaMediunidade/` | TEX | por-converter | Volume VIII da coleção |
-| Coleção "A Vida no Mundo Espiritual" — 09 Ação e Reação | André Luiz / Francisco Cândido Xavier | 1959 | Português | `OBRAS/André-Luiz/ (ou 05-latex-adaptacoes/ para .tex)`09-AçãoeReação/` | TEX | por-converter | Volume IX da coleção |
-| Coleção "A Vida no Mundo Espiritual" — 10 Evolução em dois mundos | André Luiz / Francisco Cândido Xavier | 1961 | Português | `OBRAS/André-Luiz/ (ou 05-latex-adaptacoes/ para .tex)`10-Evoluçãoemdoismundos/` | TEX | por-converter | Volume X da coleção |
-| Coleção "A Vida no Mundo Espiritual" — 11 Mecanismos da Mediunidade | André Luiz / Francisco Cândido Xavier | 1963 | Português | `OBRAS/André-Luiz/ (ou 05-latex-adaptacoes/ para .tex)`11-MecanismosdaMediunidade/` | TEX | por-converter | Volume XI da coleção |
-| Coleção "A Vida no Mundo Espiritual" — 12 Sexo e Destino | André Luiz / Francisco Cândido Xavier | 1964 | Português | `OBRAS/André-Luiz/ (ou 05-latex-adaptacoes/ para .tex)`12-SexoeDestino/` | TEX | por-converter | Volume XII da coleção |
-| Coleção "A Vida no Mundo Espiritual" — 13 E a Vida Continua... | André Luiz / Francisco Cândido Xavier | 1966 | Português | `OBRAS/André-Luiz/ (ou 05-latex-adaptacoes/ para .tex)`13-EaVidaContinua.../` | TEX | por-converter | Volume XIII da coleção |
-| Capas da coleção "A Vida no Mundo Espiritual" | — | — | — | `99-diversos/` | PDF | — | Fichas de capa das 13 obras da coleção |
-| Coleção "A Vida no Mundo Espiritual" (audiolivro "Nosso Lar") | Francisco Cândido Xavier | 1944 | Português | `04-multimedia/audio/Espiritismo/Nosso-Lar/` | MP3 + imagem | por-converter | Nº I da coleção "A Vida no Mundo Espiritual" (13 obras). Literatura Espírita. 3 pontos de destaque: (1) autor material Francisco Cândido Xavier; (2) autor espiritual André Luiz; (3) primeiro volume da coleção sobre a vida no mundo espiritual. Inclui 21 capítulos em MP3 e capa. |
-| Audiolivro "Chico Xavier" | Francisco Cândido Xavier | — | Português | `04-multimedia/audio/Espiritismo/Chico-Xavier/` | MP3 + imagem | por-converter | Literatura Espírita. 5 capítulos em MP3 e capa. |
-| Audiolivro "Contos de Chico Xavier" | Francisco Cândido Xavier | — | Português | `04-multimedia/audio/Espiritismo/Contos-Chico-Xavier/` | MP3 + imagem | por-converter | Literatura Espírita. 5 capítulos em MP3 e capa. |
-
-*Este catálogo é preenchido à medida que os ficheiros são adicionados ao repositório.*
-
-## Ficheiros adicionais de Chico Xavier / Francisco Cândido Xavier (82 ficheiros)
-
-Os seguintes ficheiros foram adicionados à pasta `OBRAS/<autor>/` em lote, sem renomeação individual. Incluem documentos `.doc`, `.odt`, `.pdf` e `.jpg` de obras de Chico Xavier e outros autores espirituais. Ver `INDICE.md` para listagem completa.
-
-<|constrain|> Título (nome original) | Formato | Localização |
-|------------------------|---------|-------------|
-| 115 Chico Xavier dos Hippies aos Problemas do Mundo 1972 | PDF | `OBRAS/<autor>/` |
-| 119 Chico Xavier Pede Licenca 1972 | PDF | `OBRAS/<autor>/` |
-| 127 Bezerra Chico e Voce 1973 | PDF | `OBRAS/<autor>/` |
-| 156 Chico Xavier em Goiania 1977 | PDF | `OBRAS/<autor>/` |
-| 2 - Chico Xavier - Maria Joío de Deus - Cartas de uma Morta | PDF | `OBRAS/<autor>/` |
-| 380 Palavras de Chico Xavier 1995 | PDF | `OBRAS/<autor>/` |
-| Algo Mais Chico Xavier Emmanuel | DOC | `OBRAS/<autor>/` |
-| Bênçãos de Amor Chico Xavier Espíritos Diversos | DOC | `OBRAS/<autor>/` |
-| Caminhos do Amor Chico Xavier | DOC | `OBRAS/<autor>/` |
-| Canteiro de Ideias Chico Xavier | ODT | `OBRAS/<autor>/` |
-| Chico Xavier - ACAO E REACAO | PDF | `OBRAS/<autor>/` |
-| Chico Xavier - Abençoa Sempre Espíritos Diversos | ODT | `OBRAS/<autor>/` |
-| Chico Xavier - Aceitação e Vida | ODT | `OBRAS/<autor>/` |
-| Chico Xavier Inedito | PDF | `OBRAS/<autor>/` |
-| Chico Xavier | JPG | `OBRAS/<autor>/` |
-| Chico no Monte Carmelo | PDF | `OBRAS/<autor>/` |
-| Compaixão Chico Xavier | ODT | `OBRAS/<autor>/` |
-| Confia e Serve Chico Xavier | DOC | `OBRAS/<autor>/` |
-| Contos de Chico Xavier | JPG | `OBRAS/<autor>/` |
-| Corações Renovados Chico Xavier | DOC | `OBRAS/<autor>/` |
-| ESPERAN A E LUZ Chico Xavier Espíritos Diversos | DOC | `OBRAS/<autor>/` |
-| ESPERAN A E VIDA Chico Xavier Espíritos Diversos | DOC | `OBRAS/<autor>/` |
-| Encontros no tempo Chico Xavier | ODT | `OBRAS/<autor>/` |
-| Escola no Além Chico Xavier | DOC | `OBRAS/<autor>/` |
-| Esperança e Alegria Chico Xavier Espíritos Diversos | ODT | `OBRAS/<autor>/` |
-| Estradas e Destinos Chico Xavier Espíritos Diversos | ODT | `OBRAS/<autor>/` |
-| Falou e Disse Chico Xavier | DOC | `OBRAS/<autor>/` |
-| Fonte de Paz Chico Xavier | DOC | `OBRAS/<autor>/` |
-| Fotos da Vida Chico Xavier | DOC | `OBRAS/<autor>/` |
-| Francisco C. Xavier - Palavras de Chico Xavier | PDF | `OBRAS/<autor>/` |
-| Horas de Luz Chico Xavier | DOC | `OBRAS/<autor>/` |
-| Inspiração Chico Xavier Emmanuel | DOC | `OBRAS/<autor>/` |
-| Irmãos Unidos Chico Xavier | DOC | `OBRAS/<autor>/` |
-| Juntos Venceremos Chico Xavier | ODT | `OBRAS/<autor>/` |
-| Le Livres des Esprites pt | ODT | `OBRAS/<autor>/` |
-| Lindos Casos de Chico Xavier - Esmola enterrar Ex-Patrao | PDF | `OBRAS/<autor>/` |
-| Livros Chico Xavier | ODS | `OBRAS/<autor>/` |
-| Livros Chico Xavier | PDF | `OBRAS/<autor>/` |
-| Marcas do Caminho Chico Xavier | DOC | `OBRAS/<autor>/` |
-| Maria Dolores Chico Xavier | ODT | `OBRAS/<autor>/` |
-| Material de Construção Chico Xavier | ODT | `OBRAS/<autor>/` |
-| Mensagens que confortam Chico Xavier Espírito Ricardo Tadeu | DOC | `OBRAS/<autor>/` |
-| Ninguém Morre Chico Xavier | DOC | `OBRAS/<autor>/` |
-| No Mundo de Chico Xavier | PDF | `OBRAS/<autor>/` |
-| Notáveis Reportagens com Chico Xavier 2002 | PDF | `OBRAS/<autor>/` |
-| O Ligeirinho Chico Xavier Emmanuel | ODT | `OBRAS/<autor>/` |
-| Obras Chico Xavier | ODT | `OBRAS/<autor>/` |
-| PÁGINAS DE F Chico Xavier Espíritos Diversos | DOC | `OBRAS/<autor>/` |
-| PERDÃO E VIDA Chico Xavier Espíritos Diversos | DOC | `OBRAS/<autor>/` |
-| PRESENÇA DE LAURINHO Chico Xavier Priscilla Pereira Laurinho | DOC | `OBRAS/<autor>/` |
-| Perante Jesus Chico Xavier Emmanuel | DOC | `OBRAS/<autor>/` |
-| PingaFogo com Chico Xavier | PDF | `OBRAS/<autor>/` |
-| Ponto de Encontro Chico Xavier | DOC | `OBRAS/<autor>/` |
-| Preito de Amor Chico Xavier | DOC | `OBRAS/<autor>/` |
-| RENASCIMENTO ESPIRITUAL Chico Xavier Espíritos Diversos | DOC | `OBRAS/<autor>/` |
-| RESGATE E AMOR Chico Xavier Hélio Ossamu Tiaminho | DOC | `OBRAS/<autor>/` |
-| Recados da Vida Chico Xavier Espíritos Diversos | ODT | `OBRAS/<autor>/` |
-| Relatos da Vida Chico Xavier | DOC | `OBRAS/<autor>/` |
-| SEMENTE Chico Xavier Emmanuel | DOC | `OBRAS/<autor>/` |
-| Seara de Fé Chico Xavier Espíritos Diversos | DOC | `OBRAS/<autor>/` |
-| Sentinelas da Alma Chico Xavier | DOC | `OBRAS/<autor>/` |
-| Sinais de Rumo Chico Xavier Espíritos Diversos | DOC | `OBRAS/<autor>/` |
-| Tempo de Luz Chico Xavier | DOC | `OBRAS/<autor>/` |
-| Timbolão Chico Xavier | ODT | `OBRAS/<autor>/` |
-| Urgência - Chico Xavier | ODT | `OBRAS/<autor>/` |
-| Vida em Vida Chico Xavier | DOC | `OBRAS/<autor>/` |
-| Viveremos Sempre Chico Xavier | DOC | `OBRAS/<autor>/` |
-| Volta Bocage... Chico Xavier | DOC | `OBRAS/<autor>/` |
-| Vozes da Outra Margem Chico Xavier | DOC | `OBRAS/<autor>/` |
-| Emmanuel Chico Xavier Religião dos Espíritos | DOC | `OBRAS/<autor>/` |
-| Chicotinho da Tiazinha | DOC | `OBRAS/<autor>/` |
-| Chico Balanceado | DOC | `OBRAS/<autor>/` |
-| Bacalhau Chico | DOC | `OBRAS/<autor>/` |
-| Chicotinho da Tiazinha | DOC | `OBRAS/<autor>/` |
-| Microsoft Word 177 Chico Xavier - Desconhecido | PDF | `OBRAS/<autor>/` |
-| Bolo De Laranja Com Caganitas De Chicolate | DOC | `OBRAS/<autor>/` |
-| 348 PÁGINAS DE LUZ Chico Xavier Emmanuel | DOC | `OBRAS/<autor>/` |
-| Chico Xavier e J Herculano Pires Astronautas do Além | DOC | `OBRAS/<autor>/` |
-| Microsoft Word 305 ROSEIRAL DE LUZ Chico Xavier Espíritos Diversos | PDF | `OBRAS/<autor>/` |
-| 322 HISTÓRIAS E ANOTAÇÕES Chico Xavier Irmão X | DOC | `OBRAS/<autor>/` |
-| 390 PAZ E AMOR Chico Xavier Cornélio Pires | DOC | `OBRAS/<autor>/` |
-| PAZ E LIBERTAÇÃO Chico Xavier Espíritos Diversos | DOC | `OBRAS/<autor>/` |
-
----
-
-*Este catálogo é preenchido à medida que os ficheiros são adicionados ao repositório.*
+| Nº | Título | Autor material | Entidade espiritual | Ano | Idioma | Estado |
+|----|--------|----------------|---------------------|-----|--------|--------|
+| 1 | Parnaso de Além-Túmulo | Francisco Cândido Xavier | Espíritos Diversos | 1932 | pt | fonte-disponivel |
+| 2 | Cartas de uma Morta | Francisco Cândido Xavier | Maria João de Deus | 1935 | pt | fonte-disponivel |
+| 3 | Palavras do Infinito | Francisco Cândido Xavier | Espíritos Diversos | 1936 | pt | fonte-disponivel |
+| 4 | Crônicas de Além-Túmulo | Francisco Cândido Xavier | Humberto de Campos | 1937 | pt | fonte-disponivel |
+| 5 | Emmanuel | Francisco Cândido Xavier | Emmanuel | 1938 | pt | fonte-disponivel |
+| 6 | Brasil, Coração do Mundo, Pátria do Evangelho | Francisco Cândido Xavier | Humberto de Campos | 1938 | pt | fonte-disponivel |
+| 7 | Lira Imortal | Francisco Cândido Xavier | Espíritos Diversos | 1939 | pt | fonte-disponivel |
+| 8 | A Caminho da Luz | Francisco Cândido Xavier | Emmanuel | 1939 | pt | fonte-disponivel |
+| 9 | Novas Mensagens | Francisco Cândido Xavier | Humberto de Campos | 1940 | pt | fonte-disponivel |
+| 10 | Há Dois Mil Anos | Francisco Cândido Xavier | Emmanuel | 1940 | pt | fonte-disponivel |
+| 11 | Cinquenta Anos Depois | Francisco Cândido Xavier | Emmanuel | 1940 | pt | fonte-disponivel |
+| 12 | Cartas do Evangelho | Francisco Cândido Xavier | Casimiro Cunha | 1941 | pt | fonte-disponivel |
+| 13 | O Consolador | Francisco Cândido Xavier | Emmanuel | 1941 | pt | fonte-disponivel |
+| 14 | Boa Nova | Francisco Cândido Xavier | Humberto de Campos | 1941 | pt | fonte-disponivel |
+| 15 | Paulo e Estêvão | Francisco Cândido Xavier | Emmanuel | 1942 | pt | fonte-disponivel |
+| 16 | Renúncia | Francisco Cândido Xavier | Emmanuel | 1943 | pt | fonte-disponivel |
+| 17 | Reportagens de Além-Túmulo | Francisco Cândido Xavier | Humberto de Campos | 1943 | pt | fonte-disponivel |
+| 18 | Cartilha da Natureza | Francisco Cândido Xavier | Casimiro Cunha | 1944 | pt | fonte-disponivel |
+| 19 | Nosso Lar | Francisco Cândido Xavier | André Luiz | 1944 | pt | fonte-disponivel |
+| 20 | Os Mensageiros | Francisco Cândido Xavier | André Luiz | 1944 | pt | fonte-disponivel |
+| 21 | Missionários da Luz | Francisco Cândido Xavier | André Luiz | 1945 | pt | fonte-disponivel |
+| 22 | Coletânea do Além | Francisco Cândido Xavier | Espíritos Diversos | 1945 | pt | fonte-disponivel |
+| 23 | Lázaro Redivivo | Francisco Cândido Xavier | Irmão X | 1945 | pt | fonte-disponivel |
+| 24 | Obreiros da Vida Eterna | Francisco Cândido Xavier | André Luiz | 1946 | pt | fonte-disponivel |
+| 25 | O Caminho Oculto | Francisco Cândido Xavier | Veneranda | 1947 | pt | fonte-disponivel |
+| 26 | Os Filhos do Grande Rei | Francisco Cândido Xavier | Veneranda | 1947 | pt | fonte-disponivel |
+| 27 | Mensagem do Pequeno Morto | Francisco Cândido Xavier | Neio Lúcio | 1947 | pt | fonte-disponivel |
+| 28 | História de Maricota | Francisco Cândido Xavier | Casimiro Cunha | 1947 | pt | fonte-disponivel |
+| 29 | Jardim da Infância | Francisco Cândido Xavier | João de Deus | 1947 | pt | fonte-disponivel |
+| 30 | Volta Bocage | Francisco Cândido Xavier | Manuel M. B. Bocage | 1947 | pt | fonte-disponivel |
+| 41 | Pontos e Contos | Francisco Cândido Xavier | Irmão X | 1951 | pt | fonte-disponivel |
+| 42 | Falando à Terra | Francisco Cândido Xavier | Espíritos Diversos | 1951 | pt | fonte-disponivel |
+| 43 | Páginas do Coração | Francisco Cândido Xavier | Irmã Candoca | 1951 | pt | fonte-disponivel |
+| 44 | Vinha de Luz | Francisco Cândido Xavier | Emmanuel | 1952 | pt | fonte-disponivel |
+| 45 | Pérolas do Além | Francisco Cândido Xavier | Espíritos Diversos | 1952 | pt | fonte-disponivel |
+| 46 | Roteiro | Francisco Cândido Xavier | Emmanuel | 1952 | pt | fonte-disponivel |
+| 47 | Pai Nosso | Francisco Cândido Xavier | Meimei | 1952 | pt | fonte-disponivel |
+| 48 | Cartas do Coração | Francisco Cândido Xavier | Espíritos Diversos | 1952 | pt | fonte-disponivel |
+| 49 | Gotas de Luz | Francisco Cândido Xavier | Casimiro Cunha | 1953 | pt | fonte-disponivel |
+| 50 | Ave, Cristo! | Francisco Cândido Xavier | Emmanuel | 1953 | pt | fonte-disponivel |
+| 51 | Entre a Terra e o Céu | Francisco Cândido Xavier | André Luiz | 1954 | pt | fonte-disponivel |
+| 52 | Palavras de Emmanuel | Francisco Cândido Xavier | Emmanuel | 1954 | pt | fonte-disponivel |
+| 53 | Nos Domínios da Mediunidade | Francisco Cândido Xavier | André Luiz | 1955 | pt | fonte-disponivel |
+| 54 | Instruções Psicofônicas | Francisco Cândido Xavier | Espíritos Diversos | 1956 | pt | fonte-disponivel |
+| 55 | Fonte Viva | Francisco Cândido Xavier | Emmanuel | 1956 | pt | fonte-disponivel |
+| 56 | Ação e Reação | Francisco Cândido Xavier | André Luiz | 1957 | pt | fonte-disponivel |
+| 57 | Vozes do Grande Além | Francisco Cândido Xavier | Espíritos Diversos | 1957 | pt | fonte-disponivel |
+| 58 | Contos e Apólogos | Francisco Cândido Xavier | Irmão X | 1958 | pt | fonte-disponivel |
+| 59 | Pensamento e Vida | Francisco Cândido Xavier | Emmanuel | 1958 | pt | fonte-disponivel |
+| 60 | Evolução em Dois Mundos | Francisco Cândido Xavier | André Luiz | 1959 | pt | fonte-disponivel |
+| 63 | Religião dos Espíritos | Francisco Cândido Xavier | Emmanuel | 1960 | pt | fonte-disponivel |
+| 71 | Relicário de Luz | Francisco Cândido Xavier | Espíritos Diversos | 1962 | pt | fonte-disponivel |
+| 72 | Timbolão | Francisco Cândido Xavier | Casimiro Cunha | 1962 | pt | fonte-disponivel |
+| 72 | Timbolão | Francisco Cândido Xavier | Casimiro Cunha | 1962 | pt | fonte-disponivel |
+| 73 | Antologia dos Imortais | Francisco Cândido Xavier | Espíritos Diversos | 1963 | pt | fonte-disponivel |
+| 74 | Ideal Espírita | Francisco Cândido Xavier | Espíritos Diversos | 1963 | pt | fonte-disponivel |
+| 75 | Leis de Amor | Francisco Cândido Xavier | Emmanuel | 1963 | pt | fonte-disponivel |
+| 76 | Opinião Espírita | Francisco Cândido Xavier | Emmanuel / André Luiz | 1963 | pt | fonte-disponivel |
+| 77 | Sexo e Destino | Francisco Cândido Xavier | André Luiz | 1963 | pt | fonte-disponivel |
+| 78 | Desobsessão | Francisco Cândido Xavier | André Luiz | 1964 | pt | fonte-disponivel |
+| 79 | Contos Desta e Doutra Vida | Francisco Cândido Xavier | Irmão X | 1964 | pt | fonte-disponivel |
+| 80 | Livro da Esperança | Francisco Cândido Xavier | Emmanuel | 1964 | pt | fonte-disponivel |
+| 81 | Dicionário da Alma | Francisco Cândido Xavier | Espíritos Diversos | 1964 | pt | fonte-disponivel |
+| 82 | Trovadores do Além | Francisco Cândido Xavier | Espíritos Diversos | 1965 | pt | fonte-disponivel |
+| 83 | Palavras de Vida Eterna | Francisco Cândido Xavier | Emmanuel | 1965 | pt | fonte-disponivel |
+| 84 | Estude e Viva | Francisco Cândido Xavier | Emmanuel / André Luiz | 1965 | pt | fonte-disponivel |
+| 85 | O Espírito de Cornélio Pires | Francisco Cândido Xavier | Cornélio Pires | 1965 | pt | fonte-disponivel |
+| 86 | Entre Irmãos de Outras Terras | Francisco Cândido Xavier | Espíritos Diversos | 1966 | pt | fonte-disponivel |
+| 87 | Cartas e Crônicas | Francisco Cândido Xavier | Irmão X | 1966 | pt | fonte-disponivel |
+| 88 | Antologia Mediúnica do Natal | Francisco Cândido Xavier | Espíritos Diversos | 1967 | pt | fonte-disponivel |
+| 89 | Caminho Espírita | Francisco Cândido Xavier | Espíritos Diversos | 1967 | pt | fonte-disponivel |
+| 90 | Encontro Marcado | Francisco Cândido Xavier | Emmanuel | 1967 | pt | fonte-disponivel |
+| 91 | No Portal da Luz | Francisco Cândido Xavier | Emmanuel | 1967 | pt | fonte-disponivel |
+| 92 | Trovas do Outro Mundo | Francisco Cândido Xavier | Espíritos Diversos | 1968 | pt | fonte-disponivel |
+| 93 | E a Vida Continua... | Francisco Cândido Xavier | André Luiz | 1968 | pt | fonte-disponivel |
+| 94 | Luz no Lar | Francisco Cândido Xavier | Espíritos Diversos | 1968 | pt | fonte-disponivel |
+| 95 | À Luz da Oração | Francisco Cândido Xavier | Espíritos Diversos | 1969 | pt | fonte-disponivel |
+| 96 | Orvalho de Luz | Francisco Cândido Xavier | Espíritos Diversos | 1969 | pt | fonte-disponivel |
+| 97 | Passos da Vida | Francisco Cândido Xavier | Espíritos Diversos | 1969 | pt | fonte-disponivel |
+| 98 | Estante da Vida | Francisco Cândido Xavier | Irmão X | 1969 | pt | fonte-disponivel |
+| 99 | Alma e Coração | Francisco Cândido Xavier | Emmanuel | 1969 | pt | fonte-disponivel |
+| 100 | Poetas Redivivos | Francisco Cândido Xavier | Espíritos Diversos | 1969 | pt | fonte-disponivel |
+| 101 | Idéias e Ilustrações | Francisco Cândido Xavier | Espíritos Diversos | 1970 | pt | fonte-disponivel |
+| 102 | Paz e Renovação | Francisco Cândido Xavier | Espíritos Diversos | 1970 | pt | fonte-disponivel |
+| 103 | Vida e Sexo | Francisco Cândido Xavier | Emmanuel | 1970 | pt | fonte-disponivel |
+| 105 | Correio Fraterno | Francisco Cândido Xavier | Espíritos Diversos | 1970 | pt | fonte-disponivel |
+| 106 | Trovas do Mais Além | Francisco Cândido Xavier | Espíritos Diversos | 1971 | pt | fonte-disponivel |
+| 108 | Mãe | Francisco Cândido Xavier | Espíritos Diversos | 1971 | pt | fonte-disponivel |
+| 109 | Antologia da Espiritualidade | Francisco Cândido Xavier | Maria Dolores | 1971 | pt | fonte-disponivel |
+| 110 | Rumo Certo | Francisco Cândido Xavier | Emmanuel | 1971 | pt | fonte-disponivel |
+| 115 | Chico Xavier – Dos Hippies aos Problemas do Mundo | Francisco Cândido Xavier | Espíritos Diversos | 1972 | pt | fonte-disponivel |
+| 119 | Chico Xavier Pede Licença | Francisco Cândido Xavier | Espíritos Diversos | 1972 | pt | fonte-disponivel |
+| 122 | Escrínio de Luz | Francisco Cândido Xavier | Emmanuel | 1973 | pt | fonte-disponivel |
+| 123 | Segue-me | Francisco Cândido Xavier | Emmanuel | 1973 | pt | fonte-disponivel |
+| 124 | Encontro de Paz | Francisco Cândido Xavier | Espíritos Diversos | 1973 | pt | fonte-disponivel |
+| 126 | Rosas com Amor | Francisco Cândido Xavier | Espíritos Diversos | 1973 | pt | fonte-disponivel |
+| 127 | Bezerra, Chico e Você | Francisco Cândido Xavier | Bezerra de Menezes | 1973 | pt | fonte-disponivel |
+| 128 | Astronautas do Além | Francisco Cândido Xavier | Espíritos Diversos | 1973 | pt | fonte-disponivel |
+| 128 | Astronautas do Além | Francisco Cândido Xavier | Espíritos Diversos | 1973 | pt | fonte-disponivel |
+| 129 | Entre Duas Vidas | Francisco Cândido Xavier | Espíritos Diversos | 1973 | pt | fonte-disponivel |
+| 130 | Retratos da Vida | Francisco Cândido Xavier | Cornélio Pires | 1973 | pt | fonte-disponivel |
+| 132 | Calendário Espírita | Francisco Cândido Xavier | Espíritos Diversos | 1974 | pt | fonte-disponivel |
+| 133 | Instrumentos do Tempo | Francisco Cândido Xavier | Emmanuel | 1974 | pt | fonte-disponivel |
+| 135 | Jovens no Além | Francisco Cândido Xavier | Espíritos Diversos | 1974 | pt | fonte-disponivel |
+| 137 | A Terra e o Semeador | Francisco Cândido Xavier | Emmanuel | 1975 | pt | fonte-disponivel |
+| 139 | Caminhos de Volta | Francisco Cândido Xavier | Espíritos Diversos | 1975 | pt | fonte-disponivel |
+| 140 | O Esperanto como Revelação | Francisco Cândido Xavier | Francisco V. P. Lorenz | 1975 | pt | fonte-disponivel |
+| 141 | Busca e Acharás | Francisco Cândido Xavier | Emmanuel / André Luiz | 1975 | pt | fonte-disponivel |
+| 143 | Recanto de Paz | Francisco Cândido Xavier | Espíritos Diversos | 1976 | pt | fonte-disponivel |
+| 144 | Deus Sempre | Francisco Cândido Xavier | Emmanuel | 1976 | pt | fonte-disponivel |
+| 146 | Tintino... O Espetáculo Continua | Francisco Cândido Xavier | Francisca Clotilde | 1976 | pt | fonte-disponivel |
+| 147 | Auta de Souza | Francisco Cândido Xavier | Auta de Souza | 1976 | pt | fonte-disponivel |
+| 150 | Amizade | Francisco Cândido Xavier | Meimei | 1976 | pt | fonte-disponivel |
+| 152 | Maria Dolores | Francisco Cândido Xavier | Maria Dolores | 1977 | pt | fonte-disponivel |
+| 152 | Maria Dolores | Francisco Cândido Xavier | Maria Dolores | 1977 | pt | fonte-disponivel |
+| 154 | Amor e Luz | Francisco Cândido Xavier | Espíritos Diversos | 1977 | pt | fonte-disponivel |
+| 155 | Coisas Deste Mundo | Francisco Cândido Xavier | Cornélio Pires | 1977 | pt | fonte-disponivel |
+| 156 | Chico Xavier em Goiânia | Francisco Cândido Xavier | Emmanuel | 1977 | pt | fonte-disponivel |
+| 157 | Luz Bendita | Francisco Cândido Xavier | Emmanuel / Espíritos Diversos | 1977 | pt | fonte-disponivel |
+| 159 | Recados do Além | Francisco Cândido Xavier | Emmanuel | 1978 | pt | fonte-disponivel |
+| 160 | Enxugando Lágrimas | Francisco Cândido Xavier | Espíritos Diversos | 1978 | pt | fonte-disponivel |
+| 164 | Falou e Disse | Francisco Cândido Xavier | Augusto Cezar Netto | 1978 | pt | fonte-disponivel |
+| 166 | Inspiração | Francisco Cândido Xavier | Emmanuel | 1978 | pt | fonte-disponivel |
+| 167 | Tempo de Luz | Francisco Cândido Xavier | Espíritos Diversos | 1979 | pt | fonte-disponivel |
+| 168 | Encontros no Tempo | Francisco Cândido Xavier | Espíritos Diversos | 1979 | pt | fonte-disponivel |
+| 169 | Marcas do Caminho | Francisco Cândido Xavier | Espíritos Diversos | 1979 | pt | fonte-disponivel |
+| 171 | Amigo | Francisco Cândido Xavier | Emmanuel | 1979 | pt | fonte-disponivel |
+| 173 | Claramente Vivos | Francisco Cândido Xavier | Espíritos Diversos | 1979 | pt | fonte-disponivel |
+| 174 | Antologia da Criança | Francisco Cândido Xavier | Espíritos Diversos | 1979 | pt | fonte-disponivel |
+| 175 | Ceifa de Luz | Francisco Cândido Xavier | Emmanuel | 1979 | pt | fonte-disponivel |
+| 176 | Sinais de Rumo | Francisco Cândido Xavier | Espíritos Diversos | 1979 | pt | fonte-disponivel |
+| 177 | Vida em Vida | Francisco Cândido Xavier | Espíritos Diversos | 1980 | pt | fonte-disponivel |
+| 178 | Gaveta de Esperança | Francisco Cândido Xavier | Laurinho | 1980 | pt | fonte-disponivel |
+| 179 | Algo Mais | Francisco Cândido Xavier | Emmanuel | 1980 | pt | fonte-disponivel |
+| 180 | Livro de Respostas | Francisco Cândido Xavier | Emmanuel | 1980 | pt | fonte-disponivel |
+| 181 | Urgência | Francisco Cândido Xavier | Emmanuel | 1980 | pt | fonte-disponivel |
+| 182 | Irmã Vera Cruz | Francisco Cândido Xavier | Vera Cruz | 1980 | pt | fonte-disponivel |
+| 183 | A Vida Conta | Francisco Cândido Xavier | Maria Dolores | 1980 | pt | fonte-disponivel |
+| 184 | Momentos de Paz | Francisco Cândido Xavier | Emmanuel | 1980 | pt | fonte-disponivel |
+| 185 | Pronto Socorro | Francisco Cândido Xavier | Emmanuel | 1980 | pt | fonte-disponivel |
+| 187 | Irmão | Francisco Cândido Xavier | Emmanuel | 1980 | pt | fonte-disponivel |
+| 188 | Notícias do Além | Francisco Cândido Xavier | Espíritos Diversos | 1980 | pt | fonte-disponivel |
+| 190 | Feliz Regresso | Francisco Cândido Xavier | Espíritos Diversos | 1980 | pt | fonte-disponivel |
+| 191 | Caminhos | Francisco Cândido Xavier | Emmanuel | 1981 | pt | fonte-disponivel |
+| 192 | Aulas da Vida | Francisco Cândido Xavier | Espíritos Diversos | 1981 | pt | fonte-disponivel |
+| 195 | Eles Voltaram | Francisco Cândido Xavier | Espíritos Diversos | 1981 | pt | fonte-disponivel |
+| 196 | Rumos da Vida | Francisco Cândido Xavier | Espíritos Diversos | 1981 | pt | fonte-disponivel |
+| 198 | Intervalos | Francisco Cândido Xavier | Espíritos Diversos | 1981 | pt | fonte-disponivel |
+| 199 | Atenção | Francisco Cândido Xavier | Emmanuel | 1981 | pt | fonte-disponivel |
+| 200 | Linha Duzentos | Francisco Cândido Xavier | Emmanuel | 1981 | pt | fonte-disponivel |
+| 203 | Seara de Fé | Francisco Cândido Xavier | Espíritos Diversos | 1981 | pt | fonte-disponivel |
+| 209 | Sentinelas da Alma | Francisco Cândido Xavier | Meimei | 1982 | pt | fonte-disponivel |
+| 212 | Praça da Amizade | Francisco Cândido Xavier | Espíritos Diversos | 1982 | pt | fonte-disponivel |
+| 213 | Gabriel | Francisco Cândido Xavier | Gabriel | 1982 | pt | fonte-disponivel |
+| 215 | Lealdade | Francisco Cândido Xavier | Maurício G. Henrique | 1982 | pt | fonte-disponivel |
+| 217 | Endereços da Paz | Francisco Cândido Xavier | André Luiz | 1982 | pt | fonte-disponivel |
+| 218 | Material de Construção | Francisco Cândido Xavier | Emmanuel | 1982 | pt | fonte-disponivel |
+| 218 | Material de Construção | Francisco Cândido Xavier | Emmanuel | 1982 | pt | fonte-disponivel |
+| 220 | Estamos no Além | Francisco Cândido Xavier | Espíritos Diversos | 1982 | pt | fonte-disponivel |
+| 222 | Ninguém Morre | Francisco Cândido Xavier | Espíritos Diversos | 1983 | pt | fonte-disponivel |
+| 223 | Paciência | Francisco Cândido Xavier | Emmanuel | 1983 | pt | fonte-disponivel |
+| 224 | Diário de Bênçãos | Francisco Cândido Xavier | Cristiane | 1983 | pt | fonte-disponivel |
+| 225 | Antenas de Luz | Francisco Cândido Xavier | Laurinho | 1983 | pt | fonte-disponivel |
+| 226 | Recados da Vida | Francisco Cândido Xavier | Espíritos Diversos | 1983 | pt | fonte-disponivel |
+| 227 | Mensagens que Confortam | Francisco Cândido Xavier | Ricardo Tadeu | 1983 | pt | fonte-disponivel |
+| 229 | Caminhos do Amor | Francisco Cândido Xavier | Maria Dolores | 1983 | pt | fonte-disponivel |
+| 230 | Correio do Além | Francisco Cândido Xavier | Espíritos Diversos | 1983 | pt | fonte-disponivel |
+| 233 | Paz | Francisco Cândido Xavier | Emmanuel | 1983 | pt | fonte-disponivel |
+| 234 | Entender Conversando | Francisco Cândido Xavier | Emmanuel | 1983 | pt | fonte-disponivel |
+| 235 | Tempo e Amor | Francisco Cândido Xavier | Espíritos Diversos | 1983 | pt | fonte-disponivel |
+| 237 | Humorismo no Além | Francisco Cândido Xavier | Espíritos Diversos | 1983 | pt | fonte-disponivel |
+| 238 | Tocando o Barco | Francisco Cândido Xavier | Emmanuel | 1983 | pt | fonte-disponivel |
+| 239 | Convivência | Francisco Cândido Xavier | Emmanuel | 1983 | pt | fonte-disponivel |
+| 240 | Sorrir e Pensar | Francisco Cândido Xavier | Espíritos Diversos | 1983 | pt | fonte-disponivel |
+| 242 | Alma e Vida | Francisco Cândido Xavier | Maria Dolores | 1984 | pt | fonte-disponivel |
+| 243 | Retornaram Contando | Francisco Cândido Xavier | Espíritos Diversos | 1984 | pt | fonte-disponivel |
+| 245 | Agora é o Tempo | Francisco Cândido Xavier | Emmanuel | 1984 | pt | fonte-disponivel |
+| 246 | Horas de Luz | Francisco Cândido Xavier | Espíritos Diversos | 1984 | pt | fonte-disponivel |
+| 247 | Hoje | Francisco Cândido Xavier | Emmanuel | 1984 | pt | fonte-disponivel |
+| 248 | Fé | Francisco Cândido Xavier | Espíritos Diversos | 1984 | pt | fonte-disponivel |
+| 249 | Bastão de Arrimo | Francisco Cândido Xavier | Espírito William | 1984 | pt | fonte-disponivel |
+| 251 | Viajor | Francisco Cândido Xavier | Emmanuel | 1984 | pt | fonte-disponivel |
+| 253 | Esperança e Vida | Francisco Cândido Xavier | Espíritos Diversos | 1984 | pt | fonte-disponivel |
+| 256 | Educandário de Luz | Francisco Cândido Xavier | Espíritos Diversos | 1984 | pt | fonte-disponivel |
+| 257 | Tão Fácil | Francisco Cândido Xavier | Espíritos Diversos | 1984 | pt | fonte-disponivel |
+| 258 | Amor e Saudade | Francisco Cândido Xavier | Espíritos Diversos | 1984 | pt | fonte-disponivel |
+| 259 | Caravana de Amor | Francisco Cândido Xavier | Espíritos Diversos | 1984 | pt | fonte-disponivel |
+| 260 | Jóia | Francisco Cândido Xavier | Emmanuel | 1985 | pt | fonte-disponivel |
+| 264 | Juntos Venceremos | Francisco Cândido Xavier | Espíritos Diversos | 1985 | pt | fonte-disponivel |
+| 264 | Juntos Venceremos | Francisco Cândido Xavier | Espíritos Diversos | 1985 | pt | fonte-disponivel |
+| 265 | Nós | Francisco Cândido Xavier | Emmanuel | 1985 | pt | fonte-disponivel |
+| 267 | Dinheiro | Francisco Cândido Xavier | Emmanuel | 1985 | pt | fonte-disponivel |
+| 268 | Mediunidade e Sintonia | Francisco Cândido Xavier | Emmanuel | 1985 | pt | fonte-disponivel |
+| 271 | Crer e Agir | Francisco Cândido Xavier | Emmanuel / Irmão José | 1985 | pt | fonte-disponivel |
+| 272 | Abrigo | Francisco Cândido Xavier | Emmanuel | 1985 | pt | fonte-disponivel |
+| 273 | O Essencial | Francisco Cândido Xavier | Emmanuel | 1985 | pt | fonte-disponivel |
+| 274 | Apelos Cristãos | Francisco Cândido Xavier | Bezerra de Menezes | 1985 | pt | fonte-disponivel |
+| 276 | Ponto de Encontro | Francisco Cândido Xavier | Jair Presente | 1986 | pt | fonte-disponivel |
+| 277 | Apostilas da Vida | Francisco Cândido Xavier | André Luiz | 1986 | pt | fonte-disponivel |
+| 278 | Canais da Vida | Francisco Cândido Xavier | Emmanuel | 1986 | pt | fonte-disponivel |
+| 281 | Vozes da Outra Margem | Francisco Cândido Xavier | Espíritos Diversos | 1986 | pt | fonte-disponivel |
+| 282 | Estradas e Destinos | Francisco Cândido Xavier | Espíritos Diversos | 1986 | pt | fonte-disponivel |
+| 282 | Estradas e Destinos | Francisco Cândido Xavier | Espíritos Diversos | 1986 | pt | fonte-disponivel |
+| 283 | Visão Nova | Francisco Cândido Xavier | Espíritos Diversos | 1986 | pt | fonte-disponivel |
+| 284 | Resgate e Amor | Francisco Cândido Xavier | Tiaminho | 1986 | pt | fonte-disponivel |
+| 285 | Vitória | Francisco Cândido Xavier | Espíritos Diversos | 1986 | pt | fonte-disponivel |
+| 286 | Sementes de Luz | Francisco Cândido Xavier | Espíritos Diversos | 1986 | pt | fonte-disponivel |
+| 288 | Tende Bom Ânimo | Francisco Cândido Xavier | Espíritos Diversos | 1987 | pt | fonte-disponivel |
+| 289 | Doutrina e Vida | Francisco Cândido Xavier | Espíritos Diversos | 1987 | pt | fonte-disponivel |
+| 290 | Esperança e Alegria | Francisco Cândido Xavier | Espíritos Diversos | 1987 | pt | fonte-disponivel |
+| 290 | Esperança e Alegria | Francisco Cândido Xavier | Espíritos Diversos | 1987 | pt | fonte-disponivel |
+| 291 | Fonte de Paz | Francisco Cândido Xavier | Espíritos Diversos | 1987 | pt | fonte-disponivel |
+| 294 | Ação e Caminho | Francisco Cândido Xavier | Emmanuel / André Luiz | 1987 | pt | fonte-disponivel |
+| 295 | Palavras de Coragem | Francisco Cândido Xavier | Espíritos Diversos | 1987 | pt | fonte-disponivel |
+| 296 | Temas da Vida | Francisco Cândido Xavier | Espíritos Diversos | 1987 | pt | fonte-disponivel |
+| 297 | Brilhe Vossa Luz | Francisco Cândido Xavier | Espíritos Diversos | 1987 | pt | fonte-disponivel |
+| 298 | Escultores de Almas | Francisco Cândido Xavier | Espíritos Diversos | 1987 | pt | fonte-disponivel |
+| 304 | Comandos do Amor | Francisco Cândido Xavier | Espíritos Diversos | 1988 | pt | fonte-disponivel |
+| 305 | Roseiral de Luz | Francisco Cândido Xavier | Espíritos Diversos | 1988 | pt | fonte-disponivel |
+| 306 | Relatos da Vida | Francisco Cândido Xavier | Irmão X | 1988 | pt | fonte-disponivel |
+| 307 | Alvorada do Reino | Francisco Cândido Xavier | Emmanuel | 1988 | pt | fonte-disponivel |
+| 308 | Páginas de Fé | Francisco Cândido Xavier | Espíritos Diversos | 1988 | pt | fonte-disponivel |
+| 309 | Gratidão e Paz | Francisco Cândido Xavier | Espíritos Diversos | 1988 | pt | fonte-disponivel |
+| 311 | Corações Renovados | Francisco Cândido Xavier | Espíritos Diversos | 1988 | pt | fonte-disponivel |
+| 312 | Construção do Amor | Francisco Cândido Xavier | Emmanuel | 1988 | pt | fonte-disponivel |
+| 313 | Irmãos Unidos | Francisco Cândido Xavier | Espíritos Diversos | 1988 | pt | fonte-disponivel |
+| 314 | Escola no Além | Francisco Cândido Xavier | Cláudia P. Galasse | 1988 | pt | fonte-disponivel |
+| 315 | Indulgência | Francisco Cândido Xavier | Emmanuel | 1989 | pt | fonte-disponivel |
+| 316 | Fotos da Vida | Francisco Cândido Xavier | Augusto Cezar Netto | 1989 | pt | fonte-disponivel |
+| 317 | Confia e Serve | Francisco Cândido Xavier | Espíritos Diversos | 1989 | pt | fonte-disponivel |
+| 318 | Aceitação e Vida | Francisco Cândido Xavier | Margarida Soares | 1989 | pt | fonte-disponivel |
+| 318 | Aceitação e Vida | Francisco Cândido Xavier | Margarida Soares | 1989 | pt | fonte-disponivel |
+| 319 | Doutrina e Aplicação | Francisco Cândido Xavier | Espíritos Diversos | 1989 | pt | fonte-disponivel |
+| 320 | Servidores no Além | Francisco Cândido Xavier | Espíritos Diversos | 1989 | pt | fonte-disponivel |
+| 321 | Refúgio | Francisco Cândido Xavier | Emmanuel | 1989 | pt | fonte-disponivel |
+| 322 | Histórias e Anotações | Francisco Cândido Xavier | Irmão X | 1989 | pt | fonte-disponivel |
+| 325 | Rapidinho | Francisco Cândido Xavier | Jair Presente | 1989 | pt | fonte-disponivel |
+| 326 | Porto de Alegria | Francisco Cândido Xavier | Espíritos Diversos | 1990 | pt | fonte-disponivel |
+| 327 | Sentinelas da Luz | Francisco Cândido Xavier | Espíritos Diversos | 1990 | pt | fonte-disponivel |
+| 328 | Perante Jesus | Francisco Cândido Xavier | Emmanuel | 1990 | pt | fonte-disponivel |
+| 329 | Pétalas da Primavera | Francisco Cândido Xavier | Espíritos Diversos | 1990 | pt | fonte-disponivel |
+| 332 | Trilha de Luz | Francisco Cândido Xavier | Emmanuel | 1990 | pt | fonte-disponivel |
+| 333 | Alma e Luz | Francisco Cândido Xavier | Emmanuel | 1990 | pt | fonte-disponivel |
+| 334 | Excursão de Paz | Francisco Cândido Xavier | Espíritos Diversos | 1990 | pt | fonte-disponivel |
+| 337 | Moradias de Luz | Francisco Cândido Xavier | Espíritos Diversos | 1990 | pt | fonte-disponivel |
+| 338 | Ante o Futuro | Francisco Cândido Xavier | Espíritos Diversos | 1990 | pt | fonte-disponivel |
+| 339 | Continuidade | Francisco Cândido Xavier | Espíritos Diversos | 1990 | pt | fonte-disponivel |
+| 340 | Dádivas de Amor | Francisco Cândido Xavier | Maria Dolores | 1990 | pt | fonte-disponivel |
+| 341 | A Verdade Responde | Francisco Cândido Xavier | Emmanuel / André Luiz | 1990 | pt | fonte-disponivel |
+| 342 | Fulgor no Entardecer | Francisco Cândido Xavier | Espíritos Diversos | 1991 | pt | fonte-disponivel |
+| 343 | Ação, Vida e Luz | Francisco Cândido Xavier | Espíritos Diversos | 1991 | pt | fonte-disponivel |
+| 346 | Novo Mundo | Francisco Cândido Xavier | Emmanuel | 1991 | pt | fonte-disponivel |
+| 347 | Luz no Caminho | Francisco Cândido Xavier | Emmanuel | 1991 | pt | fonte-disponivel |
+| 348 | Pérolas de Luz | Francisco Cândido Xavier | Emmanuel | 1992 | pt | fonte-disponivel |
+| 350 | Centelhas | Francisco Cândido Xavier | Emmanuel | 1992 | pt | fonte-disponivel |
+| 351 | Estamos Vivos | Francisco Cândido Xavier | Espíritos Diversos | 1992 | pt | fonte-disponivel |
+| 352 | Tesouro de Alegria | Francisco Cândido Xavier | Espíritos Diversos | 1993 | pt | fonte-disponivel |
+| 353 | Semente | Francisco Cândido Xavier | Emmanuel | 1993 | pt | fonte-disponivel |
+| 354 | Mentores e Seareiros | Francisco Cândido Xavier | Espíritos Diversos | 1993 | pt | fonte-disponivel |
+| 356 | O Ligeirinho | Francisco Cândido Xavier | Emmanuel | 1993 | pt | fonte-disponivel |
+| 357 | Bênçãos de Amor | Francisco Cândido Xavier | Espíritos Diversos | 1993 | pt | fonte-disponivel |
+| 358 | Tempo e Nós | Francisco Cândido Xavier | Emmanuel / André Luiz | 1993 | pt | fonte-disponivel |
+| 359 | Compaixão | Francisco Cândido Xavier | Emmanuel | 1993 | pt | fonte-disponivel |
+| 359 | Compaixão | Francisco Cândido Xavier | Emmanuel | 1993 | pt | fonte-disponivel |
+| 360 | Gotas de Paz | Francisco Cândido Xavier | Emmanuel | 1993 | pt | fonte-disponivel |
+| 361 | Migalha | Francisco Cândido Xavier | Emmanuel | 1993 | pt | fonte-disponivel |
+| 362 | A Volta | Francisco Cândido Xavier | Espíritos Diversos | 1993 | pt | fonte-disponivel |
+| 363 | As Palavras Cantam | Francisco Cândido Xavier | Carlos Augusto | 1993 | pt | fonte-disponivel |
+| 364 | Esperança e Luz | Francisco Cândido Xavier | Espíritos Diversos | 1993 | pt | fonte-disponivel |
+| 365 | Preito de Amor | Francisco Cândido Xavier | Espíritos Diversos | 1993 | pt | fonte-disponivel |
+| 366 | Abençoa Sempre | Francisco Cândido Xavier | Espíritos Diversos | 1993 | pt | fonte-disponivel |
+| 368 | Viveremos Sempre | Francisco Cândido Xavier | Espíritos Diversos | 1994 | pt | fonte-disponivel |
+| 368 | Viveremos Sempre | Francisco Cândido Xavier | Espíritos Diversos | 1994 | pt | fonte-disponivel |
+| 369 | Dádivas Espirituais | Francisco Cândido Xavier | Espíritos Diversos | 1994 | pt | fonte-disponivel |
+| 370 | União em Jesus | Francisco Cândido Xavier | Espíritos Diversos | 1994 | pt | fonte-disponivel |
+| 371 | Momento | Francisco Cândido Xavier | Emmanuel | 1994 | pt | fonte-disponivel |
+| 375 | Renascimento Espiritual | Francisco Cândido Xavier | Espíritos Diversos | 1995 | pt | fonte-disponivel |
+| 376 | Antologia da Caridade | Francisco Cândido Xavier | Espíritos Diversos | 1995 | pt | fonte-disponivel |
+| 377 | Notas do Mais Além | Francisco Cândido Xavier | Espíritos Diversos | 1995 | pt | fonte-disponivel |
+| 380 | Palavras de Chico Xavier | Francisco Cândido Xavier | Emmanuel | 1995 | pt | fonte-disponivel |
+| 381 | Anotações da Mediunidade | Francisco Cândido Xavier | Emmanuel | 1995 | pt | fonte-disponivel |
+| 382 | Plantão de Respostas – Pinga Fogo II | Francisco Cândido Xavier | Espíritos Diversos | 1995 | pt | fonte-disponivel |
+| 383 | Elenco de Familiares | Francisco Cândido Xavier | Espíritos Diversos | 1995 | pt | fonte-disponivel |
+| 385 | Antologia da Amizade | Francisco Cândido Xavier | Emmanuel | 1995 | pt | fonte-disponivel |
+| 386 | Sínteses Doutrinárias | Francisco Cândido Xavier | Espíritos Diversos | 1995 | pt | fonte-disponivel |
+| 387 | Antologia da Esperança | Francisco Cândido Xavier | Espíritos Diversos | 1995 | pt | fonte-disponivel |
+| 388 | Doutrina – Escola | Francisco Cândido Xavier | Espíritos Diversos | 1996 | pt | fonte-disponivel |
+| 389 | Saudação do Natal | Francisco Cândido Xavier | Espíritos Diversos | 1996 | pt | fonte-disponivel |
+| 390 | Paz e Amor | Francisco Cândido Xavier | Cornélio Pires | 1996 | pt | fonte-disponivel |
+| 391 | Alma do Povo | Francisco Cândido Xavier | Cornélio Pires | 1996 | pt | fonte-disponivel |
+| 392 | Paz e Libertação | Francisco Cândido Xavier | Espíritos Diversos | 1996 | pt | fonte-disponivel |
+| 394 | Oferta de Amigo | Francisco Cândido Xavier | Cornélio Pires | 1996 | pt | fonte-disponivel |
+| 395 | Degraus da Vida | Francisco Cândido Xavier | Cornélio Pires | 1996 | pt | fonte-disponivel |
+| 396 | Antologia do Caminho | Francisco Cândido Xavier | Espíritos Diversos | 1997 | pt | fonte-disponivel |
+| 397 | Toques da Vida | Francisco Cândido Xavier | Cornélio Pires | 1997 | pt | fonte-disponivel |
+| 398 | Trovas do Coração | Francisco Cândido Xavier | Cornélio Pires | 1997 | pt | fonte-disponivel |
+| 399 | Senda para Deus | Francisco Cândido Xavier | Espíritos Diversos | 1997 | pt | fonte-disponivel |
+| 401 | Pedaços da Vida | Francisco Cândido Xavier | Cornélio Pires | 1997 | pt | fonte-disponivel |
+| 402 | Caminhos da Fé | Francisco Cândido Xavier | Cornélio Pires | 1997 | pt | fonte-disponivel |
+| 403 | Caminhos da Vida | Francisco Cândido Xavier | Cornélio Pires | 1997 | pt | fonte-disponivel |
+| 404 | Pétalas da Vida | Francisco Cândido Xavier | Cornélio Pires | 1997 | pt | fonte-disponivel |
+| 405 | Caminho Iluminado | Francisco Cândido Xavier | Emmanuel | 1998 | pt | fonte-disponivel |
+| 406 | Agenda de Luz | Francisco Cândido Xavier | Espíritos Diversos | 1998 | pt | fonte-disponivel |
+| 407 | Escada de Luz | Francisco Cândido Xavier | Espíritos Diversos | 1999 | pt | fonte-disponivel |
+| 408 | Canteiro de Idéias | Francisco Cândido Xavier | Espíritos Diversos | 1999 | pt | fonte-disponivel |
+| 408 | Canteiro de Idéias | Francisco Cândido Xavier | Espíritos Diversos | 1999 | pt | fonte-disponivel |
+| 409 | Trovas da Vida | Francisco Cândido Xavier | Cornélio Pires | 1999 | pt | fonte-disponivel |
+| 410 | Cidade no Além | Francisco Cândido Xavier | André Luiz – Lucius | 1999 | pt | fonte-disponivel |
+| 411 | Perdão e Vida | Francisco Cândido Xavier | Espíritos Diversos | 1999 | pt | fonte-disponivel |
+| — | Amorsemdeus | Francisco Cândido Xavier |  | — | pt | fonte-disponivel |
+| — | Chiconomontecarmelo | Francisco Cândido Xavier |  | — | pt | fonte-disponivel |
+| — | Chicoxavierinedito | Francisco Cândido Xavier |  | — | pt | fonte-disponivel |
+| — | Desconhecido | Francisco Cândido Xavier |  | — | pt | fonte-disponivel |
+| — | Guerreiros Daluz Vol I | Francisco Cândido Xavier |  | — | pt | fonte-disponivel |
+| — | Guerreiros Daluz Vol Ii | Francisco Cândido Xavier |  | — | pt | fonte-disponivel |
+| — | Livrodosespiritos | Francisco Cândido Xavier |  | — | pt | fonte-disponivel |
+| — | Notaveisreportagenscomchicoxavier | Francisco Cândido Xavier |  | 2002 | pt | fonte-disponivel |
+| — | Oamorjamaisteesquece | Francisco Cândido Xavier |  | 1974 | pt | fonte-disponivel |
+| — | Olivrodosespiritos | Francisco Cândido Xavier |  | — | pt | fonte-disponivel |
+| — | Respostasdeemmanuel | Francisco Cândido Xavier |  | — | pt | fonte-disponivel |

@@ -33,6 +33,9 @@ Livros/
 # Ficheiros pessoais / não espiritualistas (não versionar)
 99-diversos/Outros/
 
+# Base de dados derivada (cache — reconstrói-se com gerar_db.py)
+obras.db
+
 # Ficheiros muito grandes (não enviados para GitHub — manter apenas localmente)
 00-fontes-primarias/Teosofia/Teosofia/H.P.Blavatsky-AChaveDaTeosofia.pdf
 00-fontes-primarias/Espiritismo/As Dores da Alma.pdf
