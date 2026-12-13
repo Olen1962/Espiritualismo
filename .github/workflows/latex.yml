@@ -1,0 +1,70 @@
+name: LaTeX
+
+on:
+  push:
+    paths:
+      - "Revistos/**"
+      - ".github/workflows/latex.yml"
+  pull_request:
+    paths:
+      - "Revistos/**"
+      - ".github/workflows/latex.yml"
+
+jobs:
+  compilar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Instalar TeX Live
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            latexmk qpdf \
+            texlive-latex-base \
+            texlive-latex-recommended \
+            texlive-latex-extra \
+            texlive-fonts-recommended \
+            texlive-xetex \
+            texlive-pictures \
+            texlive-lang-portuguese \
+            fonts-lmodern
+
+      - name: Gerar capa (volume 1 - Nosso Lar)
+        run: |
+          cd Revistos
+          xelatex -interaction=nonstopmode Capas-NossoLar.tex
+          xelatex -interaction=nonstopmode Capas-NossoLar.tex
+          qpdf Capas-NossoLar.pdf --pages . 1 -- 01_capa.pdf
+          rm -f Capas-NossoLar.aux Capas-NossoLar.log Capas-NossoLar.out
+
+      - name: Compilar
+        run: >
+          latexmk -pdf -halt-on-error -interaction=nonstopmode
+          -cd "Revistos/Livro 01 - Nosso Lar (PT).tex"
+
+      - name: Verificar avisos críticos
+        run: |
+          LOG="Revistos/Livro 01 - Nosso Lar (PT).log"
+          CRITICOS=0
+          if grep -qE "Reference .* undefined|Citation .* undefined" "$LOG"; then
+            echo "::error::Referências/citações indefinidas no log"
+            CRITICOS=1
+          fi
+          if grep -qE "^! " "$LOG"; then
+            echo "::error::Erros de LaTeX no log"
+            CRITICOS=1
+          fi
+          if grep -qE "Missing character" "$LOG"; then
+            echo "::warning::Caracteres em falta no log"
+          fi
+          exit $CRITICOS
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: livro-pdf
+          path: |
+            Revistos/Livro 01 - Nosso Lar (PT).pdf
+            Revistos/01_capa.pdf
+          if-no-files-found: ignore
