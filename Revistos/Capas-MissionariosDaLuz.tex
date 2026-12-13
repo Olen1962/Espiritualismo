@@ -1,0 +1,516 @@
+% VARIANTE PARA O CI DO VOLUME 3 (MISSIONÁRIOS DA LUZ)
+% Derivada de Capas.tex (sistema de capas da série, 13 volumes):
+% apenas o bloco do volume 3 está ativo; o resultado é um PDF de 1 página,
+% de onde o CI extrai 03_capa.pdf. Para editar o design, use Capas.tex.
+% ============================================================
+%  SÉRIE ANDRÉ LUIZ - SISTEMA DE CAPAS (A4, 13 volumes)
+%  Compilar DUAS vezes com XeLaTeX:  xelatex capas-serie.tex
+%  Resultado: um PDF com 13 páginas (1 capa por página).
+%
+%  FIXO (identidade da série): moldura dourada, faixa com o
+%  número do volume, título com sombra, colinas e árvore,
+%  faixa de assuntos e caixa do autor.
+%  VARIÁVEL (por livro): paleta de cores, motivo central e
+%  textos (ver a secção "OS 13 VOLUMES", no fim do ficheiro).
+% ============================================================
+\documentclass[a4paper]{article}
+\usepackage[a4paper,margin=0pt]{geometry}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern}
+\else
+  \usepackage{fontspec}
+  \IfFontExistsTF{Atkinson Hyperlegible}{\setmainfont{Atkinson Hyperlegible}\setsansfont{Atkinson Hyperlegible}}{\setsansfont{Latin Modern Sans}}
+\fi
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+% ---------- Cores fixas da série ----------
+\definecolor{dourado}{RGB}{214,175,55}   % moldura
+\definecolor{ouro}{RGB}{255,214,90}      % destaques
+\definecolor{rosa}{RGB}{240,100,150}
+
+% ---------- Paleta do livro: céu de cima para baixo ----------
+\newcommand{\paleta}[4]{%
+  \definecolor{noite}{RGB}{#1}\definecolor{ceu2}{RGB}{#2}%
+  \definecolor{ceu3}{RGB}{#3}\definecolor{ceu4}{RGB}{#4}%
+  \colorlet{colA}{ceu2!55!noite}\colorlet{colB}{noite!75!black}\colorlet{colC}{noite!45!black}}
+
+% ---------- Valores por defeito (repostos em cada livro) ----------
+\newcommand{\padroes}{\def\TamTitulo{54}\def\EntTitulo{60}\def\TamAutor{26}%
+  \def\TituloB{}\def\Subautor{}}
+
+% ============================================================
+%  ELEMENTOS AUXILIARES
+% ============================================================
+% Linha de título com sombra: y cor texto
+\newcommand{\linhatitulo}[3]{%
+  \node[font=\sffamily\bfseries\fontsize{\TamTitulo}{\EntTitulo}\selectfont,
+        text=black,opacity=0.45,align=center,text width=17cm] at (10.6,{#1-0.1}) {#3};
+  \node[font=\sffamily\bfseries\fontsize{\TamTitulo}{\EntTitulo}\selectfont,
+        text=#2,align=center,text width=17cm] at (10.5,#1) {#3};}
+
+% Pílula de assunto: x texto
+\newcommand{\pilula}[2]{%
+  \fill[black,opacity=0.42,rounded corners=18pt] ({#1-2.8},4.75) rectangle ({#1+2.8},6.65);
+  \draw[dourado,line width=1.2pt,rounded corners=18pt] ({#1-2.8},4.75) rectangle ({#1+2.8},6.65);
+  \node[font=\sffamily\bfseries\fontsize{15}{17}\selectfont,text=white,align=center,
+        text width=5.1cm] at (#1,5.7) {#2};}
+
+% Faísca de 4 pontas: x y tamanho
+\newcommand{\faisca}[3]{%
+  \fill[ouro] ({#1},{#2+#3}) -- ({#1+0.25*#3},{#2+0.25*#3}) -- ({#1+#3},{#2})
+    -- ({#1+0.25*#3},{#2-0.25*#3}) -- ({#1},{#2-#3}) -- ({#1-0.25*#3},{#2-0.25*#3})
+    -- ({#1-#3},{#2}) -- ({#1-0.25*#3},{#2+0.25*#3}) -- cycle;}
+
+% Nuvem: x y escala
+\newcommand{\nuvem}[3]{%
+  \fill[white,opacity=0.9] ({#1},{#2}) circle ({0.5*#3})
+    ({#1+0.6*#3},{#2+0.15*#3}) circle ({0.65*#3})
+    ({#1+1.25*#3},{#2}) circle ({0.5*#3})
+    ({#1+0.6*#3},{#2-0.2*#3}) ellipse ({1.1*#3} and {0.4*#3});}
+
+% Ave: x y escala cor espessura
+\newcommand{\ave}[5]{%
+  \draw[#4,line width=#5,line cap=round]
+    ({#1-0.6*#3},{#2+0.15*#3}) to[bend left=35] (#1,#2)
+    to[bend left=35] ({#1+0.6*#3},{#2+0.15*#3});}
+
+% Borboleta: x y escala rotação cor
+\newcommand{\borboleta}[5]{%
+  \begin{scope}[shift={(#1,#2)},scale=#3,rotate=#4]
+    \fill[#5] (0,0.1) .. controls (-0.5,1.6) and (-2.2,1.8) .. (-1.9,0.4)
+                      .. controls (-1.7,-0.3) .. (0,0.1);
+    \fill[#5] (0,0.1) .. controls (0.5,1.6) and (2.2,1.8) .. (1.9,0.4)
+                      .. controls (1.7,-0.3) .. (0,0.1);
+    \fill[#5,opacity=0.75] (0,0) .. controls (-1.4,-0.1) and (-1.6,-1.4) .. (-0.8,-1.3)
+                       .. controls (-0.3,-1.2) .. (0,0);
+    \fill[#5,opacity=0.75] (0,0) .. controls (1.4,-0.1) and (1.6,-1.4) .. (0.8,-1.3)
+                       .. controls (0.3,-1.2) .. (0,0);
+    \draw[black!70,line width=1pt,line cap=round] (0,0.9) -- (0,-1);
+    \draw[black!70,line width=0.5pt] (0,0.9) to[bend right] (-0.3,1.4);
+    \draw[black!70,line width=0.5pt] (0,0.9) to[bend left] (0.3,1.4);
+  \end{scope}}
+
+% Asa (lado esquerdo, a partir da origem)
+\newcommand{\asa}{%
+  (0,0) .. controls (-0.8,1.6) and (-2.4,2.2) .. (-3.8,1.5)
+  .. controls (-3.3,1.3) and (-3.2,1.1) .. (-3.7,0.7)
+  .. controls (-3.1,0.65) and (-3.0,0.4) .. (-3.4,0.0)
+  .. controls (-2.6,0.05) and (-1.4,-0.5) .. (0,-0.3) -- cycle}
+
+% Engrenagem: x y raio dentes rotação cor
+\newcommand{\engrenagem}[6]{%
+  \begin{scope}[shift={(#1,#2)},rotate=#5]
+    \pgfmathsetmacro{\hw}{0.2*3.14159*#3/#4}
+    \foreach \i in {1,...,#4}{%
+      \fill[#6,rotate={360*\i/#4}] ({#3-0.1},{-\hw}) rectangle ({#3+0.3},{\hw});}
+    \fill[#6,even odd rule] (0,0) circle (#3) (0,0) circle ({#3*0.6});
+    \fill[#6] (0,0) circle ({#3*0.2});
+    \foreach \j in {0,120,240}{\fill[#6,rotate=\j] (0,{-0.07*#3}) rectangle ({#3*0.65},{0.07*#3});}
+  \end{scope}}
+
+% ============================================================
+%  MOTIVOS CENTRAIS (desenhados em torno da origem; cerca de +-4,3 cm)
+% ============================================================
+
+% 1. Nosso Lar - cidade luminosa
+\newcommand{\predios}{%
+  \fill[white!94!ceu3] (-4.2,-3.2) rectangle (-3.2,-1.0) (-3.2,-3.2) rectangle (-2.1,0.1)
+                       (-2.1,-3.2) rectangle (-1.1,-1.3);
+  \fill[white!94!ceu3] (-4.2,-1.0) -- (-3.7,-0.3) -- (-3.2,-1.0) -- cycle;
+  \fill[ouro] (-2.1,0.1) arc[start angle=0,end angle=180,radius=0.55] -- cycle;
+  \foreach \y in {-2.8,-2.0,-1.2,-0.4}{\fill[ouro] (-2.85,\y) rectangle (-2.45,{\y+0.4});}
+  \foreach \y in {-2.6,-1.9}{\fill[ouro] (-3.85,\y) rectangle (-3.55,{\y+0.35});}}
+\newcommand{\motivoUm}{%
+  \fill[ouro,opacity=0.22] (0,0.8) circle (3.4);
+  \predios
+  \begin{scope}[xscale=-1]\predios\end{scope}
+  \fill[white] (-0.75,-3.2) rectangle (0.75,1.6);
+  \fill[ouro] (-0.95,1.6) arc[start angle=180,end angle=0,radius=0.95] -- cycle;
+  \draw[ouro,line width=2pt] (0,2.55) -- (0,3.5);
+  \faisca{0}{3.8}{0.45}
+  \foreach \y in {-2.4,-1.4,-0.4,0.6}{\fill[ouro] (-0.22,\y) rectangle (0.22,{\y+0.55});}
+  \fill[noite,opacity=0.6] (0,-3.3) ellipse (4.7 and 0.45);}
+
+% 2. Os Mensageiros - carta alada
+\newcommand{\motivoDois}{%
+  \draw[ouro,line width=2.5pt,opacity=0.7,dash pattern=on 4pt off 6pt,line cap=round]
+    (-4.2,-3.4) .. controls (-2.5,-3.8) and (-1.2,-2.2) .. (-0.3,-1.3);
+  \begin{scope}[shift={(-1.3,0.0)}]\fill[ouro!55!white]\asa;\end{scope}
+  \begin{scope}[xscale=-1,shift={(-1.3,0.0)}]\fill[ouro!55!white]\asa;\end{scope}
+  \begin{scope}[shift={(-1.3,0.4)}]\fill[white]\asa;\end{scope}
+  \begin{scope}[xscale=-1,shift={(-1.3,0.4)}]\fill[white]\asa;\end{scope}
+  \fill[white] (-1.6,-1.0) rectangle (1.6,1.0);
+  \draw[ceu3!70!noite,line width=1.6pt] (-1.6,1.0) -- (0,-0.15) -- (1.6,1.0);
+  \draw[ceu3!70!noite,line width=1.2pt] (-1.6,-1.0) -- (-0.3,-0.1) (1.6,-1.0) -- (0.3,-0.1);
+  \fill[ouro] (0,-0.15) circle (0.3);
+  \faisca{-3.6}{3.0}{0.5} \faisca{3.5}{3.5}{0.6} \faisca{0.2}{3.9}{0.4}}
+
+% 3. Missionários da Luz - farol
+\newcommand{\motivoTres}{%
+  \fill[ouro,opacity=0.28] (-0.5,1.5) -- (-4.4,3.1) -- (-4.4,0.2) -- cycle;
+  \fill[ouro,opacity=0.28] (0.5,1.5) -- (4.4,3.1) -- (4.4,0.2) -- cycle;
+  \fill[ouro,opacity=0.22] (-0.5,1.5) -- (-4.4,2.4) -- (-4.4,0.9) -- cycle;
+  \fill[ouro,opacity=0.22] (0.5,1.5) -- (4.4,2.4) -- (4.4,0.9) -- cycle;
+  \fill[white] (-1.0,-3.4) -- (1.0,-3.4) -- (0.6,1.2) -- (-0.6,1.2) -- cycle;
+  \fill[red!75!orange] (-0.913,-2.4) -- (0.913,-2.4) -- (0.843,-1.6) -- (-0.843,-1.6) -- cycle;
+  \fill[red!75!orange] (-0.722,-0.2) -- (0.722,-0.2) -- (0.652,0.6) -- (-0.652,0.6) -- cycle;
+  \fill[ouro] (-0.6,1.2) rectangle (0.6,1.9);
+  \fill[white] (-0.85,1.9) -- (0.85,1.9) -- (0,2.6) -- cycle;
+  \fill[noite!70!black] (-3,-3.9) .. controls (-1.5,-2.9) and (1.5,-2.9) .. (3,-3.9) -- cycle;
+  \draw[white,opacity=0.7,line width=1.2pt] plot[domain=-4.3:4.3,samples=60] (\x,{-3.95+0.12*sin(deg(\x*4))});
+  \faisca{-3.4}{3.7}{0.4} \faisca{3.3}{-0.9}{0.3}}
+
+% 4. Obreiros da Vida Eterna - porta de luz
+\newcommand{\motivoQuatro}{%
+  \foreach \a in {15,25,...,165}{
+    \draw[ouro,line width=1.6pt,opacity=0.35] ($(0,0.4)+(\a:2.2)$) -- ($(0,0.4)+(\a:4.6)$);}
+  \fill[ouro,opacity=0.55] (-0.9,-1.0) -- (0.9,-1.0) -- (2.0,-3.2) -- (-2.0,-3.2) -- cycle;
+  \draw[white,line width=1.5pt] (-1.2,-1.5) -- (1.2,-1.5) (-1.5,-2.1) -- (1.5,-2.1) (-1.8,-2.7) -- (1.8,-2.7);
+  \shade[inner color=white,outer color=ouro] (-1.5,-1.0) -- (-1.5,1.2)
+    arc[start angle=180,end angle=0,radius=1.5] -- (1.5,-1.0) -- cycle;
+  \draw[white,line width=3.5pt,line join=round] (-1.5,-1.0) -- (-1.5,1.2)
+    arc[start angle=180,end angle=0,radius=1.5] -- (1.5,-1.0) -- cycle;
+  \faisca{0}{3.9}{0.5} \faisca{-3.4}{2.8}{0.35} \faisca{3.4}{2.8}{0.35}}
+
+% 5. No Mundo Maior - globo e órbita
+\newcommand{\motivoCinco}{%
+  \begin{scope}[rotate=-20]
+    \draw[ouro,line width=2.2pt] (4.2,0) arc[start angle=0,end angle=180,x radius=4.2,y radius=1.2];
+  \end{scope}
+  \shade[ball color=blue!65!cyan] (0,0) circle (2.3);
+  \begin{scope}
+    \clip (0,0) circle (2.3);
+    \fill[green!55!black] (-1.5,0.8) .. controls (-1,1.8) and (0,1.6) .. (0.3,1.0)
+      .. controls (0.8,0.4) and (0.2,-0.3) .. (-0.4,-0.2)
+      .. controls (-1,-0.1) and (-1.8,0.1) .. (-1.5,0.8);
+    \fill[green!55!black] (0.9,-1.0) .. controls (1.5,-0.6) and (1.9,-1.4) .. (1.4,-1.9)
+      .. controls (1.0,-2.0) and (0.6,-1.5) .. (0.9,-1.0);
+    \fill[white,opacity=0.18] (-0.8,1.0) circle (1.1);
+  \end{scope}
+  \begin{scope}[rotate=-20]
+    \draw[ouro,line width=2.2pt] (-4.2,0) arc[start angle=180,end angle=360,x radius=4.2,y radius=1.2];
+    \fill[white] (2.6,-0.95) circle (0.22);
+  \end{scope}
+  \faisca{-3.5}{3.4}{0.5} \faisca{3.3}{3.0}{0.4} \faisca{3.6}{-3.2}{0.3}}
+
+% 6. Libertação - corrente quebrada e aves
+\newcommand{\motivoSeis}{%
+  \draw[white,line width=5pt,rounded corners=9pt] (-4.3,-1.15) rectangle (-2.6,-0.05);
+  \draw[ouro,line width=5pt,rounded corners=9pt] (-3.0,-0.95) rectangle (-1.4,-0.25);
+  \draw[white,line width=5pt,rounded corners=9pt] (2.6,-1.15) rectangle (4.3,-0.05);
+  \draw[ouro,line width=5pt,rounded corners=9pt] (1.4,-0.95) rectangle (3.0,-0.25);
+  \foreach \a in {0,30,...,330}{
+    \draw[ouro,line width=2pt,line cap=round] ($(0,-0.6)+(\a:0.5)$) -- ($(0,-0.6)+(\a:1.1)$);}
+  \ave{-0.4}{1.5}{3.2}{white}{4pt}
+  \ave{-2.2}{3.2}{2.0}{white}{3pt}
+  \ave{2.1}{2.7}{2.4}{white}{3.5pt}
+  \faisca{3.6}{3.8}{0.4}}
+
+% 7. Entre a Terra e o Céu - escada
+\newcommand{\motivoSete}{%
+  \shade[ball color=blue!60!cyan] (-3.0,-2.7) circle (1.25);
+  \fill[green!55!black] (-3.4,-2.5) .. controls (-3.0,-2.0) and (-2.4,-2.4) .. (-2.6,-2.9)
+    .. controls (-3.0,-3.2) .. (-3.4,-2.5);
+  \draw[white,line width=4.5pt,line cap=round] (-1.6,-3.0) -- (1.2,3.0) (-0.4,-3.0) -- (2.4,3.0);
+  \foreach \t in {0.05,0.15,...,0.95}{
+    \draw[ouro,line width=3pt,line cap=round]
+      ($(-1.6,-3.0)!\t!(1.2,3.0)$) -- ($(-0.4,-3.0)!\t!(2.4,3.0)$);}
+  \faisca{3.1}{3.7}{0.8}
+  \nuvem{-3.8}{1.2}{0.9} \nuvem{2.6}{-1.6}{0.8} \nuvem{-1.2}{3.4}{0.6}}
+
+% 8. Nos Domínios da Mediunidade - médium e ondas
+\newcommand{\motivoOito}{%
+  \foreach \r in {1.7,2.5,3.3,4.1}{
+    \draw[ouro,line width=2.6pt,line cap=round]
+      ({\r*cos(40)},{-0.4+\r*sin(40)}) arc[start angle=40,end angle=140,radius=\r];}
+  \foreach \r in {2.5,3.3,4.1}{
+    \draw[ouro,line width=2.2pt,line cap=round,opacity=0.7]
+      ({\r*cos(-22)},{-0.4+\r*sin(-22)}) arc[start angle=-22,end angle=22,radius=\r];
+    \draw[ouro,line width=2.2pt,line cap=round,opacity=0.7]
+      ({\r*cos(158)},{-0.4+\r*sin(158)}) arc[start angle=158,end angle=202,radius=\r];}
+  \fill[white] (0,-0.4) circle (0.85);
+  \fill[white] (-1.8,-3.3) .. controls (-1.8,-1.9) and (-1.0,-1.5) .. (0,-1.5)
+    .. controls (1.0,-1.5) and (1.8,-1.9) .. (1.8,-3.3) -- cycle;
+  \faisca{-3.6}{-2.6}{0.35} \faisca{3.6}{-2.8}{0.35}}
+
+% 9. Ação e Reação - balança 
+\newcommand{\motivoNove}{%
+  \fill[white] (-0.18,-2.7) rectangle (0.18,2.2);
+  \fill[white] (-1.3,-3.3) -- (1.3,-3.3) -- (0.75,-2.7) -- (-0.75,-2.7) -- cycle;
+  \draw[white,line width=5pt,line cap=round] (-3.4,2.2) -- (3.4,2.2);
+  \fill[ouro] (0,2.2) circle (0.42);
+  
+  % Haste esquerda e prato esquerdo
+  \draw[white,line width=1.6pt] (-3.4,2.2) -- (-4.5,-0.2) (-3.4,2.2) -- (-2.3,-0.2);
+  \fill[ouro] (-4.5,-0.2) arc[start angle=180,end angle=360,radius=1.1] -- cycle;
+
+  % Haste direita e prato direito (simétrico e horizontalmente correto)
+  \draw[white,line width=1.6pt] (3.4,2.2) -- (2.3,-0.2) (3.4,2.2) -- (4.5,-0.2);
+  \fill[ouro] (2.3,-0.2) arc[start angle=0,end angle=180,radius=-1.1] -- cycle;
+
+  \fill[white] (-3.4,0.3) circle (0.42);
+  \fill[ouro] (3.4,0.3) circle (0.42);
+  \faisca{-3.6}{3.6}{0.4} \faisca{3.6}{3.6}{0.4}
+}
+
+% 10. Evolução em Dois Mundos - espiral
+\newcommand{\motivoDez}{%
+  \foreach \k in {0,...,70}{
+    \pgfmathtruncatemacro{\p}{100*\k/70}
+    \fill[white!\p!ouro] ({(0.15+0.055*\k)*cos(20*\k)},{(0.15+0.055*\k)*sin(20*\k)})
+      circle ({0.04+0.0035*\k});
+    \fill[ouro!\p!white] ({(0.15+0.055*\k)*cos(20*\k+180)},{(0.15+0.055*\k)*sin(20*\k+180)})
+      circle ({0.04+0.0035*\k});}
+  \fill[white] (0,0) circle (0.3);
+  \faisca{0}{0}{0.9}}
+
+% 11. Mecanismos da Mediunidade - engrenagens e ondas
+\newcommand{\motivoOnze}{%
+  \engrenagem{-1.1}{0.9}{1.7}{14}{0}{white}
+  \engrenagem{1.44}{-0.88}{1.1}{9}{20}{ouro}
+  \engrenagem{0.7}{3.04}{0.8}{6}{30}{ceu3!55!white}
+  \draw[ouro,line width=2.4pt,line cap=round]
+    plot[domain=-4.3:4.3,samples=100] (\x,{-3.3+0.4*sin(deg(\x*2.4))});
+  \draw[white,line width=1.6pt,line cap=round,opacity=0.7]
+    plot[domain=-4.3:4.3,samples=100] (\x,{-3.9+0.3*sin(deg(\x*2.4+1.5))});}
+
+% 12. Sexo e Destino - coração e alianças
+\newcommand{\motivoDoze}{%
+  \draw[ouro,line width=5.5pt] (-0.95,-1.4) circle (1.5);
+  \draw[white,line width=5.5pt] (0.95,-1.4) circle (1.5);
+  \draw[ouro,line width=5.5pt] ($(-0.95,-1.4)+(-70:1.5)$) arc[start angle=-70,end angle=-30,radius=1.5];
+  \begin{scope}[shift={(0,2.4)},scale=0.9]
+    \fill[white] (0,-1.3) .. controls (-0.6,-0.7) and (-2.4,0.2) .. (-2.4,1.2)
+      .. controls (-2.4,2.2) and (-1.0,2.6) .. (0,1.5)
+      .. controls (1.0,2.6) and (2.4,2.2) .. (2.4,1.2)
+      .. controls (2.4,0.2) and (0.6,-0.7) .. (0,-1.3) -- cycle;
+    \fill[ceu3!70!white,opacity=0.5] (-1.4,1.3) circle (0.45);
+  \end{scope}
+  \faisca{-3.7}{2.4}{0.45} \faisca{3.7}{2.0}{0.45} \faisca{3.6}{-3.0}{0.3}}
+
+% 13. E a Vida Continua - nascer do sol e borboletas
+\newcommand{\motivoTreze}{%
+  \foreach \a in {0,15,...,345}{
+    \draw[ouro,line width=1.5pt,opacity=0.4] ($(0,-0.2)+(\a:2.9)$) -- ($(0,-0.2)+(\a:5.0)$);}
+  \foreach \r in {3.6,3.2,2.8}{\fill[ouro,opacity=0.14] (0,-0.2) circle (\r);}
+  \fill[inner color=white,outer color=ouro] (0,-0.2) circle (2.3);
+  \borboleta{-3.3}{1.8}{0.55}{15}{ouro}
+  \borboleta{3.4}{2.3}{0.62}{-15}{white}
+  \borboleta{3.7}{-1.9}{0.5}{10}{cyan!60}
+  \borboleta{-3.6}{-2.0}{0.42}{-20}{rosa!60}
+  \ave{-1.6}{3.8}{0.9}{white}{1.2pt}
+  \ave{1.9}{4.0}{0.7}{white}{1.2pt}}
+
+% ============================================================
+%  DESENHO DA CAPA (igual para todos os volumes)
+% ============================================================
+\newcommand{\desenharCapa}{%
+\null\thispagestyle{empty}\noindent
+\begin{tikzpicture}[remember picture,overlay,shift={(current page.south west)}]
+  \clip (0,0) rectangle (21,29.7);
+
+  % ----- Céu -----
+  \shade[top color=noite,bottom color=ceu2] (0,21) rectangle (21,29.7);
+  \shade[top color=ceu2,bottom color=ceu3]  (0,12.5) rectangle (21,21);
+  \shade[top color=ceu3,bottom color=ceu4]  (0,9) rectangle (21,12.5);
+  \fill[ceu4] (0,0) rectangle (21,9);
+  \pgfmathsetseed{\Num}
+  \foreach \i in {1,...,80}{
+    \fill[white,opacity=0.8] ({rnd*21},{12+rnd*17.7}) circle ({0.025+0.045*rnd});}
+
+  % ----- Halo escuro por trás do motivo (contraste) -----
+  \foreach \r in {5.6,5.0,4.4,3.8}{\fill[noite,opacity=0.12] (10.5,16.2) circle (\r);}
+
+  % ----- MOTIVO CENTRAL (muda em cada livro) -----
+  \begin{scope}[shift={(10.5,16.2)}]\Motivo\end{scope}
+
+  % ----- Colinas e árvore (fixos) -----
+  \fill[colA] (0,0) -- (0,9.6)
+    .. controls (3,11) and (6,9) .. (9,9.8)
+    .. controls (12,10.6) and (16,9) .. (21,10.4) -- (21,0) -- cycle;
+  \fill[colB] (0,0) -- (0,8.2)
+    .. controls (4,9.8) and (8,7.2) .. (12,8.4)
+    .. controls (16,9.6) and (19,7.8) .. (21,8.6) -- (21,0) -- cycle;
+  \fill[colC] (0,0) -- (0,7)
+    .. controls (5,8.4) and (12,6) .. (21,7.8) -- (21,0) -- cycle;
+  \fill[colC] (3.05,8.7) rectangle (3.35,10.7);
+  \fill[colC] (3.2,11.3) circle (0.95);
+  \fill[colC] (2.5,10.8) circle (0.75);
+  \fill[colC] (3.9,10.8) circle (0.75);
+
+  % ----- Faixa de assuntos -----
+  \draw[dourado,line width=1pt] (2.2,7.4) -- (8.0,7.4) (13.0,7.4) -- (18.8,7.4);
+  \node[font=\sffamily\bfseries\fontsize{13}{15}\selectfont,text=ouro]
+    at (10.5,7.4) {A\,S\,S\,U\,N\,T\,O\,S};
+  \pilula{4.4}{\AssA}
+  \pilula{10.5}{\AssB}
+  \pilula{16.6}{\AssC}
+
+  % ----- Caixa do autor -----
+  \fill[black,opacity=0.6,rounded corners=12pt] (2.5,1.3) rectangle (18.5,3.9);
+  \draw[dourado,line width=1.2pt,rounded corners=12pt] (2.5,1.3) rectangle (18.5,3.9);
+  \ifx\Subautor\empty
+    \node[font=\sffamily\bfseries\fontsize{\TamAutor}{30}\selectfont,text=white]
+      at (10.5,2.6) {\Autor};
+  \else
+    \node[font=\sffamily\bfseries\fontsize{\TamAutor}{30}\selectfont,text=white]
+      at (10.5,3.1) {\Autor};
+    \node[font=\sffamily\fontsize{20}{24}\selectfont,text=ouro]
+      at (10.5,1.95) {\Subautor};
+  \fi
+
+  % ----- Título com sombra -----
+  \ifx\TituloB\empty
+    \linhatitulo{23.8}{white}{\TituloA}
+  \else
+    \linhatitulo{25.1}{white}{\TituloA}
+    \linhatitulo{22.4}{ouro}{\TituloB}
+  \fi
+
+  % ----- Faixa da série com número do volume -----
+  \fill[black,opacity=0.6,rounded corners=14pt] (2.7,27.0) rectangle (18.3,28.2);
+  \draw[dourado,line width=1.2pt,rounded corners=14pt] (2.7,27.0) rectangle (18.3,28.2);
+  \node[font=\sffamily\bfseries\fontsize{22}{26}\selectfont,text=white]
+    at (11.0,27.6) {A VIDA NO MUNDO ESPIRITUAL};
+  \fill[dourado] (2.7,27.6) circle (0.98);
+  \fill[noite] (2.7,27.6) circle (0.84);
+  \node[font=\sffamily\bfseries\fontsize{30}{32}\selectfont,text=ouro] at (2.7,27.6) {\Num};
+
+  % ----- Moldura dourada -----
+  \draw[dourado,line width=4pt,rounded corners=10pt] (0.5,0.5) rectangle (20.5,29.2);
+  \draw[dourado!70!white,line width=1pt,rounded corners=6pt] (0.85,0.85) rectangle (20.15,28.85);
+  \foreach \x/\y in {0.5/0.5,20.5/0.5,0.5/29.2,20.5/29.2}{
+    \fill[dourado] (\x,\y) circle (0.3);
+    \fill[noite] (\x,\y) circle (0.13);}
+\end{tikzpicture}
+\clearpage}
+
+\begin{document}
+
+% ============================================================
+%                      OS 13 VOLUMES
+%  Para cada livro: paleta, textos, assuntos e motivo.
+% ============================================================
+
+% 1 -------------------------------------------------------
+
+%\padroes \paleta{10,22,80}{30,70,150}{90,150,210}{250,215,150}
+%\def\Num{1}\def\TituloA{Nosso Lar}
+%\def\Autor{Francisco Cândido Xavier}\def\Subautor{pelo Espírito André Luiz}
+%\def\AssA{Assistência}\def\AssB{Regeneração}\def\AssC{Trabalho}
+%\def\Motivo{\motivoUm}
+%\desenharCapa
+
+
+% 2 -------------------------------------------------------
+
+%\padroes \paleta{35,15,80}{95,50,150}{170,100,190}{250,190,170}
+%\def\Num{2}\def\TituloA{Os Mensageiros}
+%\def\Autor{Francisco Cândido Xavier}\def\Subautor{pelo Espírito André Luiz}
+%\def\AssA{Missões}\def\AssB{Mediunidade}\def\AssC{Intercâmbio}
+%\def\Motivo{\motivoDois}
+%\desenharCapa
+
+
+% 3 -------------------------------------------------------
+\padroes \paleta{5,12,45}{15,50,110}{45,110,170}{235,225,150}
+\def\Num{3}\def\TituloA{Missionários}\def\TituloB{da Luz}
+\def\Autor{Francisco Cândido Xavier}\def\Subautor{pelo Espírito André Luiz}
+\def\AssA{Reencarnação}\def\AssB{Mediunidade}\def\AssC{Perispírito}
+\def\Motivo{\motivoTres}
+\desenharCapa
+
+% 4 -------------------------------------------------------
+%\padroes \paleta{5,35,45}{12,85,90}{50,145,130}{200,235,190}
+%\def\Num{4}\def\TituloA{Obreiros da}\def\TituloB{Vida Eterna}
+%\def\Autor{Francisco Cândido Xavier}\def\Subautor{pelo Espírito André Luiz}
+%\def\AssA{A hora do trespasse}\def\AssB{Assistência}\def\AssC{Céu ou inferno}
+%\def\Motivo{\motivoQuatro}
+%\desenharCapa
+
+% 5 -------------------------------------------------------
+%\padroes \paleta{12,8,55}{45,35,120}{95,80,180}{185,165,235}
+%\def\Num{5}\def\TituloA{No Mundo Maior}
+%\def\Autor{Francisco Cândido Xavier}\def\Subautor{pelo Espírito André Luiz}
+%\def\AssA{Mente e espírito}\def\AssB{Obsessão}\def\AssC{Assistência}
+%\def\Motivo{\motivoCinco}
+%\desenharCapa
+
+% 6 -------------------------------------------------------
+%\padroes \paleta{55,12,35}{135,35,55}{210,85,65}{255,190,110}
+%\def\Num{6}\def\TituloA{Libertação}
+%\def\Autor{Francisco Cândido Xavier}\def\Subautor{pelo Espírito André Luiz}
+%\def\AssA{Obsessores}\def\AssB{Zonas inferiores}\def\AssC{Perdão e libertação}
+%\def\Motivo{\motivoSeis}
+%\desenharCapa
+
+% 7 -------------------------------------------------------
+%\padroes \paleta{8,35,90}{25,100,170}{85,175,210}{225,240,225}
+%\def\Num{7}\def\TituloA{Entre a Terra}\def\TituloB{e o Céu}
+%\def\Autor{Francisco Cândido Xavier}\def\Subautor{pelo Espírito André Luiz}
+%\def\AssA{Reencarnação}\def\AssB{Ondas mentais}\def\AssC{Intercâmbio}
+%\def\Motivo{\motivoSete}
+%\desenharCapa
+
+% 8 -------------------------------------------------------
+%\padroes \paleta{45,8,65}{115,28,120}{190,70,145}{250,170,170}
+%\def\Num{8}\def\TituloA{Nos Domínios}\def\TituloB{da Mediunidade}
+%\def\Autor{Francisco Cândido Xavier}\def\Subautor{pelo Espírito André Luiz}
+%\def\AssA{Mediunidade}\def\AssB{Influência dos espíritos}\def\AssC{Estudo prático}
+%\def\Motivo{\motivoOito}
+%\desenharCapa
+
+% 9 -------------------------------------------------------
+%\padroes \paleta{22,26,55}{70,62,100}{170,100,85}{245,185,100}
+%\def\Num{9}\def\TituloA{Ação e Reação}
+%\def\Autor{Francisco Cândido Xavier}\def\Subautor{pelo Espírito André Luiz}
+%\def\AssA{Lei de causa e efeito}\def\AssB{Dívidas e resgates}\def\AssC{Sofrimento e evolução}
+%\def\Motivo{\motivoNove}
+%\desenharCapa
+
+% 10 ------------------------------------------------------
+%\padroes \paleta{8,42,60}{18,105,100}{100,170,90}{235,230,140}
+%\def\Num{10}\def\TituloA{Evolução em}\def\TituloB{Dois Mundos}
+%\def\Autor{Francisco C. Xavier e Waldo Vieira}\def\TamAutor{22}
+%\def\Subautor{pelo Espírito André Luiz}
+%\def\AssA{Origem do espírito}\def\AssB{Evolução e reencarnação}\def\AssC{Dois planos de vida}
+%\def\Motivo{\motivoDez}
+%\desenharCapa
+
+% 11 ------------------------------------------------------
+%\padroes \paleta{8,22,40}{18,70,100}{35,135,155}{160,225,225}
+%\def\Num{11}\def\TituloA{Mecanismos}\def\TituloB{da Mediunidade}
+%\def\Autor{Francisco C. Xavier e Waldo Vieira}\def\TamAutor{22}
+%\def\Subautor{pelo Espírito André Luiz}
+%\def\AssA{Estudo da mediunidade}\def\AssB{Perispírito}\def\AssC{Ondas e vibrações}
+%\def\Motivo{\motivoOnze}
+%\desenharCapa
+
+% 12 ------------------------------------------------------
+%\padroes \paleta{60,12,52}{140,35,90}{210,95,120}{255,190,170}
+%\def\Num{12}\def\TituloA{Sexo e Destino}
+%\def\Autor{Francisco C. Xavier e Waldo Vieira}\def\TamAutor{22}
+%\def\Subautor{pelo Espírito André Luiz}
+%\def\AssA{Amor e família}\def\AssB{Livre-arbítrio e destino}\def\AssC{Vida afetiva}
+%\def\Motivo{\motivoDoze}
+%\desenharCapa
+
+
+% 13 ------------------------------------------------------
+%\padroes \paleta{15,23,75}{95,45,140}{214,92,120}{255,153,51}
+%\def\Num{13}\def\TituloA{E a Vida}\def\TituloB{Continua\ldots}
+%\def\Autor{Francisco Cândido Xavier}\def\Subautor{pelo Espírito André Luiz}
+%\def\AssA{Vida depois da morte}\def\AssB{Reencarnação}\def\AssC{Esperança e recomeço}
+%\def\Motivo{\motivoTreze}
+%\desenharCapa
+
+
+
+
+\end{document}
