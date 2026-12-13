@@ -30,34 +30,41 @@ jobs:
             texlive-lang-portuguese \
             fonts-lmodern
 
-      - name: Gerar capa (volume 1 - Nosso Lar)
+      - name: Gerar capas
         run: |
           cd Revistos
-          xelatex -interaction=nonstopmode Capas-NossoLar.tex
-          xelatex -interaction=nonstopmode Capas-NossoLar.tex
+          for capas in Capas-NossoLar Capas-OsMensageiros; do
+            xelatex -interaction=nonstopmode "$capas.tex"
+            xelatex -interaction=nonstopmode "$capas.tex"
+          done
           qpdf Capas-NossoLar.pdf --pages . 1 -- 01_capa.pdf
-          rm -f Capas-NossoLar.aux Capas-NossoLar.log Capas-NossoLar.out
+          qpdf Capas-OsMensageiros.pdf --pages . 1 -- 02_capa.pdf
+          rm -f Capas-*.aux Capas-*.log Capas-*.out
 
       - name: Compilar
-        run: >
-          latexmk -pdf -halt-on-error -interaction=nonstopmode
-          -cd "Revistos/Livro 01 - Nosso Lar (PT).tex"
+        run: |
+          latexmk -pdf -halt-on-error -interaction=nonstopmode \
+            -cd "Revistos/Livro 01 - Nosso Lar (PT).tex"
+          latexmk -pdf -halt-on-error -interaction=nonstopmode \
+            -cd "Revistos/Livro 02 - Os Mensageiros (PT).tex"
 
       - name: Verificar avisos críticos
         run: |
-          LOG="Revistos/Livro 01 - Nosso Lar (PT).log"
           CRITICOS=0
-          if grep -qE "Reference .* undefined|Citation .* undefined" "$LOG"; then
-            echo "::error::Referências/citações indefinidas no log"
-            CRITICOS=1
-          fi
-          if grep -qE "^! " "$LOG"; then
-            echo "::error::Erros de LaTeX no log"
-            CRITICOS=1
-          fi
-          if grep -qE "Missing character" "$LOG"; then
-            echo "::warning::Caracteres em falta no log"
-          fi
+          for base in "Livro 01 - Nosso Lar (PT)" "Livro 02 - Os Mensageiros (PT)"; do
+            LOG="Revistos/$base.log"
+            if grep -qE "Reference .* undefined|Citation .* undefined" "$LOG"; then
+              echo "::error::Referências/citações indefinidas no log de $base"
+              CRITICOS=1
+            fi
+            if grep -qE "^! " "$LOG"; then
+              echo "::error::Erros de LaTeX no log de $base"
+              CRITICOS=1
+            fi
+            if grep -qE "Missing character" "$LOG"; then
+              echo "::warning::Caracteres em falta no log de $base"
+            fi
+          done
           exit $CRITICOS
 
       - uses: actions/upload-artifact@v4
@@ -66,5 +73,7 @@ jobs:
           name: livro-pdf
           path: |
             Revistos/Livro 01 - Nosso Lar (PT).pdf
+            Revistos/Livro 02 - Os Mensageiros (PT).pdf
             Revistos/01_capa.pdf
+            Revistos/02_capa.pdf
           if-no-files-found: ignore
