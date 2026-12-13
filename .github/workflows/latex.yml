@@ -1,0 +1,77 @@
+name: LaTeX
+
+on:
+  push:
+    paths:
+      - "Revistos/**"
+      - ".github/workflows/latex.yml"
+  pull_request:
+    paths:
+      - "Revistos/**"
+      - ".github/workflows/latex.yml"
+
+jobs:
+  compilar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Instalar TeX Live
+        uses: teatimeguest/setup-texlive-action@v3
+        with:
+          cache: true
+          packages: |
+            scheme-basic
+            latexmk
+            koma-script
+            scrlayer-scrpage
+            pdfpages
+            babel-portuguese
+            geometry
+            setspace
+            indentfirst
+            lmodern
+            ec
+
+      - name: Gerar placeholder da capa
+        run: |
+          mkdir -p Revistos
+          cat > /tmp/capa-placeholder.tex <<'EOF'
+          \documentclass{article}
+          \usepackage[paper=a4paper,margin=0pt]{geometry}
+          \pagestyle{empty}
+          \begin{document}
+          ~
+          \end{document}
+          EOF
+          pdflatex -interaction=nonstopmode -output-directory=Revistos /tmp/capa-placeholder.tex
+          mv Revistos/capa-placeholder.pdf Revistos/01_capa.pdf
+
+      - name: Compilar
+        run: >
+          latexmk -pdf -halt-on-error -interaction=nonstopmode
+          -cd "Revistos/Livro 01 - Nosso Lar (PT).tex"
+
+      - name: Verificar avisos críticos
+        run: |
+          LOG="Revistos/Livro 01 - Nosso Lar (PT).log"
+          CRITICOS=0
+          if grep -qE "Reference .* undefined|Citation .* undefined" "$LOG"; then
+            echo "::error::Referências/citações indefinidas no log"
+            CRITICOS=1
+          fi
+          if grep -qE "^! " "$LOG"; then
+            echo "::error::Erros de LaTeX no log"
+            CRITICOS=1
+          fi
+          if grep -qE "Missing character" "$LOG"; then
+            echo "::warning::Caracteres em falta no log"
+          fi
+          exit $CRITICOS
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: livro-pdf
+          path: "Revistos/Livro 01 - Nosso Lar (PT).pdf"
+          if-no-files-found: ignore
