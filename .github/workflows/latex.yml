@@ -20,24 +20,23 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends \
-            latexmk \
+            latexmk qpdf \
             texlive-latex-base \
             texlive-latex-recommended \
             texlive-latex-extra \
-            texlive-lang-portuguese
+            texlive-fonts-recommended \
+            texlive-xetex \
+            texlive-pictures \
+            texlive-lang-portuguese \
+            fonts-lmodern
 
-      - name: Gerar placeholder da capa
+      - name: Gerar capa (volume 1 - Nosso Lar)
         run: |
-          cat > /tmp/capa-placeholder.tex <<'EOF'
-          \documentclass{article}
-          \usepackage[paper=a4paper,margin=0pt]{geometry}
-          \pagestyle{empty}
-          \begin{document}
-          ~
-          \end{document}
-          EOF
-          pdflatex -interaction=nonstopmode -output-directory=Revistos /tmp/capa-placeholder.tex
-          mv Revistos/capa-placeholder.pdf Revistos/01_capa.pdf
+          cd Revistos
+          xelatex -interaction=nonstopmode Capas-NossoLar.tex
+          xelatex -interaction=nonstopmode Capas-NossoLar.tex
+          qpdf Capas-NossoLar.pdf --pages . 1 -- 01_capa.pdf
+          rm -f Capas-NossoLar.aux Capas-NossoLar.log Capas-NossoLar.out
 
       - name: Compilar
         run: >
@@ -65,5 +64,7 @@ jobs:
         if: always()
         with:
           name: livro-pdf
-          path: "Revistos/Livro 01 - Nosso Lar (PT).pdf"
+          path: |
+            Revistos/Livro 01 - Nosso Lar (PT).pdf
+            Revistos/01_capa.pdf
           if-no-files-found: ignore
