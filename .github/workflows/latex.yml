@@ -33,7 +33,7 @@ jobs:
       - name: Gerar capas
         run: |
           cd Revistos
-          for capas in Capas-NossoLar Capas-OsMensageiros Capas-MissionariosDaLuz Capas-ObreirosDaVidaEterna Capas-NoMundoMaior Capas-Libertacao Capas-EntreATerraEOceu Capas-NosDominiosDaMediunidade; do
+          for capas in Capas-NossoLar Capas-OsMensageiros Capas-MissionariosDaLuz Capas-ObreirosDaVidaEterna Capas-NoMundoMaior Capas-Libertacao Capas-EntreATerraEOceu Capas-NosDominiosDaMediunidade Capas-AcaoEReacao; do
             xelatex -interaction=nonstopmode "$capas.tex"
             xelatex -interaction=nonstopmode "$capas.tex"
           done
@@ -45,6 +45,7 @@ jobs:
           qpdf Capas-Libertacao.pdf --pages . 1 -- 06_capa.pdf
           qpdf Capas-EntreATerraEOceu.pdf --pages . 1 -- 07_capa.pdf
           qpdf Capas-NosDominiosDaMediunidade.pdf --pages . 1 -- 08_capa.pdf
+          qpdf Capas-AcaoEReacao.pdf --pages . 1 -- 09_capa.pdf
           rm -f Capas-*.aux Capas-*.log Capas-*.out
 
       - name: Compilar
@@ -65,11 +66,13 @@ jobs:
             -cd "Revistos/Livro 07 - Entre a Terra e o Céu (PT).tex"
           latexmk -pdf -halt-on-error -interaction=nonstopmode \
             -cd "Revistos/Livro 08 - Nos Domínios da Mediunidade (PT).tex"
+          latexmk -pdf -halt-on-error -interaction=nonstopmode \
+            -cd "Revistos/Livro 09 - Ação e Reação (PT).tex"
 
       - name: Verificar avisos críticos
         run: |
           CRITICOS=0
-          for base in "Livro 01 - Nosso Lar (PT)" "Livro 02 - Os Mensageiros (PT)" "Livro 03 - Missionários da Luz (PT)" "Livro 04 - Obreiros da Vida Eterna (PT)" "Livro 05 - No Mundo Maior (PT)" "Livro 06 - Libertação (PT)" "Livro 07 - Entre a Terra e o Céu (PT)" "Livro 08 - Nos Domínios da Mediunidade (PT)"; do
+          for base in "Livro 01 - Nosso Lar (PT)" "Livro 02 - Os Mensageiros (PT)" "Livro 03 - Missionários da Luz (PT)" "Livro 04 - Obreiros da Vida Eterna (PT)" "Livro 05 - No Mundo Maior (PT)" "Livro 06 - Libertação (PT)" "Livro 07 - Entre a Terra e o Céu (PT)" "Livro 08 - Nos Domínios da Mediunidade (PT)" "Livro 09 - Ação e Reação (PT)"; do
             LOG="Revistos/$base.log"
             if grep -qE "Reference .* undefined|Citation .* undefined" "$LOG"; then
               echo "::error::Referências/citações indefinidas no log de $base"
@@ -98,6 +101,7 @@ jobs:
             Revistos/Livro 06 - Libertação (PT).pdf
             Revistos/Livro 07 - Entre a Terra e o Céu (PT).pdf
             Revistos/Livro 08 - Nos Domínios da Mediunidade (PT).pdf
+            Revistos/Livro 09 - Ação e Reação (PT).pdf
             Revistos/01_capa.pdf
             Revistos/02_capa.pdf
             Revistos/03_capa.pdf
@@ -106,4 +110,5 @@ jobs:
             Revistos/06_capa.pdf
             Revistos/07_capa.pdf
             Revistos/08_capa.pdf
+            Revistos/09_capa.pdf
           if-no-files-found: ignore
