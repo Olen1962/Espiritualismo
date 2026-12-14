@@ -33,13 +33,16 @@ jobs:
       - name: Gerar capas
         run: |
           cd Revistos
-          for capas in Capas-NossoLar Capas-OsMensageiros Capas-MissionariosDaLuz; do
+          for capas in Capas-NossoLar Capas-OsMensageiros Capas-MissionariosDaLuz Capas-ObreirosDaVidaEterna Capas-NoMundoMaior Capas-Libertacao; do
             xelatex -interaction=nonstopmode "$capas.tex"
             xelatex -interaction=nonstopmode "$capas.tex"
           done
           qpdf Capas-NossoLar.pdf --pages . 1 -- 01_capa.pdf
           qpdf Capas-OsMensageiros.pdf --pages . 1 -- 02_capa.pdf
           qpdf Capas-MissionariosDaLuz.pdf --pages . 1 -- 03_capa.pdf
+          qpdf Capas-ObreirosDaVidaEterna.pdf --pages . 1 -- 04_capa.pdf
+          qpdf Capas-NoMundoMaior.pdf --pages . 1 -- 05_capa.pdf
+          qpdf Capas-Libertacao.pdf --pages . 1 -- 06_capa.pdf
           rm -f Capas-*.aux Capas-*.log Capas-*.out
 
       - name: Compilar
@@ -50,11 +53,17 @@ jobs:
             -cd "Revistos/Livro 02 - Os Mensageiros (PT).tex"
           latexmk -pdf -halt-on-error -interaction=nonstopmode \
             -cd "Revistos/Livro 03 - Missionários da Luz (PT).tex"
+          latexmk -pdf -halt-on-error -interaction=nonstopmode \
+            -cd "Revistos/Livro 04 - Obreiros da Vida Eterna (PT).tex"
+          latexmk -pdf -halt-on-error -interaction=nonstopmode \
+            -cd "Revistos/Livro 05 - No Mundo Maior (PT).tex"
+          latexmk -pdf -halt-on-error -interaction=nonstopmode \
+            -cd "Revistos/Livro 06 - Libertação (PT).tex"
 
       - name: Verificar avisos críticos
         run: |
           CRITICOS=0
-          for base in "Livro 01 - Nosso Lar (PT)" "Livro 02 - Os Mensageiros (PT)" "Livro 03 - Missionários da Luz (PT)"; do
+          for base in "Livro 01 - Nosso Lar (PT)" "Livro 02 - Os Mensageiros (PT)" "Livro 03 - Missionários da Luz (PT)" "Livro 04 - Obreiros da Vida Eterna (PT)" "Livro 05 - No Mundo Maior (PT)" "Livro 06 - Libertação (PT)"; do
             LOG="Revistos/$base.log"
             if grep -qE "Reference .* undefined|Citation .* undefined" "$LOG"; then
               echo "::error::Referências/citações indefinidas no log de $base"
@@ -78,7 +87,13 @@ jobs:
             Revistos/Livro 01 - Nosso Lar (PT).pdf
             Revistos/Livro 02 - Os Mensageiros (PT).pdf
             Revistos/Livro 03 - Missionários da Luz (PT).pdf
+            Revistos/Livro 04 - Obreiros da Vida Eterna (PT).pdf
+            Revistos/Livro 05 - No Mundo Maior (PT).pdf
+            Revistos/Livro 06 - Libertação (PT).pdf
             Revistos/01_capa.pdf
             Revistos/02_capa.pdf
             Revistos/03_capa.pdf
+            Revistos/04_capa.pdf
+            Revistos/05_capa.pdf
+            Revistos/06_capa.pdf
           if-no-files-found: ignore
