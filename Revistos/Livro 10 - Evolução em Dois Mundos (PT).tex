@@ -1,3 +1,59 @@
+\documentclass[portuguese,fontsize=14pt,a4paper]{scrbook}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[portuguese]{babel}
+\usepackage{geometry}
+\geometry{a4paper,top=2.5cm,bottom=2.5cm,left=2.5cm,right=2.5cm}
+\IfFileExists{lmodern.sty}{\usepackage{lmodern}}{}
+\usepackage{indentfirst}
+\usepackage{setspace}
+\usepackage{pdfpages}
+\usepackage{scrlayer-scrpage}
+
+% Configuração dos cabeçalhos e rodapés com scrlayer-scrpage
+\automark{chapter}
+\clearpairofpagestyles
+\lehead*{\small\textit{\leftmark}}
+\rohead*{\small\textit{\leftmark}}
+\cfoot*{\small\thepage}
+\KOMAoptions{headsepline=0.4pt}
+\onehalfspacing
+
+\begin{document}
+	\includepdf[pages=-]{10_capa.pdf}
+	\pagestyle{empty}
+	\cleardoublepage
+
+\begin{center}
+	\huge \textbf{Coleção}
+
+	\vspace{0.5cm} % Espaço entre o título e a lista
+
+	\begin{minipage}{0.5\textwidth} % Define a largura do bloco alinhado à esquerda
+		\large
+		\textbf{``A Vida no Mundo Espiritual''}\\[0.3cm]
+		01 - Nosso Lar\\
+		02 - Os Mensageiros\\
+		03 - Missionários da Luz\\
+		04 - Obreiros da Vida Eterna\\
+		05 - No Mundo Maior\\
+		06 - Libertação\\
+		07 - Entre a Terra e o Céu\\
+		08 - Nos Domínios da Mediunidade\\
+		09 - Ação e Reação\\
+		10 - Evolução em Dois Mundos\\
+		11 - Mecanismos da Mediunidade\\
+		12 - Sexo e Destino\\
+		13 - E a Vida Continua...\\
+	\end{minipage}
+\end{center}
+\cleardoublepage
+
+	\tableofcontents
+	\clearpage
+
+	\cleardoublepage
+	\pagestyle{scrheadings}
 	\chapter*{Conceitos de Allan Kardec\textsuperscript{1}}
 	\addcontentsline{toc}{chapter}{Conceitos de Allan Kardec}
 	\markboth{Conceitos de Allan Kardec}{Conceitos de Allan Kardec}
