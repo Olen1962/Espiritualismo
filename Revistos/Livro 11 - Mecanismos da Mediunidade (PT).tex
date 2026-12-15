@@ -1,5 +1,4 @@
 \documentclass[portuguese,fontsize=14pt,a4paper]{scrbook}
-\usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage[portuguese]{babel}
 \usepackage{geometry}
@@ -10,14 +9,21 @@
 \usepackage{pdfpages}
 \usepackage{scrlayer-scrpage}
 
-% Configuração dos cabeçalhos e rodapés com scrlayer-scrpage
+\onehalfspacing
+
+% ---------- Páginas normais: cabeçalho com linha + número ----------
 \automark{chapter}
 \clearpairofpagestyles
-\lehead*{\small\textit{\leftmark}}
-\rohead*{\small\textit{\leftmark}}
+\lehead*{\small\textit{\leftmark}\\[-0.6ex]\rule{\textwidth}{0.4pt}}
+\rohead*{\small\textit{\leftmark}\\[-0.6ex]\rule{\textwidth}{0.4pt}}
 \cfoot*{\small\thepage}
-\KOMAoptions{headsepline=0.4pt}
-\onehalfspacing
+
+% ---------- Abertura de capítulo: só número, sem cabeçalho nem linha ----------
+\newpairofpagestyles{aberturacap}{
+	\clearpairofpagestyles
+	\cfoot*{\small\thepage}
+}
+\renewcommand*{\chapterpagestyle}{aberturacap}
 
 \begin{document}
 	\includepdf[pages=-]{11_capa.pdf}
